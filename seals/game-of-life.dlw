@@ -1,0 +1,1 @@
+{"slug": "game-of-life", "seal": "0547db7643e34952020c7869c22df6b73d43978b96332cf576c438444107f1db", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

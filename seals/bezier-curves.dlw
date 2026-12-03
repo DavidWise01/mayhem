@@ -1,0 +1,1 @@
+{"slug": "bezier-curves", "seal": "c0bcc863ca6a5e1dcc9c93b79eacab11b4eab0479e5d4f58d3ac29b75068bfd4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

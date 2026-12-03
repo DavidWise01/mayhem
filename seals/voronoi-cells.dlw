@@ -1,0 +1,1 @@
+{"slug": "voronoi-cells", "seal": "08402e671cdb9e219214f81fc26cbf06ffe3543bb7a8ea93ef7f5f5751b639f1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

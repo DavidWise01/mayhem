@@ -1,0 +1,1 @@
+{"slug": "kuramoto-fireflies", "seal": "3daafcb8b4dc9bb4cf03f47df9ce6d70c8f9acf73f467233bf640af36fc6dff6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "lsystem-tree", "seal": "7c2ada86ce8ad01e5c596a591171884b9d79ac14bcc8932ef5ea847835727f0c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

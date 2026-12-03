@@ -1,0 +1,1 @@
+{"slug": "fermat-lifeguard", "seal": "9686c31b6d32e8f097169bf923271df711e2a55ccf7a32c2bbcd25c8a96c6507", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

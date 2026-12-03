@@ -1,0 +1,1 @@
+{"slug": "fourier-square", "seal": "179e1aee745ddb83feac8ba5c38bb4da46f787784df53a956e20cbd1dcf1102e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

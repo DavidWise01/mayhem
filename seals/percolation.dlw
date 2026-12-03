@@ -1,0 +1,1 @@
+{"slug": "percolation", "seal": "9557d86e4b45b8393923fe8f84fa12b1aac0fcb9dea88c8063c7250f099e0298", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

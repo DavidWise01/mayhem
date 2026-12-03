@@ -1,0 +1,1 @@
+{"slug": "benford-digits", "seal": "7936471e92f80df75c37285cf0a99a88ae11c790a320870d6fc528179ae058d0", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
