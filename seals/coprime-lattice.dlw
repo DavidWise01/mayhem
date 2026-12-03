@@ -1,0 +1,1 @@
+{"slug": "coprime-lattice", "seal": "919fef2d6b56bcb586a60edd0613e9313722004940d98d3a9dafd0bad70eecdb", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

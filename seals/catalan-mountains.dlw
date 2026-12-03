@@ -1,0 +1,1 @@
+{"slug": "catalan-mountains", "seal": "d6c1dc1bd1c4af82867acdbffb7ba5bd5cdfe3c61d0af55fd043abf70244997a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

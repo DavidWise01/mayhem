@@ -1,0 +1,1 @@
+{"slug": "doppler-crests", "seal": "05c1df9e4d569bb9c43e88a262c906e7ebdc2a3ef0c8fae2ff1f98bb364b807b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
