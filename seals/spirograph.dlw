@@ -1,0 +1,1 @@
+{"slug": "spirograph", "seal": "c7bd8406ead30bc90378fcd03f2a57302e74461437c42657c2b3a4eba03cb020", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

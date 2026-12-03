@@ -772,4 +772,116 @@ i.fslot{display:block}
 })();
 </script>
 
+<!-- ===================================================================================================
+     APPENDED 2026-12-03 (seventh block) · THE DRAWING OFFICE: thirteen blueprint sheets and the general arrangement.
+     Dave: "next 14 please". Style drawn at random this turn: BLUEPRINT. Sheets 01-13: four-bar linkage,
+     involute gears, hanging chain, Warren truss, Euler's column, Geneva drive, damped springs, Joukowski wing,
+     Tower of Hanoi, planetary set, Carnot cycle, spirograph, slider-crank. Sheet 14 re-inspects all thirteen and
+     must reject a planted perpetual-motion engine. 13 planted faults, 13 caught; real Chrome: all LIT, 0 errors.
+     Append-only; no grid cards added. Panel under the herbarium. MODEL: the blueprint style.
+     =================================================================================================== -->
+<style id="eris-office">
+#office{margin:16px 0;padding:18px 20px;background:#1d4f8f;color:#eaf3ff;border:2px solid #eaf3ff;outline:1px solid #eaf3ff;outline-offset:-8px;font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  background-image:linear-gradient(rgba(234,243,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(234,243,255,.07) 1px,transparent 1px);background-size:24px 24px}
+#office h2{margin:4px 0;font:700 15px "JetBrains Mono",monospace;letter-spacing:.3em;text-transform:uppercase;color:#eaf3ff;background:none;-webkit-text-fill-color:#eaf3ff;text-shadow:none}
+#office .eli5{font:15px/1.55 Georgia,serif;border:2px dashed #eaf3ff;padding:10px 14px;margin:8px 0 14px;background:rgba(234,243,255,.06);color:#eaf3ff}
+#office .sh{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+@media(max-width:1000px){#office .sh{grid-template-columns:repeat(3,minmax(0,1fr))}}
+#office a.s{display:block;text-decoration:none;color:#eaf3ff;border:1px solid rgba(234,243,255,.7);background:rgba(255,255,255,.03)}
+#office a.s:hover{background:rgba(255,255,255,.1);box-shadow:0 0 12px #9fd3ff}
+#office a.s.ga{border:2px solid #ff6b5e}
+#office a.s iframe{width:100%;height:90px;border:0;display:block;pointer-events:none;background:#1d4f8f}
+#office a.s div{padding:4px 6px;font-size:11px;line-height:1.35}#office a.s small{display:block;color:#9fd3ff;font-size:9px;letter-spacing:.2em}
+#office .t{font-size:9px;border:1px solid #9cf7b4;color:#9cf7b4;padding:0 4px}
+</style>
+<script id="eris-office">
+(function(){
+  'use strict'; if(/[?&]thumb=1/.test(location.search)) return;
+  const S=[{"n": "01", "name": "The Four-Bar Linkage", "slug": "four-bar-linkage", "path": "spheres/prints/four-bar-linkage.html", "blurb": "Four rigid bars and four pins: turn the short crank and the far bar rocks; a point on the middle bar draws a looping curve. Grashof's rule says which bar can turn all the way round.", "seal": "48cdec3ac3090a704adab167aab789fa84105900d1a397ac42b87d4b19ff091b"}, {"n": "02", "name": "The Involute Gears", "slug": "involute-gears", "path": "spheres/prints/involute-gears.html", "blurb": "Every tooth flank is the curve traced by unwinding a taut string from a circle; that is why two such gears pass motion at a perfectly constant speed ratio.", "seal": "7a47bb75b2cbc0c8b3fc2efdbedc4597928b00ea9d06c59a2205de123946185a"}, {"n": "03", "name": "The Hanging Chain", "slug": "hanging-chain", "path": "spheres/prints/hanging-chain.html", "blurb": "A chain hung from two posts takes the catenary, y = a·cosh(x/a), not the parabola it resembles: of every curve of its length it hangs lowest.", "seal": "b9a623f2512e6bce41d0e9a49bb31f402150323f16ad8f5399e87f9d441e5efc"}, {"n": "04", "name": "The Warren Truss", "slug": "warren-truss", "path": "spheres/prints/warren-truss.html", "blurb": "A bridge of triangles: as a load rolls across, every bar takes a share in pure tension or pure compression, worked out joint by joint.", "seal": "0429acae96c990e2404915c4c624a500fc7e21d2fcafd8dd6d42a694cb261727"}, {"n": "05", "name": "Euler's Column", "slug": "euler-column", "path": "spheres/prints/euler-column.html", "blurb": "Press down on a slender column and nothing happens, until the load reaches π²EI/L²; then it bows sideways all at once. Press harder and it finds the next shape.", "seal": "aaac9ff6e7f324f0ef9a1a855a86e37900683b6626e6464c236b0550b4010df6"}, {"n": "06", "name": "The Geneva Drive", "slug": "geneva-drive", "path": "spheres/prints/geneva-drive.html", "blurb": "A pin on a turning wheel drops into a slot and nudges a star-shaped wheel exactly one step, then locks it still. Continuous motion in, stepped motion out, as in film projectors and watches.", "seal": "47863b7343b584722d391aee0095fda880644dd01476f1e289cafe8ce703eb48"}, {"n": "07", "name": "The Damped Springs", "slug": "damped-springs", "path": "spheres/prints/damped-springs.html", "blurb": "Three identical springs with different amounts of drag: lightly damped bounces and overshoots, critically damped returns fastest without overshoot, the heavy one creeps home.", "seal": "f583dcf9b34032ca9ba9be76c3fe9f6aa719781a65c811408244bf3fe888ad73"}, {"n": "08", "name": "The Joukowski Wing", "slug": "joukowski-wing", "path": "spheres/prints/joukowski-wing.html", "blurb": "Map a circle through z + 1/z and it becomes a wing; add just enough circulation that the air leaves the sharp tail smoothly, and the lift follows: ρUΓ.", "seal": "479f7ea6b5c9a3ca2f9a61a1e23d72538a14054d6e1b3f72c183de5068b991cd"}, {"n": "09", "name": "The Tower of Hanoi", "slug": "tower-of-hanoi", "path": "spheres/prints/tower-of-hanoi.html", "blurb": "Move a tower of discs to the last peg, one disc at a time, never a big disc on a small one: n discs need exactly 2ⁿ − 1 moves, and the recursive plan finds them.", "seal": "5d58dbb91b07928a100e12d3d30717e4b61f8afbbe07a802a349c4d3063556d4"}, {"n": "10", "name": "The Planetary Set", "slug": "planetary-gears", "path": "spheres/prints/planetary-gears.html", "blurb": "A sun, three planets and a ring: hold the ring still, turn the arm, and the sun spins exactly three times as fast, a ratio fixed by tooth counts alone.", "seal": "a187c00a685e5653f0d550da49512b106bc6606f77bce152cb05ba602ae00f17"}, {"n": "11", "name": "The Carnot Cycle", "slug": "carnot-cycle", "path": "spheres/prints/carnot-cycle.html", "blurb": "Two isotherms and two adiabats enclose the most work any engine can get from heat between two temperatures: efficiency 1 − T_cold/T_hot, here 40%. Drawn in pressure, volume and temperature at once.", "seal": "bf1482c0b3a84da18b70dce0619ab42288b8df14927a43113655e7c4e6fb796b"}, {"n": "12", "name": "The Spirograph", "slug": "spirograph", "path": "spheres/prints/spirograph.html", "blurb": "A toothed wheel rolling inside a ring traces a rosette that closes only after the wheel has gone round r/gcd(R, r) times, with R/gcd(R, r) lobes.", "seal": "c7bd8406ead30bc90378fcd03f2a57302e74461437c42657c2b3a4eba03cb020"}, {"n": "13", "name": "The Slider-Crank", "slug": "slider-crank", "path": "spheres/prints/slider-crank.html", "blurb": "An engine's heart: crank, rod and piston. The piston stops dead at the top and bottom, slams harder at the top than the bottom, and is fastest before the crank reaches 90°.", "seal": "e3d29e2d7903a8d74767f7a26cb53309680ace6aa07b39d3f02a02c8434a2f26"}, {"n": "14", "name": "The General Arrangement", "slug": "general-arrangement", "path": "spheres/prints/general-arrangement.html", "blurb": "Sheet 14 is the assembly drawing of the other thirteen: each part is re-inspected in turn and stamped, and a planted perpetual-motion engine must be rejected before the sheet is signed.", "seal": "f089dfe141dc049d20abb2ee341a7b630e64564f975269fdf27e9a6414f866f7"}]; const box=document.createElement('section'); box.id='office';
+  box.innerHTML='<h2>The drawing office · sheets 01–14</h2><div class="eli5"><b>Like you\'re five:</b> engineers\' blue drawings of machines that really work: a stick linkage, gears, a hanging chain, a bridge, a buckling post, a film-projector wheel, bouncy springs, an aeroplane wing, the ring-stacking puzzle, a gear set like a solar system, the best possible engine, a flower-drawing toy and a car engine\'s piston. Sheet 14 is the inspector: it checks all thirteen and has to catch a fake engine we slipped in.</div><div class="sh"></div>';
+  const grid=box.querySelector('.sh');
+  for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' ga':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT</span> <b></b></div>';
+    const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live preview'; a.querySelector('small').textContent='SHEET '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
+  const anchor=document.getElementById('herbarium')||document.getElementById('bonewing')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
+  grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='90px'; ph.style.background='#1d4f8f'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  window.ERIS_OFFICE={count:S.length};
+})();
+</script>
+
+<!-- ===================================================================================================
+     APPENDED 2026-12-03 (eighth block) · HALT AND CATCH FIRE: lightning, the red spark, neon, the green card.
+     Dave: "add some lightning and neon to the mayhem page, should be mayhem from halt and catch fire you know lol".
+     Read as the show's look, not a company in it (the show's startup is Mutiny; nothing called Mayhem was found):
+       THE SPARK: a red spark runs Manhattan circuit paths down the page gutters, leaving a glowing trace, and
+         fires a light at its end, the "signal finds its way to light" idea of the HCF opening titles.
+       LIGHTNING: fractal bolts (midpoint displacement) in neon orange, purple and red, struck at random intervals
+         of 3-9 s with a faint flash. Never more than one flash per 3 s (well under the 3-per-second photosensitive
+         limit); off entirely under prefers-reduced-motion.
+       NEON: a flickering tube sign over the page, and a green-phosphor title card typed out in the HCF manner
+         with our own words for Mayhem.
+     All generated at runtime from crypto randomness; nothing baked. Append-only; no cards touched.
+     MODEL (ornament, labelled under the sign): every effect in this block.
+     =================================================================================================== -->
+<style id="eris-hcf">
+#hcf-fx{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:4;mix-blend-mode:screen}
+#hcf-flash{position:fixed;inset:0;pointer-events:none;z-index:3;opacity:0;background:radial-gradient(circle at var(--fx,50%) 0,rgba(255,240,255,.55),rgba(180,75,255,.18) 40%,transparent 75%);transition:opacity .45s ease-out}
+#hcf-sign{position:relative;margin:6px 0 18px;padding:22px 10px 14px;text-align:center;border-radius:14px;background:radial-gradient(ellipse at 50% 60%,rgba(255,40,40,.16),transparent 70%),#0a0408;border:1px solid rgba(255,60,60,.35);box-shadow:0 0 30px rgba(255,40,40,.25),inset 0 0 40px rgba(0,0,0,.8)}
+#hcf-sign .tube{font:900 clamp(44px,9vw,104px)/1 "Arial Black","Helvetica Neue",Impact,sans-serif;letter-spacing:.14em;color:#fff4f0;text-transform:uppercase;
+  text-shadow:0 0 4px #fff,0 0 10px #ff2a2a,0 0 22px #ff2a2a,0 0 44px #ff4400,0 0 80px #ff4400,0 0 120px #b44bff}
+#hcf-sign .tube span{display:inline-block;transition:opacity .05s}
+#hcf-sign .sub{margin-top:8px;font:600 13px ui-monospace,Menlo,monospace;letter-spacing:.5em;color:#ffb38a;text-shadow:0 0 8px #ff7a1a,0 0 18px #ff7a1a}
+#hcf-sign .sub b{color:#e3b8ff;text-shadow:0 0 8px #b44bff,0 0 18px #b44bff}
+#hcf-card{margin:0 0 18px;padding:16px 18px;border-radius:10px;background:#031006;border:1px solid #1f6b2c;box-shadow:inset 0 0 50px rgba(0,255,80,.08),0 0 18px rgba(0,255,80,.12);
+  font:700 15px/1.55 "VT323","Courier New",ui-monospace,monospace;color:#58ff7a;text-shadow:0 0 6px rgba(88,255,122,.8);letter-spacing:.06em;text-transform:uppercase;min-height:5.5em;position:relative;overflow:hidden}
+#hcf-card::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.25) 0 2px,transparent 2px 4px);pointer-events:none}
+#hcf-card .cur{display:inline-block;width:.6em;background:#58ff7a;animation:hcfblink 1s steps(1) infinite}
+@keyframes hcfblink{50%{opacity:0}}
+#hcf-sign small.orn{position:absolute;right:10px;bottom:6px;font:10px ui-monospace,monospace;color:#8a6a7a;letter-spacing:.08em}
+@media(prefers-reduced-motion:reduce){#hcf-card .cur{animation:none}}
+</style>
+<script id="eris-hcf">
+(function(){
+  'use strict'; if(/[?&]thumb=1/.test(location.search)) return;
+  const main=document.querySelector('main')||document.body, reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const R=()=>{ const u=new Uint32Array(1); crypto.getRandomValues(u); return u[0]/4294967296; };
+  // ---- the neon sign and the green card, at the top of the page
+  const sign=document.createElement('div'); sign.id='hcf-sign';
+  sign.innerHTML='<div class="tube">'+'MAYHEM'.split('').map(c=>'<span>'+c+'</span>').join('')+'</div><div class="sub">KEEPER <b>ERIS</b> · EIGHT STEWARDS · ONE RACE</div><small class="orn">MODEL · ornament: lightning, spark, neon</small>';
+  const card=document.createElement('div'); card.id='hcf-card'; card.setAttribute('aria-label','Mayhem: a world that runs every one of its stewards at once, each racing to finish first. The keeper does not stop them.');
+  main.prepend(card); main.prepend(sign);
+  const TEXT='MAYHEM (MHM): A WORLD THAT RUNS EVERY ONE OF ITS STEWARDS AT ONCE — RULE, MAP, HEAP, GAME, WEATHER, ROUND, ARMS AND ANT — EACH RACING TO FINISH FIRST. THE KEEPER DOES NOT STOP THEM.';
+  let ti=0; const type=()=>{ card.innerHTML=TEXT.slice(0,ti).replace(/[<&]/g,'')+'<span class="cur">&nbsp;</span>'; if(ti<TEXT.length){ ti++; setTimeout(type,reduce?0:28+R()*40); } }; if(reduce){ ti=TEXT.length; } type();
+  // neon flicker: each letter dips at random, chaotically, rarely
+  const letters=[...sign.querySelectorAll('.tube span')];
+  if(!reduce) (function fl(){ const s=letters[(R()*letters.length)|0], n=1+((R()*3)|0); let i=0; (function d(){ s.style.opacity=i%2?1:.35+R()*.3; if(++i<n*2) setTimeout(d,40+R()*70); else s.style.opacity=1; })(); setTimeout(fl,600+R()*2600); })();
+  // ---- the effects canvas: lightning and the red spark
+  const cv=document.createElement('canvas'); cv.id='hcf-fx'; const flash=document.createElement('div'); flash.id='hcf-flash'; document.body.append(flash,cv);
+  const g=cv.getContext('2d'); let W=0,H=0,dpr=1; function size(){ dpr=Math.min(2,devicePixelRatio||1); W=innerWidth; H=innerHeight; cv.width=W*dpr; cv.height=H*dpr; g.setTransform(dpr,0,0,dpr,0,0); } size(); addEventListener('resize',size);
+  const bolts=[]; let lastFlash=-1e9;
+  function bolt(x0,y0,x1,y1,dev,depth,out){ if(depth===0){ out.push([x0,y0,x1,y1]); return; } const mx=(x0+x1)/2+(R()-.5)*dev, my=(y0+y1)/2+(R()-.5)*dev*.4; bolt(x0,y0,mx,my,dev/2,depth-1,out); bolt(mx,my,x1,y1,dev/2,depth-1,out);
+    if(depth>3&&R()<.28){ const a=Math.atan2(y1-y0,x1-x0)+(R()-.5)*1.4, L=Math.hypot(x1-x0,y1-y0)*.6; bolt(mx,my,mx+Math.cos(a)*L,my+Math.sin(a)*L,dev/2,depth-2,out); } }
+  function strike(){ const x0=W*(.05+.9*R()), y1=H*(.35+.5*R()), x1=x0+(R()-.5)*W*.35, segs=[]; bolt(x0,-10,x1,y1,W*.18,8,segs); const hue=[22,280,0][(R()*3)|0];
+    bolts.push({segs,hue,t:performance.now()}); const now=performance.now(); if(now-lastFlash>3000){ lastFlash=now; flash.style.setProperty('--fx',(x0/W*100)+'%'); flash.style.transition='none'; flash.style.opacity=.9; requestAnimationFrame(()=>{ flash.style.transition='opacity .45s ease-out'; flash.style.opacity=0; }); } }
+  if(!reduce) (function sch(){ setTimeout(()=>{ if(!document.hidden) strike(); sch(); },3000+R()*6000); })();
+  // the spark: a red signal running a Manhattan circuit in the gutters, leaving a trace, lighting a lamp at the end
+  let spark=null; const traces=[], lamps=[];
+  function newSpark(){ const side=R()<.5?0:1, gut=Math.max(40,(W-Math.min(W,1100))/2), x=side?W-gut*(.2+.6*R()):gut*(.2+.6*R()); spark={x,y:-5,dir:[0,1],len:0,seg:40+R()*140,path:[[x,-5]],life:600+R()*900,side,gut}; }
+  function stepSpark(dt){ if(!spark){ newSpark(); return; } const v=reduce?.08:.55; let d=v*dt; while(d>0&&spark){ const m=Math.min(d,spark.seg-spark.len); spark.x+=spark.dir[0]*m; spark.y+=spark.dir[1]*m; spark.len+=m; d-=m; spark.life-=m;
+      if(spark.len>=spark.seg){ spark.path.push([spark.x,spark.y]); spark.len=0; spark.seg=30+R()*150; const lo=spark.side?W-spark.gut:6, hi=spark.side?W-6:spark.gut;
+        if(spark.dir[1]){ let dx=R()<.5?-1:1; if(spark.x+dx*spark.seg<lo||spark.x+dx*spark.seg>hi) dx=-dx; spark.dir=[dx,0]; spark.seg=Math.min(spark.seg,Math.max(10,(dx>0?hi-spark.x:spark.x-lo)-4)); } else spark.dir=[0,1]; }
+      if(spark.life<=0||spark.y>H+5){ spark.path.push([spark.x,spark.y]); traces.push({p:spark.path,t:performance.now()}); lamps.push({x:spark.x,y:spark.y,t:performance.now()}); spark=null; } } }
+  let last=performance.now();
+  (function L(now){ requestAnimationFrame(L); const dt=Math.min(50,now-last); last=now; if(document.hidden) return; g.clearRect(0,0,W,H); stepSpark(dt);
+    for(let i=traces.length-1;i>=0;i--){ const tr=traces[i], a=1-(now-tr.t)/2600; if(a<=0){ traces.splice(i,1); continue; } g.strokeStyle='rgba(255,40,30,'+(a*.55)+')'; g.lineWidth=1.6; g.beginPath(); tr.p.forEach((p,j)=>j?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])); g.stroke(); }
+    if(spark){ g.strokeStyle='rgba(255,50,30,.85)'; g.lineWidth=1.8; g.shadowColor='#ff2a1a'; g.shadowBlur=10; g.beginPath(); spark.path.forEach((p,j)=>j?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])); g.lineTo(spark.x,spark.y); g.stroke();
+      g.fillStyle='#fff3e0'; g.shadowBlur=24; g.beginPath(); g.arc(spark.x,spark.y,2.6,0,7); g.fill(); g.shadowBlur=0; }
+    for(let i=lamps.length-1;i>=0;i--){ const l=lamps[i], a=1-(now-l.t)/1800; if(a<=0){ lamps.splice(i,1); continue; } const rg=g.createRadialGradient(l.x,l.y,0,l.x,l.y,40); rg.addColorStop(0,'rgba(255,230,200,'+a+')'); rg.addColorStop(.3,'rgba(255,60,30,'+(a*.6)+')'); rg.addColorStop(1,'rgba(255,40,20,0)'); g.fillStyle=rg; g.beginPath(); g.arc(l.x,l.y,40,0,7); g.fill(); }
+    for(let i=bolts.length-1;i>=0;i--){ const b=bolts[i], age=now-b.t, a=age<60?1:Math.max(0,1-(age-60)/420); if(a<=0){ bolts.splice(i,1); continue; }
+      for(const [w,al,c] of [[9,.18*a,'hsla('+b.hue+',100%,60%,'],[4,.45*a,'hsla('+b.hue+',100%,65%,'],[1.4,.95*a,'hsla('+b.hue+',100%,92%,']]){ g.strokeStyle=c+al+')'; g.lineWidth=w; g.beginPath(); for(const s of b.segs){ g.moveTo(s[0],s[1]); g.lineTo(s[2],s[3]); } g.stroke(); } }
+  })(last);
+  window.ERIS_HCF={strike,typed:()=>ti};
+})();
+</script>
+
 </body></html>

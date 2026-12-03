@@ -1,0 +1,1 @@
+{"slug": "damped-springs", "seal": "f583dcf9b34032ca9ba9be76c3fe9f6aa719781a65c811408244bf3fe888ad73", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

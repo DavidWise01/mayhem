@@ -1,0 +1,1 @@
+{"slug": "slider-crank", "seal": "e3d29e2d7903a8d74767f7a26cb53309680ace6aa07b39d3f02a02c8434a2f26", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
