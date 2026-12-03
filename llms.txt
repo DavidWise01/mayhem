@@ -2318,3 +2318,11 @@ Dave: "make this more livelier, group like for like please and start adding shpe
 - [Hawk and Dove](./spheres/stewards/hawk-and-dove.html): STEWARD VI · AXELROD'S ROUND. Fight or share: when a fight costs more than the prize, the population settles with V/C of its members as hawks. LIT. seal 6d4cc9b46a8a6ce4eacfedd8b4bc4ef12bb0847a6df0589d6ed43b1a6dc58d63
 - [The Long Swing](./spheres/stewards/the-long-swing.html): STEWARD VII · LAGRANGE'S ARMS. Nine pendulums, released together from 10° to 170°: the higher the swing, the longer the period, exactly as the elliptic integral says. LIT. seal 1385eaa035e15e131fc21b7f459945bdb71468fff1d415ef51e974751b8498c6
 - [The Four-Turn Ant](./spheres/stewards/four-turn-ant.html): STEWARD VIII · LANGTON'S HIGHWAY. Langton's ant with four colours and the rule LLRR: it grows a symmetric, ever-larger shape, and every step can be undone. LIT. seal 98ed4c4bea0a162c4b1bdfafae5d87117eadf096b394623911711c0d1d1ed40f
+
+
+## The QCD wing · 2026-12-03 (appended)
+Dave: "now add qcd, infrared, ultraviolet, neon purple / orange, and start building some spheres, the first order of business is a jacobi sphere". Append-only panel above the atlas; no cards added to the grid, so the 1,897 + 8 count is untouched. Infrared (low energy, quarks confined) is neon orange; ultraviolet (high energy, asymptotic freedom) is neon purple.
+- LIT: one-loop running of alpha_s from alpha_s(M_Z)=0.1179, matched at m_c, m_b, m_t; proved on load (anchored, continuous, falling 0.7 GeV to 10 TeV, free for 0-16 flavours). 6 planted faults, 6 caught.
+- AMBER: one loop only; alpha_s(1.777 GeV)=0.279 vs measured ~0.32; Lambda(3 flavours)=142 MeV vs ~330 MeV at higher loops.
+- MODEL: neon edges, three-quark picture, glow.
+- [The Jacobi Sphere](./spheres/qcd/jacobi-sphere.html): QCD WING · sphere 1. A random symmetric matrix squeezes a sphere into a tilted ellipsoid; Jacobi rotations turn the view, one plane at a time, until it sits square in its own principal axes. LIT. seal 5400ad51ddcc78fde0ba2af35567cf632bcee0153a7826ec1ac8513c69558e1c
