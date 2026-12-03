@@ -1,0 +1,1 @@
+{"slug": "beats", "seal": "3b686e0aa75c1c670033423adf6211bde9fadf8849a0c16dd16493a9eae892a3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

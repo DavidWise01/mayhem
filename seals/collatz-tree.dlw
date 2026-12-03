@@ -1,0 +1,1 @@
+{"slug": "collatz-tree", "seal": "272bfe451445b9b5989f4dfe62e7bb3c807453d59c9225fcc6d5a7aa3aad9b08", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
