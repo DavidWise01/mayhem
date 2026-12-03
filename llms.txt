@@ -2299,3 +2299,11 @@ Four trainers. Each page has one pupil, a law, a stage, and a desk. Nezha trues 
 - [Thirty-Three Bodies](./spheres/gods/guanyin-bodies.html): Gods. seal c44b8e51eeb21f3d397b05c8cb324c6b4e6a51c81f01ffa96cce226833d5c676
 - [The Five-Colored Stones](./spheres/gods/nuwa-stones.html): Gods. seal 791dadeb885a57b2edc260ab730e466a66f920e90e673a61408093885ff19a34
 - [The Four Seas](./spheres/gods/four-seas.html): Gods. seal 3b8ea8881d3b96e2b1d7b665fa89a2769b091d65d78ef0c40007e7bd5d958837
+
+
+## ERIS awake · 2026-12-03 (appended)
+Dave: "fix the world mayhem, make it more lively". Append-only block at the end of index.html; nothing above it edited, seal unchanged.
+- FIX: the keeper art (#art) was painted under the opaque near-black body (cubit-neon) and never showed; lifted into view and set flowing along its own seal-derived field.
+- FIX: the boot code expected a #sim canvas and sim() that never existed; ERIS now has a live ocho: the eight stewards (Rule 30, logistic, sandpile, Nim, Lorenz, dilemma, double pendulum, Langton) around her apple, each event pulsing down a spoke to the centre.
+- LIT: each steward proves its rule on load (Rule 30 centre column, logistic periods 1/2/4, sandpile conservation, nim-sum, Lorenz bounded, IPD payoffs, pendulum energy drift < 0.5%, Langton reversibility); one planted fault per steward, 8 of 8 caught before shipping.
+- MODEL: layout, colours, the apple, the event count.
