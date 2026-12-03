@@ -1,0 +1,1 @@
+{"slug": "cantor-dust", "seal": "a33ec956228d75127ef6e19ade709ae7e6e5dd02b250b8ce4d92b0960c84eabf", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

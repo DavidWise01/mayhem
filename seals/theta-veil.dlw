@@ -1,0 +1,1 @@
+{"slug": "theta-veil", "seal": "db93fad1f1e93cc9885a2c024f57206b3f8bb32892569374856e60a4854be42d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

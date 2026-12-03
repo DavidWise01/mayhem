@@ -1,0 +1,1 @@
+{"slug": "bulbs-and-periods", "seal": "e193aa2a2fbed8a1e073c9f76e5d03a187ad74f89e6c4fc53caa09c8c04b9069", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

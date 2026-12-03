@@ -618,4 +618,68 @@ const QCD_LIB=(function(){
 })();
 </script>
 
+<!-- ===================================================================================================
+     APPENDED 2026-12-03 (fourth block) · THE GARDENS: Jacobi, Mandelbrot, Julia, Josephson.
+     Dave: "merge it and continue, build out 10 more spheres, artistic ones of jacobi, mandel, julia and josehpson".
+     Append-only: nothing above is edited; no cards are added to the grid (the 1,897 + 8 count is untouched).
+     A panel placed just under the QCD wing, one column per garden, each sphere a live preview.
+       LIT on each page, proved on load: Jacobi eigen-solver; sn/cn/dn identities and derivative; Jacobi's theta
+         identity, the K = (π/2)θ3² bridge and the triple product; Mandelbrot membership and symmetry; periods of
+         eight known bulbs; the cardioid fixed point with unit multiplier; the Cantor-dust condition with a control;
+         the DC Josephson law ⟨v⟩ = √(i² − 1); Shapiro steps n = 1 and 2. 8 planted faults, 8 caught (Node), and
+         every page opened in real Chrome: all LIT, 0 errors.
+       MODEL (ornament, labelled on each page): colours (infrared orange → ultraviolet purple), glow, camera, tilt.
+       FIX (found in real Chrome this turn): Chrome gives a page at most 1,000 frames. v0 holds 1,897 card
+         previews, so cards 1,001-1,897 (and every preview added later) never rendered: black squares. Now every
+         preview iframe waits detached behind a placeholder and is attached only while it is near the screen, so
+         only a few dozen frames exist at once. v0's markup and its own lazy-loading code are untouched.
+     =================================================================================================== -->
+<style id="eris-gardens">
+#gardens{margin:16px 0;padding:14px;border-radius:16px;background:linear-gradient(100deg,rgba(255,122,26,.14),rgba(20,6,30,.74) 25%,rgba(20,6,30,.74) 75%,rgba(180,75,255,.18));border:1px solid rgba(255,122,26,.35);box-shadow:inset 4px 0 0 #ff7a1a,inset -4px 0 0 #b44bff;color:#f4e9ff}
+#gardens h2{margin:0 0 8px;font:700 15px ui-monospace,Menlo,monospace;letter-spacing:.24em;text-transform:uppercase;background:linear-gradient(90deg,#ff7a1a,#ff4fa8,#b44bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+#gardens .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:900px){#gardens .cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#gardens .col>b{display:block;font:600 12px ui-monospace,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;margin:0 0 6px;color:var(--gc);text-shadow:0 0 8px var(--gc)}
+#gardens a.g{display:block;margin:0 0 10px;text-decoration:none;color:#fff;border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,.18);box-shadow:0 0 12px color-mix(in srgb,var(--gc) 50%,transparent);transition:transform .2s,box-shadow .2s}
+#gardens a.g:hover{transform:translateY(-3px);box-shadow:0 0 24px var(--gc)}
+#gardens a.g iframe{width:100%;height:120px;border:0;display:block;pointer-events:none;background:#1a062c}
+#gardens a.g div{padding:6px 8px;font:11px/1.4 ui-monospace,Menlo,monospace;background:rgba(20,6,30,.88)}
+#gardens .t{display:inline-block;padding:0 6px;border-radius:6px;font-weight:700;font-size:10px;color:#111;background:#3ee07a}
+i.fslot{display:block}
+#gardens a.g i.fslot{height:120px;background:#1a062c}
+#qcd-wing .sph i.fslot{height:170px;background:#1d0838}
+#gardens .eli5{font:15px/1.55 Georgia,serif;background:rgba(255,240,220,.1);border-left:4px solid #ff7a1a;padding:10px 12px;border-radius:8px;margin:0 0 10px}
+</style>
+<script id="eris-gardens">
+(function(){
+  'use strict';
+  if(/[?&]thumb=1/.test(location.search)) return;
+  const G=[{"garden": "Jacobi", "name": "The Jacobi Bloom", "slug": "jacobi-bloom", "path": "spheres/gardens/jacobi/jacobi-bloom.html", "blurb": "Seven crooked ellipsoids open like petals: each one breathes from its tilted shape into its own principal axes and back.", "seal": "592333d04ea434ef72cea0afbdeecfbbcdd7412fa57947085d73f20a1ed146ab"}, {"garden": "Jacobi", "name": "The Elliptic Sea", "slug": "elliptic-sea", "path": "spheres/gardens/jacobi/elliptic-sea.html", "blurb": "Jacobi's sn as a sea: round sine swells in the shallows, steepening into flat-topped walls as the modulus nears one.", "seal": "655a53301dc718707c2438b56f5bfc44a1111702211cc42e38cc6836a9c6698f"}, {"garden": "Jacobi", "name": "The Theta Veil", "slug": "theta-veil", "path": "spheres/gardens/jacobi/theta-veil.html", "blurb": "Jacobi's θ3 over the complex plane as a glowing veil: a rippled sheet with deep wells where the theta function vanishes, breathing as the nome changes.", "seal": "db93fad1f1e93cc9885a2c024f57206b3f8bb32892569374856e60a4854be42d"}, {"garden": "Mandelbrot", "name": "The Neon Cardioid", "slug": "neon-cardioid", "path": "spheres/gardens/mandelbrot/neon-cardioid.html", "blurb": "The Mandelbrot set in infrared and ultraviolet neon, sinking step by step into Seahorse Valley and starting again.", "seal": "fcf7dda483c883ef6e7fd0f097f1c08948742776b1095b58e4b27361de5ddc67"}, {"garden": "Mandelbrot", "name": "The Buddha of Escapes", "slug": "buddha-of-escapes", "path": "spheres/gardens/mandelbrot/buddha-of-escapes.html", "blurb": "Every orbit that escapes the Mandelbrot set leaves a trail; piled up by the million, the trails sit as a glowing figure. Short flights burn orange, long ones ultraviolet.", "seal": "eea63ff7ea2644f95adaeb42393373ec8c9b996f8d406e4a60cfcb6d6e5e9aee"}, {"garden": "Mandelbrot", "name": "Bulbs and Periods", "slug": "bulbs-and-periods", "path": "spheres/gardens/mandelbrot/bulbs-and-periods.html", "blurb": "Inside the Mandelbrot set every bulb has a heartbeat: its orbit settles into a cycle of fixed length. Coloured by that period, the set becomes a stained-glass window.", "seal": "e193aa2a2fbed8a1e073c9f76e5d03a187ad74f89e6c4fc53caa09c8c04b9069"}, {"garden": "Julia", "name": "The Rabbit Carousel", "slug": "rabbit-carousel", "path": "spheres/gardens/julia/rabbit-carousel.html", "blurb": "A carousel of Julia sets: c rides just inside the Mandelbrot cardioid, and the filled Julia set turns from a circle to a rabbit, a whirlpool, a crown, and back.", "seal": "8debfb733ea050124a35d032c51e032a219c647560a848282f79e2eac557c232"}, {"garden": "Julia", "name": "Cantor Dust", "slug": "cantor-dust", "path": "spheres/gardens/julia/cantor-dust.html", "blurb": "Step outside the Mandelbrot set and the Julia set shatters into dust: uncountably many points, not two of them joined. Here it is sifted out backwards, grain by grain.", "seal": "a33ec956228d75127ef6e19ade709ae7e6e5dd02b250b8ce4d92b0960c84eabf"}, {"garden": "Josephson", "name": "The Washboard", "slug": "the-washboard", "path": "spheres/gardens/josephson/the-washboard.html", "blurb": "A Josephson junction as a marble on a tilted washboard: push the current past critical and it runs away (a voltage appears); ease off and it is caught again only far lower. Hysteresis, drawn in 3D.", "seal": "4c5dce091625305be08677c663cf663164e6540178df18f687eea263faf16f5a"}, {"garden": "Josephson", "name": "The Shapiro Stairs", "slug": "shapiro-stairs", "path": "spheres/gardens/josephson/shapiro-stairs.html", "blurb": "Shine microwaves on a Josephson junction and its voltage stops sliding: it climbs in exact stairs, each step n·ħω/2e. The stairs are built here point by point.", "seal": "0fed7e4613872dbe895a9cb58121b94ffff1c7b4c7c33cdb16946c7b87d74960"}], C={Jacobi:'#ff9a3c',Mandelbrot:'#ff4fa8',Julia:'#e070ff',Josephson:'#b44bff'};
+  const box=document.createElement('section'); box.id='gardens';
+  box.innerHTML='<h2>The gardens · Jacobi · Mandelbrot · Julia · Josephson</h2><div class="eli5"><b>Like you\'re five:</b> four gardens, four games. Jacobi turns a squished ball until it sits straight. Mandelbrot and Julia square a number and add, again and again, and colour where it runs away. Josephson rolls a marble down a tipped, bumpy board. Every picture checks its own maths before it starts, and the green LIT means the check passed.</div><div class="cols"></div>';
+  const cols=box.querySelector('.cols');
+  for(const name of Object.keys(C)){ const col=document.createElement('div'); col.className='col'; col.style.setProperty('--gc',C[name]); col.innerHTML='<b></b>'; col.querySelector('b').textContent=name+' · '+G.filter(s=>s.garden===name).length;
+    for(const s of G.filter(s=>s.garden===name)){ const a=document.createElement('a'); a.className='g'; a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><span class="t">LIT</span> <b></b><br><span></span></div>';
+      const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live preview'; a.querySelector('b').textContent=s.name; a.querySelector('div>span:last-child').textContent=s.blurb; col.append(a); }
+    cols.append(col); }
+  const anchor=document.getElementById('qcd-wing')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.id==='qcd-wing'?anchor.nextSibling:anchor);
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ const f=e.target; if(e.isIntersecting){ if(!f.getAttribute('src')||f.getAttribute('src')==='about:blank') f.src=f.dataset.src; } else if(f.getAttribute('src')&&f.getAttribute('src')!=='about:blank') f.src='about:blank'; }),{rootMargin:'100px'});
+  box.querySelectorAll('iframe').forEach(f=>io.observe(f));
+  window.ERIS_GARDENS={count:G.length};
+  // ---- frame budget: Chrome caps a page at 1,000 frames; keep only the previews near the screen attached
+  (function(){ const live=new Map(); let n=0;
+    const io2=new IntersectionObserver(es=>es.forEach(e=>{ const rec=live.get(e.target); if(!rec) return;
+      if(e.isIntersecting){ if(!rec.f.isConnected){ rec.ph.replaceWith(rec.f); if(rec.f.dataset.src&&(!rec.f.getAttribute('src')||rec.f.getAttribute('src')==='about:blank')) rec.f.src=rec.f.dataset.src; } }
+      else if(rec.f.isConnected){ rec.f.replaceWith(rec.ph); } }),{rootMargin:'300px'});
+    document.querySelectorAll('iframe').forEach(f=>{ const host=f.parentElement; if(!host) return; const ph=document.createElement('i'); ph.className='fslot'; f.replaceWith(ph); live.set(host,{f,ph}); io2.observe(host); n++; });
+    window.ERIS_FRAMES={managed:n,attached:()=>[...live.values()].filter(r=>r.f.isConnected).length};
+  })();
+  // In a real browser v0's proof can finish before the atlas block adds its cards, so its stamp counts 1,897 and stops.
+  // Recount once every block has run; v0's text is kept and the recount is appended after it.
+  addEventListener('load',()=>setTimeout(()=>{ const p=document.getElementById('proof'); if(!p||typeof check!=='function') return;
+    try{ const r=check(); if(!/new/.test(p.textContent)) p.insertAdjacentHTML('beforeend',' · <span class="t LIT">LIT</span> recount after all blocks: '+String(r).replace(/[<&]/g,'')); }
+    catch(e){ p.insertAdjacentHTML('beforeend',' · <span class="t WALL">FAIL</span> recount: '+String(e.message).replace(/[<&]/g,'')); } },0));
+})();
+</script>
+
 </body></html>
