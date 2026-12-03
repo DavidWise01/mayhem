@@ -1,0 +1,1 @@
+{"slug": "feigenbaum-ladder", "seal": "82579aa82ca214f4ea6a787a3c18a69f789c021a6e7c65c0792dbac51cbba0e2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
