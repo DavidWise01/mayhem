@@ -1,0 +1,1 @@
+{"slug": "lissajous-lantern", "seal": "27354bcd751f1870dbb447295629add48519abb80db2c091d13467c93f640a48", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "fourier-heart", "seal": "2f171c68f75d2363b17e8787dd4d73c9a58ed8ae4aa757206545e0c7600c189b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

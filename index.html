@@ -682,4 +682,47 @@ i.fslot{display:block}
 })();
 </script>
 
+<!-- ===================================================================================================
+     APPENDED 2026-12-03 (fifth block) · THE BONE WING: ten spheres on bone grounds, neon orange and purple.
+     Dave: "i love it, add 10 more spheres, your choice, make them bone backgrounds with neon purple and orange".
+     Claude's choice: Knots (Lissajous lantern, Hopf rings), Waves (Chladni plate, Fourier's heart, two slits,
+     heat ring), Orbits (Kepler's ellipses, brachistochrone race), Growth (sunflower, Sierpinski tetrahedron).
+     Append-only: nothing above is edited; no grid cards added (1,897 + 8 untouched). Panel under the gardens.
+       LIT on each page, proved on load; 10 planted faults, 10 caught (Node); every page opened in real Chrome:
+         all LIT, 0 errors. Two slugs (hopf-fibration, brachistochrone) already belonged to older spheres; the new
+         ones were renamed (hopf-rings, brachistochrone-race) so no existing seal is shadowed.
+       MODEL (ornament): bone grounds, neon colours, glow, camera.
+     =================================================================================================== -->
+<style id="eris-bone">
+#bonewing{margin:16px 0;padding:16px;border-radius:16px;background:radial-gradient(circle at 4% 6%,rgba(255,106,0,.22),transparent 40%),radial-gradient(circle at 96% 94%,rgba(157,43,255,.22),transparent 42%),linear-gradient(160deg,#f8f1e3,#ece0c8 60%,#e3d4b6);
+  border:1px solid #d9c7a3;box-shadow:0 0 0 3px rgba(255,106,0,.25),0 0 30px rgba(157,43,255,.35);color:#2a1808}
+#bonewing h2{margin:0 0 8px;font:700 15px ui-monospace,Menlo,monospace;letter-spacing:.24em;text-transform:uppercase;background:linear-gradient(90deg,#ff6a00,#ff2f8e,#9d2bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+#bonewing .eli5{font:15px/1.55 Georgia,serif;background:rgba(255,255,255,.55);border-left:4px solid #ff6a00;padding:10px 12px;border-radius:8px;margin:0 0 12px;color:#2a1808}
+#bonewing .grid5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+@media(max-width:900px){#bonewing .grid5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#bonewing a.b{display:block;text-decoration:none;color:#2a1808;background:#fbf6ec;border-radius:10px;overflow:hidden;border:1px solid #e2d3b4;box-shadow:0 0 0 2px rgba(255,255,255,.6),0 0 14px rgba(157,43,255,.25);transition:transform .2s,box-shadow .2s}
+#bonewing a.b:hover{transform:translateY(-3px);box-shadow:0 0 18px #ff6a00,0 0 18px #9d2bff}
+#bonewing a.b iframe{width:100%;height:110px;border:0;display:block;pointer-events:none;background:#efe4cf}
+#bonewing a.b div{padding:6px 8px;font:11px/1.4 ui-monospace,Menlo,monospace}
+#bonewing a.b small{display:block;color:#7a5a3a;letter-spacing:.12em;text-transform:uppercase;font-size:9px}
+#bonewing .t{display:inline-block;padding:0 6px;border-radius:6px;font-weight:700;font-size:10px;color:#111;background:#3ee07a}
+</style>
+<script id="eris-bone">
+(function(){
+  'use strict';
+  if(/[?&]thumb=1/.test(location.search)) return;
+  const S=[{"theme": "Knots", "name": "The Lissajous Lantern", "slug": "lissajous-lantern", "path": "spheres/bone/lissajous-lantern.html", "blurb": "Three pendulums swinging 3, 4 and 7 times per beat trace a closed knot in space; a bead of light runs the lantern wire forever.", "seal": "27354bcd751f1870dbb447295629add48519abb80db2c091d13467c93f640a48"}, {"theme": "Knots", "name": "The Hopf Fibration", "slug": "hopf-rings", "path": "spheres/bone/hopf-rings.html", "blurb": "Every point of a sphere becomes a circle in four dimensions; projected back into ours, the circles nest into linked rings, any two of them linked exactly once.", "seal": "98b212414f0b16d74863e3d200495c57d9f77dcb1fcce2e220a28ccde4ca02d6"}, {"theme": "Waves", "name": "The Chladni Plate", "slug": "chladni-plate", "path": "spheres/bone/chladni-plate.html", "blurb": "A square plate rings in one of its pure tones; sand dances off the moving parts and settles along the still lines, drawing the tone.", "seal": "8b879c4cb21771cf409da0c7988409fa7e82de6018eccb363acd23ca41b4c851"}, {"theme": "Waves", "name": "Fourier's Heart", "slug": "fourier-heart", "path": "spheres/bone/fourier-heart.html", "blurb": "A chain of spinning circles, each turning a whole number of times, hands its pen to the next; together they draw a heart exactly.", "seal": "2f171c68f75d2363b17e8787dd4d73c9a58ed8ae4aa757206545e0c7600c189b"}, {"theme": "Orbits", "name": "Kepler's Ellipses", "slug": "keplers-ellipses", "path": "spheres/bone/keplers-ellipses.html", "blurb": "Three planets on tilted ellipses, each sweeping equal areas in equal times, each year as long as its orbit size to the power three-halves.", "seal": "e965325e46c03881c9e86bfeaf639b77b644d2bfb072618ecf7e5eb0c625b15d"}, {"theme": "Growth", "name": "The Sunflower's Count", "slug": "sunflower", "path": "spheres/bone/sunflower.html", "blurb": "Each new seed turns 137.5° from the last, the golden angle; the seeds pack without gaps and the spirals you count come out as Fibonacci numbers.", "seal": "1494e4cb64cc85b698badf46206aa4447f188675097b8120bd330684f3f7adce"}, {"theme": "Orbits", "name": "The Brachistochrone Race", "slug": "brachistochrone-race", "path": "spheres/bone/brachistochrone-race.html", "blurb": "Three beads race down a straight ramp, a circular arc and a cycloid. The shortest path loses; the cycloid, steep then gentle, wins every time.", "seal": "01bd2a46e5090baa2fb9d3492fbc0e4aadb2187e7ea3803e4c829e4aaeeb2c42"}, {"theme": "Waves", "name": "The Two Slits", "slug": "two-slits", "path": "spheres/bone/two-slits.html", "blurb": "Light through two narrow slits spreads as two sets of ripples; where crest meets crest the screen glows, where crest meets trough it goes dark.", "seal": "a40bdef52233a0aabb2d320ce342d335a3d321cdacf08802d9ab4398d1bc915b"}, {"theme": "Growth", "name": "The Sierpinski Tetrahedron", "slug": "sierpinski-tetrahedron", "path": "spheres/bone/sierpinski-tetrahedron.html", "blurb": "Jump halfway to a random corner of a pyramid, again and again: the dots never fill it, they settle into a lattice of pyramids within pyramids, exactly two-dimensional.", "seal": "865788fa328552cf54e0cd9cba0df7ccdb1360706d4e8da647f74c092149db4a"}, {"theme": "Waves", "name": "The Heat Ring", "slug": "heat-ring", "path": "spheres/bone/heat-ring.html", "blurb": "Hot spots on a ring of metal spread and fade; the fine wrinkles vanish first, the broad swell last, until the ring is one even warmth.", "seal": "9e02dc43627f02e8273f42ba503bac9c0be7cb14e017c9d532f283811ab6fc03"}];
+  const box=document.createElement('section'); box.id='bonewing';
+  box.innerHTML='<h2>The bone wing · knots · waves · orbits · growth</h2><div class="eli5"><b>Like you\'re five:</b> ten pictures drawn in glowing orange and purple on bone-white paper. A knot that swings, hoops that are all hooked together, sand that dances on a ringing plate, spinning wheels that draw a heart, planets that speed up near the sun, the fastest slide, a sunflower that counts in Fibonacci, light that makes stripes, a pyramid full of holes, and heat spreading around a bracelet. Each one checks its own maths first.</div><div class="grid5"></div>';
+  const grid=box.querySelector('.grid5');
+  for(const s of S){ const a=document.createElement('a'); a.className='b'; a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT</span> <b></b></div>';
+    const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live preview'; a.querySelector('small').textContent=s.theme; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
+  const anchor=document.getElementById('gardens')||document.getElementById('qcd-wing')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
+  // the same frame budget as the gardens block: previews attach only near the screen
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
+  grid.querySelectorAll('a.b').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='110px'; ph.style.background='#efe4cf'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  window.ERIS_BONE={count:S.length};
+})();
+</script>
+
 </body></html>

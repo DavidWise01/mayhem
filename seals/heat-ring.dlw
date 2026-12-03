@@ -1,0 +1,1 @@
+{"slug": "heat-ring", "seal": "9e02dc43627f02e8273f42ba503bac9c0be7cb14e017c9d532f283811ab6fc03", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

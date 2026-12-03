@@ -1,0 +1,1 @@
+{"slug": "hopf-rings", "seal": "98b212414f0b16d74863e3d200495c57d9f77dcb1fcce2e220a28ccde4ca02d6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
