@@ -1,0 +1,1 @@
+{"slug": "rossler-spiral", "seal": "4b6fdd8431cb1fbafc53088a366a0d4ec149296d00c1b0ec8e34774e9c21c7db", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

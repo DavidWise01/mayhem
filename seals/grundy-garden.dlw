@@ -1,0 +1,1 @@
+{"slug": "grundy-garden", "seal": "5f566ff0b82d038fc0d9635dd9fcc96868dbe018d5fd14b799b1ea3e234c96a4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

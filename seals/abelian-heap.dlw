@@ -1,0 +1,1 @@
+{"slug": "abelian-heap", "seal": "bef8674cb91667fbebefdd0fade17713e5d570aab79317d31eb11afeb08f47ce", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

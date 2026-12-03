@@ -1,0 +1,1 @@
+{"slug": "four-turn-ant", "seal": "98ed4c4bea0a162c4b1bdfafae5d87117eadf096b394623911711c0d1d1ed40f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

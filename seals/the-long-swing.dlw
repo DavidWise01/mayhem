@@ -1,0 +1,1 @@
+{"slug": "the-long-swing", "seal": "1385eaa035e15e131fc21b7f459945bdb71468fff1d415ef51e974751b8498c6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

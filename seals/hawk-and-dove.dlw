@@ -1,0 +1,1 @@
+{"slug": "hawk-and-dove", "seal": "6d4cc9b46a8a6ce4eacfedd8b4bc4ef12bb0847a6df0589d6ed43b1a6dc58d63", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

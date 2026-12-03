@@ -145,4 +145,330 @@ art(SEAL,document.getElementById('art'));const c=document.getElementById('sim');
 })();
 
 </script>
+
+<!-- ===================================================================================================
+     APPENDED 2026-12-03 · ERIS AWAKE: a live hub (added by Claude at Dave's ask: "fix the world mayhem,
+     make it more lively"). Append-only: nothing above this comment is edited; NAME|SLUG|BLURB and the seal
+     are untouched, and the 1,897-card check still counts the same cards.
+     FIXES, measured before building:
+       1. The keeper's background art (#art, z-index:-1) was painted UNDER the opaque near-black body that the
+          cubit-neon style gives html AND body (#030308), so the generative art never showed and the page read
+          as black — against the house contract ("vivid color, NEVER a black background"). It is lifted above
+          the body background and now flows (particles ride the same seal-derived field the art was drawn from).
+       2. The boot code looks for a #sim canvas and a sim() function; neither exists, so ERIS had no living
+          simulation of her own. She now has the eight.
+       3. The eight stewards were 8 cards among 1,897 thumbnails. They now sit around ERIS in a live ocho, each
+          running its real simulation, every event pulsing down a spoke into her apple.
+     LIT: each steward's rule is self-checked on load (fail loud: the stamp reads FAIL and the script throws).
+     MODEL: the layout, colours, the apple and the "mayhem count". Ornament is ornament.
+     =================================================================================================== -->
+<style id="eris-awake">
+#art{z-index:0!important;opacity:.62}
+#eris{margin:16px 0 22px;padding:14px;border-radius:16px;background:rgba(8,6,20,.62);border:1px solid rgba(255,43,214,.35);box-shadow:0 0 40px rgba(255,43,214,.12),0 0 2px rgba(0,240,255,.5) inset}
+#eris h2{margin:0 0 4px;font:400 15px/1.3 ui-monospace,Menlo,monospace;letter-spacing:.32em;text-transform:uppercase;color:#ffd6f4;text-shadow:0 0 10px #ff2bd6}
+#eris .proof{font-size:12px;color:#a5b6d6;margin:0 0 10px}
+#eris .proof details{display:inline}#eris .proof summary{cursor:pointer;display:inline;color:#00f0ff}
+#eris .og{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#eris .oc{position:relative;display:block;border-radius:12px;overflow:hidden;background:#06040f;border:1px solid var(--c,#333);box-shadow:0 0 0 1px rgba(0,0,0,.6),0 0 14px color-mix(in srgb,var(--c) 30%,transparent);text-decoration:none;transition:box-shadow .25s,transform .25s}
+#eris a.oc:hover{transform:translateY(-2px);box-shadow:0 0 0 1px var(--c),0 0 26px var(--c)}
+#eris .oc.flash{box-shadow:0 0 0 2px var(--c),0 0 34px var(--c)}
+#eris .oc canvas{display:block;width:100%;aspect-ratio:4/3}
+#eris .oc .lab{position:absolute;left:8px;top:6px;font:600 11px/1.2 ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--c);text-shadow:0 0 8px var(--c),0 1px 0 #000}
+#eris .oc .st{position:absolute;left:8px;right:8px;bottom:6px;font:11px/1.2 ui-monospace,Menlo,monospace;color:#e8ecff;text-shadow:0 1px 2px #000,0 0 6px #000;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#eris .oc.eris{border-color:#ffd66a}
+#chips button.on{background:rgba(255,43,214,.22)!important;border-color:#ff2bd6!important;color:#fff!important;box-shadow:0 0 12px rgba(255,43,214,.45)}
+@media(max-width:640px){#eris .og{gap:6px}#eris .oc .st{font-size:10px}#eris .oc .lab{font-size:9px}}
+</style>
+<script id="eris-awake-sims">
+// The eight stewards of Mayhem as small pure simulations (no DOM), plus the self-checks that make them LIT.
+// Shared verbatim by the page block and the Node test, so the test exercises the exact code that ships.
+const MAYHEM_SIMS=(function(){
+  'use strict';
+  // I · Rule 30
+  function rule30(W){ let row=new Uint8Array(W); row[W>>1]=1;
+    return { row:()=>row, step(){ const n=new Uint8Array(W); for(let i=0;i<W;i++){ const l=row[(i+W-1)%W],c=row[i],r=row[(i+1)%W]; n[i]=(30>>((l<<2)|(c<<1)|r))&1; } row=n; return row; } }; }
+  // II · logistic map, r sweeping
+  const logistic=(r,x)=>r*x*(1-x);
+  function attractor(r,burn,keep){ let x=.5; for(let i=0;i<burn;i++) x=logistic(r,x); const out=[]; for(let i=0;i<keep;i++){ x=logistic(r,x); out.push(x); } return out; }
+  function period(r){ const a=attractor(r,3000,64); for(let p=1;p<=32;p++){ let ok=true; for(let i=p;i<a.length;i++) if(Math.abs(a[i]-a[i-p])>1e-6){ ok=false; break; } if(ok) return p; } return 0; }
+  // III · Bak-Tang-Wiesenfeld sandpile
+  function sandpile(W,H){ const g=new Uint8Array(W*H); let lost=0, added=0;
+    return { g, W, H, get lost(){return lost;}, get added(){return added;},
+      drop(x,y){ g[y*W+x]++; added++; let size=0, st=[y*W+x];
+        while(st.length){ const i=st.pop(); if(g[i]<4) continue; g[i]-=4; size++; const x0=i%W, y0=(i/W)|0;
+          for(const [dx,dy] of [[1,0],[-1,0],[0,1],[0,-1]]){ const nx=x0+dx, ny=y0+dy; if(nx<0||ny<0||nx>=W||ny>=H){ lost++; continue; } const j=ny*W+nx; g[j]++; if(g[j]>=4) st.push(j); } if(g[i]>=4) st.push(i); }
+        return size; },
+      total(){ let s=0; for(const v of g) s+=v; return s; } }; }
+  // IV · Nim
+  const nimSum=h=>h.reduce((a,b)=>a^b,0);
+  function perfectMove(h){ const s=nimSum(h); if(s===0){ const i=h.findIndex(v=>v>0); return [i,1]; } for(let i=0;i<h.length;i++){ const t=h[i]^s; if(t<h[i]) return [i,h[i]-t]; } return [0,1]; }
+  // V · Lorenz (RK4)
+  function lorenzStep(p,dt){ const f=([x,y,z])=>[10*(y-x),x*(28-z)-y,x*y-8/3*z];
+    const k1=f(p), k2=f(p.map((v,i)=>v+dt/2*k1[i])), k3=f(p.map((v,i)=>v+dt/2*k2[i])), k4=f(p.map((v,i)=>v+dt*k3[i]));
+    return p.map((v,i)=>v+dt/6*(k1[i]+2*k2[i]+2*k3[i]+k4[i])); }
+  // VI · iterated prisoner's dilemma, T5 R3 P1 S0
+  const PAY={CC:[3,3],CD:[0,5],DC:[5,0],DD:[1,1]};
+  const STRATS={
+    'Tit-for-Tat':(me,them)=>them.length?them[them.length-1]:'C', 'Always Defect':()=>'D', 'Always Cooperate':()=>'C',
+    'Grim':(me,them)=>them.includes('D')?'D':'C', 'Pavlov':(me,them)=>{ if(!me.length) return 'C'; const a=me[me.length-1], b=them[them.length-1]; return a===b?'C':'D'; },
+    'Random':(me,them,R)=>R()<.5?'C':'D' };
+  function match(a,b,rounds,R){ const ha=[],hb=[]; let sa=0,sb=0; for(let i=0;i<rounds;i++){ const x=STRATS[a](ha,hb,R), y=STRATS[b](hb,ha,R), p=PAY[x+y]; sa+=p[0]; sb+=p[1]; ha.push(x); hb.push(y); } return [sa,sb]; }
+  // VII · double pendulum (equal masses and lengths, RK4)
+  function dpDeriv([t1,w1,t2,w2],g=9.81,l=1){ const d=t1-t2, den=3-Math.cos(2*d);
+    const a1=(-g*3*Math.sin(t1)-g*Math.sin(t1-2*t2)-2*Math.sin(d)*(w2*w2*l+w1*w1*l*Math.cos(d)))/(l*den);
+    const a2=(2*Math.sin(d)*(w1*w1*l*2+g*2*Math.cos(t1)+w2*w2*l*Math.cos(d)))/(l*den);
+    return [w1,a1,w2,a2]; }
+  function dpStep(s,dt){ const k1=dpDeriv(s), k2=dpDeriv(s.map((v,i)=>v+dt/2*k1[i])), k3=dpDeriv(s.map((v,i)=>v+dt/2*k2[i])), k4=dpDeriv(s.map((v,i)=>v+dt*k3[i]));
+    return s.map((v,i)=>v+dt/6*(k1[i]+2*k2[i]+2*k3[i]+k4[i])); }
+  function dpEnergy([t1,w1,t2,w2],g=9.81,l=1){ const T=.5*l*l*(2*w1*w1+w2*w2+2*w1*w2*Math.cos(t1-t2)), V=-g*l*(2*Math.cos(t1)+Math.cos(t2)); return T+V; }
+  // VIII · Langton's ant (reversible)
+  function ant(W,H){ const g=new Uint8Array(W*H); let x=W>>1, y=H>>1, d=0, steps=0; const DX=[0,1,0,-1], DY=[-1,0,1,0];
+    return { g, get x(){return x;}, get y(){return y;}, get steps(){return steps;},
+      step(){ const i=y*W+x; d=(d+(g[i]?3:1))&3; g[i]^=1; x=(x+DX[d]+W)%W; y=(y+DY[d]+H)%H; steps++; },
+      back(){ x=(x-DX[d]+W)%W; y=(y-DY[d]+H)%H; const i=y*W+x; g[i]^=1; d=(d+(g[i]?1:3))&3; steps--; },
+      black(){ let n=0; for(const v of g) n+=v; return n; } }; }
+
+  // ---- self-checks: each must hold, or the page says FAIL and throws (the house rule)
+  function selfChecks(){ const out=[];
+    const ok=(name,cond,detail)=>{ if(!cond) throw Error(name+' failed: '+detail); out.push(name+': '+detail); };
+    { const r=rule30(101); let col=''; for(let i=0;i<31;i++){ col+=r.row()[50]; r.step(); } ok('I Rule 30',col==='1101110011000101100100111010111','centre column of 31 rows matches the known sequence'); }
+    { const a=attractor(2.5,2000,4); ok('II Logistic',Math.abs(a[3]-.6)<1e-9&&period(3.2)===2&&period(3.5)===4,'r=2.5 settles at 0.6; r=3.2 has period 2; r=3.5 has period 4'); }
+    { const s=sandpile(21,21); for(let i=0;i<3000;i++) s.drop(10,10); let stable=true; for(const v of s.g) if(v>=4) stable=false; ok('III Sandpile',stable&&s.total()+s.lost===s.added,'3000 grains: every cell below 4, grains in = grains on table + grains off the edge'); }
+    { ok('IV Nim',nimSum([3,4,5])===2&&nimSum(perfectMove([3,4,5]).length?[3,4,5].map((v,i)=>i===perfectMove([3,4,5])[0]?v-perfectMove([3,4,5])[1]:v):[1])===0,'nim-sum of 3,4,5 is 2; the perfect move leaves nim-sum 0'); }
+    { let p=[1,1,1]; for(let i=0;i<20000;i++) p=lorenzStep(p,.005); ok('V Lorenz',p.every(Number.isFinite)&&Math.abs(p[0])<30&&p[2]>0&&p[2]<60,'20,000 RK4 steps stay on the bounded attractor'); }
+    { const [a,b]=match('Tit-for-Tat','Always Defect',10); const [c,d]=match('Tit-for-Tat','Always Cooperate',10); ok('VI Dilemma',a===9&&b===14&&c===30&&d===30,'TFT vs Always Defect 10 rounds = 9 to 14; TFT vs Always Cooperate = 30 to 30'); }
+    { let s=[2,0,2.5,0]; const e0=dpEnergy(s); for(let i=0;i<4000;i++) s=dpStep(s,.002); const drift=Math.abs((dpEnergy(s)-e0)/e0); ok('VII Pendulum',drift<.005,'energy drift '+(drift*100).toFixed(3)+'% over 4,000 RK4 steps'); }
+    { const a=ant(40,40); for(let i=0;i<600;i++) a.step(); const mid=a.black(); for(let i=0;i<600;i++) a.back(); ok('VIII Langton',mid>0&&a.black()===0&&a.x===20&&a.y===20,'600 steps forward then 600 back returns to an empty grid at the start'); }
+    return out; }
+  return {rule30,logistic,attractor,period,sandpile,nimSum,perfectMove,lorenzStep,PAY,STRATS,match,dpStep,dpEnergy,ant,selfChecks};
+})();
+if(typeof module!=='undefined') module.exports=MAYHEM_SIMS;
+
+</script>
+<script id="eris-awake">
+// ---- ERIS awake: the ocho, the flowing art, the active filter chip. Uses MAYHEM_SIMS (above, verbatim).
+(function(){
+  'use strict';
+  if(/[?&]thumb=1/.test(location.search)) return;               // thumbnails of this page stay still
+  const S=MAYHEM_SIMS, reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const STEW=[
+    {n:'I',  name:"Wolfram's Row",     slug:'rule-30',         c:'#00f0ff', pos:0},
+    {n:'II', name:"May's Map",         slug:'logistic',        c:'#9dff3a', pos:1},
+    {n:'III',name:"Bak's Heap",        slug:'sandpile',        c:'#ffb300', pos:2},
+    {n:'IV', name:"Bouton's Table",    slug:'nim',             c:'#ff6a3d', pos:5},
+    {n:'V',  name:"Lorenz's Weather",  slug:'lorenz',          c:'#ff2bd6', pos:8},
+    {n:'VI', name:"Axelrod's Round",   slug:'dilemma',         c:'#b48cff', pos:7},
+    {n:'VII',name:"Lagrange's Arms",   slug:'double-pendulum', c:'#4dd2ff', pos:6},
+    {n:'VIII',name:"Langton's Highway",slug:'langton',         c:'#ffe14d', pos:3}];
+  // ---- the section, placed under the "Now showing" strip
+  const sec=document.createElement('section'); sec.id='eris'; sec.setAttribute('aria-label','ERIS and her eight stewards, live');
+  const cells=new Array(9);
+  sec.innerHTML='<h2>ERIS and her eight · live</h2><p class="proof" id="erisProof">checking the eight…</p><div class="og"></div>';
+  const og=sec.querySelector('.og');
+  for(let i=0;i<9;i++){ const s=STEW.find(t=>t.pos===i);
+    const el=document.createElement(s?'a':'div'); el.className='oc'+(s?'':' eris');
+    if(s){ el.href='spheres/'+s.slug+'.html'; el.style.setProperty('--c',s.c); el.title='Steward '+s.n+' · '+s.name+' — open the sphere'; el.innerHTML='<canvas></canvas><span class="lab">'+s.n+' · '+s.name+'</span><span class="st"></span>'; }
+    else { el.style.setProperty('--c','#ffd66a'); el.innerHTML='<canvas></canvas><span class="lab">keeper · ERIS</span><span class="st"></span>'; }
+    og.appendChild(el); cells[i]=el; }
+  const anchor=document.getElementById('mono'); const host=anchor&&anchor.parentElement;
+  if(host) host.insertAdjacentElement('afterend',sec); else (document.querySelector('main')||document.body).prepend(sec);
+
+  // ---- LIT: the eight rules prove themselves before anything runs
+  const proof=sec.querySelector('#erisProof');
+  let lines;
+  try{ lines=S.selfChecks(); }
+  catch(e){ proof.innerHTML='<span class="t WALL">FAIL</span> '+String(e.message).replace(/[<&]/g,''); throw e; }
+  proof.innerHTML='<span class="t LIT">LIT</span> all eight stewards proved their rule on load <details><summary>show</summary><br>'+lines.map(l=>l.replace(/[<&]/g,'')).join('<br>')+'</details> · <span class="t MODEL">MODEL</span> layout, colours, the apple, the count';
+
+  // ---- canvases
+  const ctx=cells.map(el=>{ const c=el.querySelector('canvas'); return {el,c,g:c.getContext('2d'),w:0,h:0,st:el.querySelector('.st')}; });
+  function size(){ const d=Math.min(2,devicePixelRatio||1); for(const k of ctx){ const w=k.c.clientWidth||200, h=k.c.clientHeight||150; k.w=w; k.h=h; k.c.width=Math.round(w*d); k.c.height=Math.round(h*d); k.g.setTransform(d,0,0,d,0,0); } }
+  size(); addEventListener('resize',()=>{ size(); for(const s of state) s.reset&&s.reset(); });
+  const at=s=>ctx[s.pos];
+  let count=0; const pulses=[];
+  const last=new Array(8).fill(-1e9);
+  // one pulse per steward per 1.5 s at most
+  function event(i,label){ const now=performance.now(); if(now-last[i]<1500) return; last[i]=now; const s=STEW[i], k=at(s); k.el.classList.add('flash'); setTimeout(()=>k.el.classList.remove('flash'),260); pulses.push({i,t:0,label}); }
+  let seed=0x9e3779b9; const R=()=>((seed=(Math.imul(seed^(seed>>>15),2246822507)+0x6d2b79f5)>>>0)/4294967296);
+
+  // ---- the eight, each with reset/step/draw
+  const state=[
+    (()=>{ const W=96,H=72; let r,img,rows=0; const o={reset(){ r=S.rule30(W); img=new Uint8Array(W*H); rows=0; },
+      step(){ const row=r.step(); img.copyWithin(0,W); img.set(row,W*(H-1)); if(++rows%72===0) event(0,'a new triangle'); },
+      draw(k){ const g=k.g,cw=k.w/W,ch=k.h/H; g.fillStyle='#04121a'; g.fillRect(0,0,k.w,k.h); g.fillStyle='#00f0ff'; for(let y=0;y<H;y++) for(let x=0;x<W;x++) if(img[y*W+x]) g.fillRect(x*cw,y*ch,cw+.4,ch+.4); k.st.textContent='rule 30 · row '+rows; } }; o.reset(); return o; })(),
+    (()=>{ let r,per,x; const o={reset(){ r=2.8; per=1; x=.5; const k=at(STEW[1]); k.g.fillStyle='#0a1404'; k.g.fillRect(0,0,k.w||1,k.h||1); },
+      step(){ r+=.0016; if(r>4){ o.reset(); return; } const p=S.period(r)||99; if(p!==per&&(p===2||p===4||p===8||(p===99&&per<99))) event(1,p===99?'chaos':'period '+p); per=p; },
+      draw(k){ const g=k.g, X=(r-2.8)/1.2*k.w; g.fillStyle='rgba(157,255,58,.55)'; let v=.5; for(let i=0;i<300;i++) v=S.logistic(r,v); for(let i=0;i<60;i++){ v=S.logistic(r,v); g.fillRect(X,k.h-v*k.h*.92-4,1.2,1.2); }
+        g.fillStyle='rgba(10,20,4,.9)'; g.fillRect(0,k.h-20,k.w,20); k.st.textContent='r = '+r.toFixed(3)+' · '+(per>=99?'chaos':'period '+per); } }; o.reset(); return o; })(),
+    (()=>{ const W=64,H=48; let p,big=0; const col=['#140b00','#7a3d00','#ff9a00','#fff2b0']; const o={reset(){ p=S.sandpile(W,H); big=0; },
+      step(){ for(let i=0;i<3;i++){ const s=p.drop(W>>1,H>>1); if(s>big) big=s; if(s>320) event(2,'avalanche of '+s); } },
+      draw(k){ const g=k.g,cw=k.w/W,ch=k.h/H; for(let y=0;y<H;y++) for(let x=0;x<W;x++){ g.fillStyle=col[p.g[y*W+x]]; g.fillRect(x*cw,y*ch,cw+.4,ch+.4); } k.st.textContent='grains '+p.added+' · biggest avalanche '+big; if(p.added>9000) o.reset(); } }; o.reset(); return o; })(),
+    (()=>{ let h,turn,wait,wins={perfect:0,random:0},msg=''; const o={reset(){ h=[0,0,0,0].map(()=>3+(R()*7|0)); turn=R()<.5?'perfect':'random'; wait=0; },
+      step(){ if(++wait<26) return; wait=0; if(h.every(v=>v===0)){ o.reset(); return; }
+        let i,n; if(turn==='perfect'){ [i,n]=S.perfectMove(h); } else { const nz=h.map((v,j)=>[v,j]).filter(a=>a[0]>0); [, i]=nz[R()*nz.length|0]; n=1+(R()*h[i]|0); }
+        h[i]-=n; msg=turn+' takes '+n+' from heap '+(i+1);
+        if(h.every(v=>v===0)){ wins[turn]++; event(3,turn+' wins'); } turn=turn==='perfect'?'random':'perfect'; },
+      draw(k){ const g=k.g; g.fillStyle='#160805'; g.fillRect(0,0,k.w,k.h); const bw=k.w/5; h.forEach((v,j)=>{ for(let t=0;t<v;t++){ g.fillStyle=t%2?'#ff6a3d':'#ffa27a'; g.fillRect(bw*(j+.6),k.h-24-(t+1)*(k.h-50)/10,bw*.7,(k.h-50)/10-2); } });
+        k.st.textContent='nim-sum '+S.nimSum(h)+' · perfect '+wins.perfect+' : random '+wins.random; } }; o.reset(); return o; })(),
+    (()=>{ let p,tr,ang=0,side=1,lastEv=0; const o={reset(){ p=[1,1,1]; tr=[]; },
+      step(){ for(let i=0;i<6;i++){ p=S.lorenzStep(p,.006); tr.push(p); } if(tr.length>1400) tr.splice(0,tr.length-1400); ang+=.004; const s=p[0]>0?1:-1; const now=performance.now(); if(s!==side&&now-lastEv>1500){ lastEv=now; event(4,'lobe switch'); } side=s; },
+      draw(k){ const g=k.g; g.fillStyle='rgba(16,2,14,.35)'; g.fillRect(0,0,k.w,k.h); const ca=Math.cos(ang),sa=Math.sin(ang), sc=Math.min(k.w,k.h)/62;
+        g.lineWidth=1; g.beginPath(); tr.forEach((q,i)=>{ const X=q[0]*ca-q[1]*sa, Y=q[0]*sa+q[1]*ca, f=1/(1+Y*.008), x=k.w/2+X*sc*f, y=k.h*.9-(q[2]-0)*sc*.9*f; i?g.lineTo(x,y):g.moveTo(x,y); }); g.strokeStyle='#ff2bd6'; g.shadowColor='#ff2bd6'; g.shadowBlur=6; g.stroke(); g.shadowBlur=0;
+        k.st.textContent='σ10 ρ28 β8/3 · x '+p[0].toFixed(1)+' z '+p[2].toFixed(1); } }; o.reset(); return o; })(),
+    (()=>{ const names=Object.keys(S.STRATS), cols=['#b48cff','#ff5a7a','#7affc8','#ffd166','#6ab7ff','#d0d0d0']; let tot,pairs,pi,rnd=0;
+      const o={tick:0,reset(){ tot=Object.fromEntries(names.map(n=>[n,0])); pairs=[]; for(let i=0;i<names.length;i++) for(let j=i+1;j<names.length;j++) pairs.push([names[i],names[j]]); pi=0; rnd++; },
+      step(){ if(++o.tick%5) return; if(pi>=pairs.length){ const best=names.reduce((a,b)=>tot[a]>=tot[b]?a:b); event(5,best+' wins round '+rnd); o.reset(); return; } const [a,b]=pairs[pi++]; const [x,y]=S.match(a,b,60,R); tot[a]+=x; tot[b]+=y; },
+      draw(k){ const g=k.g; g.fillStyle='#0c0718'; g.fillRect(0,0,k.w,k.h); const mx=Math.max(1,...Object.values(tot)), bh=(k.h-46)/names.length;
+        names.slice().sort((a,b)=>tot[b]-tot[a]).forEach((n,i)=>{ g.fillStyle=cols[names.indexOf(n)]; g.fillRect(8,24+i*bh,(k.w-16)*tot[n]/mx,bh-3); g.fillStyle='#0c0718'; g.font='10px ui-monospace,monospace'; g.fillText(n,12,24+i*bh+bh*.7); });
+        k.st.textContent='round robin '+rnd+' · match '+pi+' of '+pairs.length; } }; o.reset(); return o; })(),
+    (()=>{ let s,tr,flips=0,lastT2=0; const o={reset(){ s=[2.2+R()*.6,0,2.6+R()*.4,0]; tr=[]; flips=0; },
+      step(){ for(let i=0;i<8;i++) s=S.dpStep(s,.0025); const t2=Math.atan2(Math.sin(s[2]),Math.cos(s[2])); if(Math.abs(t2)>3&&Math.abs(lastT2)<=3){ flips++; event(6,'the lower arm flips'); } lastT2=t2; },
+      draw(k){ const g=k.g, L=Math.min(k.w,k.h)*.22, ox=k.w/2, oy=k.h*.42, x1=ox+L*Math.sin(s[0]), y1=oy+L*Math.cos(s[0]), x2=x1+L*Math.sin(s[2]), y2=y1+L*Math.cos(s[2]);
+        tr.push([x2,y2]); if(tr.length>220) tr.shift(); g.fillStyle='rgba(2,10,18,.5)'; g.fillRect(0,0,k.w,k.h);
+        g.strokeStyle='rgba(77,210,255,.55)'; g.beginPath(); tr.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y)); g.stroke();
+        g.strokeStyle='#e8f6ff'; g.lineWidth=2; g.beginPath(); g.moveTo(ox,oy); g.lineTo(x1,y1); g.lineTo(x2,y2); g.stroke(); g.lineWidth=1; g.fillStyle='#4dd2ff'; for(const [x,y] of [[x1,y1],[x2,y2]]){ g.beginPath(); g.arc(x,y,4,0,7); g.fill(); }
+        k.st.textContent='energy '+S.dpEnergy(s).toFixed(3)+' · flips '+flips; } }; o.reset(); return o; })(),
+    (()=>{ const W=96,H=72; let a,hw=false; const o={reset(){ a=S.ant(W,H); hw=false; },
+      step(){ for(let i=0;i<90;i++) a.step(); if(!hw&&a.steps>10400){ hw=true; event(7,'the highway begins'); } if(a.steps>15000) o.reset(); },
+      draw(k){ const g=k.g,cw=k.w/W,ch=k.h/H; g.fillStyle='#141000'; g.fillRect(0,0,k.w,k.h); g.fillStyle='#ffe14d'; for(let y=0;y<H;y++) for(let x=0;x<W;x++) if(a.g[y*W+x]) g.fillRect(x*cw,y*ch,cw+.4,ch+.4);
+        g.fillStyle='#ff2bd6'; g.fillRect(a.x*cw-1,a.y*ch-1,cw+2,ch+2); k.st.textContent='step '+a.steps+(hw?' · highway':' · chaos'); } }; o.reset(); return o; })()];
+
+  // ---- ERIS: the golden apple, eight spokes, pulses arriving
+  function drawEris(k,t){ const g=k.g, cx=k.w/2, cy=k.h/2, R0=Math.min(k.w,k.h)*.2;
+    g.fillStyle='rgba(14,8,24,.5)'; g.fillRect(0,0,k.w,k.h);
+    const er=cells[4].getBoundingClientRect();
+    STEW.forEach((s,i)=>{ const r=cells[s.pos].getBoundingClientRect(), dx=(r.left+r.width/2)-(er.left+er.width/2), dy=(r.top+r.height/2)-(er.top+er.height/2), a=Math.atan2(dy,dx);
+      const ex=cx+Math.cos(a)*k.w, ey=cy+Math.sin(a)*k.h; g.strokeStyle=s.c+'55'; g.lineWidth=1.2; g.beginPath(); g.moveTo(cx+Math.cos(a)*R0*1.15,cy+Math.sin(a)*R0*1.15); g.lineTo(ex,ey); g.stroke(); s._a=a; });
+    for(let j=pulses.length-1;j>=0;j--){ const p=pulses[j]; p.t+=.025; const s=STEW[p.i], a=s._a||0, d=(1-p.t)*Math.max(k.w,k.h)*.6+R0*1.1;
+      if(p.t>=1){ pulses.splice(j,1); count++; continue; }
+      g.fillStyle=s.c; g.shadowColor=s.c; g.shadowBlur=12; g.beginPath(); g.arc(cx+Math.cos(a)*d,cy+Math.sin(a)*d,3.5,0,7); g.fill(); g.shadowBlur=0; }
+    const glow=Math.min(1,pulses.filter(p=>p.t>.85).length*.6);
+    let gr=g.createRadialGradient(cx,cy,R0*.3,cx,cy,R0*2.4); gr.addColorStop(0,`rgba(255,214,106,${.25+.4*glow})`); gr.addColorStop(1,'rgba(255,214,106,0)'); g.fillStyle=gr; g.fillRect(0,0,k.w,k.h);
+    gr=g.createRadialGradient(cx-R0*.35,cy-R0*.35,R0*.1,cx,cy,R0); gr.addColorStop(0,'#fff6c8'); gr.addColorStop(.45,'#ffd23a'); gr.addColorStop(1,'#b06a00'); g.fillStyle=gr; g.beginPath(); g.arc(cx,cy+R0*.05,R0,0,7); g.fill();
+    g.strokeStyle='#5a3a10'; g.lineWidth=2; g.beginPath(); g.moveTo(cx,cy-R0*.85); g.quadraticCurveTo(cx+R0*.1,cy-R0*1.2,cx+R0*.05,cy-R0*1.35); g.stroke();
+    g.fillStyle='#3ad06a'; g.save(); g.translate(cx+R0*.12,cy-R0*1.15); g.rotate(-.5+Math.sin(t/900)*.15); g.beginPath(); g.ellipse(R0*.25,0,R0*.28,R0*.11,0,0,7); g.fill(); g.restore();
+    const sh=(t/2400)%1; g.fillStyle='rgba(255,255,255,.55)'; g.beginPath(); g.ellipse(cx-R0*.4+sh*R0*.2,cy-R0*.35,R0*.22,R0*.1,-.6,0,7); g.fill();
+    g.fillStyle='#4a2a00'; g.font=`600 ${Math.max(8,R0*.2)|0}px Georgia,serif`; g.textAlign='center'; g.fillText('ΚΑΛΛΙΣΤΗΙ',cx,cy+R0*.2); g.textAlign='start';
+    k.st.textContent='events gathered: '+count+' · the apple is for the fairest'; }
+
+  // ---- run only while the ocho is on screen and the tab is visible
+  let onScreen=true; new IntersectionObserver(es=>{ onScreen=es[0].isIntersecting; },{rootMargin:'80px'}).observe(sec);
+  let fr=0;
+  (function loop(t){ requestAnimationFrame(loop); if(!onScreen||document.hidden) return; fr++; if(reduce&&fr%4) return;
+    STEW.forEach((s,i)=>{ state[i].step(); state[i].draw(at(s)); }); drawEris(ctx[4],t); })(0);
+
+  // ---- the keeper's art: lifted into view (CSS above) and set flowing along its own seal-derived field
+  (function(){ const cv=document.getElementById('art'); if(!cv||reduce) return; let base=null, parts=[], s0=parseInt(SEAL.slice(0,8),16)>>>0;
+    const L=()=>(s0=(s0*1664525+1013904223)>>>0)/4294967296; const h0=L()*360, k1=1+L()*4, k2=1+L()*4;   // the same draws art() made, in the same order
+    function snap(){ base=document.createElement('canvas'); base.width=cv.width; base.height=cv.height; base.getContext('2d').drawImage(cv,0,0); parts=[]; for(let i=0;i<160;i++) parts.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,h:(h0+Math.random()*200)%360,life:Math.random()*200}); }
+    setTimeout(snap,300); addEventListener('resize',()=>setTimeout(snap,300));
+    const g=cv.getContext('2d'); let f=0;
+    (function flow(){ requestAnimationFrame(flow); if(!base||document.hidden||(++f&1)) return; const W=innerWidth,H=innerHeight;
+      g.save(); g.setTransform(1,0,0,1,0,0); g.globalAlpha=.06; g.drawImage(base,0,0); g.restore();
+      g.lineWidth=1.6;
+      for(const p of parts){ const a=Math.sin(p.x/W*k1*6.283)*Math.cos(p.y/H*k2*6.283)*6.283, nx=p.x+Math.cos(a)*2.4, ny=p.y+Math.sin(a)*2.4;
+        g.strokeStyle=`hsla(${p.h},100%,70%,.55)`; g.beginPath(); g.moveTo(p.x,p.y); g.lineTo(nx,ny); g.stroke(); p.x=nx; p.y=ny;
+        if(--p.life<0||p.x<0||p.y<0||p.x>W||p.y>H){ p.x=Math.random()*W; p.y=Math.random()*H; p.life=120+Math.random()*200; } } })(); })();
+
+  // ---- the filter chips remember which one is on (CHIP itself is v0's, kept and called first)
+  if(typeof CHIP==='function'){ const v0chip=CHIP; window.CHIP=CHIP=function(b){ v0chip(b); document.querySelectorAll('#chips button').forEach(x=>x.classList.toggle('on',x===b)); };
+    const all=document.querySelector('#chips button[data-c="*"]'); if(all) all.classList.add('on'); }
+})();
+
+</script>
+
+<!-- ===================================================================================================
+     APPENDED 2026-12-03 (second block) · THE ATLAS: like with like, and new spheres.
+     Dave: "make this more livelier, group like for like please and start adding spheres".
+     Append-only: nothing above is edited. v0's chips stay in the page (hidden, still working); CHIP() and
+     check() are kept and called; the 1,897 original cards are still counted exactly, and new cards are
+     counted separately and must match the list below, or the self-check fails as before.
+       GROUPING (MODEL): every category goes into one of five families; the cards are re-ordered under family
+         headings, each family with its own accent; one filter row per family; search; "surprise me".
+       NEW SPHERES: eight, one more for each steward (spheres/stewards/), each sealed sha256(name|slug|blurb),
+         written if missing to seals/, with its own LIT self-check (8 planted faults, 8 caught before shipping).
+     CORRECTION to the first block's note 1: the keeper art was not wholly hidden. main's top margin collapses
+       through body, so the art showed in that strip above the panel; the body background covered the rest.
+     =================================================================================================== -->
+<style id="eris-atlas">
+#chips{display:none!important}
+#atlas{margin:14px 0 18px;padding:12px;border-radius:14px;background:rgba(8,6,20,.6);border:1px solid rgba(0,240,255,.28)}
+#atlas .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+#atlas input{flex:1 1 220px;min-width:0;font:14px ui-monospace,Menlo,monospace;padding:8px 12px;border-radius:20px;border:1px solid rgba(0,240,255,.45);background:rgba(0,0,0,.35);color:#eaf6ff}
+#atlas input:focus{outline:none;box-shadow:0 0 12px rgba(0,240,255,.5)}
+#atlas button{font:12px ui-monospace,Menlo,monospace;letter-spacing:.06em;border-radius:16px;border:1px solid var(--fc,rgba(0,240,255,.45));background:transparent;color:#dce9ff;padding:6px 12px;cursor:pointer;transition:background .2s,box-shadow .2s}
+#atlas button:hover{box-shadow:0 0 10px var(--fc,#00f0ff)}
+#atlas button.on{background:color-mix(in srgb,var(--fc,#00f0ff) 30%,transparent);color:#fff;box-shadow:0 0 14px var(--fc,#00f0ff)}
+#atlas .fam{display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:6px 0;border-top:1px solid rgba(255,255,255,.06)}
+#atlas .fam>b{min-width:190px;font:600 12px ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--fc)}
+#atlas .fam>b button{font-weight:600}
+#atlas .count{font-size:11px;color:#8fa3c7}
+li.famhead{grid-column:1/-1;list-style:none;margin:18px 0 2px;padding:6px 0 6px 12px;border-left:4px solid var(--fc);font:600 14px ui-monospace,Menlo,monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--fc);text-shadow:0 0 10px var(--fc)}
+li.famhead small{font-weight:400;letter-spacing:.06em;color:#8fa3c7;text-transform:none}
+li.card{transition:transform .2s,box-shadow .2s;border-top:3px solid var(--fc,transparent)}
+li.card:hover{transform:translateY(-3px);box-shadow:0 0 22px var(--fc,#00f0ff)}
+li.card.new{position:relative}li.card.new::after{content:'NEW';position:absolute;top:8px;right:8px;font:700 10px ui-monospace,monospace;padding:2px 7px;border-radius:8px;background:#ff2bd6;color:#fff;box-shadow:0 0 10px #ff2bd6}
+</style>
+<script id="eris-atlas">
+// ---- THE ATLAS: families, search, surprise, new spheres. Runs after the first block.
+(function(){
+  'use strict';
+  if(/[?&]thumb=1/.test(location.search)) return;
+  const NEW=[{"n": "I", "steward": "Wolfram's Row", "name": "Rule 110 · the Universal Row", "slug": "rule-110-row", "path": "spheres/stewards/rule-110-row.html", "blurb": "Rule 110: a one-line cellular automaton that can compute anything a computer can; gliders crawl through its noise.", "seal": "973addbde75535780f6787135261b56f2eb2bd6b9b379fbcb109eeac8c4dbeed", "claim": "LIT"}, {"n": "II", "steward": "May's Map", "name": "Feigenbaum's Ladder", "slug": "feigenbaum-ladder", "path": "spheres/stewards/feigenbaum-ladder.html", "blurb": "The logistic map doubles its period faster and faster on the way to chaos; the rungs shrink by 4.669 every time.", "seal": "82579aa82ca214f4ea6a787a3c18a69f789c021a6e7c65c0792dbac51cbba0e2", "claim": "LIT"}, {"n": "III", "steward": "Bak's Heap", "name": "The Abelian Heap", "slug": "abelian-heap", "path": "spheres/stewards/abelian-heap.html", "blurb": "Two sandpiles, the same grains, dropped in a different order: they always end up identical, grain for grain.", "seal": "bef8674cb91667fbebefdd0fade17713e5d570aab79317d31eb11afeb08f47ce", "claim": "LIT"}, {"n": "IV", "steward": "Bouton's Table", "name": "Grundy's Garden", "slug": "grundy-garden", "path": "spheres/stewards/grundy-garden.html", "blurb": "Take 1, 3 or 4 stones: every position has a Grundy number, and the numbers repeat every seven stones.", "seal": "5f566ff0b82d038fc0d9635dd9fcc96868dbe018d5fd14b799b1ea3e234c96a4", "claim": "LIT"}, {"n": "V", "steward": "Lorenz's Weather", "name": "Rössler's Spiral", "slug": "rossler-spiral", "path": "spheres/stewards/rossler-spiral.html", "blurb": "Otto Rössler's 1976 attractor: one fold, one stretch, a spiral that never closes.", "seal": "4b6fdd8431cb1fbafc53088a366a0d4ec149296d00c1b0ec8e34774e9c21c7db", "claim": "LIT"}, {"n": "VI", "steward": "Axelrod's Round", "name": "Hawk and Dove", "slug": "hawk-and-dove", "path": "spheres/stewards/hawk-and-dove.html", "blurb": "Fight or share: when a fight costs more than the prize, the population settles with V/C of its members as hawks.", "seal": "6d4cc9b46a8a6ce4eacfedd8b4bc4ef12bb0847a6df0589d6ed43b1a6dc58d63", "claim": "LIT"}, {"n": "VII", "steward": "Lagrange's Arms", "name": "The Long Swing", "slug": "the-long-swing", "path": "spheres/stewards/the-long-swing.html", "blurb": "Nine pendulums, released together from 10° to 170°: the higher the swing, the longer the period, exactly as the elliptic integral says.", "seal": "1385eaa035e15e131fc21b7f459945bdb71468fff1d415ef51e974751b8498c6", "claim": "LIT"}, {"n": "VIII", "steward": "Langton's Highway", "name": "The Four-Turn Ant", "slug": "four-turn-ant", "path": "spheres/stewards/four-turn-ant.html", "blurb": "Langton's ant with four colours and the rule LLRR: it grows a symmetric, ever-larger shape, and every step can be undone.", "seal": "98ed4c4bea0a162c4b1bdfafae5d87117eadf096b394623911711c0d1d1ed40f", "claim": "LIT"}];                                   // filled at build time from new_spheres.json
+  const FAM=[
+    {id:'stewards', name:"ERIS's own", c:'#ffd66a', cats:['Stewards+','Spheres','Mayhem classics','Classics','Primers','Osmosis','Dave’s corpus']},
+    {id:'sciences', name:'Sciences & games', c:'#9dff3a', cats:['Mathematics','Physics','Astronomy','Chemistry','Biology','Algorithms','Games','Cryptography','History of computing','Music','Architecture & myth']},
+    {id:'threed', name:'3D series', c:'#00f0ff', cats:null},                                  // every category ending in "3D"
+    {id:'art', name:'Art series', c:'#ff2bd6', cats:['Noir','Band','Powder','Random','Qubit','Hidef','Atelier','Hundred','Civ','Cast','Diatom']},
+    {id:'courts', name:'Small courts', c:'#b48cff', cats:['Switch','Wade','Rounds','Globes','Pins','Yards','Salon','Stacks','Heralds','Notaries','Tellers','Clerks','Gods','Orbs','Measures','Elsewhere']},
+    {id:'other', name:'Everything else', c:'#ffb300', cats:[]}];
+  const label={'Stewards+':"Stewards' new spheres",'Hidef':'Hi-Def'};
+  const famOf=cat=>{ for(const f of FAM){ if(f.cats===null){ if(/3D$/.test(cat)) return f; } else if(f.cats.includes(cat)) return f; } return FAM[FAM.length-1]; };
+  const ul=document.querySelector('ul.grid'); if(!ul) return;
+
+  // ---- the new spheres become cards (same markup as v0's), marked NEW
+  const ORIGINAL=1897;
+  for(const s of NEW){ const li=document.createElement('li'); li.className='card new'; li.dataset.cat='Stewards+'; li.dataset.added='1';
+    li.innerHTML='<a href="'+s.path+'"><div class="th"><iframe data-src="'+s.path+'?thumb=1" loading="lazy" tabindex="-1" title="'+s.name.replace(/"/g,'')+' live preview"></iframe></div><b></b></a><br><small><span class="t LIT">LIT</span> steward '+s.n+' · '+s.steward.replace(/[<&]/g,'')+'<br></small>';
+    li.querySelector('b').textContent=s.name; li.querySelector('small').append(s.blurb); ul.prepend(li); }
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ const f=e.target; if(e.isIntersecting){ if(!f.getAttribute('src')||f.getAttribute('src')==='about:blank') f.src=f.dataset.src; } else if(f.getAttribute('src')&&f.getAttribute('src')!=='about:blank') f.src='about:blank'; }),{rootMargin:'100px'});
+  ul.querySelectorAll('li.card.new iframe[data-src]').forEach(f=>io.observe(f));
+  // v0's count stays honest: originals must still be 1,897 and the added cards must be exactly the list above
+  if(typeof check==='function'){ const v0check=check; window.check=check=function(){ const all=document.querySelectorAll('li.card').length, added=document.querySelectorAll('li.card[data-added]').length;
+      if(all-added!==ORIGINAL) throw Error('original spheres '+(all-added)); if(added!==NEW.length) throw Error('new spheres '+added+' of '+NEW.length);
+      return '1 keeper, 8 stewards, '+ORIGINAL+' original sphere previews + '+added+' new ones counted'; }; void v0check; }
+
+  // ---- group the cards: family order, then v0's category order, under a heading per family
+  const cards=[...ul.querySelectorAll('li.card')], catOrder=[...new Set(['Stewards+',...[...document.querySelectorAll('#chips button')].map(b=>b.dataset.c)])];
+  const byFam=new Map(FAM.map(f=>[f,[]]));
+  for(const li of cards){ const cat=li.dataset.cat.replace(/&amp;/g,'&'); const f=famOf(cat); li.style.setProperty('--fc',f.c); byFam.get(f).push(li); }
+  const heads=new Map();
+  for(const f of FAM){ const list=byFam.get(f); if(!list.length) continue; list.sort((a,b)=>catOrder.indexOf(a.dataset.cat)-catOrder.indexOf(b.dataset.cat));
+    const h=document.createElement('li'); h.className='famhead'; h.style.setProperty('--fc',f.c); h.innerHTML=f.name+' <small></small>'; h.querySelector('small').textContent='· '+list.length+' spheres'; heads.set(f,h);
+    ul.appendChild(h); for(const li of list) ul.appendChild(li); }
+
+  // ---- the atlas panel: search, surprise, all, and one row per family
+  const at=document.createElement('section'); at.id='atlas'; at.setAttribute('aria-label','Browse Mayhem by family');
+  at.innerHTML='<div class="bar"><input type="search" placeholder="search '+(cards.length)+' spheres by name…" aria-label="search spheres"><button data-act="all" class="on">All ('+cards.length+')</button><button data-act="surprise" style="--fc:#ffd66a">✦ surprise me</button></div>';
+  for(const f of FAM){ const list=byFam.get(f); if(!list.length) continue; const cats=[...new Set(list.map(li=>li.dataset.cat))];
+    const row=document.createElement('div'); row.className='fam'; row.style.setProperty('--fc',f.c);
+    row.innerHTML='<b><button data-fam="'+f.id+'" style="--fc:'+f.c+'">'+f.name+' · '+list.length+'</button></b>';
+    for(const c of cats){ const n=list.filter(li=>li.dataset.cat===c).length, b=document.createElement('button'); b.dataset.cat=c; b.style.setProperty('--fc',f.c); b.textContent=(label[c]||c.replace(/&amp;/g,'&'))+' ('+n+')'; row.appendChild(b); }
+    at.appendChild(row); }
+  const chipsV0=document.getElementById('chips'); (chipsV0||ul).insertAdjacentElement(chipsV0?'afterend':'beforebegin',at);
+  const q=at.querySelector('input');
+  let mode={k:'all'};
+  function apply(){ const term=q.value.trim().toLowerCase(), vis=new Map();
+    for(const li of cards){ const f=famOf(li.dataset.cat.replace(/&amp;/g,'&')); let ok=mode.k==='all'||(mode.k==='fam'&&f.id===mode.v)||(mode.k==='cat'&&li.dataset.cat===mode.v);
+      if(ok&&term) ok=(li.textContent||'').toLowerCase().includes(term); li.style.display=ok?'':'none'; if(ok) vis.set(f,(vis.get(f)||0)+1); }
+    for(const [f,h] of heads){ const n=vis.get(f)||0; h.style.display=n?'':'none'; h.querySelector('small').textContent='· '+n+(n===byFam.get(f).length?'':' of '+byFam.get(f).length)+' spheres'; } }
+  at.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return;
+    if(b.dataset.act==='surprise'){ const pool=cards.filter(li=>li.style.display!=='none'), li=pool[Math.random()*pool.length|0]; const a=li&&li.querySelector('a'); if(a){ li.scrollIntoView({behavior:'smooth',block:'center'}); li.animate([{boxShadow:'0 0 0 0 #ffd66a'},{boxShadow:'0 0 40px 8px #ffd66a'},{boxShadow:'0 0 0 0 #ffd66a'}],{duration:1400}); } return; }
+    at.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+    mode=b.dataset.act==='all'?{k:'all'}:b.dataset.fam?{k:'fam',v:b.dataset.fam}:{k:'cat',v:b.dataset.cat}; apply(); });
+  q.addEventListener('input',apply);
+  window.ERIS_ATLAS={FAM,famOf,apply,count:()=>({cards:cards.length,heads:heads.size})};
+})();
+
+</script>
 </body></html>

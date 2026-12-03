@@ -1,0 +1,1 @@
+{"slug": "rule-110-row", "seal": "973addbde75535780f6787135261b56f2eb2bd6b9b379fbcb109eeac8c4dbeed", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
