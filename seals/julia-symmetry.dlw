@@ -1,0 +1,1 @@
+{"slug": "julia-symmetry", "seal": "cf82ae537ac48e33c5b347fe44488e61a6f44f859799f8d9e5c6286a2b11367e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

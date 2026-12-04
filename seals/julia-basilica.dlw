@@ -1,0 +1,1 @@
+{"slug": "julia-basilica", "seal": "19ec6ac0367b121025ca4b7f9d7113606bbe017009f336c323a7036af01261a6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

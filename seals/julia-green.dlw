@@ -1,0 +1,1 @@
+{"slug": "julia-green", "seal": "c41c1ff7ed6f2bcc57755befaccdb00073bb9ff2ad6df07de51a8665d0ba9772", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

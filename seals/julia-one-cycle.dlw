@@ -1,0 +1,1 @@
+{"slug": "julia-one-cycle", "seal": "26bb8c479d7cab18072eeccc663ebece400d4e48e4dec45879a4a364aa6ce6f0", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

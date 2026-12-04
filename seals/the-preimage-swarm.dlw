@@ -1,0 +1,1 @@
+{"slug": "the-preimage-swarm", "seal": "5406ad3f806fba2585a21e8ef650f1552113296f203c4cdf25691cbb2cdce23d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
