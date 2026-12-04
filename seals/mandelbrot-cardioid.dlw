@@ -1,0 +1,1 @@
+{"slug": "mandelbrot-cardioid", "seal": "5ab1a835f6b40eb18f1a66ef335605889908f6aa8db47dc65b1b2c1c578e0265", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

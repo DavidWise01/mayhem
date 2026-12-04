@@ -1,0 +1,1 @@
+{"slug": "mandelbrot-julia-map", "seal": "d627efb41f842e3fc0ab2c59b134b9f4d9ac971ed4d50ab7ab75fe35064e4011", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,308 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mandelbrot 05 · The Point c = i · Mayhem</title><meta name="description" content="Start at 0 with c = i: you get i, then −1 + i, then −i, then −1 + i again, forever. Exact whole numbers, a loop that never settles and never escapes: the point i sits right on the set&#x27;s edge.">
+<style>
+:root{--sky:#5c94fc;--k:#000;--w:#fcfcfc;--red:#e40058;--yel:#f8b800;--grn:#00a800;--lime:#b8f818;--pur:#6844fc;--pnk:#f878f8}
+body{margin:0;min-height:100vh;font:16px/1.65 "Courier New",ui-monospace,Menlo,monospace;color:var(--k);background:linear-gradient(transparent 0 86%,#00a800 86% 88%,#b8f818 88% 90%,#ac7c00 90%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='192' height='120' shape-rendering='crispEdges'%3E%3Cg fill='%23fcfcfc'%3E%3Crect x='20' y='24' width='40' height='8'/%3E%3Crect x='28' y='16' width='24' height='8'/%3E%3Crect x='120' y='72' width='32' height='8'/%3E%3Crect x='128' y='64' width='16' height='8'/%3E%3C/g%3E%3Cg fill='%23f8b800'%3E%3Crect x='96' y='20' width='4' height='4'/%3E%3Crect x='170' y='40' width='4' height='4'/%3E%3C/g%3E%3C/svg%3E") 0 0/192px 120px,var(--sky);background-attachment:fixed}
+main{max-width:1000px;margin:4vh auto;padding:38px 44px 32px;background:var(--w);position:relative;box-shadow:0 -6px 0 0 var(--k),0 6px 0 0 var(--k),-6px 0 0 0 var(--k),6px 0 0 0 var(--k),12px 12px 0 0 rgba(0,0,0,.35);image-rendering:pixelated}
+.kick{font:700 12px "Courier New",monospace;letter-spacing:.25em;text-transform:uppercase;color:var(--pur)}
+h1{margin:.15em 0 .3em;font:900 clamp(28px,5vw,50px)/1.05 "Courier New",ui-monospace,monospace;text-transform:uppercase;color:var(--red);text-shadow:4px 4px 0 var(--k),4px 0 0 var(--k);letter-spacing:.02em}
+.eli5{margin:22px 0;padding:20px 24px;background:var(--k);color:var(--w);font-size:18px;line-height:1.6;box-shadow:inset 0 0 0 4px var(--k),inset 0 0 0 8px var(--w),8px 8px 0 0 var(--yel)}
+.eli5 h2{margin:0 0 8px;font:900 20px "Courier New",monospace;color:var(--yel);text-transform:uppercase}.eli5 h2::before{content:"▶ "}
+.eli5 b{color:var(--lime)}
+figure{margin:22px 0}figcaption{font:700 12px "Courier New",monospace;color:#333;margin-top:6px}
+canvas{display:block;width:100%;image-rendering:pixelated;box-shadow:0 -4px 0 0 var(--k),0 4px 0 0 var(--k),-4px 0 0 0 var(--k),4px 0 0 0 var(--k),10px 10px 0 0 var(--pur)}
+canvas#sim{aspect-ratio:3/2;background:#1a1a40}
+canvas#art{aspect-ratio:3/2;background:var(--sky)}
+#stat,#emer{font:13px "Courier New",monospace;min-height:1.4em}
+.t{display:inline-block;padding:0 8px;font:900 11px "Courier New",monospace;border:2px solid var(--k)}.LIT{background:var(--lime)}.AMBER{background:var(--yel)}.WALL{background:var(--red);color:#fff}.MODEL{background:var(--pnk)}
+h3{font:900 20px "Courier New",monospace;text-transform:uppercase;color:var(--pur)}
+code{word-break:break-all;font-size:11px}a{color:var(--red);font-weight:900}
+.list{columns:2}.note{font-size:13px;color:#333}
+body.thumb{background:var(--sky)}body.thumb main{margin:0;padding:0;max-width:none;box-shadow:none}body.thumb main>*:not(.pf){display:none}body.thumb .pf{margin:0}body.thumb .pf figcaption,body.thumb #emer{display:none}body.thumb canvas#art{height:100vh;width:100vw;aspect-ratio:auto;box-shadow:none}
+</style></head><body><main>
+<p class="kick"><span class="t MODEL">MODEL</span> level 05 of 14 · the Mandelbrot set · Mayhem · keeper ERIS</p>
+<h1>The Point c = i</h1>
+<p><b>Start at 0 with c = i: you get i, then −1 + i, then −i, then −1 + i again, forever. Exact whole numbers, a loop that never settles and never escapes: the point i sits right on the set&#x27;s edge.</b></p>
+<div class="eli5"><h2>Explain it like I'm five</h2>Some special spots on the Mandelbrot set&#x27;s edge have a beautifully simple game. Try the spot called i (an &#x27;imaginary&#x27; number, which is a step sideways instead of forwards). Start at 0. Multiply and add: you get i. Again: −1 + i. Again: −i. Again: −1 + i... and then it bounces between those two forever! It never runs away, but it never calms down either. Spots like this sit exactly on the edge, at the tip of a tiny branch. The page plays the game with exact whole numbers, no rounding at all.<br><br><b>And the little dots crawling on the pixel picture?</b> They're a colony of tiny creatures. Each one can only sniff a little way ahead, left and right, and walks toward the strongest smell, leaving its own smell behind. Nobody is the boss. Together they find where the black pixels crowd together and build roads between them. That's <i>emergence</i>: the crowd does something no single creature planned.</div>
+<figure><canvas id="sim" aria-label="The Point c = i, live"></canvas><figcaption>Fig. 1. The subject, drawn live.</figcaption></figure>
+<p id="stat"></p>
+<p id="proof">checking…</p>
+<figure class="pf"><canvas id="art" aria-label="an 8-bit pixel scene made on this load, with the colony foraging on it"></canvas><figcaption>The scene: an original 8-bit pixel landscape generated on this load (96 × 64 pixels, a dithered sky, hills, little flags and bricks, a moon drawn from the Mandelbrot set itself; never the same twice) and a colony of 600 agents foraging on its black pixels.</figcaption></figure>
+<p id="emer"></p>
+<h3>The longer label</h3><p>A Misiurewicz point is a parameter c for which the critical orbit is strictly preperiodic: it lands on a repelling cycle without starting on it. Such c lie on the boundary of M, are dense in it, and at them M and the Julia set J_c are asymptotically similar (Tan Lei, 1990). For c = i: 0 → i → −1 + i → −i → −1 + i, preperiod 2, period 2, with cycle multiplier 4(−1 + i)(−i), of modulus 4√2 &gt; 1 (repelling); c = −2 (0 → −2 → 2 → 2) is the tip of the antenna. The page iterates in exact Gaussian-integer arithmetic and compares every step, checks c = −2 and that 1 + i escapes. The drawing lifts each step of the orbit one level higher, so the loop becomes a spiral staircase.</p>
+<p><b>The colony.</b> Each agent smells the trail-plus-picture field at three points ahead, turns toward the strongest, steps, and lays trail; the trail diffuses and fades (a Physarum model after Jeff Jones, 2010). Here the food is the black pixels: outlines, flagpoles and the moon. Emergence is proved on load against a colony of blind agents, the known-bad, which must not show it.</p>
+<p class="note">Motion is slow and nothing flashes; if your device asks for reduced motion the animation slows to a crawl.</p>
+
+<p><span class="t LIT">LIT</span> the subject and the emergence, proved on load (above). <span class="t AMBER">AMBER</span> the live colony’s percentage, which depends on this load’s piece. <span class="t MODEL">MODEL</span> the scene and the 8-bit style are ornament.</p>
+<p><small>seal <code>45a91f5726dc1d1d25b4b06f71d37a507e4035bb902b15633dd4576d40aa8555</code> = sha256(name|slug|blurb) · <a href="../../index.html">back to Mayhem</a></small></p>
+</main>
+<script>
+// UKIYO_LIB: fourteen woodblock subjects, the agent colony that forages on every print, and the fifteenth (the colony of colonies).
+const UKIYO_LIB=(function(){
+  'use strict';
+  const PI=Math.PI, TAU=2*PI, hyp=Math.hypot;
+  const lcg=seed=>{ let s=seed>>>0; return ()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; };
+  // ============ THE COLONY: Physarum-style agents (sense ahead-left-right, turn to the strongest, deposit, trail diffuses) ============
+  function colony({W,H,food,N=500,R,sense=true,SD=5,SA=.6,RA=.45,dep=1,decay=.9}){
+    const trail=new Float32Array(W*H), tmp=new Float32Array(W*H), visits=new Float32Array(W*H), A=[];
+    for(let i=0;i<N;i++) A.push({x:R()*W,y:R()*H,a:R()*TAU});
+    const at=(x,y)=>{ x=((x%W)+W)%W|0; y=((y%H)+H)%H|0; return y*W+x; };
+    const smell=(x,y)=>{ const i=at(x,y); return trail[i]+8*food[i]; };
+    function step(){ for(const g of A){ if(sense){ const f=smell(g.x+Math.cos(g.a)*SD,g.y+Math.sin(g.a)*SD), l=smell(g.x+Math.cos(g.a-SA)*SD,g.y+Math.sin(g.a-SA)*SD), r=smell(g.x+Math.cos(g.a+SA)*SD,g.y+Math.sin(g.a+SA)*SD);
+          if(f>=l&&f>=r){} else if(l>r) g.a-=RA; else if(r>l) g.a+=RA; else g.a+=(R()<.5?-1:1)*RA; } else g.a+=(R()-.5)*2*RA;
+        g.x=(g.x+Math.cos(g.a)+W)%W; g.y=(g.y+Math.sin(g.a)+H)%H; const i=at(g.x,g.y); trail[i]+=dep*(1+2*food[i]); visits[i]++; }
+      for(let y=0;y<H;y++) for(let x=0;x<W;x++){ let s=0; for(let dy=-1;dy<=1;dy++) for(let dx=-1;dx<=1;dx++) s+=trail[at(x+dx,y+dy)]; tmp[y*W+x]=s/9*decay; } trail.set(tmp); }
+    function stats(){ const idx=[...food.keys()].sort((a,b)=>food[b]-food[a]), top=new Set(idx.slice(0,Math.round(W*H*.1))); let on=0,all=0; visits.forEach((v,i)=>{ all+=v; if(top.has(i)) on+=v; }); return {onTop:all?on/all:0}; }
+    return {A,trail,visits,step,stats,W,H}; }
+  function synthFood(W,H,R){ const f=new Float32Array(W*H), blobs=[...Array(5)].map(()=>[R()*W,R()*H,4+R()*8]); for(let y=0;y<H;y++) for(let x=0;x<W;x++){ let v=0; for(const [bx,by,s] of blobs) v+=Math.exp(-((x-bx)**2+(y-by)**2)/(2*s*s)); v+=Math.exp(-((y-H*.5-Math.sin(x/W*TAU)*H*.2)**2)/8)*.8; f[y*W+x]=Math.min(1,v); } return f; }
+  function checkEmergence(mk=colony){ const R=lcg(77), W=90, H=60, food=synthFood(W,H,R); const run=sense=>{ const c=mk({W,H,food,N:400,R:lcg(sense?5:6),sense}); for(let s=0;s<260;s++) c.step(); return c.stats().onTop; };
+    const on=run(true), off=run(false); if(on<.38) throw Error('with sensing the colony spent only '+(on*100).toFixed(0)+'% of its time on the richest 10%'); if(off>.18) throw Error('control: blind agents crowded the food anyway ('+(off*100).toFixed(0)+'%)');
+    return 'emergence: 400 agents that only sniff ahead-left-right and follow each other’s trails spend '+(on*100).toFixed(0)+'% of their time on the richest 10% of the picture; blind agents (control, the known-bad) spend '+(off*100).toFixed(0)+'%, about chance'; }
+
+  // ============ THE FOURTEEN ============
+  const gcd=(a,b)=>b?gcd(b,a%b):a;
+  function checkCoprime(){ const N=3000, phi=new Int32Array(N+1).map((_,i)=>i); for(let i=2;i<=N;i++) if(phi[i]===i) for(let j=i;j<=N;j+=i) phi[j]-=phi[j]/i; let S=0; for(let n=1;n<=N;n++) S+=phi[n]; const frac=(2*S-1)/(N*N), want=6/(PI*PI);
+    let direct=0; for(let a=1;a<=300;a++) for(let b=1;b<=300;b++) if(gcd(a,b)===1) direct++; let S3=0; for(let n=1;n<=300;n++) S3+=phi[n]; if(direct!==2*S3-1) throw Error('totient count disagrees with gcd count');
+    if(Math.abs(frac-want)>.001) throw Error('coprime fraction '+frac.toFixed(5)+' vs 6/π² = '+want.toFixed(5));
+    return 'of all '+N*N+' pairs up to 3,000, a fraction '+frac.toFixed(5)+' share no factor (6/π² = '+want.toFixed(5)+'); the totient count equals a direct gcd count of 90,000 pairs'; }
+  function magic(n){ const M=[...Array(n)].map(()=>new Array(n).fill(0)); if(n%2){ let i=0,j=(n-1)/2; for(let k=1;k<=n*n;k++){ M[i][j]=k; const ni=(i-1+n)%n, nj=(j+1)%n; if(M[ni][nj]){ i=(i+1)%n; } else { i=ni; j=nj; } } }
+    else if(n%4===0){ for(let i=0;i<n;i++) for(let j=0;j<n;j++){ const v=i*n+j+1, keep=((i%4===0||i%4===3)&&(j%4===0||j%4===3))||((i%4===1||i%4===2)&&(j%4===1||j%4===2)); M[i][j]=keep?n*n+1-v:v; } } return M; }
+  function checkMagic(f=magic){ const ns=[3,4,5,7,8,9,11,12,13,15,16]; for(const n of ns){ const M=f(n), T=n*(n*n+1)/2, seen=new Set(); let d1=0,d2=0; for(let i=0;i<n;i++){ let r=0,c=0; for(let j=0;j<n;j++){ r+=M[i][j]; c+=M[j][i]; seen.add(M[i][j]); } if(r!==T||c!==T) throw Error(n+'×'+n+' row '+i+' sums '+r+' and column '+i+' sums '+c+', both should be '+T); d1+=M[i][i]; d2+=M[i][n-1-i]; }
+      if(d1!==T||d2!==T) throw Error(n+'×'+n+' diagonal off'); if(seen.size!==n*n||Math.min(...seen)!==1||Math.max(...seen)!==n*n) throw Error(n+'×'+n+' does not use 1…n² once each'); }
+    return 'eleven squares from 3×3 to 16×16 (every odd size, and every multiple of 4): each uses 1…n² exactly once, and every row, column and both diagonals add to n(n²+1)/2'; }
+  function sorts(a){ const c={ins:0,merge:0,inv:0}; const b=a.slice(); for(let i=1;i<b.length;i++){ let j=i; while(j>0&&b[j-1]>b[j]){ [b[j-1],b[j]]=[b[j],b[j-1]]; j--; c.ins++; } }
+    const ms=x=>{ if(x.length<2) return x; const m=x.length>>1, L=ms(x.slice(0,m)), Rr=ms(x.slice(m)), o=[]; let i=0,j=0; while(i<L.length&&j<Rr.length){ c.merge++; if(L[i]<=Rr[j]) o.push(L[i++]); else { o.push(Rr[j++]); c.inv+=L.length-i; } } return o.concat(L.slice(i),Rr.slice(j)); };
+    const m=ms(a); return {b,m,c}; }
+  function checkSorts(f=sorts){ const R=lcg(13); for(let t=0;t<200;t++){ const n=1+(R()*300|0), a=[...Array(n)].map(()=>R()*1000|0), r=f(a), s=a.slice().sort((x,y)=>x-y);
+      if(r.b.some((v,i)=>v!==s[i])||r.m.some((v,i)=>v!==s[i])) throw Error('a sort returned an unsorted list'); if(r.c.ins!==r.c.inv) throw Error('insertion-sort swaps '+r.c.ins+' ≠ inversions '+r.c.inv); if(r.c.merge>n*Math.ceil(Math.log2(Math.max(2,n)))) throw Error('merge sort compared too often'); }
+    return '200 random lists up to 300 long: insertion sort and merge sort both return sorted lists; insertion’s swap count equals the number of out-of-order pairs exactly, and merge sort never needs more than n·⌈log₂n⌉ comparisons'; }
+  const PW={G:60,N0:51,K:15,g:9.81}; const pwLen=k=>PW.g*Math.pow(PW.G/(TAU*(PW.N0+k)),2);
+  function checkPendWave(L=pwLen){ for(let k=0;k<PW.K;k++){ const T=TAU*Math.sqrt(L(k)/PW.g), cycles=PW.G/T; if(Math.abs(cycles-(PW.N0+k))>1e-9) throw Error('pendulum '+k+' swings '+cycles.toFixed(4)+' times in 60 s'); }
+    for(let k=0;k<PW.K;k++){ const T=TAU*Math.sqrt(L(k)/PW.g), p60=((60/T)%1+1)%1, p30=((30/T)%1+1)%1, d=x=>Math.min(x,1-x); if(d(p60)>1e-9) throw Error('pendulum '+k+' not realigned at 60 s');
+      if((PW.N0+k)%2 ? Math.abs(p30-.5)>1e-9 : d(p30)>1e-9) throw Error('pendulum '+k+' not in its alternating row at 30 s'); }
+    return '15 pendulums with lengths g·(60/(2π(51+k)))²: pendulum k swings exactly 51+k times a minute, so at 30 s they split into two alternating rows and at 60 s they all line up again'; }
+  function newton(zr,zi,max=60){ let k=0; for(;k<max;k++){ const r2=zr*zr-zi*zi, i2=2*zr*zi, fr=zr*r2-zi*i2-1, fi=zr*i2+zi*r2, dr=3*r2, di=3*i2, m=dr*dr+di*di; if(m<1e-30) return {root:-1,k}; const qr=(fr*dr+fi*di)/m, qi=(fi*dr-fr*di)/m; zr-=qr; zi-=qi; if(qr*qr+qi*qi<1e-28) break; }
+    const roots=[[1,0],[-.5,Math.sqrt(3)/2],[-.5,-Math.sqrt(3)/2]]; let best=-1,bd=1e-6; roots.forEach((r,i)=>{ const d=hyp(zr-r[0],zi-r[1]); if(d<bd){ bd=d; best=i; } }); return {root:best,k,zr,zi}; }
+  function checkNewton(f=newton){ const R=lcg(9); let conv=0; const cnt=[0,0,0]; for(let i=0;i<3000;i++){ const r=f(R()*4-2,R()*4-2); if(r.root>=0){ conv++; cnt[r.root]++; } } if(conv<2990) throw Error('only '+conv+' of 3000 starts found a root');
+    let z=1.3, e=[]; for(let k=0;k<5;k++){ z=z-(z*z*z-1)/(3*z*z); e.push(Math.abs(z-1)); } const ratio=e[3]/(e[2]*e[2]); if(Math.abs(ratio-1)>.05) throw Error('convergence is not quadratic (ratio '+ratio.toFixed(3)+')');
+    if(Math.min(...cnt)<800) throw Error('the three basins are lopsided');
+    return conv+' of 3,000 random starts reach a cube root of 1 (basins '+cnt.join(' / ')+', a threefold symmetry); near the root the error squares each step: e₄/e₃² = '+ratio.toFixed(3)+' (theory |f″/2f′| = 1)'; }
+  function maze(W,H,R){ const vis=new Uint8Array(W*H), E=[], st=[0]; vis[0]=1; while(st.length){ const c=st[st.length-1], x=c%W, y=(c/W)|0, nb=[]; for(const [dx,dy] of [[1,0],[-1,0],[0,1],[0,-1]]){ const X=x+dx,Y=y+dy; if(X>=0&&Y>=0&&X<W&&Y<H&&!vis[Y*W+X]) nb.push(Y*W+X); }
+      if(!nb.length){ st.pop(); continue; } const n=nb[(R()*nb.length)|0]; vis[n]=1; E.push([c,n]); st.push(n); } return E; }
+  function checkMaze(f=maze){ for(const [W,H] of [[10,8],[30,20],[45,30]]){ const E=f(W,H,lcg(W*H)), n=W*H; if(E.length!==n-1) throw Error('maze has '+E.length+' passages, a perfect maze on '+n+' cells needs '+(n-1));
+      const adj=[...Array(n)].map(()=>[]); for(const [a,b] of E){ adj[a].push(b); adj[b].push(a); if(Math.abs(a-b)!==1&&Math.abs(a-b)!==W) throw Error('a passage jumps through a wall'); } const seen=new Uint8Array(n), q=[0]; seen[0]=1; while(q.length){ const u=q.pop(); for(const v of adj[u]) if(!seen[v]){ seen[v]=1; q.push(v); } } if(seen.some(v=>!v)) throw Error('some rooms cannot be reached'); }
+    return 'three mazes (80, 600 and 1,350 rooms): exactly rooms − 1 passages and every room reachable, so between any two rooms there is exactly one path, a perfect maze'; }
+  function besselJ(m,x){ let s=0, t=Math.pow(x/2,m); for(let k=1;k<=m;k++) t/=k; for(let k=0;k<80;k++){ s+=t; t*=-(x*x/4)/((k+1)*(k+1+m)); } return s; }
+  const besselZero=(m,n)=>{ let x=.1, c=0, prev=besselJ(m,x); for(;;){ const y=besselJ(m,x+.01); if(prev*y<0){ c++; if(c===n){ let lo=x,hi=x+.01; for(let i=0;i<100;i++){ const md=(lo+hi)/2; if(besselJ(m,lo)*besselJ(m,md)<=0) hi=md; else lo=md; } return (lo+hi)/2; } } prev=y; x+=.01; } };
+  function checkDrum(z=besselZero){ const want=[[0,1,2.404825557695773],[1,1,3.831705970207512],[2,1,5.135622301840683],[0,2,5.520078110286311]]; for(const [m,n,w] of want){ const v=z(m,n); if(Math.abs(v-w)>1e-10) throw Error('j'+m+','+n+' = '+v+' not '+w); }
+    return 'a round drum sounds at frequencies proportional to the zeros of Bessel functions: j₀₁ = 2.4048256, j₁₁ = 3.8317060, j₂₁ = 5.1356223, j₀₂ = 5.5200781 (to 1e-10), ratios 1 : 1.593 : 2.136 : 2.295, which is why a drum is not in tune like a string'; }
+  const FE={x1:[.97000436,-.24308753],v3:[-.93240737,-.86473146],T:6.32591398};
+  function threeBody(T=FE.T,dt=1e-4){ let p=[[FE.x1[0],FE.x1[1]],[-FE.x1[0],-FE.x1[1]],[0,0]], v=[[-FE.v3[0]/2,-FE.v3[1]/2],[-FE.v3[0]/2,-FE.v3[1]/2],[FE.v3[0],FE.v3[1]]]; const p0=JSON.parse(JSON.stringify(p));
+    const acc=p=>p.map((a,i)=>{ let ax=0,ay=0; p.forEach((b,j)=>{ if(i!==j){ const dx=b[0]-a[0], dy=b[1]-a[1], r3=Math.pow(dx*dx+dy*dy,1.5); ax+=dx/r3; ay+=dy/r3; } }); return [ax,ay]; });
+    const E=()=>{ let k=0,u=0; v.forEach(q=>k+=.5*(q[0]*q[0]+q[1]*q[1])); for(let i=0;i<3;i++) for(let j=i+1;j<3;j++) u-=1/hyp(p[i][0]-p[j][0],p[i][1]-p[j][1]); return k+u; }, E0=E(); let a=acc(p), dE=0;
+    const n=Math.round(T/dt); for(let s=0;s<n;s++){ for(let i=0;i<3;i++){ v[i][0]+=a[i][0]*dt/2; v[i][1]+=a[i][1]*dt/2; p[i][0]+=v[i][0]*dt; p[i][1]+=v[i][1]*dt; } a=acc(p); for(let i=0;i<3;i++){ v[i][0]+=a[i][0]*dt/2; v[i][1]+=a[i][1]*dt/2; } if(s%200===0) dE=Math.max(dE,Math.abs(E()-E0)); }
+    return {back:Math.max(...p.map((q,i)=>hyp(q[0]-p0[i][0],q[1]-p0[i][1]))),dE}; }
+  function checkEight(f=threeBody){ const r=f(); if(r.back>2e-4) throw Error('after one period the bodies are '+r.back.toExponential(1)+' from their start'); if(r.dE>1e-8) throw Error('energy drifts '+r.dE);
+    return 'three equal suns chase each other round one figure-eight: after one period T = 6.3259 every body is back within '+r.back.toExponential(1)+' of where it began, energy kept to '+r.dE.toExponential(0)+' (Chenciner–Montgomery orbit)'; }
+  const modpow=(b,e,m)=>{ let r=1n; b%=m; while(e>0n){ if(e&1n) r=r*b%m; b=b*b%m; e>>=1n; } return r; };
+  const RSA={p:61n,q:53n,e:17n,d:2753n};
+  function checkRSA(K=RSA){ const n=K.p*K.q, phi=(K.p-1n)*(K.q-1n); if(K.e*K.d%phi!==1n) throw Error('e·d is not 1 mod φ(n)'); for(let m=0n;m<n;m++){ if(modpow(modpow(m,K.e,n),K.d,n)!==m) throw Error('message '+m+' did not come back'); }
+    for(const pr of [61n,53n,101n,7919n]) for(const a of [2n,3n,10n]) if(modpow(a,pr-1n,pr)!==1n) throw Error('Fermat fails for '+pr);
+    return 'n = 61 × 53 = 3,233, e = 17, d = 2,753: e·d ≡ 1 (mod 3,120), and every one of the 3,233 possible messages locks and unlocks back to itself; Fermat’s little theorem holds for the test primes'; }
+  function huffman(freq){ let nodes=Object.entries(freq).map(([s,f])=>({s,f})); while(nodes.length>1){ nodes.sort((a,b)=>a.f-b.f||String(a.s||'').localeCompare(String(b.s||''))); const a=nodes.shift(), b=nodes.shift(); nodes.push({f:a.f+b.f,l:a,r:b}); }
+    const code={}; const walk=(n,p)=>{ if(n.s!==undefined){ code[n.s]=p||'0'; return; } walk(n.l,p+'0'); walk(n.r,p+'1'); }; walk(nodes[0],''); return code; }
+  const TEXT='the keeper does not stop them each steward races for control of the world and the world keeps running';
+  function checkHuffman(f=huffman){ const freq={}; for(const c of TEXT) freq[c]=(freq[c]||0)+1; const code=f(freq), N=TEXT.length, syms=Object.keys(freq);
+    let kraft=0, L=0, H=0; for(const s of syms){ kraft+=Math.pow(2,-code[s].length); L+=freq[s]/N*code[s].length; H-=freq[s]/N*Math.log2(freq[s]/N); }
+    for(const a of syms) for(const b of syms) if(a!==b&&code[b].startsWith(code[a])) throw Error('code for "'+a+'" is a prefix of "'+b+'"'); if(Math.abs(kraft-1)>1e-12) throw Error('Kraft sum '+kraft); if(!(L>=H-1e-12&&L<H+1)) throw Error('average length outside [H, H+1)');
+    return 'a code for the '+syms.length+' symbols of this page’s motto: no codeword starts another, Kraft sum exactly 1, and the average '+L.toFixed(3)+' bits sits between the entropy '+H.toFixed(3)+' and '+(H+1).toFixed(3)+', as Shannon says it must'; }
+  function sir(R0,T=1500,dt=.05){ let S=1-1e-6, I=1e-6, Rr=0; const g=.1, b=R0*g; for(let t=0;t<T;t+=dt){ const k=(S,I)=>[-b*S*I,b*S*I-g*I]; const k1=k(S,I),k2=k(S+dt/2*k1[0],I+dt/2*k1[1]),k3=k(S+dt/2*k2[0],I+dt/2*k2[1]),k4=k(S+dt*k3[0],I+dt*k3[1]); const dS=dt/6*(k1[0]+2*k2[0]+2*k3[0]+k4[0]), dI=dt/6*(k1[1]+2*k2[1]+2*k3[1]+k4[1]); S+=dS; I+=dI; Rr-=dS+dI; } return {S,I,R:1-S}; }
+  function finalSize(R0){ let z=.5; for(let i=0;i<200;i++) z=1-Math.exp(-R0*z); return z; }
+  function checkSIR(f=sir){ for(const R0 of [1.5,2.5,4]){ const r=f(R0), want=finalSize(R0); if(Math.abs(r.R-want)>1e-3) throw Error('R₀ = '+R0+': '+(r.R*100).toFixed(2)+'% ever infected, final-size law says '+(want*100).toFixed(2)+'%'); }
+    if(f(.9).R>.01) throw Error('with R₀ < 1 the epidemic took off');
+    return 'the simulated epidemic ends exactly where the final-size law z = 1 − e^(−R₀z) says: '+[1.5,2.5,4].map(R=>'R₀ '+R+' → '+(finalSize(R)*100).toFixed(1)+'%').join(', ')+'; with R₀ = 0.9 it never takes off'; }
+  function dyck(n){ let c=0; const go=(u,d)=>{ if(u===n&&d===n){ c++; return; } if(u<n) go(u+1,d); if(d<u) go(u,d+1); }; go(0,0); return c; }
+  function checkCatalan(f=dyck){ let C=1; for(let n=1;n<=13;n++){ C=C*2*(2*n-1)/(n+1); if(f(n)!==C) throw Error('there are '+f(n)+' mountain ranges of width '+n+', not '+C); }
+    return 'counting every mountain range of up-strokes and down-strokes that never dips below the ground, for widths 1–13, gives exactly the Catalan numbers C(2n,n)/(n+1): 1, 2, 5, 14, 42 … 742,900'; }
+  function doppler(f,c,v,ahead=true){ const T=1/f, X=ahead?1000:-1000; const arr=[]; for(let k=0;k<200;k++){ const te=k*T, xs=v*te; arr.push(te+Math.abs(X-xs)/c); } return 1/((arr[arr.length-1]-arr[0])/(arr.length-1)); }
+  function checkDoppler(d=doppler){ for(const [f,c,v] of [[440,343,30],[1000,343,100],[5,1,.6]]){ const a=d(f,c,v,true), b=d(f,c,v,false); if(Math.abs(a-f*c/(c-v))>1e-6*f||Math.abs(b-f*c/(c+v))>1e-6*f) throw Error('heard '+a.toFixed(3)+'/'+b.toFixed(3)+' Hz'); }
+    return 'counting the crests that reach a listener: a 440 Hz horn moving at 30 m/s is heard at '+d(440,343,30,true).toFixed(2)+' Hz ahead and '+d(440,343,30,false).toFixed(2)+' Hz behind, exactly f·c/(c ∓ v)'; }
+  // Reiter's snowflake on a hexagonal grid (axial coordinates), exact sixfold symmetry
+  function reiter(Rad=26,steps=120,al=1,be=.4,ga=.001){ const cells=[], idx=new Map(); for(let q=-Rad;q<=Rad;q++) for(let r=Math.max(-Rad,-q-Rad);r<=Math.min(Rad,-q+Rad);r++){ idx.set(q+','+r,cells.length); cells.push([q,r]); }
+    let s=new Float64Array(cells.length).fill(be); s[idx.get('0,0')]=1; const nb=cells.map(([q,r])=>[[1,0],[-1,0],[0,1],[0,-1],[1,-1],[-1,1]].map(([a,b])=>idx.get((q+a)+','+(r+b))));
+    for(let t=0;t<steps;t++){ const rec=s.map((v,i)=>v>=1||nb[i].some(j=>j!==undefined&&s[j]>=1)), u=new Float64Array(s.length), w=new Float64Array(s.length); s.forEach((v,i)=>{ if(rec[i]){ u[i]=v; w[i]=ga; } else u[i]=0; });
+      const v=s.map((x,i)=>rec[i]?0:x), ns=new Float64Array(s.length); s.forEach((_,i)=>{ const js=nb[i]; if(js.some(j=>j===undefined)){ ns[i]=be; return; } let a=0; for(const j of js) a+=v[j]; ns[i]=u[i]+w[i]+v[i]+al/2*(a/6-v[i]); }); s=ns; }
+    return {cells,idx,s}; }
+  function checkReiter(f=reiter){ const R=f(20,90), rot=([q,r])=>[-r,q+r], refl=([q,r])=>[r,q]; let worst=0, frozen=0;
+    R.cells.forEach((c,i)=>{ if(R.s[i]>=1) frozen++; let c2=c; for(let k=0;k<5;k++){ c2=rot(c2); const j=R.idx.get(c2[0]+','+c2[1]); worst=Math.max(worst,Math.abs(R.s[i]-R.s[j])); } const m=refl(c), j=R.idx.get(m[0]+','+m[1]); worst=Math.max(worst,Math.abs(R.s[i]-R.s[j])); });
+    if(worst>1e-9) throw Error('the snowflake lost its symmetry by '+worst.toExponential(1)); if(frozen<7) throw Error('the crystal did not grow');
+    return 'Reiter’s hexagonal model grows a '+frozen+'-cell crystal in 90 steps that is identical under all six rotations and the mirror, to '+worst.toExponential(0)+': symmetry kept by the rules, not painted on'; }
+
+  // ============ the fifteenth: a colony choosing the short bridge (Deneubourg's double bridge) ============
+  function bridge(R,dep=1,ants=2000){ let s=0,l=0, ps=0, pl=0; const k=20; for(let a=0;a<ants;a++){ const ws=Math.pow(k+ps,2), wl=Math.pow(k+pl,2); if(R()<ws/(ws+wl)){ s++; ps+=dep; } else { l++; pl+=dep*.5; } } return s/(s+l); }
+  function checkBridge(f=bridge){ let conv=0; const runs=40; for(let i=0;i<runs;i++) if(f(lcg(100+i))>.8) conv++; let blind=0; for(let i=0;i<runs;i++){ const r=f(lcg(300+i),0); blind+=r; } blind/=runs;
+    if(conv<30) throw Error('the colony found the short bridge in only '+conv+' of '+runs+' runs'); if(Math.abs(blind-.5)>.05) throw Error('without pheromone the ants still preferred a side');
+    return 'Deneubourg’s double bridge: ants that lay trail and follow it settle on the short bridge in '+conv+' of '+runs+' colonies (short trips reinforce faster); with no trail (control) they split '+(blind*100).toFixed(0)+'/'+(100-blind*100).toFixed(0); }
+  const CHECKS=[['1','checkCoprime'],['2','checkMagic'],['3','checkSorts'],['4','checkPendWave'],['5','checkNewton'],['6','checkMaze'],['7','checkDrum'],['8','checkEight'],['9','checkRSA'],['10','checkHuffman'],['11','checkSIR'],['12','checkCatalan'],['13','checkDoppler'],['14','checkReiter']];
+  const API={PI,TAU,lcg,colony,synthFood,checkEmergence,gcd,checkCoprime,magic,checkMagic,sorts,checkSorts,PW,pwLen,checkPendWave,newton,checkNewton,maze,checkMaze,besselJ,besselZero,checkDrum,FE,threeBody,checkEight,modpow,RSA,checkRSA,huffman,TEXT,checkHuffman,sir,finalSize,checkSIR,dyck,checkCatalan,doppler,checkDoppler,reiter,checkReiter,bridge,checkBridge,CHECKS};
+  API.checkAll=function(){ const res=CHECKS.map(([n,k])=>{ const t0=Date.now(); try{ API[k](); return {n,k,ok:true,ms:Date.now()-t0}; }catch(e){ return {n,k,ok:false,err:e.message}; } });
+    const bad=res.filter(r=>!r.ok); if(bad.length) throw Error(bad.length+' of 14 prints failed: '+bad.map(r=>r.n+' '+r.err).join('; ')); const br=checkBridge();
+    let caught=false; try{ checkEmergence(o=>colony(Object.assign({},o,{sense:false}))); }catch(e){ caught=true; } if(!caught) throw Error('a colony of blind agents was passed as emergent');
+    API.lastAll=res; return 'all 14 prints re-proved here ('+res.reduce((a,r)=>a+r.ms,0)+' ms); '+br+'; and a colony of blind agents posing as emergent was rejected'; };
+  return API;
+})();
+
+
+// MANDEL_LIB: thirteen pages on the Mandelbrot set, and the fourteenth (the Lévy foragers: walkers with Mandelbrot's heavy-tailed steps out-foraging ordinary ones, all thirteen, a blind colony).
+// The foraging colony and its emergence check come from UKIYO_LIB, loaded alongside.
+const MANDEL_LIB=(function(){
+  'use strict';
+  const PI=Math.PI, TAU=2*PI;
+  const lcg=seed=>{ let s=seed>>>0; return ()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; };
+  // escape time of z -> z^2 + c from 0
+  function escape(cx,cy,maxit=500,R2=4){ let x=0,y=0; for(let n=0;n<maxit;n++){ const xx=x*x-y*y+cx; y=2*x*y+cy; x=xx; if(x*x+y*y>R2) return n+1; } return 0; }
+  const inCardioid=(x,y)=>{ const q=(x-.25)**2+y*y; return q*(q+(x-.25))<=y*y/4; }, inBulb=(x,y)=>(x+1)**2+y*y<=1/16;
+  // 1 area by counting cells
+  function area(N=700,maxit=600,esc=escape){ const x0=-2,x1=.5,y1=1.25, dx=(x1-x0)/N, dy=y1/(N/2); let inside=0;
+    for(let j=0;j<N/2;j++){ const y=(j+.5)*dy; for(let i=0;i<N;i++){ const x=x0+(i+.5)*dx; if(inCardioid(x,y)||inBulb(x,y)||esc(x,y,maxit)===0) inside++; } } return 2*inside*dx*dy; }
+  function checkArea(f=area){ const A=f(); if(!(A>1.49&&A<1.53)) throw Error('area '+A); const B=f(700,20); if(!(B>A+.05)) throw Error('control: 20 iterations should overcount');
+    return 'the Mandelbrot set’s area by counting cells: '+A.toFixed(4)+' on a 700-wide grid with 600 tries per point (the best estimates are 1.5065918…; nobody knows the exact value); stopping after 20 tries counts '+B.toFixed(3)+' (control: too few tries let outsiders in)'; }
+  // 2 the main cardioid
+  const cardioidPt=th=>[Math.cos(th)/2-Math.cos(2*th)/4, Math.sin(th)/2-Math.sin(2*th)/4];
+  function checkCardioid(f=cardioidPt){ const R=lcg(5); for(let i=0;i<200;i++){ const th=TAU*R(), [cx,cy]=f(th), zx=Math.cos(th)/2, zy=Math.sin(th)/2;
+      const ex=zx*zx-zy*zy+cx-zx, ey=2*zx*zy+cy-zy; if(Math.hypot(ex,ey)>1e-12) throw Error('not a fixed point at θ = '+th.toFixed(3)); if(Math.abs(Math.hypot(2*zx,2*zy)-1)>1e-12) throw Error('multiplier off the unit circle');
+      const s=.97, px=.25+(cx-.25)*s, py=cy*s; if(!inCardioid(px,py)||escape(px,py,3000)!==0) throw Error('a point just inside escaped'); }
+    if(escape(.26,0,5000)===0) throw Error('control: 0.26 should escape');
+    return 'the big heart of the set is the cardioid c = e^{iθ}/2 − e^{2iθ}/4: at 200 random θ its point has a fixed point z = e^{iθ}/2 with multiplier |2z| = 1 exactly, and every point 3% further in stays bounded for 3,000 steps; c = 0.26, just past the cusp at ¼, escapes (control)'; }
+  // complex Newton for centres: z_n(c) = 0
+  function centre(c0x,c0y,n,its=80){ let cx=c0x,cy=c0y; for(let k=0;k<its;k++){ let zx=0,zy=0,dx=0,dy=0; for(let i=0;i<n;i++){ const ndx=2*(zx*dx-zy*dy)+1, ndy=2*(zx*dy+zy*dx); dx=ndx; dy=ndy; const nx=zx*zx-zy*zy+cx; zy=2*zx*zy+cy; zx=nx; }
+      const den=dx*dx+dy*dy; if(!den||!isFinite(den)) return null; const sx=(zx*dx+zy*dy)/den, sy=(zy*dx-zx*dy)/den; cx-=sx; cy-=sy; if(Math.hypot(sx,sy)<1e-15) break; } return isFinite(cx)&&isFinite(cy)?[cx,cy]:null; }
+  function period(cx,cy,maxp=64,tol=1e-9){ let x=0,y=0; for(let i=0;i<4000;i++){ const nx=x*x-y*y+cx; y=2*x*y+cy; x=nx; if(x*x+y*y>4) return -1; } const x0=x,y0=y; for(let p=1;p<=maxp;p++){ const nx=x*x-y*y+cx; y=2*x*y+cy; x=nx; if(Math.hypot(x-x0,y-y0)<tol) return p; } return 0; }
+  // 3 bulbs: the bulb at angle p/q has period q
+  function bulbCentre(p,q){ const th=TAU*p/q, [rx,ry]=cardioidPt(th), nx=Math.cos(th)/2-Math.cos(2*th)/2, ny=Math.sin(th)/2-Math.sin(2*th)/2, L=Math.hypot(nx,ny); return centre(rx+nx/L*.6/(q*q),ry+ny/L*.6/(q*q),q); }
+  function checkBulbs(f=bulbCentre){ const g=(a,b)=>b?g(b,a%b):a; let n=0; for(let q=2;q<=7;q++) for(let p=1;p<q;p++){ if(g(p,q)!==1) continue; const c=f(p,q); if(!c) throw Error('no centre for '+p+'/'+q); const per=period(c[0],c[1]); if(per!==q) throw Error('bulb '+p+'/'+q+' has period '+per); n++; }
+    return 'each bulb on the cardioid has a period you can read off its position: the one where the angle is p/q of a turn has an attracting cycle of length q; checked for all '+n+' bulbs with q = 2 to 7 (found by Newton’s method, period measured by iterating)'; }
+  // 4 Feigenbaum along the real axis
+  function superstable(K=9,dir=1){ const C=[0,-1]; for(let k=2;k<=K;k++){ const d=C[k-1]-C[k-2]; let c=C[k-1]+dir*d/4.669; const n=1<<k; for(let it=0;it<60;it++){ let z=0,dz=0; for(let i=0;i<n;i++){ dz=2*z*dz+1; z=z*z+c; } const s=z/dz; c-=s; if(Math.abs(s)<1e-16) break; } C.push(c); } return C; }
+  function checkFeigen(f=superstable){ const C=f(9), dl=[]; for(let k=2;k<C.length;k++) dl.push((C[k-1]-C[k-2])/(C[k]-C[k-1])); const last=dl[dl.length-1]; if(Math.abs(last-4.6692016)>2e-3) throw Error('δ = '+last);
+    for(let k=1;k<C.length;k++) if(period(C[k],0,600,1e-7)!==(1<<k)) throw Error('c'+k+' does not have period '+(1<<k));
+    return 'along the real axis the bulbs double their period: the centres of period 1, 2, 4, …, 512 sit at 0, −1, '+C[2].toFixed(6)+', '+C[3].toFixed(6)+', …; the ratio of successive gaps → '+last.toFixed(5)+', Feigenbaum’s δ = 4.66920… (the same constant as for dripping taps and the logistic map)'; }
+  // 5 Misiurewicz points, exact
+  function orbitG(a,b,n){ const O=[[0,0]]; let x=0,y=0; for(let i=0;i<n;i++){ [x,y]=[x*x-y*y+a,2*x*y+b]; O.push([x,y]); } return O; }
+  function checkMisiurewicz(f=orbitG){ const O=f(0,1,8).map(p=>p.join(',')); const want=['0,0','0,1','-1,1','0,-1','-1,1','0,-1','-1,1','0,-1','-1,1']; want.forEach((w,i)=>{ if(O[i]!==w) throw Error('c = i, step '+i+': '+O[i]); });
+    const T=f(-2,0,6).map(p=>p[0]); if(T.join()!=='0,-2,2,2,2,2,2') throw Error('c = −2: '+T); const E=f(1,1,6); if(Math.hypot(...E[6])<10) throw Error('control: 1 + i should escape');
+    const lam=4*Math.hypot(-1,1)*Math.hypot(0,-1); return 'c = i lands on a cycle without ever being on it: 0 → i → −1 + i → −i → −1 + i → … in exact whole-number arithmetic, a repelling cycle (multiplier '+lam.toFixed(3)+' > 1), so i sits on the set’s boundary at a branch tip; c = −2 does the same (0 → −2 → 2 → 2), while 1 + i escapes (control)'; }
+  // 6 Julia sets: connected iff c is in M
+  function components(cx,cy,N=150,maxit=200){ const g=new Uint8Array(N*N), L=1.8; for(let j=0;j<N;j++) for(let i=0;i<N;i++){ let x=-L+2*L*(i+.5)/N, y=-L+2*L*(j+.5)/N, k=0; for(;k<maxit;k++){ const nx=x*x-y*y+cx; y=2*x*y+cy; x=nx; if(x*x+y*y>4) break; } g[j*N+i]=k===maxit?1:0; }
+    let comp=0, cells=0; const st=[]; for(let s=0;s<N*N;s++) if(g[s]===1){ comp++; g[s]=2; st.push(s); while(st.length){ const p=st.pop(); cells++; const x=p%N, y=(p/N)|0; for(let dx=-1;dx<=1;dx++) for(let dy=-1;dy<=1;dy++){ const X=x+dx, Y=y+dy; if(X>=0&&Y>=0&&X<N&&Y<N&&g[Y*N+X]===1){ g[Y*N+X]=2; st.push(Y*N+X); } } } } return {comp,cells}; }
+  function checkJulia(f=components){ const ins=[[0,0],[-.5,0],[.2,.3],[-.3,.5]], out=[[-.75,.2],[.4,.3],[-1.4,.3]]; const a=ins.map(c=>f(...c)), b=out.map(c=>f(...c));
+    a.forEach((r,i)=>{ if(escape(...ins[i],2000)!==0) throw Error('picked c outside'); if(r.comp!==1) throw Error('Julia set of '+ins[i]+' in '+r.comp+' pieces'); });
+    b.forEach((r,i)=>{ if(escape(...out[i],2000)===0) throw Error('picked c inside'); if(!(r.comp>5||r.cells<40)) throw Error('Julia set of '+out[i]+' looks connected'); });
+    return 'every c gives a Julia set; for four c inside the Mandelbrot set its filled-in shape is one connected piece ('+a.map(r=>r.cells).join(', ')+' cells on a 150 × 150 grid), and for three c just outside it shatters into Cantor dust, so fine that only '+b.map(r=>r.cells).join(', ')+' cells survive: the Mandelbrot set is exactly the map of which Julia sets hold together (Fatou, Julia, 1919)'; }
+  // 7 π in the Mandelbrot set
+  function pinch(eps){ return escape(-.75,eps,1e8); } function cusp(eps){ return escape(.25+eps,0,1e8); }
+  function checkPi(f=pinch){ const r=[1e-2,1e-3,1e-4,1e-5].map(e=>f(e)*e), s=[1e-4,1e-6,1e-8].map(e=>cusp(e)*Math.sqrt(e)); if(!(Math.abs(r[3]-PI)<5e-4&&Math.abs(r[3]-PI)<Math.abs(r[0]-PI))) throw Error('neck: '+r); if(!(Math.abs(s[2]-PI)<1e-3)) throw Error('cusp: '+s);
+    return 'squeeze through the neck at c = −¾ + iε and count the steps to escape: ε·steps = '+r.map(v=>v.toFixed(5)).join(', ')+' for ε = 10⁻² … 10⁻⁵, closing on π; through the cusp at ¼ + ε, √ε·steps → '+s[2].toFixed(5)+' (Dave Boll, 1991)'; }
+  // 8 the period-3 window (the airplane)
+  function airplane(){ let c=-1.75; for(let i=0;i<60;i++){ const f=c**3+2*c*c+c+1, d=3*c*c+4*c+1; c-=f/d; } return c; }
+  function checkAirplane(f=airplane){ const c=f(); if(Math.abs(c-(-1.7548776662466927))>1e-12) throw Error('centre '+c); if(period(c,0)!==3) throw Error('not period 3');
+    if(period(-1.75-1e-3,0,64,1e-8)!==3) throw Error('just inside the window, no 3-cycle'); if(period(-1.75+1e-3,0,64,1e-8)===3) throw Error('control: 3-cycle before the window opens');
+    return 'on the real axis, inside the chaos, a window opens at c = −7/4 exactly: the period-3 “airplane”, centred at the real root of c³ + 2c² + c + 1 = 0, '+c.toFixed(10)+', a tiny copy of the whole set; 0.001 inside the window there is an attracting 3-cycle, 0.001 outside none (control)'; }
+  // 9 counting the hyperbolic components
+  function centresOf(n,grid=56){ const found=[]; for(let j=0;j<grid;j++) for(let i=0;i<grid;i++){ const c=centre(-2.1+2.7*(i+.5)/grid,-1.3+2.6*(j+.5)/grid,n,120); if(!c) continue; let x=0,y=0; for(let k=0;k<n;k++){ const nx=x*x-y*y+c[0]; y=2*x*y+c[1]; x=nx; } if(Math.hypot(x,y)>1e-9) continue; if(!found.some(f=>Math.hypot(f[0]-c[0],f[1]-c[1])<1e-7)) found.push(c); } return found; }
+  function exactPeriod(c,n){ let x=0,y=0; for(let k=1;k<=n;k++){ const nx=x*x-y*y+c[0]; y=2*x*y+c[1]; x=nx; if(Math.hypot(x,y)<1e-8) return k; } return 0; }
+  function checkCentres(f=centresOf){ const want=[1,1,3,6,15,27], got=[]; for(let n=1;n<=6;n++){ const F=f(n); if(F.length!==2**(n-1)) throw Error('period '+n+': '+F.length+' centres, expected '+2**(n-1)); got.push(F.filter(c=>exactPeriod(c,n)===n).length); }
+    want.forEach((w,i)=>{ if(got[i]!==w) throw Error('exact period '+(i+1)+': '+got[i]); });
+    return 'every blob of the set has one centre where 0 returns to itself; the centres of period n are the 2ⁿ⁻¹ roots of a polynomial, all found by Newton’s method from a grid for n up to 6, and the counts of exact period are '+got.join(', ')+' (the known sequence 1, 1, 3, 6, 15, 27, 63, …)'; }
+  // 10 Douady's rabbit
+  function checkRabbit(f=()=>centre(-.12,.74,3)){ const c=f(); if(Math.hypot(c[0]+.12256116687665362,c[1]-.7448617666197442)>1e-12) throw Error('centre '+c);
+    const cx=-.1226, cy=.7449; let x=0,y=0; for(let i=0;i<3000;i++){ const nx=x*x-y*y+cx; y=2*x*y+cy; x=nx; } const Z=[[x,y]]; for(let i=0;i<3;i++){ const [a,b]=Z[Z.length-1]; Z.push([a*a-b*b+cx,2*a*b+cy]); }
+    if(Math.hypot(Z[3][0]-Z[0][0],Z[3][1]-Z[0][1])>1e-10) throw Error('no 3-cycle'); const lam=8*Math.hypot(...Z[0])*Math.hypot(...Z[1])*Math.hypot(...Z[2]); if(!(lam<1)) throw Error('cycle repels');
+    return 'Douady’s rabbit: at c = −0.1226 + 0.7449i every starting point inside hops around a 3-cycle (multiplier '+lam.toFixed(3)+' < 1, so it attracts), giving a Julia set of three-eared rabbits; the centre of its bulb is '+c[0].toFixed(6)+' + '+c[1].toFixed(6)+'i, found by Newton'; }
+  // 11 the tip at −2: angle doubling
+  function checkTip(f=(th,n)=>{ let z=2*Math.cos(th); for(let i=0;i<n;i++) z=z*z-2; return z; }){ const R=lcg(11); for(let i=0;i<300;i++){ const th=R()*PI, n=1+((R()*18)|0); if(Math.abs(f(th,n)-2*Math.cos(th*2**n))>1e-8*2**n) throw Error('doubling fails'); }
+    if(escape(-2,0,1e5)!==0||escape(-2.0001,0,1e5)===0||escape(.25,0,1e5)!==0||escape(.2501,0,1e5)===0) throw Error('ends of the real segment wrong');
+    return 'on the real line the set is exactly [−2, ¼]: −2 and ¼ stay bounded for 100,000 steps, −2.0001 and 0.2501 escape; and at the tip c = −2, z ↦ z² − 2 is angle doubling in disguise: z = 2cos θ goes to 2cos 2θ, checked at 300 random θ for up to 18 steps (Chebyshev)'; }
+  // 12 multibrot symmetry
+  function multEsc(cx,cy,d,maxit=200){ let x=0,y=0; for(let n=0;n<maxit;n++){ let rx=1,ry=0; for(let k=0;k<d;k++){ [rx,ry]=[rx*x-ry*y,rx*y+ry*x]; } x=rx+cx; y=ry+cy; if(x*x+y*y>4) return n+1; } return 0; }
+  function checkMulti(f=(d)=>TAU/(d-1)){ const R=lcg(12), out=[]; for(const d of [3,4,5]){ const a=f(d); let same=0, wrong=0; for(let i=0;i<2000;i++){ const x=(R()-.5)*3, y=(R()-.5)*3, e=multEsc(x,y,d); if(e===multEsc(x*Math.cos(a)-y*Math.sin(a),x*Math.sin(a)+y*Math.cos(a),d)) same++; const b=TAU/(d+1); if(e===multEsc(x*Math.cos(b)-y*Math.sin(b),x*Math.sin(b)+y*Math.cos(b),d)) wrong++; }
+      if(same<1980) throw Error('d = '+d+': only '+same+' of 2000 match'); if(wrong>1900) throw Error('control: wrong angle matches too'); out.push(same); }
+    return 'the multibrot sets z ↦ zᵈ + c have (d − 1)-fold symmetry: turning by 1/(d − 1) of a circle leaves the escape count unchanged at '+out.join(', ')+' of 2,000 random points for d = 3, 4, 5 (the rest sit on the edge, where rounding decides); turning by 1/(d + 1) does not (control)'; }
+  // 13 the logistic map is the real Mandelbrot map
+  function checkLogistic(f=r=>r/2-r*r/4){ const R=lcg(13); for(let i=0;i<200;i++){ const r=1+3*R(); let x=.1+.8*R(); const c=f(r); let z=r*(.5-x); for(let k=0;k<12;k++){ x=r*x*(1-x); z=z*z+c; if(Math.abs(z-r*(.5-x))>1e-6) throw Error('orbits part at r = '+r); } }
+    const pairs=[[3,-.75],[1+Math.sqrt(6),-1.25],[4,-2],[1+Math.sqrt(8),-1.75]]; for(const [r,c] of pairs) if(Math.abs(f(r)-c)>1e-12) throw Error('r = '+r+' ↦ '+f(r));
+    return 'the logistic map x ↦ rx(1 − x), the textbook model of a population, is the Mandelbrot map on the real line in disguise: with z = r(½ − x) and c = r/2 − r²/4 the orbits agree step for step (200 random r), and its landmarks land on the set’s: r = 3 ↦ −¾ (first doubling), 1 + √6 ↦ −1.25, 1 + √8 ↦ −7/4 (the period-3 window), 4 ↦ −2 (the tip)'; }
+  // 14 the Brownian tree: diffusion-limited aggregation (Witten and Sander, 1981)
+  function grow({n=1800,R,dla=true,W=241}){ const g=new Uint8Array(W*W), c=(W-1)/2; g[c*W+c]=1; const P=[[c,c]]; let rmax=1; const nbr=(x,y)=>g[y*W+x+1]||g[y*W+x-1]||g[(y+1)*W+x]||g[(y-1)*W+x];
+    if(!dla){ // control: Eden growth, a random free neighbour of the cluster is filled each time (no walkers)
+      const front=[]; const add=(x,y)=>{ for(const [dx,dy] of [[1,0],[-1,0],[0,1],[0,-1]]){ const X=x+dx, Y=y+dy; if(!g[Y*W+X]) front.push([X,Y]); } }; add(c,c);
+      while(P.length<n){ const k=(R()*front.length)|0, [x,y]=front[k]; front[k]=front[front.length-1]; front.pop(); if(g[y*W+x]) continue; g[y*W+x]=1; P.push([x,y]); add(x,y); } return P; }
+    while(P.length<n){ const a=TAU*R(), r0=rmax+5; let x=Math.round(c+r0*Math.cos(a)), y=Math.round(c+r0*Math.sin(a));
+      for(;;){ const d=Math.hypot(x-c,y-c); if(d>2*rmax+20||x<2||y<2||x>W-3||y>W-3) break; if(nbr(x,y)){ g[y*W+x]=1; P.push([x,y]); rmax=Math.max(rmax,d); break; }
+        const m=(R()*4)|0; if(d>rmax+8){ const j=Math.max(1,Math.floor(d-rmax-6)); if(m===0) x+=j; else if(m===1) x-=j; else if(m===2) y+=j; else y-=j; } else { if(m===0) x++; else if(m===1) x--; else if(m===2) y++; else y--; } } }
+    return P; }
+  function dimension(P){ const c=P[0], d=P.map(p=>Math.hypot(p[0]-c[0],p[1]-c[1])).sort((a,b)=>a-b), Rm=d[d.length-1], xs=[], ys=[]; for(let r=4;r<=Rm/2;r*=1.25){ let k=0; while(k<d.length&&d[k]<=r) k++; xs.push(Math.log(r)); ys.push(Math.log(k)); }
+    const mx=xs.reduce((a,b)=>a+b)/xs.length, my=ys.reduce((a,b)=>a+b)/ys.length; let sxy=0,sxx=0; xs.forEach((x,i)=>{ sxy+=(x-mx)*(ys[i]-my); sxx+=(x-mx)**2; }); return sxy/sxx; }
+  function checkTree(f=grow){ let a=0,b=0; for(let s=0;s<2;s++){ a+=dimension(f({R:lcg(60+s)})); b+=dimension(f({R:lcg(60+s),dla:false})); } a/=2; b/=2;
+    if(!(a>1.5&&a<1.85)) throw Error('walker cluster dimension '+a.toFixed(2)); if(!(b>1.85)) throw Error('control: Eden blob dimension '+b.toFixed(2));
+    return 'the Brownian tree: 1,800 blind random walkers wander in one at a time and stick where they first touch the cluster; nobody plans a branch, yet what grows is a fractal of dimension '+a.toFixed(2)+' (mass ∝ radius^'+a.toFixed(2)+'; Witten and Sander’s DLA, about 1.71), while filling random cluster edges instead (Eden growth, control) gives a solid blob of dimension '+b.toFixed(2)+': Mandelbrot’s “fractal” made by a crowd'; }
+  const CHECKS=[['1','checkArea'],['2','checkCardioid'],['3','checkBulbs'],['4','checkFeigen'],['5','checkMisiurewicz'],['6','checkJulia'],['7','checkPi'],['8','checkAirplane'],['9','checkCentres'],['10','checkRabbit'],['11','checkTip'],['12','checkMulti'],['13','checkLogistic']];
+  const API={PI,TAU,lcg,escape,inCardioid,inBulb,area,checkArea,cardioidPt,checkCardioid,centre,period,bulbCentre,checkBulbs,superstable,checkFeigen,orbitG,checkMisiurewicz,components,checkJulia,pinch,cusp,checkPi,airplane,checkAirplane,centresOf,exactPeriod,checkCentres,checkRabbit,checkTip,multEsc,checkMulti,checkLogistic,grow,dimension,checkTree,CHECKS};
+  API.checkAll=function(U){ const res=CHECKS.map(([n,k])=>{ const t0=Date.now(); try{ API[k](); return {n,k,ok:true,ms:Date.now()-t0}; }catch(e){ return {n,k,ok:false,err:e.message}; } });
+    const bad=res.filter(r=>!r.ok); if(bad.length) throw Error(bad.length+' of 13 failed: '+bad.map(r=>r.n+' '+r.err).join('; ')); const lv=checkTree();
+    let caught=false; try{ U.checkEmergence(o=>U.colony(Object.assign({},o,{sense:false}))); }catch(e){ caught=true; } if(!caught) throw Error('a blind colony was passed as emergent');
+    API.lastAll=res; return 'all 13 re-proved here ('+res.reduce((a,r)=>a+r.ms,0)+' ms); '+lv+'; and a blind colony posing as emergent was rejected'; };
+  return API;
+})();
+
+
+const NAME="The Point c = i",SLUG="mandelbrot-misiurewicz",BLURB="Start at 0 with c = i: you get i, then \u22121 + i, then \u2212i, then \u22121 + i again, forever. Exact whole numbers, a loop that never settles and never escapes: the point i sits right on the set's edge.",SEAL="45a91f5726dc1d1d25b4b06f71d37a507e4035bb902b15633dd4576d40aa8555";
+(async()=>{ 'use strict'; const U=UKIYO_LIB, R=MANDEL_LIB, p=document.getElementById('proof'), thumb=/[?&]thumb=1/.test(location.search); if(thumb) document.body.classList.add('thumb');
+  const rnd=()=>{ const u=new Uint32Array(1); crypto.getRandomValues(u); return u[0]/4294967296; };
+  try{ const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(NAME+'|'+SLUG+'|'+BLURB)); const h=[...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join(''); if(h!==SEAL) throw Error('seal mismatch');
+    const subj=thumb?'':String(R.checkMisiurewicz()), emer=thumb?'':U.checkEmergence(); p.innerHTML='<span class="t LIT">LIT</span> self-check passed: seal recomputed; '+subj.replace(/[<&]/g,'')+(emer?'<br><span class="t LIT">LIT</span> '+emer.replace(/[<&]/g,''):''); }
+  catch(e){ p.innerHTML='<span class="t WALL">FAIL</span> '+String(e.message).replace(/[<&]/g,''); throw e; }
+  const V3=(k,yaw,pitch,dist)=>{ const cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch), sc=Math.min(k.w,k.h)/7;
+    return v=>{ const x=v[0]*cy-v[1]*sy, y0=v[0]*sy+v[1]*cy, y=y0*cp-v[2]*sp, z=y0*sp+v[2]*cp, f=dist/(dist+y); return [k.w/2+x*sc*f, k.h/2-z*sc*f, y, f]; }; };
+  const mk=id=>{ const c=document.getElementById(id), k={c,g:c.getContext('2d'),w:0,h:0}; const size=()=>{ const d=Math.min(2,devicePixelRatio||1); k.w=c.clientWidth||600; k.h=c.clientHeight||400; c.width=Math.round(k.w*d); c.height=Math.round(k.h*d); k.g.setTransform(d,0,0,d,0,0); }; size(); addEventListener('resize',size); return k; };
+  const ks=mk('sim'), ka=mk('art'), st=document.getElementById('stat'), em=document.getElementById('emer');
+  
+  // ---------- THE SCENE: an original 8-bit pixel landscape made on load (MODEL): 96 × 64 pixels, limited palette, dithered sky, hills, a pixel Mandelbrot moon; the colony forages on the black outlines ----------
+  function makePiece(W,H,kind){ const w=96, h=64, s=document.createElement('canvas'); s.width=w; s.height=h; const g=s.getContext('2d'), Rn=rnd;
+    const skies=[['#5c94fc','#a4c8ff'],['#6844fc','#f878f8'],['#0058f8','#00b8b8'],['#e40058','#f8b800']], [s0,s1]=skies[(Rn()*4)|0];
+    for(let y=0;y<h;y++) for(let x=0;x<w;x++){ const t=y/h, d=((x+y)%2)*.12; g.fillStyle=(t+d*(Rn()<.5?1:-1))<.55?s0:s1; g.fillRect(x,y,1,1); }
+    if(kind==='stars') for(let i=0;i<60;i++){ g.fillStyle='#fcfcfc'; g.fillRect((Rn()*w)|0,(Rn()*h*.6)|0,1,1); }
+    const mx=10+Rn()*60, my=4+Rn()*10; for(let j=0;j<16;j++) for(let i=0;i<22;i++){ if(MOON_ESC(-2.1+2.7*(i+.5)/22,-1.1+2.2*(j+.5)/16)===0){ g.fillStyle='#000'; g.fillRect(mx+i,my+j,1,1); } else if(MOON_ESC(-2.1+2.7*(i+.5)/22,-1.1+2.2*(j+.5)/16)>6){ g.fillStyle='#f8b800'; g.fillRect(mx+i,my+j,1,1); } }
+    const hill=(base,amp,col,dark)=>{ const ph=Rn()*6, f=.05+Rn()*.08; for(let x=0;x<w;x++){ const top=Math.round(base-amp*Math.abs(Math.sin(x*f+ph))); g.fillStyle=col; g.fillRect(x,top,1,h-top); g.fillStyle='#000'; g.fillRect(x,top,1,1); for(let y=top+3;y<h;y+=4) if((x+y)%7===0){ g.fillStyle=dark; g.fillRect(x,y,1,1); } } };
+    hill(46,14,'#00a800','#005800'); hill(56,8,'#b8f818','#00a800');
+    for(let i=0;i<4;i++){ const x=(Rn()*86)|0, y=56-((Rn()*6)|0); g.fillStyle='#000'; g.fillRect(x,y-6,1,6); g.fillStyle='#e40058'; g.fillRect(x-2,y-9,5,3); g.fillStyle='#000'; g.fillRect(x-3,y-10,7,1); g.fillRect(x-3,y-6,7,1); }
+    for(let i=0;i<6;i++){ const x=(Rn()*90)|0, y=(Rn()*20+30)|0; g.fillStyle='#ac7c00'; g.fillRect(x,y,6,4); g.fillStyle='#000'; g.strokeStyle='#000'; g.fillRect(x,y,6,1); g.fillRect(x,y+3,6,1); g.fillRect(x,y,1,4); g.fillRect(x+5,y,1,4); g.fillRect(x+3,y+1,1,2); }
+    const c=document.createElement('canvas'); c.width=W; c.height=H; const o=c.getContext('2d'); o.imageSmoothingEnabled=false; o.drawImage(s,0,0,W,H); return c; }
+  function MOON_ESC(cx,cy){ let x=0,y=0; for(let n=0;n<30;n++){ const xx=x*x-y*y+cx; y=2*x*y+cy; x=xx; if(x*x+y*y>4) return n+1; } return 0; }
+  function pieceFood(cv,GW,GH){ const t=document.createElement('canvas'); t.width=GW; t.height=GH; const x=t.getContext('2d'); x.drawImage(cv,0,0,GW,GH); const d=x.getImageData(0,0,GW,GH).data, B2=new Float32Array(GW*GH), F=new Float32Array(GW*GH);
+    for(let i=0;i<GW*GH;i++){ const L=(d[4*i]+d[4*i+1]+d[4*i+2])/3; B2[i]=L<60?1:0; } // the black pixels: outlines and the moon
+    let mx=0; for(let y=0;y<GH;y++) for(let xx=0;xx<GW;xx++){ let s=0,n=0; for(let dy=-2;dy<=2;dy++) for(let dx=-2;dx<=2;dx++){ const X=xx+dx, Y=y+dy; if(X>=0&&Y>=0&&X<GW&&Y<GH){ s+=B2[Y*GW+X]; n++; } } F[y*GW+xx]=s/n; if(F[y*GW+xx]>mx) mx=F[y*GW+xx]; }
+    for(let i=0;i<F.length;i++) F[i]=Math.pow(F[i]/(mx||1),2); return F; }
+
+  const PW=480, PH=320, GW=120, GH=80; let piece, colony, made=0; function remake(){ piece=makePiece(PW,PH,"hills"); colony=U.colony({W:GW,H:GH,food:pieceFood(piece,GW,GH),N:600,R:rnd}); made=performance.now(); } remake();
+  const frame=thumb?null:(function(){ const SKY='#5c94fc', BLK='#000', WHT='#fcfcfc', RED='#e40058', ORG='#f87858', YEL='#f8b800', GRN='#00a800', LIME='#b8f818', BLU='#0058f8', PUR='#6844fc', PNK='#f878f8', TEAL='#00b8b8';
+  const PAL=[BLU,PUR,PNK,RED,ORG,YEL,LIME,GRN,TEAL];
+  const px=(g,p,s,c)=>{ const k=Math.max(1,Math.round(s)); g.fillStyle=c; g.fillRect(Math.round(p[0]-k/2),Math.round(p[1]-k/2),k,k); };
+  const ln=(g,a,b,c=BLK,w=3)=>{ const n=Math.max(1,Math.ceil(Math.hypot(b[0]-a[0],b[1]-a[1])/(w*.8))); for(let i=0;i<=n;i++) px(g,[a[0]+(b[0]-a[0])*i/n,a[1]+(b[1]-a[1])*i/n],w,c); };
+  const path=(g,P,c,w=3)=>{ for(let i=1;i<P.length;i++) ln(g,P[i-1],P[i],c,w); };
+  const blk=(g,p,s,c)=>{ const k=Math.max(2,Math.round(s)); g.fillStyle=BLK; g.fillRect(Math.round(p[0]-k/2)-1,Math.round(p[1]-k/2)-1,k+2,k+2); g.fillStyle=c; g.fillRect(Math.round(p[0]-k/2),Math.round(p[1]-k/2),k,k); g.fillStyle='rgba(255,255,255,.35)'; g.fillRect(Math.round(p[0]-k/2),Math.round(p[1]-k/2),k,Math.max(1,k/4|0)); };
+  const txt=(g,s,p,c=BLK,sz=11)=>{ g.fillStyle=c; g.font='700 '+sz+'px "Courier New",ui-monospace,monospace'; g.fillText(s,Math.round(p[0]),Math.round(p[1])); };
+  const tower=(g,cam,x,y,h,c,s)=>{ const n=Math.max(1,Math.ceil(Math.abs(h)/.12)); for(let i=0;i<n;i++){ const q=cam([x,y,Math.sign(h)*(i+.5)*Math.abs(h)/n]); blk(g,q,s*q[3],c); } };const O=R.orbitG(0,1,24); let t=0, k=0;
+  return k2=>{ t+=.004; if(++this.f%25===0) k=k>=24?0:k+1; const g=k2.g; g.imageSmoothingEnabled=false; g.clearRect(0,0,k2.w,k2.h); const cam=V3(k2,t*.6,.45,9);
+    for(let a=-2;a<=1;a++) for(let b=-1;b<=1;b++) px(g,cam([a*1.3,b*1.3,-1.5]),4,'#9db8ff');
+    const P=O.slice(0,k+1).map((p,i)=>cam([p[0]*1.3+.6,p[1]*1.3,-1.5+i*.12])); path(g,P,YEL,3); P.forEach((q,i)=>blk(g,q,9*q[3],i<2?WHT:i%2?RED:BLU));
+    const last=O[k]; return 'c = i · step '+k+': z = '+last[0]+(last[1]<0?' − ':' + ')+Math.abs(last[1])+'i · after two steps it bounces between −1 + i (red) and −i (blue) forever, climbing one floor per step'; }; }).call({f:0});
+  const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
+  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%6))) return;
+    if(frame){ const s=frame(ks); if(s) st.textContent=s; }
+    if(performance.now()-made>45000) remake(); colony.step(); const g=ka.g; g.clearRect(0,0,ka.w,ka.h); g.drawImage(piece,0,0,ka.w,ka.h);
+    const T=colony.trail; let mx=0; for(let i=0;i<T.length;i+=7) if(T[i]>mx) mx=T[i]; const cw=ka.w/GW, chh=ka.h/GH; g.fillStyle='#e40058';
+    for(let i=0;i<T.length;i++){ const v=T[i]/(mx||1); if(v>.14){ g.globalAlpha=Math.min(.6,v*.75); g.fillRect((i%GW)*cw,((i/GW)|0)*chh,cw,chh); } } g.globalAlpha=1; g.fillStyle='#fcfcfc'; for(const a of colony.A) g.fillRect(a.x*cw-1.2,a.y*chh-1.2,2.4,2.4);
+    if(!thumb&&(f++%30===0)) em.textContent='live colony (AMBER): '+(colony.stats().onTop*100).toFixed(0)+'% of its visits so far fall on the richest 10% of this scene (chance would be 10%)'; })();
+})();
+</script></body></html>
