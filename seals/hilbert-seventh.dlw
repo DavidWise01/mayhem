@@ -1,0 +1,1 @@
+{"slug": "hilbert-seventh", "seal": "9765cdb73e4be9567c1bb1a448a3fd0eba51e0c7f1107c9b0b0340f81c2ebbb2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

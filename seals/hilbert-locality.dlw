@@ -1,0 +1,1 @@
+{"slug": "hilbert-locality", "seal": "4b55dfb5eb84f38f3bbaef5bfd772884ffeb87fd9a80d2882e291e5fb9a55483", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

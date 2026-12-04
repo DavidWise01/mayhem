@@ -1,0 +1,1 @@
+{"slug": "hilbert-first-diagonal", "seal": "04afe8ee3baa074e3fed802041435fb6ad5b1b774a4b1d926fd67e25df47976d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "hilbert-cube", "seal": "2a060caf9a5e6b1afbbd01ee35c0c501d502d8f4700361e81412faef0c17c766", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
