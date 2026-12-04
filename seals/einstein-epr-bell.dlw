@@ -1,0 +1,1 @@
+{"slug": "einstein-epr-bell", "seal": "90f9d5357b9007e3d199643670539a6c02b281fa2dd709f3c8246a84baacdb06", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

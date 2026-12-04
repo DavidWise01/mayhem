@@ -1,0 +1,1 @@
+{"slug": "einstein-lasers", "seal": "4d26820b5b760083ab72c9e1460c09e058500efc47e69989073bef473be3ba28", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

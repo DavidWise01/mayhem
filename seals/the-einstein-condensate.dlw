@@ -1,0 +1,1 @@
+{"slug": "the-einstein-condensate", "seal": "d6c2574c0663df3691a66ae3c377b5d41321a02b99cc9fad8b9847be86879e78", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

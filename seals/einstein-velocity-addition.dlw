@@ -1,0 +1,1 @@
+{"slug": "einstein-velocity-addition", "seal": "d23ba5fff8616d7974a54b8590ec959f4c2016c64694ce9897d0fb9f242bd6e4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
