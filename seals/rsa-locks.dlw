@@ -1,0 +1,1 @@
+{"slug": "rsa-locks", "seal": "acaf4a3bd0a1c720c601e246555c0b473b9e6ab7a73e4f29606ff751f65b9f28", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

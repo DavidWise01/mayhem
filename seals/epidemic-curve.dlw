@@ -1,0 +1,1 @@
+{"slug": "epidemic-curve", "seal": "f0a07dd9715d78a894dfe296b3d369657e1b4c186f3c19d551ced4bda2af666a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

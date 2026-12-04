@@ -1,0 +1,1 @@
+{"slug": "langford-pairs", "seal": "0556da606d66343957174f29b17cbfe268144d6f7af8bf1210654966a8e7e17a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

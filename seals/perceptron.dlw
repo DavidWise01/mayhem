@@ -1,0 +1,1 @@
+{"slug": "perceptron", "seal": "6f943c15c360e56a63b0ad06d10163d4d401829e7b99c5e51bf203a0b3992efe", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

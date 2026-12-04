@@ -1,0 +1,1 @@
+{"slug": "jacobi-bloom", "seal": "592333d04ea434ef72cea0afbdeecfbbcdd7412fa57947085d73f20a1ed146ab", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "the-comic-book", "seal": "df9f68ce9d7ecefbb553c42fc7d8e3eb68f57f6ab33b626147dfa129969ef5dd", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

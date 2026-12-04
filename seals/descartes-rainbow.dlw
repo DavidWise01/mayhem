@@ -1,0 +1,1 @@
+{"slug": "descartes-rainbow", "seal": "230486a28f07f40f621c0cda4a5791c2ad32e325d9ebd34f1df5520f32e18f83", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

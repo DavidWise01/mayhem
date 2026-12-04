@@ -1,0 +1,1 @@
+{"slug": "four-squares", "seal": "dd0526b29d8fe1578cf739de8913997220747d72c4699dd00417ad893048b01c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

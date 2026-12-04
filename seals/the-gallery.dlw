@@ -1,0 +1,1 @@
+{"slug": "the-gallery", "seal": "859a176f9e00d38e9931102c5888f13fc0081d068ec796e2dba18373dd8ec383", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

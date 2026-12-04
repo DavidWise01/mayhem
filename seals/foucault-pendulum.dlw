@@ -1,0 +1,1 @@
+{"slug": "foucault-pendulum", "seal": "7124ac26f6f2328d7c81603c7144d997fcbdc92ed8d77084ee0b860f5ea8b2e3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

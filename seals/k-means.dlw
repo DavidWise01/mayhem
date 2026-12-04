@@ -1,0 +1,1 @@
+{"slug": "k-means", "seal": "3ee45c337c570acceb1cd344c2783baee8a8d7fef9fc628e0328310c71c24d8c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "bellman-ford", "seal": "48db1a396c8b0fe7cfa25dcfa356c558c8ab9b5184a965f09afe98b4cd29f240", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

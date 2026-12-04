@@ -1,0 +1,1 @@
+{"slug": "birthday-paradox", "seal": "90682c26027d249193eaef912aacd7e9c3308eedd5ab5882c53aa0a48a0964ab", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

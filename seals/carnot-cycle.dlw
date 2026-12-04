@@ -1,0 +1,1 @@
+{"slug": "carnot-cycle", "seal": "bf1482c0b3a84da18b70dce0619ab42288b8df14927a43113655e7c4e6fb796b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

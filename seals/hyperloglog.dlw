@@ -1,0 +1,1 @@
+{"slug": "hyperloglog", "seal": "48f0a704465873884294adc347a299b16cc0b5a015e324f038745d4ce2b14985", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

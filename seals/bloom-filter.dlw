@@ -1,0 +1,1 @@
+{"slug": "bloom-filter", "seal": "f74172bd260b5bcd63c44731ec8117f807139285c574d6210ec02c031036ab2b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

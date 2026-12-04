@@ -1,0 +1,1 @@
+{"slug": "monty-hall", "seal": "b774335ad9f051e501e0e2d92328b2e03c43089fa2b45f51495b0e9180b1b352", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

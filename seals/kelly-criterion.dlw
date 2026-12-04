@@ -1,0 +1,1 @@
+{"slug": "kelly-criterion", "seal": "dd2d52c3f22f8fea200f0d97d23f60226f6015b4f98f855c9b6e39c8a28edca2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

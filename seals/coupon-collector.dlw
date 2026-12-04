@@ -1,0 +1,1 @@
+{"slug": "coupon-collector", "seal": "f24a8a2e9f66cb89445c427d6d9d4a48a3b7d514cbd8d8870b8b03363aebe7eb", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

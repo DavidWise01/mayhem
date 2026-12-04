@@ -1,0 +1,1 @@
+{"slug": "shapiro-stairs", "seal": "0fed7e4613872dbe895a9cb58121b94ffff1c7b4c7c33cdb16946c7b87d74960", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

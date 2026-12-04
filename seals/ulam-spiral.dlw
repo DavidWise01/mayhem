@@ -1,0 +1,1 @@
+{"slug": "ulam-spiral", "seal": "c9efe31d476ed3e1a5e1176d0e8df4a0913cc92fe2f337ef8a26f764d24a2b9f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

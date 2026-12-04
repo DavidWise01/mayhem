@@ -1,0 +1,1 @@
+{"slug": "coupled-springs", "seal": "091ed2aff9f23f029229707fcb9ca41ca31735b7edff5b96674e007ae49b7d88", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

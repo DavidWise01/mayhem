@@ -1,0 +1,1 @@
+{"slug": "the-washboard", "seal": "4c5dce091625305be08677c663cf663164e6540178df18f687eea263faf16f5a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

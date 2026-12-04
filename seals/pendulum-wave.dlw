@@ -1,0 +1,1 @@
+{"slug": "pendulum-wave", "seal": "e5d528c47373b2f7f8e16936c489a5f7877b2294e3cc6537634824609ad7419e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

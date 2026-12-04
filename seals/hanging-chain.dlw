@@ -1,0 +1,1 @@
+{"slug": "hanging-chain", "seal": "b9a623f2512e6bce41d0e9a49bb31f402150323f16ad8f5399e87f9d441e5efc", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

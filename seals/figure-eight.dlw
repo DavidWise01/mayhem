@@ -1,0 +1,1 @@
+{"slug": "figure-eight", "seal": "acbff0be5bd22832bae6164fec5dfca92ebb083cee3f0995ef2587a8731cbc8e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

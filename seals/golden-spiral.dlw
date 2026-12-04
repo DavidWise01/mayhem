@@ -1,0 +1,1 @@
+{"slug": "golden-spiral", "seal": "91dad3ff2a444527f4a74c8a13203770ac065127e3b49f1e218775dc33126278", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

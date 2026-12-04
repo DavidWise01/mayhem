@@ -1,0 +1,1 @@
+{"slug": "drum-modes", "seal": "069cff6ba97ffa3977d4ba0f4b2c9b6e831dcc201a54ac76b05f88b9729b87d6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

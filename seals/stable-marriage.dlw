@@ -1,0 +1,1 @@
+{"slug": "stable-marriage", "seal": "8e92feaa3ce64e337b88f9a8c8f97c2759a63a4675ea87308a7bb9434fd3ad14", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

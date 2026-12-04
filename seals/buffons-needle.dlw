@@ -1,0 +1,1 @@
+{"slug": "buffons-needle", "seal": "1b22b2ddf35d294f7c92b93f21178cf4ba3f7d4e73e7a6e88277507bf30e0526", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

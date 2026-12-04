@@ -1,0 +1,1 @@
+{"slug": "cat-map", "seal": "2ba7595d065c6a3dac0cd000ae88b933a58d959a99a268f6c4c5105cee1a17ec", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "the-vicsek-flock", "seal": "884063cd5ce81cf429d6e0f019f5b20daffa2b273302fdced197b1e8a0fca999", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

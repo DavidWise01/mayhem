@@ -1,0 +1,1 @@
+{"slug": "byzantine-generals", "seal": "98b48bc573dac3fedee229140beb2860adaf0051eec8193c9e635106051729cc", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

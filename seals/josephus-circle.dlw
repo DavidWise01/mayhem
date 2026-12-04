@@ -1,0 +1,1 @@
+{"slug": "josephus-circle", "seal": "657a3af3b0f3be2afcea76e34b3ecb20e794324c5208c594ab20ebb769068faa", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

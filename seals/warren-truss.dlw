@@ -1,0 +1,1 @@
+{"slug": "warren-truss", "seal": "0429acae96c990e2404915c4c624a500fc7e21d2fcafd8dd6d42a694cb261727", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

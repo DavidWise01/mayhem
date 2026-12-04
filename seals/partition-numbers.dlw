@@ -1,0 +1,1 @@
+{"slug": "partition-numbers", "seal": "5c35cbebfe97371a9029ba9f67e3da5e0e421732740c9215c9f710daf6ef7056", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

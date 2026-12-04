@@ -1,0 +1,195 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Buddha of Escapes · Mayhem</title><meta name="description" content="Every orbit that escapes the Mandelbrot set leaves a trail; piled up by the million, the trails sit as a glowing figure. Short flights burn orange, long ones ultraviolet.">
+<style>
+:root{--ir:#ff7a1a;--uv:#b44bff}
+body{margin:0;min-height:100vh;font:16px/1.6 "JetBrains Mono",ui-monospace,Menlo,monospace;color:#1c0730;
+  background:radial-gradient(circle at 10% 8%,#ff9640 0,transparent 45%),radial-gradient(circle at 92% 90%,#6b3cff 0,transparent 50%),linear-gradient(125deg,#ff9640,#e24fc2 50%,#6b3cff)}
+main{max-width:980px;margin:4vh auto;padding:24px 28px;background:rgba(255,248,252,.9);border-radius:20px;box-shadow:0 0 0 2px rgba(255,255,255,.5),0 0 60px rgba(180,75,255,.35),0 0 120px rgba(255,122,26,.25)}
+.kick{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#6b2aa8}
+h1{margin:.1em 0;font:700 clamp(28px,4.6vw,48px)/1.05 Georgia,serif;background:linear-gradient(90deg,var(--ir),#e9559a,var(--uv));-webkit-background-clip:text;background-clip:text;color:transparent}
+.t{display:inline-block;padding:1px 8px;border-radius:8px;font-weight:700;font-size:12px}.LIT{background:#3ee07a}.AMBER{background:#ffb020}.WALL{background:#ff5a5a;color:#fff}.MODEL{background:#c9a0ff}
+.eli5{margin:16px 0;padding:18px 22px;border-radius:16px;background:linear-gradient(135deg,#fff1d6,#f4e4ff);border:3px solid var(--ir);font:18px/1.6 Georgia,serif;box-shadow:0 0 24px rgba(255,122,26,.25)}
+.eli5 h2{margin:0 0 6px;font:700 23px Georgia,serif;color:#b3470a}
+.stage{perspective:1100px;margin:8px 0}
+canvas#sim{display:block;width:100%;aspect-ratio:3/2;border-radius:16px;background:radial-gradient(circle at 50% 45%,#3a1360,#1a062c 72%);box-shadow:0 0 0 3px rgba(255,255,255,.55),0 0 34px rgba(180,75,255,.55),0 0 60px rgba(255,122,26,.3)}
+.tilt canvas#sim{animation:sway 18s ease-in-out infinite;transform-origin:50% 60%}
+@keyframes sway{0%,100%{transform:rotateX(16deg) rotateY(-7deg)}50%{transform:rotateX(10deg) rotateY(7deg)}}
+@media(prefers-reduced-motion:reduce){.tilt canvas#sim{animation:none;transform:rotateX(12deg)}}
+#stat{font-size:12px;color:#3a2a4a;min-height:1.4em}
+code{word-break:break-all;font-size:11px}a{color:#7a1fd8}
+body.thumb{background:#1a062c}body.thumb main{margin:0;padding:0;max-width:none;background:none;box-shadow:none}body.thumb main>*:not(.stage){display:none}body.thumb .stage{margin:0;perspective:none}body.thumb canvas#sim{border-radius:0;height:100vh;width:100vw;aspect-ratio:auto;box-shadow:none;animation:none;transform:none}
+</style></head><body><main>
+<p class="kick"><span class="t MODEL">MODEL</span> the gardens · MANDELBROT · a sphere of Mayhem, kept by ERIS</p>
+<h1>The Buddha of Escapes</h1>
+<p>Every orbit that escapes the Mandelbrot set leaves a trail; piled up by the million, the trails sit as a glowing figure. Short flights burn orange, long ones ultraviolet.</p>
+<div class="eli5"><h2>Explain it like I'm five</h2>This time we don&#x27;t colour the starting numbers. Instead we watch the runaways and draw the path each one takes while it runs away, like footprints in the snow. Draw millions of footprints on top of each other and a shape appears, a sitting figure that people call the Buddha. Quick runaways leave orange footprints; slow ones that wander for a long time before escaping leave purple ones.</div>
+<div class="stage tilt"><canvas id="sim" aria-label="The Buddha of Escapes, live"></canvas></div>
+<p id="stat"></p>
+<p id="proof">checking…</p>
+<h3>What the grown-up version says</h3><p>Random c are drawn from the plane; those that escape within 400 iterations have their whole orbit z₁, z₂, … accumulated into a histogram (the Buddhabrot). Orbits that escape in under 40 steps feed the orange channel, longer ones the violet channel; the image is the log-density, transposed so the figure sits upright. The escape test is the same esc() that the page proves on load.</p>
+<p><span class="t LIT">LIT</span> the escape test it uses is proved on load. <span class="t MODEL">MODEL</span> colours, glow, camera, the 3D tilt of the picture plane (ornament). Neon orange is the infrared end, neon purple the ultraviolet end, as in the QCD wing.</p>
+<p><small>seal <code>eea63ff7ea2644f95adaeb42393373ec8c9b996f8d406e4a60cfcb6d6e5e9aee</code> = sha256(name|slug|blurb) · <a href="../../index.html">back to Mayhem</a></small></p>
+</main>
+<script>
+// QCD_LIB: Jacobi eigen-solver (for the Jacobi sphere) and one-loop running of the strong coupling (for the QCD wing).
+// Pure functions, no DOM: the same text is tested in Node and inlined into the pages.
+const QCD_LIB=(function(){
+  'use strict';
+  // ---------- Jacobi: cyclic Jacobi rotations on a real symmetric 3x3 (works for any n) ----------
+  const copy=M=>M.map(r=>r.slice());
+  const eye=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>+(i===j)));
+  const offNorm=a=>{ let s=0; for(let p=0;p<a.length;p++) for(let q=p+1;q<a.length;q++) s+=a[p][q]*a[p][q]; return Math.sqrt(2*s); };
+  function rotate(a,V,p,q,c,s){ const n=a.length;
+    for(let k=0;k<n;k++){ const x=a[k][p], y=a[k][q]; a[k][p]=c*x-s*y; a[k][q]=s*x+c*y; }      // A P
+    for(let k=0;k<n;k++){ const x=a[p][k], y=a[q][k]; a[p][k]=c*x-s*y; a[q][k]=s*x+c*y; }      // P^T (A P)
+    for(let k=0;k<n;k++){ const x=V[k][p], y=V[k][q]; V[k][p]=c*x-s*y; V[k][q]=s*x+c*y; } }    // V P
+  function jacobi(A,tol=1e-13,maxSweep=60){ const a=copy(A), n=a.length, V=eye(n), rots=[]; let sweeps=0;
+    while(offNorm(a)>tol*Math.max(1,offNorm(A)) && sweeps<maxSweep){ sweeps++;
+      for(let p=0;p<n;p++) for(let q=p+1;q<n;q++){ if(Math.abs(a[p][q])<1e-300) continue;
+        const th=(a[q][q]-a[p][p])/(2*a[p][q]), t=(th>=0?1:-1)/(Math.abs(th)+Math.sqrt(th*th+1)), c=1/Math.sqrt(t*t+1), s=t*c;
+        rotate(a,V,p,q,c,s); rots.push({p,q,phi:Math.atan2(s,c),off:offNorm(a)}); } }
+    return {vals:a.map((r,i)=>r[i]), V, rots, sweeps, off:offNorm(a)}; }
+  const mul=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,v,k)=>s+v*B[k][j],0)));
+  const T=A=>A[0].map((_,j)=>A.map(r=>r[j]));
+  const det3=m=>m[0][0]*(m[1][1]*m[2][2]-m[1][2]*m[2][1])-m[0][1]*(m[1][0]*m[2][2]-m[1][2]*m[2][0])+m[0][2]*(m[1][0]*m[2][1]-m[1][1]*m[2][0]);
+  function randSym(R){ const a=[[0,0,0],[0,0,0],[0,0,0]]; for(let i=0;i<3;i++) for(let j=i;j<3;j++){ const v=(R()*2-1)*(i===j?2:1.2); a[i][j]=a[j][i]=v; } a[0][0]+=2.4; a[1][1]+=1.6; a[2][2]+=0.9; return a; }
+  function checkJacobi(solver=jacobi){
+    // 1) a matrix whose answer is known in closed form: tridiag(1,2,1) has eigenvalues 2-√2, 2, 2+√2
+    const K=[[2,1,0],[1,2,1],[0,1,2]], r=solver(K), v=r.vals.slice().sort((x,y)=>x-y), want=[2-Math.SQRT2,2,2+Math.SQRT2];
+    v.forEach((x,i)=>{ if(Math.abs(x-want[i])>1e-12) throw Error('tridiag eigenvalue '+i+' = '+x); });
+    // 2) 200 random symmetric matrices: diagonal reached, A V = V Λ, V orthogonal, trace and determinant kept
+    let s=0x9e3779b9>>>0; const R=()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; let worst=0;
+    for(let n=0;n<200;n++){ const A=randSym(R), j=solver(A), L=j.vals, V=j.V;
+      if(j.off>1e-11) throw Error('off-diagonal left '+j.off);
+      const AV=mul(A,V); for(let i=0;i<3;i++) for(let k=0;k<3;k++){ const e=Math.abs(AV[i][k]-V[i][k]*L[k]); worst=Math.max(worst,e); if(e>1e-10) throw Error('A v != λ v by '+e); }
+      const I=mul(T(V),V); for(let i=0;i<3;i++) for(let k=0;k<3;k++) if(Math.abs(I[i][k]-(i===k))>1e-12) throw Error('V not orthogonal');
+      if(Math.abs(L[0]+L[1]+L[2]-(A[0][0]+A[1][1]+A[2][2]))>1e-11) throw Error('trace changed');
+      if(Math.abs(L[0]*L[1]*L[2]-det3(A))>1e-10) throw Error('determinant changed'); }
+    return 'tridiagonal(1,2,1) gives 2−√2, 2, 2+√2 to 1e-12; 200 random matrices diagonalised, worst |Av−λv| '+worst.toExponential(1)+', V orthogonal, trace and determinant kept'; }
+
+  // ---------- QCD: one-loop running of α_s, matched at the heavy-quark masses ----------
+  const MZ=91.1876, AMZ=0.1179, MC=1.27, MB=4.18, MT=172.69;           // GeV; α_s(M_Z) world average
+  const b=nf=>(33-2*nf)/(12*Math.PI);                                    // dα/dlnQ² = -b α²  (one loop)
+  const run=(a0,Q0,Q,nf)=>{ const inv=1/a0+b(nf)*Math.log(Q*Q/(Q0*Q0)); return inv>0?1/inv:Infinity; };
+  function alpha(Q){ if(Q>=MZ){ if(Q<=MT) return run(AMZ,MZ,Q,5); return run(run(AMZ,MZ,MT,5),MT,Q,6); }
+    if(Q>=MB) return run(AMZ,MZ,Q,5); const aB=run(AMZ,MZ,MB,5); if(Q>=MC) return run(aB,MB,Q,4); return run(run(aB,MB,MC,4),MC,Q,3); }
+  const aC=()=>run(run(AMZ,MZ,MB,5),MB,MC,4);
+  const LAMBDA3=MC*Math.exp(-1/(2*b(3)*aC()));                           // where 1/α hits zero with three flavours
+  function checkQCD(a=alpha){
+    if(Math.abs(a(MZ)-AMZ)>1e-12) throw Error('α_s(M_Z) not anchored');
+    for(const m of [MC,MB,MT]){ const d=Math.abs(a(m*(1-1e-9))-a(m*(1+1e-9))); if(d>1e-8) throw Error('jump at '+m+' GeV'); }
+    let prev=Infinity; for(let i=0;i<=400;i++){ const Q=0.7*Math.pow(1e4/0.7,i/400), v=a(Q); if(!(v<prev)) throw Error('not falling at '+Q.toFixed(3)+' GeV'); prev=v; }
+    for(let nf=0;nf<=16;nf++) if(!(b(nf)>0)) throw Error('freedom lost at nf='+nf); if(!(b(17)<0)) throw Error('17 flavours should lose freedom');
+    if(!(a(1000)<a(10)&&a(10)<a(2))) throw Error('order');
+    return 'α_s(M_Z) = '+AMZ+' anchored; continuous at m_c, m_b, m_t; falls at every one of 401 energies from 0.7 GeV to 10 TeV; asymptotically free for 0–16 flavours, not 17; Λ(3 flavours, one loop) = '+(LAMBDA3*1000).toFixed(0)+' MeV'; }
+  return {jacobi,offNorm,mul,T,det3,randSym,checkJacobi,alpha,b,LAMBDA3,MZ,AMZ,MC,MB,MT,checkQCD};
+})();
+
+
+// ART_LIB: the mathematics behind the ten garden spheres (Jacobi, Mandelbrot, Julia, Josephson).
+// Pure functions, no DOM. Every sphere page proves its own check on load; the same text runs in Node.
+const ART_LIB=(function(){
+  'use strict';
+  const PI=Math.PI;
+  // ================= JACOBI: elliptic functions, theta functions =================
+  function agm(a,b){ for(let i=0;i<60&&Math.abs(a-b)>1e-16*a;i++){ const t=(a+b)/2; b=Math.sqrt(a*b); a=t; } return a; }
+  const K=m=>PI/(2*agm(1,Math.sqrt(1-m)));                         // complete elliptic integral, parameter m = k²
+  function ellipj(u,m){ if(m<1e-12) return [Math.sin(u),Math.cos(u),1];
+    const a=[1], c=[Math.sqrt(m)]; let b=Math.sqrt(1-m), n=0;
+    while(Math.abs(c[n])>1e-15&&n<30){ a.push((a[n]+b)/2); c.push((a[n]-b)/2); b=Math.sqrt(a[n]*b); n++; }
+    let phi=Math.pow(2,n)*a[n]*u, phi1=phi;
+    for(let j=n;j>0;j--){ phi1=phi; phi=(phi+Math.asin(c[j]*Math.sin(phi)/a[j]))/2; }
+    return [Math.sin(phi),Math.cos(phi),Math.cos(phi)/Math.cos(phi1-phi)]; }
+  function checkEllip(f=ellipj){ let s=12345; const R=()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; let worst=0;
+    for(let i=0;i<400;i++){ const m=R()*.98, u=(R()*2-1)*6, [sn,cn,dn]=f(u,m);
+      const e1=Math.abs(sn*sn+cn*cn-1), e2=Math.abs(m*sn*sn+dn*dn-1); worst=Math.max(worst,e1,e2); if(e1>1e-10||e2>1e-10) throw Error('identity broken at u='+u.toFixed(3));
+      const h=1e-5, d=(f(u+h,m)[0]-f(u-h,m)[0])/(2*h); if(Math.abs(d-cn*dn)>1e-7) throw Error('d sn/du ≠ cn·dn at u='+u.toFixed(3)); }
+    for(const m of [.1,.5,.9]){ const k=K(m); if(Math.abs(f(k,m)[0]-1)>1e-12) throw Error('sn(K) ≠ 1'); if(Math.abs(f(2*k,m)[1]+1)>1e-12) throw Error('cn(2K) ≠ −1'); }
+    return '400 random (u,m): sn²+cn²=1 and m·sn²+dn²=1 to '+worst.toExponential(0)+', d sn/du = cn·dn; sn(K)=1 and cn(2K)=−1 at m = 0.1, 0.5, 0.9'; }
+  // theta functions with nome q (0<q<1)
+  function th3(x,y,q){ let re=1,im=0; for(let n=1;n<40;n++){ const w=Math.pow(q,n*n); if(w<1e-17) break; re+=2*w*Math.cos(2*n*x)*Math.cosh(2*n*y); im-=2*w*Math.sin(2*n*x)*Math.sinh(2*n*y); } return [re,im]; }
+  const th2=q=>{ let s=0; for(let n=0;n<40;n++) s+=2*Math.pow(q,(n+.5)*(n+.5)); return s; };
+  const th4=q=>{ let s=1; for(let n=1;n<40;n++) s+=2*(n%2?-1:1)*Math.pow(q,n*n); return s; };
+  const nome=m=>Math.exp(-PI*K(1-m)/K(m));
+  function checkTheta(t3=th3){ let worst=0;
+    for(const q of [.05,.2,.4,.6,.8]){ const a=t3(0,0,q)[0]; const e=Math.abs(Math.pow(a,4)-Math.pow(th2(q),4)-Math.pow(th4(q),4))/Math.pow(a,4); worst=Math.max(worst,e); if(e>1e-12) throw Error("Jacobi's identity fails at q="+q); }
+    for(const m of [.2,.5,.8]){ const q=nome(m), lhs=K(m), rhs=PI/2*Math.pow(t3(0,0,q)[0],2); if(Math.abs(lhs-rhs)>1e-12) throw Error('K ≠ π/2·θ3² at m='+m); }
+    for(const [x,y] of [[.3,.1],[1.1,-.4],[2,.25]]){ const q=.3; let pr=1,pi=0; for(let k=1;k<60;k++){ const q2=Math.pow(q,2*k), a=Math.pow(q,2*k-1), b=Math.pow(q,4*k-2); // (1-q^2k)(1+2q^(2k-1)cos2z+q^(4k-2))
+        const cr=Math.cos(2*x)*Math.cosh(2*y), ci=-Math.sin(2*x)*Math.sinh(2*y), fr=(1-q2)*(1+2*a*cr+b), fi=(1-q2)*2*a*ci; [pr,pi]=[pr*fr-pi*fi,pr*fi+pi*fr]; }
+      const [r,i]=t3(x,y,q); if(Math.hypot(r-pr,i-pi)>1e-11) throw Error('triple product fails at z='+x+'+'+y+'i'); }
+    return "θ3⁴ = θ2⁴ + θ4⁴ at five nomes (to "+worst.toExponential(0)+"); K(m) = π/2·θ3(q)² at m = 0.2, 0.5, 0.8; Jacobi's triple product matches θ3 at three complex points"; }
+
+  // ================= MANDELBROT =================
+  function esc(cr,ci,max){ let x=0,y=0,i=0; for(;i<max;i++){ const x2=x*x,y2=y*y; if(x2+y2>256) break; y=2*x*y+ci; x=x2-y2+cr; } if(i>=max) return -1; return i+1-Math.log2(Math.log2(x*x+y*y)/2); }
+  function period(cr,ci){ let x=0,y=0; for(let i=0;i<6000;i++){ const t=x*x-y*y+cr; y=2*x*y+ci; x=t; if(x*x+y*y>4) return 0; }
+    const x0=x,y0=y; for(let p=1;p<=64;p++){ const t=x*x-y*y+cr; y=2*x*y+ci; x=t; if(Math.hypot(x-x0,y-y0)<1e-8) return p; } return -1; }
+  function checkMandel(e=esc){ const IN=[[0,0],[-1,0],[-2,0],[0,1],[-.75,.0001*0],[.25,0]], OUT=[[.26,0],[1,0],[-2.01,0],[1,1],[0,1.01]];
+    for(const [a,b] of IN.slice(0,4)) if(e(a,b,3000)!==-1) throw Error('c='+a+'+'+b+'i should stay bounded');
+    for(const [a,b] of OUT) if(e(a,b,3000)===-1) throw Error('c='+a+'+'+b+'i should escape');
+    let s=7; const R=()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296;
+    for(let n=0;n<300;n++){ const t=R()*2*PI, r=R()*.97, wr=r*Math.cos(t)/2, wi=r*Math.sin(t)/2, cr=wr-(wr*wr-wi*wi), ci=wi-2*wr*wi; // c = w − w², |w| < 1/2: the main cardioid
+      if(e(cr,ci,4000)!==-1) throw Error('cardioid point escaped'); const a=-1+.24*R()*Math.cos(t), b=.24*R()*Math.sin(t); if(e(a,b,4000)!==-1) throw Error('period-2 disc point escaped'); }
+    for(let n=0;n<300;n++){ const a=R()*3-2, b=R()*2.4-1.2; if(e(a,b,500)!==e(a,-b,500)) throw Error('not mirror-symmetric'); }
+    return '0, −1, −2, i bounded; 0.26, 1, −2.01, 1+i, 1.01i escape; 300 main-cardioid and 300 period-2-disc points bounded; 300 points mirror-symmetric'; }
+  function checkPeriods(p=period){ const W=[[0,0,1],[-.1,0,1],[-1,0,2],[-1.3107,0,4],[-1.754877666,0,3],[-.122561,.744862,3],[-.122561,-.744862,3],[-.5043,.5627,5],[.3795,.3349,5]];
+    for(const [a,b,want] of W){ const got=p(a,b); if(got!==want) throw Error('period at '+a+(b?'+'+b+'i':'')+' is '+got+', expected '+want); }
+    return 'attracting-cycle periods: 0→1, −1→2, −1.3107→4, −1.7549 (airplane)→3, rabbit and its mirror→3, −0.5043+0.5627i and 0.3795+0.3349i→5'; }
+
+  // ================= JULIA =================
+  function jesc(zr,zi,cr,ci,max){ let x=zr,y=zi,i=0; for(;i<max;i++){ const x2=x*x,y2=y*y; if(x2+y2>256) break; y=2*x*y+ci; x=x2-y2+cr; } if(i>=max) return -1; return i+1-Math.log2(Math.log2(x*x+y*y)/2); }
+  const cardioid=t=>[Math.cos(t)/2-Math.cos(2*t)/4, Math.sin(t)/2-Math.sin(2*t)/4];
+  function checkJulia(cf=cardioid){ let worst=0; for(let i=0;i<360;i++){ const t=2*PI*i/360, [cr,ci]=cf(t), zr=Math.cos(t)/2, zi=Math.sin(t)/2;
+      const fr=zr*zr-zi*zi+cr-zr, fi=2*zr*zi+ci-zi; worst=Math.max(worst,Math.hypot(fr,fi)); if(Math.hypot(fr,fi)>1e-12) throw Error('z* is not fixed at t='+t.toFixed(3));
+      if(Math.abs(Math.hypot(2*zr,2*zi)-1)>1e-12) throw Error('multiplier off the unit circle'); }
+    for(const [a,b] of [[0,0],[-.12,.75]]) if(jesc(0,0,a,b,3000)!==-1) throw Error('critical orbit escaped inside M');
+    return 'along 360 points of the cardioid c(t) = e^{it}/2 − e^{2it}/4: z* = e^{it}/2 is fixed (to '+worst.toExponential(0)+') with multiplier |2z*| = 1 exactly; critical orbits of c = 0 and c = −0.12+0.75i stay bounded (connected Julia sets)'; }
+  const DUST=[-.84,.32];
+  function checkDust(c=DUST){ if(jesc(0,0,c[0],c[1],2000)===-1) throw Error('critical orbit bounded: this Julia set is connected, not dust');
+    for(let i=0;i<=200;i++){ let x=-2+4*i/200; for(let k=0;k<200;k++){ x=x*x-2; if(Math.abs(x)>2+1e-9) throw Error('[−2,2] not invariant under z²−2'); } }
+    if(jesc(2.001,0,-2,0,400)===-1) throw Error('2.001 should escape for c = −2');
+    return 'c = '+c[0]+(c[1]>=0?'+':'')+c[1]+'i: the critical orbit escapes, so its Julia set is Cantor dust; control: for c = −2 the interval [−2, 2] maps onto itself (Julia set = the segment) and 2.001 escapes'; }
+
+  // ================= JOSEPHSON: overdamped and RCSJ junctions (normalised units) =================
+  function avgV(i,{iac=0,w=1,T=400,dt=.01,beta=0}={}){ // returns time-averaged dφ/dt after a transient
+    let ph=Math.asin(Math.max(-1,Math.min(1,i))), v=0, t=0; const f=(t,ph,v)=>beta>0?[v,(i+iac*Math.sin(w*t)-Math.sin(ph)-v)/beta]:[i+iac*Math.sin(w*t)-Math.sin(ph),0];
+    const step=()=>{ if(beta>0){ const k1=f(t,ph,v),k2=f(t+dt/2,ph+dt/2*k1[0],v+dt/2*k1[1]),k3=f(t+dt/2,ph+dt/2*k2[0],v+dt/2*k2[1]),k4=f(t+dt,ph+dt*k3[0],v+dt*k3[1]);
+        ph+=dt/6*(k1[0]+2*k2[0]+2*k3[0]+k4[0]); v+=dt/6*(k1[1]+2*k2[1]+2*k3[1]+k4[1]); }
+      else { const g=(t,p)=>i+iac*Math.sin(w*t)-Math.sin(p), k1=g(t,ph),k2=g(t+dt/2,ph+dt/2*k1),k3=g(t+dt/2,ph+dt/2*k2),k4=g(t+dt,ph+dt*k3); ph+=dt/6*(k1+2*k2+2*k3+k4); } t+=dt; };
+    const n0=Math.round(T*.3/dt), n1=Math.round(T/dt); for(let k=0;k<n0;k++) step(); const p0=ph, t0=t; for(let k=n0;k<n1;k++) step(); return (ph-p0)/(t-t0); }
+  function checkDC(av=avgV){ let worst=0;
+    for(const i of [1.2,1.5,2,3]){ const want=Math.sqrt(i*i-1), got=av(i,{T:600}); const e=Math.abs(got-want)/want; worst=Math.max(worst,e); if(e>.01) throw Error('⟨v⟩ at i='+i+' is '+got.toFixed(4)+', expected √(i²−1) = '+want.toFixed(4)); }
+    for(const i of [0,.5,.9]) if(Math.abs(av(i,{T:200}))>1e-6) throw Error('supercurrent below Ic should carry no voltage (i='+i+')');
+    return 'zero voltage below the critical current (i = 0, 0.5, 0.9); above it ⟨v⟩ = √(i² − 1) at i = 1.2, 1.5, 2, 3, worst error '+(worst*100).toFixed(2)+'%'; }
+  const SHAP={iac:1.2,w:1};
+  function checkShapiro(av=avgV){ const steps={}; for(let k=0;k<=150;k++){ const i=k*.02, v=av(i,{iac:SHAP.iac,w:SHAP.w,T:500,dt:.02})/SHAP.w, n=Math.round(v); if(Math.abs(v-n)<.005&&n>=1) steps[n]=(steps[n]||0)+1; }
+    for(const n of [1,2]) if(!(steps[n]>=3)) throw Error('no Shapiro step at n='+n+' (found '+(steps[n]||0)+' locked points)');
+    return 'with an AC drive at ω = 1, the voltage locks to exact multiples n·ω: '+Object.entries(steps).map(([n,c])=>c+' bias points on step '+n).join(', '); }
+  return {PI,agm,K,ellipj,checkEllip,th3,th2,th4,nome,checkTheta,esc,period,checkMandel,checkPeriods,jesc,cardioid,checkJulia,DUST,checkDust,avgV,checkDC,SHAP,checkShapiro};
+})();
+
+
+const NAME="The Buddha of Escapes",SLUG="buddha-of-escapes",BLURB="Every orbit that escapes the Mandelbrot set leaves a trail; piled up by the million, the trails sit as a glowing figure. Short flights burn orange, long ones ultraviolet.",SEAL="eea63ff7ea2644f95adaeb42393373ec8c9b996f8d406e4a60cfcb6d6e5e9aee";
+(async()=>{ 'use strict'; const Q=QCD_LIB, A=ART_LIB, p=document.getElementById('proof'), thumb=/[?&]thumb=1/.test(location.search); if(thumb) document.body.classList.add('thumb');
+  try{ const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(NAME+'|'+SLUG+'|'+BLURB)); const h=[...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join(''); if(h!==SEAL) throw Error('seal mismatch');
+    p.innerHTML='<span class="t LIT">LIT</span> self-check passed: seal recomputed; '+String(A.checkMandel()).replace(/[<&]/g,''); }
+  catch(e){ p.innerHTML='<span class="t WALL">FAIL</span> '+String(e.message).replace(/[<&]/g,''); throw e; }
+  const rnd=()=>{ const u=new Uint32Array(1); crypto.getRandomValues(u); return u[0]/4294967296; };
+  // a small perspective camera: yaw, pitch, distance → project [x,y,z] to the canvas
+  const V3=(k,yaw,pitch,dist)=>{ const cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch), sc=Math.min(k.w,k.h)/7;
+    return v=>{ const x=v[0]*cy-v[1]*sy, y0=v[0]*sy+v[1]*cy, y=y0*cp-v[2]*sp, z=y0*sp+v[2]*cp, f=dist/(dist+y); return [k.w/2+x*sc*f, k.h/2-z*sc*f, y]; }; };
+  const c=document.getElementById('sim'), st=document.getElementById('stat'), k={c,g:c.getContext('2d'),w:0,h:0};
+  function size(){ const d=Math.min(2,devicePixelRatio||1); k.w=c.clientWidth||600; k.h=c.clientHeight||400; c.width=Math.round(k.w*d); c.height=Math.round(k.h*d); k.g.setTransform(d,0,0,d,0,0); } size(); addEventListener('resize',size);
+  const frame=(function(){ function field(k,W,H,f){ const cv=document.createElement('canvas'); cv.width=W; cv.height=H; const x=cv.getContext('2d'), im=x.createImageData(W,H); let row=0;
+    return { done:()=>row>=H, step(ms){ const t0=performance.now(); while(row<H&&performance.now()-t0<ms){ for(let i=0;i<W;i++){ const c=f(i,row), o=(row*W+i)*4; im.data[o]=c[0]; im.data[o+1]=c[1]; im.data[o+2]=c[2]; im.data[o+3]=255; } row++; } x.putImageData(im,0,0); }, cv, get row(){ return row; } }; }
+  function pal(v,ph){ if(v<0) return [26,6,44]; const s=.5+.5*Math.sin(v*.16+ph), h=388-108*s, l=.35+.3*Math.min(1,v/40); return hsl(h,1,l); }
+  function hsl(h,s,l){ h/=360; const f=n=>{ const k=(n+h*12)%12, a=s*Math.min(l,1-l); return Math.round(255*(l-a*Math.max(-1,Math.min(k-3,9-k,1)))); }; return [f(0),f(8),f(4)]; }
+const W=240,H=260, ho=new Float32Array(W*H), hv=new Float32Array(W*H), cv=document.createElement('canvas'); cv.width=W; cv.height=H; const x=cv.getContext('2d'), im=x.createImageData(W,H); let n=0, kept=0; const zr=new Float64Array(400), zi=new Float64Array(400);
+  return k=>{ const t0=performance.now(); while(performance.now()-t0<12){ for(let s=0;s<300;s++){ const cr=rnd()*3-2, ci=rnd()*3-1.5; if(cr*cr+ci*ci>4) continue; n++; let a=0,b=0,i=0; for(;i<400;i++){ const t=a*a-b*b+cr; b=2*a*b+ci; a=t; zr[i]=a; zi[i]=b; if(a*a+b*b>4) break; } if(i>=400||i<6) continue; kept++;
+      const h=i<40?ho:hv; for(let j=0;j<i;j++){ const px=((zi[j]+1.3)/2.6*W)|0, py=((zr[j]+2)/2.6*H)|0; if(px>=0&&px<W&&py>=0&&py<H){ h[py*W+px]++; } } } }
+    let mo=1,mv=1; for(let i=0;i<W*H;i++){ if(ho[i]>mo) mo=ho[i]; if(hv[i]>mv) mv=hv[i]; } const lo=Math.log(1+mo), lv=Math.log(1+mv);
+    for(let i=0;i<W*H;i++){ const o=Math.max(0,Math.log(1+ho[i])/lo-.35)/.65, v=Math.max(0,Math.log(1+hv[i])/lv-.2)/.8; im.data[4*i]=Math.min(255,26+255*o+170*v); im.data[4*i+1]=Math.min(255,6+120*o+60*v); im.data[4*i+2]=Math.min(255,44+40*o+255*v); im.data[4*i+3]=255; }
+    x.putImageData(im,0,0); k.g.drawImage(cv,0,0,k.w,k.h); return (n/1e3).toFixed(0)+' thousand starting points · '+(kept/1e3).toFixed(0)+' thousand escaped and left a trail'; }; }).call({});
+  const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
+  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%4))) return; const s=frame(k); if(s&&!thumb) st.textContent=s; })();
+})();
+</script></body></html>

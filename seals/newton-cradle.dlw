@@ -1,0 +1,1 @@
+{"slug": "newton-cradle", "seal": "a7260a95b4333df6c49d37fdf4098de66cc2a5ef9733faf993f232525b77d186", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

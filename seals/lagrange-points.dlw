@@ -1,0 +1,1 @@
+{"slug": "lagrange-points", "seal": "7def19d9f0e16b85aab099d7f29be6d029a3c1c38ed43e3ad0016d8f0ce149f8", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

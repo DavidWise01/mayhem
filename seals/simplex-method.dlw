@@ -1,0 +1,1 @@
+{"slug": "simplex-method", "seal": "a40aee5831beced66222e8bf0ac9760e35ab4b4d28f0f5d2ae671b6e3739fd6a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

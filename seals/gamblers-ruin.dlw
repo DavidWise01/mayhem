@@ -1,0 +1,1 @@
+{"slug": "gamblers-ruin", "seal": "49a38ba8e6ad7612b0c9c5ef6db48c6b78ff8e37b7c39e90fe30983a292b9e20", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

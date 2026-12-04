@@ -1,0 +1,1 @@
+{"slug": "the-naming-game", "seal": "fba52db163fec163f79053f99432205eefec949f87315011318f41804914ebd3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

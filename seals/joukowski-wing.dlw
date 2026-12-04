@@ -1,0 +1,1 @@
+{"slug": "joukowski-wing", "seal": "479f7ea6b5c9a3ca2f9a61a1e23d72538a14054d6e1b3f72c183de5068b991cd", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "stern-gerlach", "seal": "21c19c1d6c3f1db4b177b76068242135871e51f3a754ae982872094df0b8eed5", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

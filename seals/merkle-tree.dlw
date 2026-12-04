@@ -1,0 +1,1 @@
+{"slug": "merkle-tree", "seal": "ea6d2fbdab4701b8413f8d438df3e6f8e91886b9e0573713bab71199a7537329", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

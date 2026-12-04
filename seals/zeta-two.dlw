@@ -1,0 +1,1 @@
+{"slug": "zeta-two", "seal": "7ce870302ef13962e221a2d6711d42091ca73ea5fc668f4ae3a6a34e6ee5b6be", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

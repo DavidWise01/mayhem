@@ -1,0 +1,1 @@
+{"slug": "newton-basins", "seal": "90dbde1ea77f22fb2a3e6771287c3ee1b4f9adcfff7e0ad1010b7c90ec48b1e6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

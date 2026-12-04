@@ -1,0 +1,1 @@
+{"slug": "prisoners-boxes", "seal": "8477210d455367eac28a49b4f4411e59c42e1f42e4a26f49a83e21bb261adc9d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

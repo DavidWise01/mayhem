@@ -1,0 +1,1 @@
+{"slug": "braess-paradox", "seal": "edb220db7ae5b2c9999848edeff2607bc5e858955653c9f73ca4bae8f26b38f5", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

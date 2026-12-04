@@ -1,0 +1,1 @@
+{"slug": "pagerank", "seal": "cbb361bae232daf19cd2a9afd7ee74022c707897b43d807e7ce1309dd8f7ae56", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

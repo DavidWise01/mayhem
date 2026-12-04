@@ -1,0 +1,1 @@
+{"slug": "buddha-of-escapes", "seal": "eea63ff7ea2644f95adaeb42393373ec8c9b996f8d406e4a60cfcb6d6e5e9aee", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

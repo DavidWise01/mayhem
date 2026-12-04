@@ -1,0 +1,1 @@
+{"slug": "traffic-waves", "seal": "345e33885ef5cb2f3d3594970a4dac43ac2bbe41b3721ee5efef285c908a96d7", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

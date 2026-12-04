@@ -1,0 +1,1 @@
+{"slug": "galton-board", "seal": "1cf30e32bccd99651d964fb79a946d16c4908f50d6960f78cccff7ba54f2d8f2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

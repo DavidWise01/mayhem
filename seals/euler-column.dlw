@@ -1,0 +1,1 @@
+{"slug": "euler-column", "seal": "aaac9ff6e7f324f0ef9a1a855a86e37900683b6626e6464c236b0550b4010df6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

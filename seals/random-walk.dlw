@@ -1,0 +1,1 @@
+{"slug": "random-walk", "seal": "ecda3d35862735291022d3fbe9f45edb99fe83ed4f746d23c0dc4f70f24f3437", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

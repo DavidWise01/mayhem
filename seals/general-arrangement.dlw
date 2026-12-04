@@ -1,0 +1,1 @@
+{"slug": "general-arrangement", "seal": "f089dfe141dc049d20abb2ee341a7b630e64564f975269fdf27e9a6414f866f7", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

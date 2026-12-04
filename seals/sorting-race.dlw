@@ -1,0 +1,1 @@
+{"slug": "sorting-race", "seal": "34e6ab5b0d46de354b148ac6196c4a993dae324c93129042c393395072d918a4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

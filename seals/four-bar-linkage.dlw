@@ -1,0 +1,1 @@
+{"slug": "four-bar-linkage", "seal": "48cdec3ac3090a704adab167aab789fa84105900d1a397ac42b87d4b19ff091b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

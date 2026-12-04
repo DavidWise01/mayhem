@@ -1,0 +1,1 @@
+{"slug": "egyptian-fractions", "seal": "2f08bba2f05e6e70bd3d5159b1d0ed0d6f4537ebf6371119bc694d8e79c28dad", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

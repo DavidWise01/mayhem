@@ -1,0 +1,1 @@
+{"slug": "reiter-snowflake", "seal": "a9a568943a9f3c6f020cb4f141ea576aff91bcad9380c4cff73e5891fae972e5", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

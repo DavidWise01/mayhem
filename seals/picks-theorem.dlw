@@ -1,0 +1,1 @@
+{"slug": "picks-theorem", "seal": "0a56fb9fdfdb385475a60d734e9e47308e72cfe58f4137a88ccbcb5cd1bfa5bf", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "tower-of-hanoi", "seal": "5d58dbb91b07928a100e12d3d30717e4b61f8afbbe07a802a349c4d3063556d4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

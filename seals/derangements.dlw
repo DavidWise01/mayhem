@@ -1,0 +1,1 @@
+{"slug": "derangements", "seal": "cb2f8a34480f9880bad11fbb290209daea1a16fadce307945fb4b7e894e39c1a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

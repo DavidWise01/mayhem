@@ -1,0 +1,1 @@
+{"slug": "vector-clocks", "seal": "239c50b7cfd1234ee5feb9cd182cb57d316adc0200cf5893ba1df5f9b027ad5c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
