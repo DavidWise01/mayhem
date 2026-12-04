@@ -1,0 +1,1 @@
+{"slug": "ramanujan-continued-fraction", "seal": "e6ede141d17441527e8f947caabfb535018566b16c8c65e264d43cac60579379", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

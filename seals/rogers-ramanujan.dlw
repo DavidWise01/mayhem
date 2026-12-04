@@ -1,0 +1,1 @@
+{"slug": "rogers-ramanujan", "seal": "0536379cb137acb2f7fe825ac0dde25bca4f2327e15a1d6a426b66ead52b7b70", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
