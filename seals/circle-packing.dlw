@@ -1,0 +1,1 @@
+{"slug": "circle-packing", "seal": "591df6f93af68c68ed3be1e659f93e85bb2f6bdd1115e20766c3eeee01475b4e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

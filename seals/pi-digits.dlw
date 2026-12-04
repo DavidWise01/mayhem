@@ -1,0 +1,1 @@
+{"slug": "pi-digits", "seal": "50653187f58ee7f3133f29d2b015f358da3f47d80d8e75e3775f4541033ebe67", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

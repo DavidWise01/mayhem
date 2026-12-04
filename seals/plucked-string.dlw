@@ -1,0 +1,1 @@
+{"slug": "plucked-string", "seal": "cb82d799c99d89f4e382978a667408696b259100649795c21c58ee7271853591", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
