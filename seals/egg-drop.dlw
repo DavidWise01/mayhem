@@ -1,0 +1,1 @@
+{"slug": "egg-drop", "seal": "db04da563865f63fafd44074dc754b32c507d3c0a82a5bef190cf6e701292be7", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

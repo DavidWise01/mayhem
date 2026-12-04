@@ -1,0 +1,1 @@
+{"slug": "dragon-curve", "seal": "ec80453f5c95f3bbc21fbad438128b39973ecef37eb7c7a3b8353440c19602a5", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

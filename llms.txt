@@ -2469,3 +2469,22 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 - [Pick's Pin Board](spheres/nouveau/picks-theorem.html): Stretch a rubber band round pins on a board: the area inside is the pins inside plus half the pins on the band, minus one. The page checks 200 random shapes against the shoelace formula.
 - [The Gambler's Ruin](spheres/nouveau/gamblers-ruin.html): Start with $10, bet $1 at a time, stop at $0 or $20. With a fair coin you double up half the time; tilt the odds to 47% and you make it only 23% of the time. Small edges compound.
 - [The Sorting Ants](spheres/nouveau/the-sorting-ants.html): The fifteenth panel frames the other fourteen: each re-proved in turn, a nest of ants sorting two kinds of eggs into piles with no plan and no boss, and a blind colony posing as emergent, rejected.
+
+
+## 2026-12-04 · the Phosphor Room
+- 15 green-phosphor terminal screens (hex 00–0E), each with a generated screen (MODEL), a foraging colony (emergence proved on load, LIT) and a self-checking subject.
+- [The Coupon Collector](spheres/phosphor/coupon-collector.html): Fifty different stickers, one random sticker per packet: you need about 225 packets to complete the album, and the last missing sticker alone costs about fifty.
+- [Nobody Gets Their Own Hat](spheres/phosphor/derangements.html): Hand back hats at random: the chance nobody gets their own is about 37%, almost exactly 1/e, whether there are 8 guests or 8 million.
+- [The Chaos Game](spheres/phosphor/chaos-game.html): Pick a triangle corner at random and jump halfway to it, again and again: the dots never land in the holes, and Sierpiński's triangle appears out of pure chance.
+- [The Dragon Curve](spheres/phosphor/dragon-curve.html): Fold a strip of paper in half over and over, unfold it so every crease is a right angle, and a dragon appears: it never crosses its own path, and the creases follow a one-line rule.
+- [Newton's Cradle](spheres/phosphor/newton-cradle.html): Lift one ball and one flies off the far end; lift two and exactly two fly. Momentum and energy together leave the row no other choice, and a heavier ball in the middle spoils it.
+- [Pólya's Way Home](spheres/phosphor/polya-return.html): A drunk walking at random on a line or a city grid always finds the way home eventually; a lost bird flying at random in three dimensions makes it only about a third of the time.
+- [The Secretary Problem](spheres/phosphor/secretary-problem.html): One hundred applicants in random order, one chance each: watch the first 37, then hire the first who beats them all. You land the very best 37% of the time, and no rule does better.
+- [Eight Perfect Shuffles](spheres/phosphor/perfect-shuffle.html): Cut a deck exactly in half and interleave it perfectly, keeping the top card on top: after eight such shuffles all 52 cards are back in their starting order.
+- [Braess's Paradox](spheres/phosphor/braess-paradox.html): Four thousand drivers, two routes, 65 minutes each. Open a free shortcut and everyone takes it, and now everyone's trip takes 80. Adding a road made traffic worse.
+- [Parrondo's Paradox](spheres/phosphor/parrondo-paradox.html): Two coin games that each slowly lose your money win money when you switch between them at random. The trick is that game B's odds depend on your money, and A shakes it loose.
+- [Lights Out](spheres/phosphor/lights-out.html): Press a light and it flips along with its four neighbours. On the 5 × 5 board exactly a quarter of all patterns can be switched off, and algebra with only 0s and 1s says which.
+- [The Ballot Count](spheres/phosphor/ballot-problem.html): Candidate A wins 60 votes to 40. Counted one by one in random order, the chance A led the whole way is exactly (60 − 40)/(60 + 40): one in five.
+- [Two Eggs, a Hundred Floors](spheres/phosphor/egg-drop.html): Find the highest floor an egg survives with only two eggs: 14 drops always suffice. Start at 14, then 27, 39 and so on, each jump one floor shorter.
+- [The Kruskal Count](spheres/phosphor/kruskal-count.html): Two people secretly pick any of the first ten cards and hop forward by each card's value. About 84% of the time they land on the same last card: their paths almost always merge.
+- [The Termites](spheres/phosphor/the-termites.html): The fifteenth screen runs the other fourteen: each re-proved in turn, sixty termites gathering scattered wood chips into piles with one rule and no plan, and a blind colony posing as emergent, rejected.

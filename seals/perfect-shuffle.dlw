@@ -1,0 +1,1 @@
+{"slug": "perfect-shuffle", "seal": "3f6ff4521019cc39c9f1af2e863bb7e4c92750dadd2143cee3f60a466b0ce732", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
