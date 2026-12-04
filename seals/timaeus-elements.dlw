@@ -1,0 +1,1 @@
+{"slug": "timaeus-elements", "seal": "ac0ac4a9572f75cce3ed8ad7ad5848fc71338963e5565835909d6ddfcc5d2974", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

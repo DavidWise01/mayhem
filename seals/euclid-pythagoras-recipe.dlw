@@ -1,0 +1,1 @@
+{"slug": "euclid-pythagoras-recipe", "seal": "abae1d0b4867900ea56970411362ffa6251a4bc53eb92a43f3f579ad7c342d40", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
