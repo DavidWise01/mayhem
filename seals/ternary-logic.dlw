@@ -1,0 +1,1 @@
+{"slug": "ternary-logic", "seal": "69141f962b89eb34d9615cdd173bde66b1eb91fe9161fe35422b9096194a1624", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

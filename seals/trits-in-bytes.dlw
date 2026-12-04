@@ -1,0 +1,1 @@
+{"slug": "trits-in-bytes", "seal": "7ea870de27eabe236b8f8ee0328712ed671e861528b8f661832970fd9968a4dd", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

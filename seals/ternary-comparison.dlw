@@ -1,0 +1,1 @@
+{"slug": "ternary-comparison", "seal": "eca7b8ffa482a765290ef25ef7b8411efe89bc3db1c2ef8907b54c7f19e010db", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
