@@ -1,0 +1,1 @@
+{"slug": "dividing-by-multiplying", "seal": "3c983df7abda2e12a492fad810f7da4ccda0b9cf101bc9542e99fe882c76fa6f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

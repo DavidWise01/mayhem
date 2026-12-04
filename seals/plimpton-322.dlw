@@ -1,0 +1,1 @@
+{"slug": "plimpton-322", "seal": "b6026e798a8d719500be25382f79115873e384c0a0f4ac10fab00cd47dc95f61", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

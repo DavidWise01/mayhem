@@ -2719,3 +2719,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 - [Trits in Bytes](spheres/setun/trits-in-bytes.html): Five trits have 243 patterns and fit in one byte's 256, so ternary data packs onto binary machines at 99.1% efficiency. That is how Setun programs and emulators live on today's computers.
 - [Two Ways to Write a Half](spheres/setun/two-ways-to-write-a-half.html): Whole numbers have one balanced-ternary spelling, but ½ has two: 0.++++… and 1.−−−−…, the ternary cousin of 0.999… = 1. Those twin spellings sit exactly at the points where rounding must choose.
 - [The Trit War, and the Ledger](spheres/setun/the-trit-war.html): The fourteenth page answers the other thirteen and everything before them: three trit species in a circle of dominance, coexisting in spirals on a grid and collapsing when mixed; a blind colony rejected; and the ledger of every earlier batch.
+
+## 2026-12-04 · Base 60 and the 42 Temple Hymns (chrome; infra; ultra)
+- 13 pages on sexagesimal numbers around Enheduanna (Ur, c. 2285-2250 BCE) plus one (01-14), each with a generated cuneiform tablet imaged in chrome, infrared or ultraviolet false colour; page 14 is the silver of Ur (kinetic exchange model) and carries the cumulative ledger (320 claims, 246 planted faults, 0 unresolved).

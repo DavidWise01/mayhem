@@ -1,0 +1,1 @@
+{"slug": "babylonian-square-root", "seal": "c77f804e2825e8dde29ff0ff46bbf741d3bc0acf0b91c40104d8b8ceb8994ae4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

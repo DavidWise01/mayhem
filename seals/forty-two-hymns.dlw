@@ -1,0 +1,1 @@
+{"slug": "forty-two-hymns", "seal": "79c8855491fb05acce15ed36e75a718f60e134b2bf8403dd4d4ad02e0030c729", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
