@@ -1,0 +1,1 @@
+{"slug": "polya-urn", "seal": "f1a2058bba9493bd21b8002047704825b7228d13fa4f0b0969b053a3264c7ca1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "the-lanes", "seal": "781ebdd9970404ad54ae30e755d80eb1902bc550488b1e9edd4bd1f5c6a04a25", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

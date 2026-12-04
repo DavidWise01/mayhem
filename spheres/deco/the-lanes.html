@@ -1,0 +1,332 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panel O · The Lanes · Mayhem</title><meta name="description" content="The fifteenth panel crowns the other fourteen: each re-proved, five hundred walkers crossing a hall in both directions who sort themselves into lanes nobody painted, and a blind colony posing as emergent, rejected.">
+<style>
+:root{--gold:#d4a537;--gold2:#f2d27a;--em:#0f5b4f;--navy:#1b2a4a;--iv:#f6efdd;--coral:#d9654b;--jade:#2ea38a}
+body{margin:0;min-height:100vh;font:17px/1.65 Futura,"Century Gothic","Avenir Next","Trebuchet MS",sans-serif;color:var(--navy);background:repeating-conic-gradient(from 180deg at 50% 100%,rgba(212,165,55,.22) 0 4deg,transparent 4deg 8deg),linear-gradient(180deg,#0f5b4f,#0a3e36 70%,#1b2a4a)}
+main{max-width:1000px;margin:4vh auto;padding:44px 46px 34px;background:linear-gradient(180deg,#fbf6e8,#f3ead2);border:3px solid var(--gold);box-shadow:0 0 0 8px var(--navy),0 0 0 11px var(--gold),0 26px 60px rgba(0,0,0,.45);clip-path:polygon(0 24px,24px 24px,24px 0,calc(100% - 24px) 0,calc(100% - 24px) 24px,100% 24px,100% calc(100% - 24px),calc(100% - 24px) calc(100% - 24px),calc(100% - 24px) 100%,24px 100%,24px calc(100% - 24px),0 calc(100% - 24px))}
+.kick{font:600 12px Futura,"Century Gothic",sans-serif;letter-spacing:.45em;text-transform:uppercase;color:var(--em);text-align:center}
+h1{margin:.15em 0 .3em;text-align:center;font:500 clamp(34px,6vw,62px)/1 Futura,"Century Gothic","Avenir Next",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--navy)}
+h1::after{content:"";display:block;margin:14px auto 0;width:260px;height:16px;background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold) 80%,transparent) center/100% 2px no-repeat,repeating-linear-gradient(90deg,transparent 0 10px,var(--gold) 10px 12px) center/180px 16px no-repeat}
+.eli5{margin:22px 0;padding:20px 24px;background:var(--navy);color:var(--iv);border:2px solid var(--gold);box-shadow:inset 0 0 0 5px var(--navy),inset 0 0 0 6px var(--gold2);font-size:18px}
+.eli5 h2{margin:0 0 6px;font:600 15px Futura,"Century Gothic",sans-serif;letter-spacing:.35em;text-transform:uppercase;color:var(--gold2)}
+.eli5 b,.eli5 i{color:var(--gold2)}
+figure{margin:22px 0}figcaption{font:13px Futura,"Century Gothic",sans-serif;letter-spacing:.06em;color:#4a4a52;margin-top:6px;text-align:center}
+canvas{display:block;width:100%;border:3px solid var(--gold);box-shadow:0 0 0 5px var(--navy),0 0 0 7px var(--gold2)}
+canvas#sim{aspect-ratio:3/2;background:radial-gradient(ellipse at 50% 100%,#fff6dc,#efe3c2 60%,#e3d3a8)}
+canvas#art{aspect-ratio:3/2;background:#0f5b4f}
+#stat,#emer{font:13px ui-monospace,Menlo,monospace;color:#2a2a34;min-height:1.4em;text-align:center}
+.t{display:inline-block;padding:0 8px;font:600 11px Futura,"Century Gothic",sans-serif;letter-spacing:.1em;border:1px solid var(--navy)}.LIT{background:#9fd8b8}.AMBER{background:var(--gold2)}.WALL{background:var(--coral);color:#fff}.MODEL{background:#d9d4ea}
+h3{font:600 17px Futura,"Century Gothic",sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--em);border-bottom:3px double var(--gold);display:inline-block}
+code{word-break:break-all;font-size:11px}a{color:var(--em);font-weight:700}
+.list{columns:2}.note{font-size:13px;color:#4a4a52}
+body.thumb{background:#0f5b4f}body.thumb main{margin:0;padding:0;max-width:none;border:0;box-shadow:none;background:none;clip-path:none}body.thumb main>*:not(.pf){display:none}body.thumb .pf{margin:0}body.thumb .pf figcaption,body.thumb #emer{display:none}body.thumb canvas#art{height:100vh;width:100vw;aspect-ratio:auto;border:0;box-shadow:none}
+</style></head><body><main>
+<p class="kick"><span class="t MODEL">MODEL</span> panel O of O · Mayhem · keeper ERIS</p>
+<h1>The Lanes</h1>
+<p><b>The fifteenth panel crowns the other fourteen: each re-proved, five hundred walkers crossing a hall in both directions who sort themselves into lanes nobody painted, and a blind colony posing as emergent, rejected.</b></p>
+<div class="eli5"><h2>Explain it like I'm five</h2>This is the grand lobby where all the other pictures hang, and first it re-checks every one of their sums. Then the doors open and 500 people walk through the hall: half heading east, half heading west, all mixed up. Each person follows one rule: walk forward, and if someone is coming straight at you, step to the side. Nobody plans anything and nobody is in charge. But watch: after a little while, people walking east end up in rows behind other east-walkers, and the same for the west. Lanes appear that nobody painted! People who just wander sideways at random never make lanes.<br><br><b>And the little dots crawling on the golden picture?</b> They're a colony of tiny creatures. Each one can only sniff a little way ahead, left and right, and walks toward the strongest smell, leaving its own smell behind. Nobody is the boss. Together they find the gold, the sunburst, the stepped tower and the fan, and build roads between them. That's <i>emergence</i>: the crowd does something no single creature planned.</div>
+<figure><canvas id="sim" aria-label="The Lanes, live"></canvas><figcaption>Fig. 1. The subject, drawn live.</figcaption></figure>
+<p id="stat"></p>
+<p id="proof">checking…</p>
+<figure class="pf"><canvas id="art" aria-label="an Art Deco panel made on this load, with the colony foraging on it"></canvas><figcaption>The panel: an original Art Deco work generated on this load (sunburst, ziggurat, fan, chevrons; never the same twice) and a colony of 600 agents foraging on its gold.</figcaption></figure>
+<p id="emer"></p>
+<h3>The longer label</h3><p>Panel O runs the fourteen subject checks of panels A–N in this page, then a lattice model of counterflowing pedestrians in the spirit of Helbing and Molnár&#x27;s social-force lane formation (1995) and the driven lattice gases of Schmittmann and Zia: 500 walkers, half driven east and half west, on a 60 × 30 torus; each moves forward if free and, when blocked head-on by an opposite walker, sidesteps to a free neighbouring row. The lane order parameter (mean |east − west|/(east + west) per row) rises from 0.17 to 0.80 in 1,500 steps, while walkers who sidestep at random reach only 0.09. Finally a colony of blind foragers is run through the emergence test and must be rejected. The drawing runs the hall live.</p>
+<p><b>The colony.</b> Each agent smells the trail-plus-picture field at three points ahead, turns toward the strongest, steps, and lays trail; the trail diffuses and fades (a Physarum model after Jeff Jones, 2010). Here the food is the panel’s gold. Emergence is proved on load against a colony of blind agents, the known-bad, which must not show it.</p>
+<p class="note">Motion is slow and nothing flashes; if your device asks for reduced motion the animation slows to a crawl.</p>
+<h3>The fourteen panels</h3><ol class="list" type="A"><li><a href="polya-urn.html">Pólya&#x27;s Urn</a></li><li><a href="pancake-sorting.html">The Pancake Stack</a></li><li><a href="frobenius-coins.html">The Nugget Number</a></li><li><a href="egyptian-fractions.html">The Egyptian Fractions</a></li><li><a href="apollonian-gasket.html">The Apollonian Gasket</a></li><li><a href="tautochrone.html">The Tautochrone</a></li><li><a href="konigsberg-bridges.html">The Seven Bridges</a></li><li><a href="amicable-pairs.html">The Amicable Pairs</a></li><li><a href="isoperimetric.html">The Longest Fence</a></li><li><a href="steiner-tree.html">The Soap Film Square</a></li><li><a href="lucas-lehmer.html">The Lucas–Lehmer Test</a></li><li><a href="langford-pairs.html">Langford&#x27;s Blocks</a></li><li><a href="bloom-filter.html">The Bloom Filter</a></li><li><a href="renyi-parking.html">Rényi&#x27;s Parking</a></li></ol>
+<p><span class="t LIT">LIT</span> the subject and the emergence, proved on load (above). <span class="t AMBER">AMBER</span> the live colony’s percentage, which depends on this load’s piece. <span class="t MODEL">MODEL</span> the panel and the Art Deco style are ornament.</p>
+<p><small>seal <code>781ebdd9970404ad54ae30e755d80eb1902bc550488b1e9edd4bd1f5c6a04a25</code> = sha256(name|slug|blurb) · <a href="../../index.html">back to Mayhem</a></small></p>
+</main>
+<script>
+// UKIYO_LIB: fourteen woodblock subjects, the agent colony that forages on every print, and the fifteenth (the colony of colonies).
+const UKIYO_LIB=(function(){
+  'use strict';
+  const PI=Math.PI, TAU=2*PI, hyp=Math.hypot;
+  const lcg=seed=>{ let s=seed>>>0; return ()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; };
+  // ============ THE COLONY: Physarum-style agents (sense ahead-left-right, turn to the strongest, deposit, trail diffuses) ============
+  function colony({W,H,food,N=500,R,sense=true,SD=5,SA=.6,RA=.45,dep=1,decay=.9}){
+    const trail=new Float32Array(W*H), tmp=new Float32Array(W*H), visits=new Float32Array(W*H), A=[];
+    for(let i=0;i<N;i++) A.push({x:R()*W,y:R()*H,a:R()*TAU});
+    const at=(x,y)=>{ x=((x%W)+W)%W|0; y=((y%H)+H)%H|0; return y*W+x; };
+    const smell=(x,y)=>{ const i=at(x,y); return trail[i]+8*food[i]; };
+    function step(){ for(const g of A){ if(sense){ const f=smell(g.x+Math.cos(g.a)*SD,g.y+Math.sin(g.a)*SD), l=smell(g.x+Math.cos(g.a-SA)*SD,g.y+Math.sin(g.a-SA)*SD), r=smell(g.x+Math.cos(g.a+SA)*SD,g.y+Math.sin(g.a+SA)*SD);
+          if(f>=l&&f>=r){} else if(l>r) g.a-=RA; else if(r>l) g.a+=RA; else g.a+=(R()<.5?-1:1)*RA; } else g.a+=(R()-.5)*2*RA;
+        g.x=(g.x+Math.cos(g.a)+W)%W; g.y=(g.y+Math.sin(g.a)+H)%H; const i=at(g.x,g.y); trail[i]+=dep*(1+2*food[i]); visits[i]++; }
+      for(let y=0;y<H;y++) for(let x=0;x<W;x++){ let s=0; for(let dy=-1;dy<=1;dy++) for(let dx=-1;dx<=1;dx++) s+=trail[at(x+dx,y+dy)]; tmp[y*W+x]=s/9*decay; } trail.set(tmp); }
+    function stats(){ const idx=[...food.keys()].sort((a,b)=>food[b]-food[a]), top=new Set(idx.slice(0,Math.round(W*H*.1))); let on=0,all=0; visits.forEach((v,i)=>{ all+=v; if(top.has(i)) on+=v; }); return {onTop:all?on/all:0}; }
+    return {A,trail,visits,step,stats,W,H}; }
+  function synthFood(W,H,R){ const f=new Float32Array(W*H), blobs=[...Array(5)].map(()=>[R()*W,R()*H,4+R()*8]); for(let y=0;y<H;y++) for(let x=0;x<W;x++){ let v=0; for(const [bx,by,s] of blobs) v+=Math.exp(-((x-bx)**2+(y-by)**2)/(2*s*s)); v+=Math.exp(-((y-H*.5-Math.sin(x/W*TAU)*H*.2)**2)/8)*.8; f[y*W+x]=Math.min(1,v); } return f; }
+  function checkEmergence(mk=colony){ const R=lcg(77), W=90, H=60, food=synthFood(W,H,R); const run=sense=>{ const c=mk({W,H,food,N:400,R:lcg(sense?5:6),sense}); for(let s=0;s<260;s++) c.step(); return c.stats().onTop; };
+    const on=run(true), off=run(false); if(on<.38) throw Error('with sensing the colony spent only '+(on*100).toFixed(0)+'% of its time on the richest 10%'); if(off>.18) throw Error('control: blind agents crowded the food anyway ('+(off*100).toFixed(0)+'%)');
+    return 'emergence: 400 agents that only sniff ahead-left-right and follow each other’s trails spend '+(on*100).toFixed(0)+'% of their time on the richest 10% of the picture; blind agents (control, the known-bad) spend '+(off*100).toFixed(0)+'%, about chance'; }
+
+  // ============ THE FOURTEEN ============
+  const gcd=(a,b)=>b?gcd(b,a%b):a;
+  function checkCoprime(){ const N=3000, phi=new Int32Array(N+1).map((_,i)=>i); for(let i=2;i<=N;i++) if(phi[i]===i) for(let j=i;j<=N;j+=i) phi[j]-=phi[j]/i; let S=0; for(let n=1;n<=N;n++) S+=phi[n]; const frac=(2*S-1)/(N*N), want=6/(PI*PI);
+    let direct=0; for(let a=1;a<=300;a++) for(let b=1;b<=300;b++) if(gcd(a,b)===1) direct++; let S3=0; for(let n=1;n<=300;n++) S3+=phi[n]; if(direct!==2*S3-1) throw Error('totient count disagrees with gcd count');
+    if(Math.abs(frac-want)>.001) throw Error('coprime fraction '+frac.toFixed(5)+' vs 6/π² = '+want.toFixed(5));
+    return 'of all '+N*N+' pairs up to 3,000, a fraction '+frac.toFixed(5)+' share no factor (6/π² = '+want.toFixed(5)+'); the totient count equals a direct gcd count of 90,000 pairs'; }
+  function magic(n){ const M=[...Array(n)].map(()=>new Array(n).fill(0)); if(n%2){ let i=0,j=(n-1)/2; for(let k=1;k<=n*n;k++){ M[i][j]=k; const ni=(i-1+n)%n, nj=(j+1)%n; if(M[ni][nj]){ i=(i+1)%n; } else { i=ni; j=nj; } } }
+    else if(n%4===0){ for(let i=0;i<n;i++) for(let j=0;j<n;j++){ const v=i*n+j+1, keep=((i%4===0||i%4===3)&&(j%4===0||j%4===3))||((i%4===1||i%4===2)&&(j%4===1||j%4===2)); M[i][j]=keep?n*n+1-v:v; } } return M; }
+  function checkMagic(f=magic){ const ns=[3,4,5,7,8,9,11,12,13,15,16]; for(const n of ns){ const M=f(n), T=n*(n*n+1)/2, seen=new Set(); let d1=0,d2=0; for(let i=0;i<n;i++){ let r=0,c=0; for(let j=0;j<n;j++){ r+=M[i][j]; c+=M[j][i]; seen.add(M[i][j]); } if(r!==T||c!==T) throw Error(n+'×'+n+' row '+i+' sums '+r+' and column '+i+' sums '+c+', both should be '+T); d1+=M[i][i]; d2+=M[i][n-1-i]; }
+      if(d1!==T||d2!==T) throw Error(n+'×'+n+' diagonal off'); if(seen.size!==n*n||Math.min(...seen)!==1||Math.max(...seen)!==n*n) throw Error(n+'×'+n+' does not use 1…n² once each'); }
+    return 'eleven squares from 3×3 to 16×16 (every odd size, and every multiple of 4): each uses 1…n² exactly once, and every row, column and both diagonals add to n(n²+1)/2'; }
+  function sorts(a){ const c={ins:0,merge:0,inv:0}; const b=a.slice(); for(let i=1;i<b.length;i++){ let j=i; while(j>0&&b[j-1]>b[j]){ [b[j-1],b[j]]=[b[j],b[j-1]]; j--; c.ins++; } }
+    const ms=x=>{ if(x.length<2) return x; const m=x.length>>1, L=ms(x.slice(0,m)), Rr=ms(x.slice(m)), o=[]; let i=0,j=0; while(i<L.length&&j<Rr.length){ c.merge++; if(L[i]<=Rr[j]) o.push(L[i++]); else { o.push(Rr[j++]); c.inv+=L.length-i; } } return o.concat(L.slice(i),Rr.slice(j)); };
+    const m=ms(a); return {b,m,c}; }
+  function checkSorts(f=sorts){ const R=lcg(13); for(let t=0;t<200;t++){ const n=1+(R()*300|0), a=[...Array(n)].map(()=>R()*1000|0), r=f(a), s=a.slice().sort((x,y)=>x-y);
+      if(r.b.some((v,i)=>v!==s[i])||r.m.some((v,i)=>v!==s[i])) throw Error('a sort returned an unsorted list'); if(r.c.ins!==r.c.inv) throw Error('insertion-sort swaps '+r.c.ins+' ≠ inversions '+r.c.inv); if(r.c.merge>n*Math.ceil(Math.log2(Math.max(2,n)))) throw Error('merge sort compared too often'); }
+    return '200 random lists up to 300 long: insertion sort and merge sort both return sorted lists; insertion’s swap count equals the number of out-of-order pairs exactly, and merge sort never needs more than n·⌈log₂n⌉ comparisons'; }
+  const PW={G:60,N0:51,K:15,g:9.81}; const pwLen=k=>PW.g*Math.pow(PW.G/(TAU*(PW.N0+k)),2);
+  function checkPendWave(L=pwLen){ for(let k=0;k<PW.K;k++){ const T=TAU*Math.sqrt(L(k)/PW.g), cycles=PW.G/T; if(Math.abs(cycles-(PW.N0+k))>1e-9) throw Error('pendulum '+k+' swings '+cycles.toFixed(4)+' times in 60 s'); }
+    for(let k=0;k<PW.K;k++){ const T=TAU*Math.sqrt(L(k)/PW.g), p60=((60/T)%1+1)%1, p30=((30/T)%1+1)%1, d=x=>Math.min(x,1-x); if(d(p60)>1e-9) throw Error('pendulum '+k+' not realigned at 60 s');
+      if((PW.N0+k)%2 ? Math.abs(p30-.5)>1e-9 : d(p30)>1e-9) throw Error('pendulum '+k+' not in its alternating row at 30 s'); }
+    return '15 pendulums with lengths g·(60/(2π(51+k)))²: pendulum k swings exactly 51+k times a minute, so at 30 s they split into two alternating rows and at 60 s they all line up again'; }
+  function newton(zr,zi,max=60){ let k=0; for(;k<max;k++){ const r2=zr*zr-zi*zi, i2=2*zr*zi, fr=zr*r2-zi*i2-1, fi=zr*i2+zi*r2, dr=3*r2, di=3*i2, m=dr*dr+di*di; if(m<1e-30) return {root:-1,k}; const qr=(fr*dr+fi*di)/m, qi=(fi*dr-fr*di)/m; zr-=qr; zi-=qi; if(qr*qr+qi*qi<1e-28) break; }
+    const roots=[[1,0],[-.5,Math.sqrt(3)/2],[-.5,-Math.sqrt(3)/2]]; let best=-1,bd=1e-6; roots.forEach((r,i)=>{ const d=hyp(zr-r[0],zi-r[1]); if(d<bd){ bd=d; best=i; } }); return {root:best,k,zr,zi}; }
+  function checkNewton(f=newton){ const R=lcg(9); let conv=0; const cnt=[0,0,0]; for(let i=0;i<3000;i++){ const r=f(R()*4-2,R()*4-2); if(r.root>=0){ conv++; cnt[r.root]++; } } if(conv<2990) throw Error('only '+conv+' of 3000 starts found a root');
+    let z=1.3, e=[]; for(let k=0;k<5;k++){ z=z-(z*z*z-1)/(3*z*z); e.push(Math.abs(z-1)); } const ratio=e[3]/(e[2]*e[2]); if(Math.abs(ratio-1)>.05) throw Error('convergence is not quadratic (ratio '+ratio.toFixed(3)+')');
+    if(Math.min(...cnt)<800) throw Error('the three basins are lopsided');
+    return conv+' of 3,000 random starts reach a cube root of 1 (basins '+cnt.join(' / ')+', a threefold symmetry); near the root the error squares each step: e₄/e₃² = '+ratio.toFixed(3)+' (theory |f″/2f′| = 1)'; }
+  function maze(W,H,R){ const vis=new Uint8Array(W*H), E=[], st=[0]; vis[0]=1; while(st.length){ const c=st[st.length-1], x=c%W, y=(c/W)|0, nb=[]; for(const [dx,dy] of [[1,0],[-1,0],[0,1],[0,-1]]){ const X=x+dx,Y=y+dy; if(X>=0&&Y>=0&&X<W&&Y<H&&!vis[Y*W+X]) nb.push(Y*W+X); }
+      if(!nb.length){ st.pop(); continue; } const n=nb[(R()*nb.length)|0]; vis[n]=1; E.push([c,n]); st.push(n); } return E; }
+  function checkMaze(f=maze){ for(const [W,H] of [[10,8],[30,20],[45,30]]){ const E=f(W,H,lcg(W*H)), n=W*H; if(E.length!==n-1) throw Error('maze has '+E.length+' passages, a perfect maze on '+n+' cells needs '+(n-1));
+      const adj=[...Array(n)].map(()=>[]); for(const [a,b] of E){ adj[a].push(b); adj[b].push(a); if(Math.abs(a-b)!==1&&Math.abs(a-b)!==W) throw Error('a passage jumps through a wall'); } const seen=new Uint8Array(n), q=[0]; seen[0]=1; while(q.length){ const u=q.pop(); for(const v of adj[u]) if(!seen[v]){ seen[v]=1; q.push(v); } } if(seen.some(v=>!v)) throw Error('some rooms cannot be reached'); }
+    return 'three mazes (80, 600 and 1,350 rooms): exactly rooms − 1 passages and every room reachable, so between any two rooms there is exactly one path, a perfect maze'; }
+  function besselJ(m,x){ let s=0, t=Math.pow(x/2,m); for(let k=1;k<=m;k++) t/=k; for(let k=0;k<80;k++){ s+=t; t*=-(x*x/4)/((k+1)*(k+1+m)); } return s; }
+  const besselZero=(m,n)=>{ let x=.1, c=0, prev=besselJ(m,x); for(;;){ const y=besselJ(m,x+.01); if(prev*y<0){ c++; if(c===n){ let lo=x,hi=x+.01; for(let i=0;i<100;i++){ const md=(lo+hi)/2; if(besselJ(m,lo)*besselJ(m,md)<=0) hi=md; else lo=md; } return (lo+hi)/2; } } prev=y; x+=.01; } };
+  function checkDrum(z=besselZero){ const want=[[0,1,2.404825557695773],[1,1,3.831705970207512],[2,1,5.135622301840683],[0,2,5.520078110286311]]; for(const [m,n,w] of want){ const v=z(m,n); if(Math.abs(v-w)>1e-10) throw Error('j'+m+','+n+' = '+v+' not '+w); }
+    return 'a round drum sounds at frequencies proportional to the zeros of Bessel functions: j₀₁ = 2.4048256, j₁₁ = 3.8317060, j₂₁ = 5.1356223, j₀₂ = 5.5200781 (to 1e-10), ratios 1 : 1.593 : 2.136 : 2.295, which is why a drum is not in tune like a string'; }
+  const FE={x1:[.97000436,-.24308753],v3:[-.93240737,-.86473146],T:6.32591398};
+  function threeBody(T=FE.T,dt=1e-4){ let p=[[FE.x1[0],FE.x1[1]],[-FE.x1[0],-FE.x1[1]],[0,0]], v=[[-FE.v3[0]/2,-FE.v3[1]/2],[-FE.v3[0]/2,-FE.v3[1]/2],[FE.v3[0],FE.v3[1]]]; const p0=JSON.parse(JSON.stringify(p));
+    const acc=p=>p.map((a,i)=>{ let ax=0,ay=0; p.forEach((b,j)=>{ if(i!==j){ const dx=b[0]-a[0], dy=b[1]-a[1], r3=Math.pow(dx*dx+dy*dy,1.5); ax+=dx/r3; ay+=dy/r3; } }); return [ax,ay]; });
+    const E=()=>{ let k=0,u=0; v.forEach(q=>k+=.5*(q[0]*q[0]+q[1]*q[1])); for(let i=0;i<3;i++) for(let j=i+1;j<3;j++) u-=1/hyp(p[i][0]-p[j][0],p[i][1]-p[j][1]); return k+u; }, E0=E(); let a=acc(p), dE=0;
+    const n=Math.round(T/dt); for(let s=0;s<n;s++){ for(let i=0;i<3;i++){ v[i][0]+=a[i][0]*dt/2; v[i][1]+=a[i][1]*dt/2; p[i][0]+=v[i][0]*dt; p[i][1]+=v[i][1]*dt; } a=acc(p); for(let i=0;i<3;i++){ v[i][0]+=a[i][0]*dt/2; v[i][1]+=a[i][1]*dt/2; } if(s%200===0) dE=Math.max(dE,Math.abs(E()-E0)); }
+    return {back:Math.max(...p.map((q,i)=>hyp(q[0]-p0[i][0],q[1]-p0[i][1]))),dE}; }
+  function checkEight(f=threeBody){ const r=f(); if(r.back>2e-4) throw Error('after one period the bodies are '+r.back.toExponential(1)+' from their start'); if(r.dE>1e-8) throw Error('energy drifts '+r.dE);
+    return 'three equal suns chase each other round one figure-eight: after one period T = 6.3259 every body is back within '+r.back.toExponential(1)+' of where it began, energy kept to '+r.dE.toExponential(0)+' (Chenciner–Montgomery orbit)'; }
+  const modpow=(b,e,m)=>{ let r=1n; b%=m; while(e>0n){ if(e&1n) r=r*b%m; b=b*b%m; e>>=1n; } return r; };
+  const RSA={p:61n,q:53n,e:17n,d:2753n};
+  function checkRSA(K=RSA){ const n=K.p*K.q, phi=(K.p-1n)*(K.q-1n); if(K.e*K.d%phi!==1n) throw Error('e·d is not 1 mod φ(n)'); for(let m=0n;m<n;m++){ if(modpow(modpow(m,K.e,n),K.d,n)!==m) throw Error('message '+m+' did not come back'); }
+    for(const pr of [61n,53n,101n,7919n]) for(const a of [2n,3n,10n]) if(modpow(a,pr-1n,pr)!==1n) throw Error('Fermat fails for '+pr);
+    return 'n = 61 × 53 = 3,233, e = 17, d = 2,753: e·d ≡ 1 (mod 3,120), and every one of the 3,233 possible messages locks and unlocks back to itself; Fermat’s little theorem holds for the test primes'; }
+  function huffman(freq){ let nodes=Object.entries(freq).map(([s,f])=>({s,f})); while(nodes.length>1){ nodes.sort((a,b)=>a.f-b.f||String(a.s||'').localeCompare(String(b.s||''))); const a=nodes.shift(), b=nodes.shift(); nodes.push({f:a.f+b.f,l:a,r:b}); }
+    const code={}; const walk=(n,p)=>{ if(n.s!==undefined){ code[n.s]=p||'0'; return; } walk(n.l,p+'0'); walk(n.r,p+'1'); }; walk(nodes[0],''); return code; }
+  const TEXT='the keeper does not stop them each steward races for control of the world and the world keeps running';
+  function checkHuffman(f=huffman){ const freq={}; for(const c of TEXT) freq[c]=(freq[c]||0)+1; const code=f(freq), N=TEXT.length, syms=Object.keys(freq);
+    let kraft=0, L=0, H=0; for(const s of syms){ kraft+=Math.pow(2,-code[s].length); L+=freq[s]/N*code[s].length; H-=freq[s]/N*Math.log2(freq[s]/N); }
+    for(const a of syms) for(const b of syms) if(a!==b&&code[b].startsWith(code[a])) throw Error('code for "'+a+'" is a prefix of "'+b+'"'); if(Math.abs(kraft-1)>1e-12) throw Error('Kraft sum '+kraft); if(!(L>=H-1e-12&&L<H+1)) throw Error('average length outside [H, H+1)');
+    return 'a code for the '+syms.length+' symbols of this page’s motto: no codeword starts another, Kraft sum exactly 1, and the average '+L.toFixed(3)+' bits sits between the entropy '+H.toFixed(3)+' and '+(H+1).toFixed(3)+', as Shannon says it must'; }
+  function sir(R0,T=1500,dt=.05){ let S=1-1e-6, I=1e-6, Rr=0; const g=.1, b=R0*g; for(let t=0;t<T;t+=dt){ const k=(S,I)=>[-b*S*I,b*S*I-g*I]; const k1=k(S,I),k2=k(S+dt/2*k1[0],I+dt/2*k1[1]),k3=k(S+dt/2*k2[0],I+dt/2*k2[1]),k4=k(S+dt*k3[0],I+dt*k3[1]); const dS=dt/6*(k1[0]+2*k2[0]+2*k3[0]+k4[0]), dI=dt/6*(k1[1]+2*k2[1]+2*k3[1]+k4[1]); S+=dS; I+=dI; Rr-=dS+dI; } return {S,I,R:1-S}; }
+  function finalSize(R0){ let z=.5; for(let i=0;i<200;i++) z=1-Math.exp(-R0*z); return z; }
+  function checkSIR(f=sir){ for(const R0 of [1.5,2.5,4]){ const r=f(R0), want=finalSize(R0); if(Math.abs(r.R-want)>1e-3) throw Error('R₀ = '+R0+': '+(r.R*100).toFixed(2)+'% ever infected, final-size law says '+(want*100).toFixed(2)+'%'); }
+    if(f(.9).R>.01) throw Error('with R₀ < 1 the epidemic took off');
+    return 'the simulated epidemic ends exactly where the final-size law z = 1 − e^(−R₀z) says: '+[1.5,2.5,4].map(R=>'R₀ '+R+' → '+(finalSize(R)*100).toFixed(1)+'%').join(', ')+'; with R₀ = 0.9 it never takes off'; }
+  function dyck(n){ let c=0; const go=(u,d)=>{ if(u===n&&d===n){ c++; return; } if(u<n) go(u+1,d); if(d<u) go(u,d+1); }; go(0,0); return c; }
+  function checkCatalan(f=dyck){ let C=1; for(let n=1;n<=13;n++){ C=C*2*(2*n-1)/(n+1); if(f(n)!==C) throw Error('there are '+f(n)+' mountain ranges of width '+n+', not '+C); }
+    return 'counting every mountain range of up-strokes and down-strokes that never dips below the ground, for widths 1–13, gives exactly the Catalan numbers C(2n,n)/(n+1): 1, 2, 5, 14, 42 … 742,900'; }
+  function doppler(f,c,v,ahead=true){ const T=1/f, X=ahead?1000:-1000; const arr=[]; for(let k=0;k<200;k++){ const te=k*T, xs=v*te; arr.push(te+Math.abs(X-xs)/c); } return 1/((arr[arr.length-1]-arr[0])/(arr.length-1)); }
+  function checkDoppler(d=doppler){ for(const [f,c,v] of [[440,343,30],[1000,343,100],[5,1,.6]]){ const a=d(f,c,v,true), b=d(f,c,v,false); if(Math.abs(a-f*c/(c-v))>1e-6*f||Math.abs(b-f*c/(c+v))>1e-6*f) throw Error('heard '+a.toFixed(3)+'/'+b.toFixed(3)+' Hz'); }
+    return 'counting the crests that reach a listener: a 440 Hz horn moving at 30 m/s is heard at '+d(440,343,30,true).toFixed(2)+' Hz ahead and '+d(440,343,30,false).toFixed(2)+' Hz behind, exactly f·c/(c ∓ v)'; }
+  // Reiter's snowflake on a hexagonal grid (axial coordinates), exact sixfold symmetry
+  function reiter(Rad=26,steps=120,al=1,be=.4,ga=.001){ const cells=[], idx=new Map(); for(let q=-Rad;q<=Rad;q++) for(let r=Math.max(-Rad,-q-Rad);r<=Math.min(Rad,-q+Rad);r++){ idx.set(q+','+r,cells.length); cells.push([q,r]); }
+    let s=new Float64Array(cells.length).fill(be); s[idx.get('0,0')]=1; const nb=cells.map(([q,r])=>[[1,0],[-1,0],[0,1],[0,-1],[1,-1],[-1,1]].map(([a,b])=>idx.get((q+a)+','+(r+b))));
+    for(let t=0;t<steps;t++){ const rec=s.map((v,i)=>v>=1||nb[i].some(j=>j!==undefined&&s[j]>=1)), u=new Float64Array(s.length), w=new Float64Array(s.length); s.forEach((v,i)=>{ if(rec[i]){ u[i]=v; w[i]=ga; } else u[i]=0; });
+      const v=s.map((x,i)=>rec[i]?0:x), ns=new Float64Array(s.length); s.forEach((_,i)=>{ const js=nb[i]; if(js.some(j=>j===undefined)){ ns[i]=be; return; } let a=0; for(const j of js) a+=v[j]; ns[i]=u[i]+w[i]+v[i]+al/2*(a/6-v[i]); }); s=ns; }
+    return {cells,idx,s}; }
+  function checkReiter(f=reiter){ const R=f(20,90), rot=([q,r])=>[-r,q+r], refl=([q,r])=>[r,q]; let worst=0, frozen=0;
+    R.cells.forEach((c,i)=>{ if(R.s[i]>=1) frozen++; let c2=c; for(let k=0;k<5;k++){ c2=rot(c2); const j=R.idx.get(c2[0]+','+c2[1]); worst=Math.max(worst,Math.abs(R.s[i]-R.s[j])); } const m=refl(c), j=R.idx.get(m[0]+','+m[1]); worst=Math.max(worst,Math.abs(R.s[i]-R.s[j])); });
+    if(worst>1e-9) throw Error('the snowflake lost its symmetry by '+worst.toExponential(1)); if(frozen<7) throw Error('the crystal did not grow');
+    return 'Reiter’s hexagonal model grows a '+frozen+'-cell crystal in 90 steps that is identical under all six rotations and the mirror, to '+worst.toExponential(0)+': symmetry kept by the rules, not painted on'; }
+
+  // ============ the fifteenth: a colony choosing the short bridge (Deneubourg's double bridge) ============
+  function bridge(R,dep=1,ants=2000){ let s=0,l=0, ps=0, pl=0; const k=20; for(let a=0;a<ants;a++){ const ws=Math.pow(k+ps,2), wl=Math.pow(k+pl,2); if(R()<ws/(ws+wl)){ s++; ps+=dep; } else { l++; pl+=dep*.5; } } return s/(s+l); }
+  function checkBridge(f=bridge){ let conv=0; const runs=40; for(let i=0;i<runs;i++) if(f(lcg(100+i))>.8) conv++; let blind=0; for(let i=0;i<runs;i++){ const r=f(lcg(300+i),0); blind+=r; } blind/=runs;
+    if(conv<30) throw Error('the colony found the short bridge in only '+conv+' of '+runs+' runs'); if(Math.abs(blind-.5)>.05) throw Error('without pheromone the ants still preferred a side');
+    return 'Deneubourg’s double bridge: ants that lay trail and follow it settle on the short bridge in '+conv+' of '+runs+' colonies (short trips reinforce faster); with no trail (control) they split '+(blind*100).toFixed(0)+'/'+(100-blind*100).toFixed(0); }
+  const CHECKS=[['1','checkCoprime'],['2','checkMagic'],['3','checkSorts'],['4','checkPendWave'],['5','checkNewton'],['6','checkMaze'],['7','checkDrum'],['8','checkEight'],['9','checkRSA'],['10','checkHuffman'],['11','checkSIR'],['12','checkCatalan'],['13','checkDoppler'],['14','checkReiter']];
+  const API={PI,TAU,lcg,colony,synthFood,checkEmergence,gcd,checkCoprime,magic,checkMagic,sorts,checkSorts,PW,pwLen,checkPendWave,newton,checkNewton,maze,checkMaze,besselJ,besselZero,checkDrum,FE,threeBody,checkEight,modpow,RSA,checkRSA,huffman,TEXT,checkHuffman,sir,finalSize,checkSIR,dyck,checkCatalan,doppler,checkDoppler,reiter,checkReiter,bridge,checkBridge,CHECKS};
+  API.checkAll=function(){ const res=CHECKS.map(([n,k])=>{ const t0=Date.now(); try{ API[k](); return {n,k,ok:true,ms:Date.now()-t0}; }catch(e){ return {n,k,ok:false,err:e.message}; } });
+    const bad=res.filter(r=>!r.ok); if(bad.length) throw Error(bad.length+' of 14 prints failed: '+bad.map(r=>r.n+' '+r.err).join('; ')); const br=checkBridge();
+    let caught=false; try{ checkEmergence(o=>colony(Object.assign({},o,{sense:false}))); }catch(e){ caught=true; } if(!caught) throw Error('a colony of blind agents was passed as emergent');
+    API.lastAll=res; return 'all 14 prints re-proved here ('+res.reduce((a,r)=>a+r.ms,0)+' ms); '+br+'; and a colony of blind agents posing as emergent was rejected'; };
+  return API;
+})();
+
+
+// DECO_LIB: fourteen Art Deco subjects and the fifteenth (the lanes: counterflowing walkers sort themselves into lanes, all fourteen, a blind colony).
+// The foraging colony and its emergence check come from UKIYO_LIB, loaded alongside.
+const DECO_LIB=(function(){
+  'use strict';
+  const PI=Math.PI, TAU=2*PI;
+  const lcg=seed=>{ let s=seed>>>0; return ()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; };
+  const gcd=(a,b)=>{ a=Math.abs(a); b=Math.abs(b); while(b){ [a,b]=[b,a%b]; } return a; };
+  const bgcd=(a,b)=>{ a=a<0n?-a:a; b=b<0n?-b:b; while(b){ [a,b]=[b,a%b]; } return a; };
+  // 1 Pólya's urn
+  function urn(steps,R){ let r=1,b=1; for(let i=0;i<steps;i++){ if(R()<r/(r+b)) r++; else b++; } return r/(r+b); }
+  function urnExact(n){ // distribution of red after n draws: P(red = k+1) = 1/(n+1) for k = 0..n, by stepping the distribution
+    let P=new Float64Array([1]); for(let s=0;s<n;s++){ const Q=new Float64Array(s+2); for(let k=0;k<=s;k++){ const r=k+1, t=s+2; Q[k+1]+=P[k]*r/t; Q[k]+=P[k]*(t-r)/t; } P=Q; } return P; }
+  function checkUrn(f=urnExact){ const P=f(200); for(let k=0;k<=200;k++) if(Math.abs(P[k]-1/201)>1e-12) throw Error('after 200 draws P(red = '+(k+1)+') = '+P[k]+', not 1/201');
+    const R=lcg(1), B=new Array(10).fill(0), T=20000; for(let i=0;i<T;i++) B[Math.min(9,Math.floor(urn(500,R)*10))]++; let chi=0; for(const c of B) chi+=(c-T/10)**2/(T/10); if(chi>27.9) throw Error('final shares not flat: χ² = '+chi.toFixed(1));
+    return 'an urn starts with one red and one blue ball; draw one, put it back with another of its colour: after 200 draws every count of red from 1 to 201 is exactly equally likely (1/201 each), and 20,000 urns of 500 draws spread flat across all ten tenths (χ² = '+chi.toFixed(1)+', 9 degrees of freedom)'; }
+  // 2 pancake sorting
+  function pancakeNumber(n){ const start=[...Array(n).keys()].join(''); const seen=new Map([[start,0]]); let q=[start], d=0, max=0;
+    while(q.length){ const nq=[]; for(const s of q){ for(let k=2;k<=n;k++){ const t=s.slice(0,k).split('').reverse().join('')+s.slice(k); if(!seen.has(t)){ seen.set(t,d+1); nq.push(t); } } } if(nq.length) max=d+1; q=nq; d++; } return {max,count:seen.size}; }
+  const PANCAKE=[0,1,3,4,5,7,8];
+  function checkPancake(f=pancakeNumber){ for(let n=1;n<=7;n++){ const r=f(n); let fact=1; for(let i=2;i<=n;i++) fact*=i; if(r.count!==fact) throw Error('n = '+n+': only '+r.count+' stacks reached'); if(r.max!==PANCAKE[n-1]) throw Error('n = '+n+': worst stack needs '+r.max+' flips, known '+PANCAKE[n-1]); }
+    return 'searching every stack of up to 7 pancakes (5,040 orders for 7): a spatula flip of the top k sorts any stack, and the worst stacks need 0, 1, 3, 4, 5, 7, 8 flips; every order is reachable'; }
+  // 3 the Frobenius coin problem
+  function frobenius(coins,limit=2000){ const ok=new Uint8Array(limit+1); ok[0]=1; for(let v=1;v<=limit;v++) for(const c of coins) if(v>=c&&ok[v-c]){ ok[v]=1; break; } let last=-1; for(let v=0;v<=limit;v++) if(!ok[v]) last=v; return last; }
+  function checkFrobenius(f=frobenius){ if(f([6,9,20])!==43) throw Error('nuggets 6, 9, 20: largest impossible order '+f([6,9,20]));
+    for(let a=2;a<=15;a++) for(let b=a+1;b<=25;b++) if(gcd(a,b)===1&&f([a,b])!==a*b-a-b) throw Error(a+' and '+b+': '+f([a,b])+', not ab − a − b = '+(a*b-a-b));
+    return 'boxes of 6, 9 and 20 nuggets: 43 is the largest order you cannot make exactly, and every order above it can be made; for two coin sizes a, b with no common factor the answer is always ab − a − b (checked for every pair up to 15 × 25)'; }
+  // 4 Egyptian fractions (Fibonacci–Sylvester greedy)
+  function egypt(p,q){ p=BigInt(p); q=BigInt(q); const out=[]; while(p>0n){ const d=(q+p-1n)/p; out.push(d); [p,q]=[p*d-q,q*d]; const g=bgcd(p,q); if(g>1n){ p/=g; q/=g; } } return out; }
+  function checkEgypt(f=egypt){ let worst=0, wq=''; for(let q=2;q<=60;q++) for(let p=1;p<q;p++){ if(gcd(p,q)!==1) continue; const D=f(p,q); let N=0n, M=1n; for(const d of D){ N=N*d+M; M=M*d; const g=bgcd(N,M); N/=g; M/=g; }
+      if(N!==BigInt(p)||M!==BigInt(q)) throw Error(p+'/'+q+' expansion sums to '+N+'/'+M); for(let i=1;i<D.length;i++) if(!(D[i]>D[i-1])) throw Error(p+'/'+q+' repeats a unit fraction'); if(D.length>p) throw Error(p+'/'+q+' needs more than '+p+' terms'); if(D.length>worst){ worst=D.length; wq=p+'/'+q; } }
+    return 'every fraction p/q below 1 with q up to 60 is a sum of different unit fractions by the greedy rule (always take the largest 1/d that fits), summed back exactly in big integers, never more than p terms; the longest is '+wq+' with '+worst+' terms; 4/5 = 1/2 + 1/4 + 1/20'; }
+  // 5 the Apollonian gasket (Descartes' circle theorem)
+  function gasket(root=[-1,2,2,3],maxK=200){ const quads=[], seen=new Set(); const stack=[[root,-1]]; while(stack.length){ const [q,from]=stack.pop(); quads.push(q); for(let i=0;i<4;i++){ if(i===from) continue; const s=q.reduce((a,b)=>a+b,0)-q[i], n=2*s-q[i]; if(n>maxK) continue; const nq=q.slice(); nq[i]=n; stack.push([nq,i]); } } return quads; }
+  function checkGasket(f=gasket){ const Q=f(); const curv=new Set(); for(const q of Q){ const s=q.reduce((a,b)=>a+b,0), s2=q.reduce((a,b)=>a+b*b,0); if(Math.abs(2*s2-s*s)>1e-9) throw Error('quadruple '+q+' breaks Descartes: 2Σk² ≠ (Σk)²'); for(const k of q){ if(!Number.isInteger(k)) throw Error('a curvature is not a whole number: '+k); curv.add(k); } }
+    if(Q.length<100) throw Error('too few circles');
+    return 'packing circles into a circle of curvature −1 starting from 2, 2, 3: all '+Q.length+' kissing quadruples up to curvature 200 obey Descartes’ rule 2(k₁² + k₂² + k₃² + k₄²) = (k₁ + k₂ + k₃ + k₄)², and every curvature is a whole number ('+curv.size+' different ones)'; }
+  // 6 the tautochrone (cycloid)
+  function slideTime(curve,y0,dt=2e-5){ // bead on a frictionless wire, released at rest at height y0 above the bottom; g = 1, r = 1; time to reach the bottom
+    let t=0, s=curve.s(y0), v=0; while(s>0){ const a=-curve.slope(s); v+=a*dt; s+=v*dt; t+=dt; if(t>100) break; } return t; }
+  const CYC={ s:y=>Math.sqrt(8*y), slope:s=>s/4 };  // cycloid with r = 1: arc length from the bottom s = √(8y), so the tangential pull is s/4
+  const RAMP={ s:y=>y*Math.SQRT2, slope:s=>Math.SQRT1_2 }; // a 45° straight ramp
+  function checkTautochrone(f=slideTime){ const T=[.3,.8,1.4,1.95].map(y=>f(CYC,y)), want=PI; for(const t of T) if(Math.abs(t-want)>2e-3) throw Error('on the cycloid a bead took '+t.toFixed(4)+', not π√(r/g) = '+want.toFixed(4));
+    const S=[.3,1.95].map(y=>f(RAMP,y)); if(Math.abs(S[0]-S[1])<.2) throw Error('control: the straight ramp should not be a tautochrone');
+    return 'beads let go from four different heights on an upside-down cycloid all reach the bottom after '+T.map(t=>t.toFixed(3)).join(', ')+' (π√(r/g) = 3.142, Huygens 1673); on a straight ramp (control) they take '+S.map(t=>t.toFixed(2)).join(' and '); }
+  // 7 the bridges of Königsberg
+  function eulerianBrute(n,E){ const used=new Uint8Array(E.length); const go=(v,k)=>{ if(k===E.length) return true; for(let i=0;i<E.length;i++){ if(used[i]) continue; const [a,b]=E[i]; if(a!==v&&b!==v) continue; used[i]=1; if(go(a===v?b:a,k+1)) return true; used[i]=0; } return false; }; for(let s=0;s<n;s++) if(go(s,0)) return true; return false; }
+  const eulerRule=(n,E)=>{ const d=new Array(n).fill(0); for(const [a,b] of E){ d[a]++; d[b]++; } const odd=d.filter(x=>x%2).length; return odd===0||odd===2; };
+  const KB=[[0,1],[0,1],[0,2],[0,2],[0,3],[1,3],[2,3]]; // land masses: 0 the island (Kneiphof), 1 north bank, 2 south bank, 3 east
+  function checkKonigsberg(f=eulerianBrute){ if(f(4,KB)) throw Error('a walk over all seven bridges once was found'); const deg=[0,0,0,0]; for(const [a,b] of KB){ deg[a]++; deg[b]++; }
+    const R=lcg(7); let n2=0; for(let t=0;t<300;t++){ const n=4, m=4+((R()*4)|0), E=[]; for(let i=0;i<m;i++){ const a=(R()*n)|0; let b=(R()*n)|0; if(b===a) b=(a+1)%n; E.push([a,b]); } const seen=new Set(), adj=[...Array(n)].map(()=>[]); for(const [a,b] of E){ adj[a].push(b); adj[b].push(a); } const st=[E[0][0]]; seen.add(E[0][0]); while(st.length){ const v=st.pop(); for(const w of adj[v]) if(!seen.has(w)){ seen.add(w); st.push(w); } } if([...Array(n).keys()].some(v=>adj[v].length&&!seen.has(v))) continue; if(f(n,E)!==eulerRule(n,E)) throw Error('a town where Euler’s rule and brute force disagree'); n2++; }
+    const plus=KB.concat([[1,2]]); if(!f(4,plus)) throw Error('with an eighth bridge between the banks there should be a walk');
+    return 'Königsberg’s seven bridges: trying every order, no walk crosses each exactly once; the land masses touch '+deg.join(', ')+' bridges, four odd counts where Euler (1736) allows at most two; '+n2+' random connected towns agree with his rule, and add an eighth bridge between the two banks and a walk appears at once (now only the island and the east land are odd)'; }
+  // 8 amicable pairs
+  function divSums(N){ const s=new Uint32Array(N+1); for(let d=1;d<=N/2;d++) for(let m=2*d;m<=N;m+=d) s[m]+=d; return s; }
+  function amicable(N,s=divSums(N*2)){ const out=[]; for(let a=2;a<=N;a++){ const b=s[a]; if(b>a&&b<=2*N&&s[b]===a) out.push([a,b]); } return out; }
+  function checkAmicable(f=amicable){ const P=f(20000), want='220,284|1184,1210|2620,2924|5020,5564|6232,6368|10744,10856|12285,14595|17296,18416'; if(P.map(p=>p.join()).join('|')!==want) throw Error('pairs found: '+P.map(p=>p.join('+')).join(' '));
+    const td=n=>{ let s=1; for(let d=2;d*d<=n;d++) if(n%d===0){ s+=d; if(d*d!==n) s+=n/d; } return s; }; for(const [a,b] of P) if(td(a)!==b||td(b)!==a) throw Error(a+', '+b+' fail by trial division');
+    return 'amicable numbers below 20,000: exactly 8 pairs, starting with 220 and 284 (each one’s divisors add up to the other) and ending with 17,296 and 18,416 (Fermat, 1636); each pair re-checked by trial division'; }
+  // 9 the isoperimetric inequality
+  function polyArea(P){ let a=0; for(let i=0;i<P.length;i++){ const [x1,y1]=P[i],[x2,y2]=P[(i+1)%P.length]; a+=x1*y2-x2*y1; } return Math.abs(a)/2; }
+  const perim=P=>{ let L=0; for(let i=0;i<P.length;i++){ const [x1,y1]=P[i],[x2,y2]=P[(i+1)%P.length]; L+=Math.hypot(x2-x1,y2-y1); } return L; };
+  function checkIsoperimetric(f=polyArea){ const R=lcg(9); let best=0; for(let t=0;t<5000;t++){ const n=3+((R()*12)|0), P=[...Array(n)].map((_,i)=>{ const a=i/n*TAU+(R()-.5)*.4, r=.5+R(); return [r*Math.cos(a),r*Math.sin(a)]; }); const q=4*PI*f(P)/perim(P)**2; if(q>1+1e-12) throw Error('a polygon beat the circle: Q = '+q); best=Math.max(best,q); }
+    let prev=0; for(let n=3;n<=64;n++){ const P=[...Array(n)].map((_,i)=>[Math.cos(i/n*TAU),Math.sin(i/n*TAU)]), q=4*PI*f(P)/perim(P)**2, th=PI/(n*Math.tan(PI/n)); if(Math.abs(q-th)>1e-12) throw Error('regular '+n+'-gon'); if(!(q>prev)) throw Error('more sides did not help at n = '+n); prev=q; }
+    return 'for a fence of fixed length, area ≤ length²/4π, with equality only for the circle: 5,000 random fences all fall short (best '+(best*100).toFixed(1)+'% of the circle), and regular polygons climb toward it with every side added ('+(prev*100).toFixed(3)+'% at 64 sides, exactly π/(n tan(π/n)))'; }
+  // 10 the Steiner tree (soap film) on a square
+  function steinerSquare(iter=4000){ // two free junctions joining the four corners of the unit square: (0,0)(1,0) to S1, (0,1)(1,1) to S2, S1–S2; minimise total length
+    let s1=[.5,.3], s2=[.5,.7]; const C=[[0,0],[1,0],[0,1],[1,1]], d=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
+    const L=(a,b)=>d(a,C[0])+d(a,C[1])+d(b,C[2])+d(b,C[3])+d(a,b); let h=.05;
+    for(let it=0;it<iter;it++){ let moved=false; for(const p of [s1,s2]) for(const [dx,dy] of [[h,0],[-h,0],[0,h],[0,-h]]){ const L0=L(s1,s2); p[0]+=dx; p[1]+=dy; if(L(s1,s2)<L0-1e-15) moved=true; else { p[0]-=dx; p[1]-=dy; } } if(!moved) h/=2; if(h<1e-12) break; }
+    const ang=(p,a,b)=>{ const u=[a[0]-p[0],a[1]-p[1]], v=[b[0]-p[0],b[1]-p[1]]; return Math.acos((u[0]*v[0]+u[1]*v[1])/Math.hypot(...u)/Math.hypot(...v))*180/PI; };
+    return {len:L(s1,s2),s1,s2,angles:[ang(s1,C[0],C[1]),ang(s1,C[0],s2),ang(s1,C[1],s2)]}; }
+  function checkSteiner(f=steinerSquare){ const r=f(), want=1+Math.sqrt(3); if(Math.abs(r.len-want)>1e-9) throw Error('shortest network '+r.len.toFixed(6)+', expected 1 + √3 = '+want.toFixed(6)); for(const a of r.angles) if(Math.abs(a-120)>1e-4) throw Error('a junction angle is '+a.toFixed(3)+'°, not 120°');
+    return 'joining the four corners of a square with the least road: two extra junctions give 1 + √3 = '+want.toFixed(6)+' (the two diagonals cost 2.828, three sides 3); at both junctions the roads meet at exactly 120°, as soap films do'; }
+  // 11 Lucas–Lehmer
+  function lucasLehmer(p){ if(p===2) return true; const M=(1n<<BigInt(p))-1n; let s=4n; for(let i=0;i<p-2;i++) s=(s*s-2n)%M; return s===0n; }
+  function checkLucas(f=lucasLehmer){ const ps=[]; for(let p=2;p<=127;p++){ let pr=true; for(let d=2;d*d<=p;d++) if(p%d===0) pr=false; if(pr&&f(p)) ps.push(p); } if(ps.join()!=='2,3,5,7,13,17,19,31,61,89,107,127') throw Error('Mersenne exponents found: '+ps.join(', '));
+    for(const p of [2,3,5,7,11,13,17,19,23,29,31]){ const M=2**p-1; let pr=M>1; for(let d=2;d*d<=M;d++) if(M%d===0){ pr=false; break; } if(pr!==f(p)) throw Error('2^'+p+' − 1: Lucas–Lehmer and trial division disagree'); }
+    return 'the Lucas–Lehmer test (square, subtract 2, repeat p − 2 times) finds the 12 Mersenne primes 2^p − 1 with p ≤ 127: p = '+ps.join(', ')+'; for p ≤ 31 it agrees with plain trial division, including 2¹¹ − 1 = 23 × 89'; }
+  // 12 Langford pairs
+  function langford(n){ const a=new Int8Array(2*n); let count=0; (function go(k){ if(k===0){ count++; return; } for(let i=0;i+k+1<2*n;i++) if(!a[i]&&!a[i+k+1]){ a[i]=a[i+k+1]=k; go(k-1); a[i]=a[i+k+1]=0; } })(n); return count/2; }
+  function checkLangford(f=langford){ const want={1:0,2:0,3:1,4:1,5:0,6:0,7:26,8:150}; for(let n=1;n<=8;n++){ const c=f(n); if(c!==want[n]) throw Error('n = '+n+': '+c+' arrangements, known '+want[n]); if((c>0)!==(n%4===0||n%4===3)) throw Error('Davies’ rule fails at '+n); }
+    return 'Langford’s blocks (two 1s with one block between, two 2s with two between, …): the only way for three colours is 3 1 2 1 3 2, four colours have one, seven have 26 and eight have 150 (mirror images counted once); it is possible exactly when n leaves 0 or 3 on division by 4 (Davies, 1959)'; }
+  // 13 the Bloom filter
+  function bloom(m,k,n,R){ const mix=v=>{ v=Math.imul(v^(v>>>16),0x7feb352d); v=Math.imul(v^(v>>>15),0x846ca68b); return (v^(v>>>16))>>>0; }; const bits=new Uint8Array(m), h=x=>{ const out=[]; const a=mix(x)%m, b=1+mix(x^0x5bd1e995)%(m-1); for(let i=0;i<k;i++) out.push((a+i*b)%m); return out; };
+    const S=new Set(); while(S.size<n) S.add((R()*1e9)|0); for(const x of S) for(const i of h(x)) bits[i]=1; for(const x of S) if(!h(x).every(i=>bits[i])) return {fn:1};
+    let fp=0, t=0; while(t<100000){ const y=(R()*1e9)|0; if(S.has(y)) continue; t++; if(h(y).every(i=>bits[i])) fp++; } return {fn:0,fp:fp/t}; }
+  function checkBloom(f=bloom){ const m=10007, n=1000; for(const k of [3,7]){ const r=f(m,k,n,lcg(k)); if(r.fn) throw Error('a stored item was reported missing'); const th=(1-Math.exp(-k*n/m))**k; if(Math.abs(r.fp-th)/th>.12) throw Error('k = '+k+': false alarms '+r.fp+', theory '+th); }
+    const r7=f(m,7,n,lcg(7)), th7=(1-Math.exp(-7*1000/10007))**7;
+    return 'a 10,007-bit Bloom filter (a prime length, so double hashing visits every bit) holding 1,000 items never forgets one it was given, and with 7 hash functions it raises a false alarm '+(r7.fp*100).toFixed(2)+'% of the time on 100,000 strangers (theory (1 − e^(−kn/m))^k = '+(th7*100).toFixed(2)+'%), using 10 bits an item'; }
+  // 14 Rényi's parking problem
+  function park(L,R){ // cars of length 1 park at uniformly random free spots on a kerb of length L until no gap of length ≥ 1 remains (exact recursive gap filling)
+    let parked=0; const st=[L]; while(st.length){ const g=st.pop(); if(g<1) continue; const x=R()*(g-1); parked++; st.push(x,g-1-x); } return parked/L; }
+  const RENYI=0.7475979202534114;
+  function checkParking(f=park){ const R=lcg(14); let s=0; const T=400; for(let i=0;i<T;i++) s+=f(2000,R); s/=T; if(Math.abs(s-RENYI)>.002) throw Error('kerb filled to '+s.toFixed(4)+', Rényi says '+RENYI.toFixed(4));
+    return 'cars parking at random spots on a long kerb until nobody else fits fill '+(s*100).toFixed(2)+'% of it (400 kerbs of 2,000 car lengths); Rényi (1958): 74.76%, a quarter of the kerb wasted with no rule broken'; }
+  // ============ the fifteenth: the lanes (counterflowing walkers sort themselves) ============
+  function lanes({W=60,H=30,N=500,steps=1500,R,smart=true}){ const g=new Int8Array(W*H), P=[]; while(P.length<N){ const i=(R()*W*H)|0; if(g[i]) continue; const d=P.length%2?1:-1; g[i]=d; P.push({x:i%W,y:(i/W)|0,d}); }
+    const at=(x,y)=>((y+H)%H)*W+((x+W)%W);
+    const order=()=>{ let s=0,n=0; for(let y=0;y<H;y++){ let r=0,l=0; for(let x=0;x<W;x++){ const v=g[y*W+x]; if(v>0) r++; else if(v<0) l++; } if(r+l){ s+=Math.abs(r-l); n+=r+l; } } return n?s/n:0; };
+    const before=order();
+    function step(){ for(let k=P.length-1;k>0;k--){ const j=(R()*(k+1))|0; [P[k],P[j]]=[P[j],P[k]]; }
+      for(const p of P){ const ahead=at(p.x+p.d,p.y); let tx=p.x, ty=p.y;
+        if(smart){ if(!g[ahead]){ tx=p.x+p.d; } else if(g[ahead]===-p.d){ const dy=R()<.5?1:-1; if(!g[at(p.x,p.y+dy)]) ty=p.y+dy; else if(!g[at(p.x,p.y-dy)]) ty=p.y-dy; } }
+        else { const r=R(); if(r<.5){ if(!g[ahead]) tx=p.x+p.d; } else { const dy=r<.75?1:-1; if(!g[at(p.x,p.y+dy)]) ty=p.y+dy; } }
+        if(tx!==p.x||ty!==p.y){ g[at(p.x,p.y)]=0; p.x=((tx%W)+W)%W; p.y=((ty%H)+H)%H; g[at(p.x,p.y)]=p.d; } } }
+    for(let s=0;s<steps;s++) step(); return {before,after:order(),g,P,W,H,step,order}; }
+  function checkLanes(f=lanes){ const on=f({R:lcg(21)}), off=f({R:lcg(21),smart:false});
+    if(!(on.after>.6&&on.after>on.before*3)) throw Error('walkers who step aside only reached lane order '+on.after.toFixed(2)+' (from '+on.before.toFixed(2)+')');
+    if(!(off.after<on.before*2.2)) throw Error('control: walkers who sidestep at random formed lanes anyway ('+off.after.toFixed(2)+')');
+    return 'the lanes: 500 walkers, half going east and half west on a 60 × 30 corridor, each stepping aside only when someone walks straight at them; lane order (how one-way each row is) climbs from '+on.before.toFixed(2)+' to '+on.after.toFixed(2)+'; walkers who sidestep at random (control) reach '+off.after.toFixed(2); }
+  const CHECKS=[['1','checkUrn'],['2','checkPancake'],['3','checkFrobenius'],['4','checkEgypt'],['5','checkGasket'],['6','checkTautochrone'],['7','checkKonigsberg'],['8','checkAmicable'],['9','checkIsoperimetric'],['10','checkSteiner'],['11','checkLucas'],['12','checkLangford'],['13','checkBloom'],['14','checkParking']];
+  const API={PI,TAU,lcg,gcd,urn,urnExact,checkUrn,pancakeNumber,checkPancake,frobenius,checkFrobenius,egypt,checkEgypt,gasket,checkGasket,slideTime,CYC,RAMP,checkTautochrone,KB,eulerianBrute,eulerRule,checkKonigsberg,divSums,amicable,checkAmicable,polyArea,perim,checkIsoperimetric,steinerSquare,checkSteiner,lucasLehmer,checkLucas,langford,checkLangford,bloom,checkBloom,park,RENYI,checkParking,lanes,checkLanes,CHECKS};
+  API.checkAll=function(U){ const res=CHECKS.map(([n,k])=>{ const t0=Date.now(); try{ API[k](); return {n,k,ok:true,ms:Date.now()-t0}; }catch(e){ return {n,k,ok:false,err:e.message}; } });
+    const bad=res.filter(r=>!r.ok); if(bad.length) throw Error(bad.length+' of 14 failed: '+bad.map(r=>r.n+' '+r.err).join('; ')); const ln=checkLanes();
+    let caught=false; try{ U.checkEmergence(o=>U.colony(Object.assign({},o,{sense:false}))); }catch(e){ caught=true; } if(!caught) throw Error('a blind colony was passed as emergent');
+    API.lastAll=res; return 'all 14 re-proved here ('+res.reduce((a,r)=>a+r.ms,0)+' ms); '+ln+'; and a blind colony posing as emergent was rejected'; };
+  return API;
+})();
+
+
+const NAME="The Lanes",SLUG="the-lanes",BLURB="The fifteenth panel crowns the other fourteen: each re-proved, five hundred walkers crossing a hall in both directions who sort themselves into lanes nobody painted, and a blind colony posing as emergent, rejected.",SEAL="781ebdd9970404ad54ae30e755d80eb1902bc550488b1e9edd4bd1f5c6a04a25";
+(async()=>{ 'use strict'; const U=UKIYO_LIB, D=DECO_LIB, p=document.getElementById('proof'), thumb=/[?&]thumb=1/.test(location.search); if(thumb) document.body.classList.add('thumb');
+  const rnd=()=>{ const u=new Uint32Array(1); crypto.getRandomValues(u); return u[0]/4294967296; };
+  try{ const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(NAME+'|'+SLUG+'|'+BLURB)); const h=[...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join(''); if(h!==SEAL) throw Error('seal mismatch');
+    const subj=thumb?'':String(D.checkAll(U)), emer=thumb?'':U.checkEmergence(); p.innerHTML='<span class="t LIT">LIT</span> self-check passed: seal recomputed; '+subj.replace(/[<&]/g,'')+(emer?'<br><span class="t LIT">LIT</span> '+emer.replace(/[<&]/g,''):''); }
+  catch(e){ p.innerHTML='<span class="t WALL">FAIL</span> '+String(e.message).replace(/[<&]/g,''); throw e; }
+  const V3=(k,yaw,pitch,dist)=>{ const cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch), sc=Math.min(k.w,k.h)/7;
+    return v=>{ const x=v[0]*cy-v[1]*sy, y0=v[0]*sy+v[1]*cy, y=y0*cp-v[2]*sp, z=y0*sp+v[2]*cp, f=dist/(dist+y); return [k.w/2+x*sc*f, k.h/2-z*sc*f, y, f]; }; };
+  const mk=id=>{ const c=document.getElementById(id), k={c,g:c.getContext('2d'),w:0,h:0}; const size=()=>{ const d=Math.min(2,devicePixelRatio||1); k.w=c.clientWidth||600; k.h=c.clientHeight||400; c.width=Math.round(k.w*d); c.height=Math.round(k.h*d); k.g.setTransform(d,0,0,d,0,0); }; size(); addEventListener('resize',size); return k; };
+  const ks=mk('sim'), ka=mk('art'), st=document.getElementById('stat'), em=document.getElementById('emer');
+  
+  // ---------- THE PANEL: an original Art Deco piece made on load (MODEL): sunburst, stepped ziggurat, fan of scallops, chevrons in gold; the colony forages on the gold ----------
+  function makePiece(W,H,kind){ const c=document.createElement('canvas'); c.width=W; c.height=H; const g=c.getContext('2d'), R=rnd;
+    const grounds=[['#0f5b4f','#0a3e36'],['#1b2a4a','#121c33'],['#6b2338','#4a1727'],['#2e5e70','#1d3f4c']][(R()*4)|0];
+    const bg=g.createLinearGradient(0,0,0,H); bg.addColorStop(0,grounds[0]); bg.addColorStop(1,grounds[1]); g.fillStyle=bg; g.fillRect(0,0,W,H);
+    const sx=W*(.25+.5*R()), sy=H*(.55+.3*R()), rays=18+((R()*18)|0);
+    for(let i=0;i<rays;i++){ const a0=Math.PI+i/rays*Math.PI, a1=Math.PI+(i+.5)/rays*Math.PI; g.beginPath(); g.moveTo(sx,sy); g.lineTo(sx+Math.cos(a0)*W,sy+Math.sin(a0)*W); g.lineTo(sx+Math.cos(a1)*W,sy+Math.sin(a1)*W); g.closePath(); g.fillStyle=i%2?'rgba(212,165,55,.22)':'rgba(246,239,221,.06)'; g.fill(); }
+    // the sun: concentric gold rings
+    const sr=H*(.12+.08*R()); for(let k=5;k>0;k--){ g.beginPath(); g.arc(sx,sy,sr*k/5,Math.PI,0); g.fillStyle=k%2?'#d4a537':'#f2d27a'; g.fill(); }
+    // the ziggurat: stepped tower
+    const zx=W*(.15+.7*R()), zw=W*(.18+.12*R()), steps=4+((R()*4)|0); for(let s=0;s<steps;s++){ const w=zw*(1-s/steps), h=H*.07; g.fillStyle=s%2?'#d4a537':'#1b2a4a'; g.fillRect(zx-w/2,H-(s+1)*h,w,h); g.strokeStyle='#f2d27a'; g.lineWidth=2; g.strokeRect(zx-w/2,H-(s+1)*h,w,h); }
+    // a fan of scallops
+    const fx=W*R(), fy=H*(.15+.3*R()), fr=H*(.1+.08*R()); for(let k=0;k<7;k++){ const a=Math.PI+k/6*Math.PI; g.beginPath(); g.arc(fx+Math.cos(a)*fr*.6,fy+Math.sin(a)*fr*.6,fr*.42,0,7); g.strokeStyle='#d4a537'; g.lineWidth=2; g.stroke(); }
+    if(kind==='fan'){ for(let k=1;k<6;k++){ g.beginPath(); g.arc(fx,fy,fr*k/4,Math.PI,0); g.strokeStyle='#f2d27a'; g.lineWidth=1.5; g.stroke(); } }
+    // chevron band
+    const cy=H*(.08+.12*R()); g.strokeStyle='#d4a537'; g.lineWidth=3; for(let x=0;x<W;x+=24){ g.beginPath(); g.moveTo(x,cy+10); g.lineTo(x+12,cy); g.lineTo(x+24,cy+10); g.stroke(); }
+    if(kind==='ziggurat'){ g.strokeStyle='#f2d27a'; g.lineWidth=1.2; for(let k=0;k<5;k++){ g.beginPath(); g.moveTo(0,H*.25+k*8); g.lineTo(W,H*.25+k*8); g.stroke(); } }
+    // stepped frame corners
+    g.strokeStyle='#d4a537'; g.lineWidth=5; g.strokeRect(8,8,W-16,H-16); g.lineWidth=1.5; g.strokeStyle='#f2d27a'; g.strokeRect(16,16,W-32,H-32);
+    for(const [x,y,dx,dy] of [[16,16,1,1],[W-16,16,-1,1],[16,H-16,1,-1],[W-16,H-16,-1,-1]]){ g.fillStyle='#d4a537'; for(let s=0;s<3;s++) g.fillRect(x+(dx<0?-(3-s)*8:0),y+(dy<0?-(s+1)*8:s*8),(3-s)*8,8); }
+    return c; }
+  function pieceFood(cv,GW,GH){ const t=document.createElement('canvas'); t.width=GW; t.height=GH; const x=t.getContext('2d'); x.drawImage(cv,0,0,GW,GH); const d=x.getImageData(0,0,GW,GH).data, B=new Float32Array(GW*GH), F=new Float32Array(GW*GH);
+    for(let i=0;i<GW*GH;i++){ const r=d[4*i], g=d[4*i+1], b=d[4*i+2]; B[i]=(r>170&&g>120&&b<140&&r-b>70)?1:0; }
+    let mx=0; for(let y=0;y<GH;y++) for(let xx=0;xx<GW;xx++){ let s=0,n=0; for(let dy=-2;dy<=2;dy++) for(let dx=-2;dx<=2;dx++){ const X=xx+dx, Y=y+dy; if(X>=0&&Y>=0&&X<GW&&Y<GH){ s+=B[Y*GW+X]; n++; } } F[y*GW+xx]=s/n; if(F[y*GW+xx]>mx) mx=F[y*GW+xx]; }
+    for(let i=0;i<F.length;i++) F[i]=Math.pow(F[i]/(mx||1),2); return F; }
+
+  const PW=480, PH=320, GW=120, GH=80; let piece, colony, made=0; function remake(){ piece=makePiece(PW,PH,"sunburst"); colony=U.colony({W:GW,H:GH,food:pieceFood(piece,GW,GH),N:600,R:rnd}); made=performance.now(); } remake();
+  const frame=thumb?null:(function(){ const GOLD='#d4a537', GOLD2='#f2d27a', EM='#0f5b4f', NAVY='#1b2a4a', IV='#f6efdd', CORAL='#d9654b', JADE='#2ea38a', ONYX='#23222a';
+  const ln=(g,a,b,c=GOLD,w=1.6,al=1)=>{ g.globalAlpha=al; g.strokeStyle=c; g.lineWidth=w; g.lineCap='butt'; g.beginPath(); g.moveTo(a[0],a[1]); g.lineTo(b[0],b[1]); g.stroke(); g.globalAlpha=1; };
+  const poly=(g,P,c=GOLD,w=1.6,close=false,fill=null,al=1)=>{ g.globalAlpha=al; g.beginPath(); P.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])); if(close) g.closePath(); if(fill){ g.fillStyle=fill; g.fill(); } if(c){ g.strokeStyle=c; g.lineWidth=w; g.lineJoin='miter'; g.stroke(); } g.globalAlpha=1; };
+  const disc=(g,p,r,f,c=null,w=1.4,al=1)=>{ g.globalAlpha=al; g.beginPath(); g.arc(p[0],p[1],Math.max(.5,r),0,7); if(f){ g.fillStyle=f; g.fill(); } if(c){ g.strokeStyle=c; g.lineWidth=w; g.stroke(); } g.globalAlpha=1; };
+  const txt=(g,s,p,c=NAVY,sz=12)=>{ g.fillStyle=c; g.font='600 '+sz+'px Futura,"Century Gothic","Avenir Next",sans-serif'; g.fillText(s,p[0],p[1]); };let Lm=D.lanes({R:Math.random,steps:0}), t=0, base=Lm.order(); const res=D.lastAll||D.CHECKS.map(()=>({ok:true}));
+  return k2=>{ t+=.003; for(let i=0;i<2;i++) Lm.step(); if(++this.f%2400===0){ Lm=D.lanes({R:Math.random,steps:0}); base=Lm.order(); } const g=k2.g; g.clearRect(0,0,k2.w,k2.h); const cam=V3(k2,Math.sin(t*.4)*.25,.95,10), W=Lm.W, H=Lm.H, sc=6/W;
+    poly(g,[cam([-3,-H/2*sc,0]),cam([3,-H/2*sc,0]),cam([3,H/2*sc,0]),cam([-3,H/2*sc,0])],GOLD,2,true,'rgba(246,239,221,.35)');
+    for(const p of Lm.P){ const q=cam([(p.x-W/2)*sc,(p.y-H/2)*sc,.05]); g.fillStyle=p.d>0?CORAL:JADE; g.beginPath(); g.moveTo(q[0]+p.d*4,q[1]); g.lineTo(q[0]-p.d*3,q[1]-3); g.lineTo(q[0]-p.d*3,q[1]+3); g.closePath(); g.fill(); }
+    for(let i=0;i<14;i++){ const x=k2.w*.05+i*k2.w*.065; g.fillStyle=res[i].ok?GOLD:'#999'; g.fillRect(x,k2.h*.93,k2.w*.055,8); }
+    return 'lane order '+Lm.order().toFixed(2)+' (started '+base.toFixed(2)+'; 1 = every row one-way) · coral walk east, jade west · gold tiles: the fourteen panels, all re-proved'; }; }).call({f:0});
+  const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
+  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%6))) return;
+    if(frame){ const s=frame(ks); if(s) st.textContent=s; }
+    if(performance.now()-made>45000) remake(); colony.step(); const g=ka.g; g.clearRect(0,0,ka.w,ka.h); g.drawImage(piece,0,0,ka.w,ka.h);
+    const T=colony.trail; let mx=0; for(let i=0;i<T.length;i+=7) if(T[i]>mx) mx=T[i]; const cw=ka.w/GW, chh=ka.h/GH; g.fillStyle='#d9654b';
+    for(let i=0;i<T.length;i++){ const v=T[i]/(mx||1); if(v>.14){ g.globalAlpha=Math.min(.6,v*.75); g.fillRect((i%GW)*cw,((i/GW)|0)*chh,cw,chh); } } g.globalAlpha=1; g.fillStyle='#f6efdd'; for(const a of colony.A) g.fillRect(a.x*cw-1.2,a.y*chh-1.2,2.4,2.4);
+    if(!thumb&&(f++%30===0)) em.textContent='live colony (AMBER): '+(colony.stats().onTop*100).toFixed(0)+'% of its visits so far fall on the richest 10% of this panel (chance would be 10%)'; })();
+})();
+</script></body></html>

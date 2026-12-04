@@ -2488,3 +2488,22 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 - [Two Eggs, a Hundred Floors](spheres/phosphor/egg-drop.html): Find the highest floor an egg survives with only two eggs: 14 drops always suffice. Start at 14, then 27, 39 and so on, each jump one floor shorter.
 - [The Kruskal Count](spheres/phosphor/kruskal-count.html): Two people secretly pick any of the first ten cards and hop forward by each card's value. About 84% of the time they land on the same last card: their paths almost always merge.
 - [The Termites](spheres/phosphor/the-termites.html): The fifteenth screen runs the other fourteen: each re-proved in turn, sixty termites gathering scattered wood chips into piles with one rule and no plan, and a blind colony posing as emergent, rejected.
+
+
+## 2026-12-04 · the Deco Lobby
+- 15 Art Deco panels (A–O), each with a generated panel (MODEL), a foraging colony (emergence proved on load, LIT) and a self-checking subject.
+- [Pólya's Urn](spheres/deco/polya-urn.html): One red ball, one blue. Draw one, return it with a twin of its colour, repeat. The red share settles, but on a value nobody can predict: every final share is equally likely.
+- [The Pancake Stack](spheres/deco/pancake-sorting.html): Sort a stack of pancakes by size using only a spatula that flips the top few. Seven pancakes never need more than eight flips; the page searches all 5,040 stacks to be sure.
+- [The Nugget Number](spheres/deco/frobenius-coins.html): Nuggets come in boxes of 6, 9 and 20. You can order 44, 45, 46 and every number after, but never 43: the largest amount you cannot buy exactly.
+- [The Egyptian Fractions](spheres/deco/egyptian-fractions.html): Ancient Egyptian scribes wrote every fraction as a sum of different unit fractions: 4/5 = 1/2 + 1/4 + 1/20. Always take the largest piece that fits, and it always works.
+- [The Apollonian Gasket](spheres/deco/apollonian-gasket.html): Fill every gap between touching circles with the largest circle that fits, forever. Start with curvatures −1, 2, 2, 3 and every circle that ever appears has a whole-number curvature.
+- [The Tautochrone](spheres/deco/tautochrone.html): Let beads slide down an upside-down cycloid from any height: they all arrive at the bottom at exactly the same moment. On a straight ramp, the higher one is always late.
+- [The Seven Bridges](spheres/deco/konigsberg-bridges.html): Can you walk through Königsberg crossing each of its seven bridges exactly once? Euler proved you cannot: all four pieces of land touch an odd number of bridges, and a walk allows at most two.
+- [The Amicable Pairs](spheres/deco/amicable-pairs.html): Add up the divisors of 220 and you get 284; add up the divisors of 284 and you get 220. Below 20,000 there are exactly eight such friendly pairs.
+- [The Longest Fence](spheres/deco/isoperimetric.html): Given a fence of fixed length, the circle encloses the most ground. The page tries 5,000 random fences and every regular polygon to 64 sides: none beats area = length²/4π.
+- [The Soap Film Square](spheres/deco/steiner-tree.html): Connect the four corners of a square with the least total road. Two extra junctions do it, with every junction a perfect 120°, just as a soap film between four pins would find.
+- [The Lucas–Lehmer Test](spheres/deco/lucas-lehmer.html): Start at 4, square, subtract 2, and keep only the remainder after dividing by 2^p − 1. If you hit zero after p − 2 steps, 2^p − 1 is prime. It finds all twelve Mersenne primes up to 2¹²⁷ − 1.
+- [Langford's Blocks](spheres/deco/langford-pairs.html): Line up two blocks of each colour so the 1s have one block between them, the 2s two, and so on. Three colours have one way; seven have 26; five and six have none.
+- [The Bloom Filter](spheres/deco/bloom-filter.html): A row of bits that remembers what it has seen without storing it: it never forgets a member, and with ten bits per item it cries wolf less than one time in a hundred.
+- [Rényi's Parking](spheres/deco/renyi-parking.html): Cars park at random spots along a kerb until no gap is big enough for another. However long the kerb, they fill 74.76% of it: Rényi's parking constant.
+- [The Lanes](spheres/deco/the-lanes.html): The fifteenth panel crowns the other fourteen: each re-proved, five hundred walkers crossing a hall in both directions who sort themselves into lanes nobody painted, and a blind colony posing as emergent, rejected.
