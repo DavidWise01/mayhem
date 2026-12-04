@@ -1,0 +1,1 @@
+{"slug": "the-diagonal", "seal": "ee4759a889296ef34a61de39cb651d0891751758a795db8fb959ef0682712200", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

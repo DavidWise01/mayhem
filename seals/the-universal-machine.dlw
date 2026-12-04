@@ -1,0 +1,1 @@
+{"slug": "the-universal-machine", "seal": "17a54e7f5bd79332b13dceab3a33a2e9d44efb06962f0482fb36f2d49569125e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

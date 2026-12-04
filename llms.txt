@@ -2725,3 +2725,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-04 · Base 10 and Ada Lovelace (Jacquard brocade)
 - 13 pages on decimal numbers around Ada Lovelace, Babbage and the Analytical Engine plus one (01-14), each with a brocade woven on load from a randomly punched card deck; page 14 is the Bak-Tang-Wiesenfeld sandpile and carries the cumulative ledger (334 claims, 261 planted faults, 0 unresolved).
+
+## 2026-12-04 · Alan Turing (Swiss international)
+- 13 pages on Turing (machines, the universal machine, the diagonal, Enigma, cribs, decibans, computable numbers, zeta zeros, morphogenesis, phyllotaxis, Church, program proof, key space) plus one (01-14), each with a Turing pattern grown on load; page 14 grows a pattern from noise and carries the cumulative ledger (348 claims, 276 planted faults, 0 unresolved).
