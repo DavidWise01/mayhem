@@ -1,0 +1,1 @@
+{"slug": "stirling-formula", "seal": "6340954f60c758d125a2373bb5e53909d98a92e1ed7d5c2327546ce883b412a4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "salesman-tour", "seal": "ce57f492ffa1e9f9d017dcedc6234bb7e4b3682d7bec29e4bf682b1a770e966b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
