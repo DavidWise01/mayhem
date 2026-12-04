@@ -1,0 +1,1 @@
+{"slug": "carries-that-cascade", "seal": "02b6ae46601833e4a61ad9a9173eada7d124bf56570c95dde74d6c6b4b6c4701", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

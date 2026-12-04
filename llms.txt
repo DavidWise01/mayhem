@@ -2722,3 +2722,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-04 · Base 60 and the 42 Temple Hymns (chrome; infra; ultra)
 - 13 pages on sexagesimal numbers around Enheduanna (Ur, c. 2285-2250 BCE) plus one (01-14), each with a generated cuneiform tablet imaged in chrome, infrared or ultraviolet false colour; page 14 is the silver of Ur (kinetic exchange model) and carries the cumulative ledger (320 claims, 246 planted faults, 0 unresolved).
+
+## 2026-12-04 · Base 10 and Ada Lovelace (Jacquard brocade)
+- 13 pages on decimal numbers around Ada Lovelace, Babbage and the Analytical Engine plus one (01-14), each with a brocade woven on load from a randomly punched card deck; page 14 is the Bak-Tang-Wiesenfeld sandpile and carries the cumulative ledger (334 claims, 261 planted faults, 0 unresolved).

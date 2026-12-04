@@ -1,0 +1,1 @@
+{"slug": "one-seventh", "seal": "91547793f99af1bbf8b8f2278090ea769e36ee0c807bac9562e5bff535c6f892", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

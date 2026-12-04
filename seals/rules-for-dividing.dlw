@@ -1,0 +1,1 @@
+{"slug": "rules-for-dividing", "seal": "3a32f69dbe37b63334ecc10286a5de6251e74c9b39ca9247e9294677329d2dd0", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

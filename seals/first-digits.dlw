@@ -1,0 +1,1 @@
+{"slug": "first-digits", "seal": "01d2cf8c8ddbd40d8e899395b9e5c5bbaf06de23f51a643234580c6fd650ff5f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
