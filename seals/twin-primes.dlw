@@ -1,0 +1,1 @@
+{"slug": "twin-primes", "seal": "94ad2f506a50f3d0e458283e0b3c038597045bcde7752bdd8643a58c6a2928de", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

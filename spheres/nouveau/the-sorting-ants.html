@@ -1,0 +1,360 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panel XV · The Sorting Ants · Mayhem</title><meta name="description" content="The fifteenth panel frames the other fourteen: each re-proved in turn, a nest of ants sorting two kinds of eggs into piles with no plan and no boss, and a blind colony posing as emergent, rejected.">
+<style>
+:root{--ink:#2b2118;--cream:#f4ecd8;--gold:#c9a227;--sage:#5f8a55;--plum:#6d2e5b;--rose:#c2604f;--teal:#2f7f7a}
+body{margin:0;min-height:100vh;font:17px/1.65 Georgia,"Palatino Linotype",Palatino,serif;color:var(--ink);background:radial-gradient(ellipse at 12% 0%,#b9cfa0 0,transparent 45%),radial-gradient(ellipse at 90% 100%,#d6a9bf 0,transparent 50%),linear-gradient(160deg,#e9dfc0,#d7c79a 55%,#bfae7d)}
+main{max-width:1000px;margin:4vh auto;padding:44px 46px 36px;background:linear-gradient(180deg,#fbf4e2,#f4ead1);border:3px solid var(--gold);border-radius:240px 240px 18px 18px/90px 90px 18px 18px;box-shadow:0 0 0 8px #f4ecd8,0 0 0 10px var(--plum),0 22px 60px rgba(61,35,20,.35);position:relative}
+main::before,main::after{content:"";position:absolute;width:90px;height:90px;bottom:14px;border:2px solid var(--sage);border-radius:0 90px 0 90px;opacity:.6}
+main::before{left:14px;transform:scaleX(-1)}main::after{right:14px}
+.kick{font:italic 13px Georgia,serif;letter-spacing:.32em;text-transform:uppercase;color:var(--plum);text-align:center}
+h1{margin:.1em 0 .3em;text-align:center;font:400 clamp(36px,6vw,64px)/1 "Didot","Bodoni 72",Georgia,serif;letter-spacing:.04em;color:var(--plum);text-shadow:1px 1px 0 #fff8e6,2px 2px 0 var(--gold)}
+h1::after{content:"";display:block;margin:12px auto 0;width:220px;height:14px;background:radial-gradient(circle,var(--gold) 0 4px,transparent 5px) center/14px 14px repeat-x,linear-gradient(var(--sage),var(--sage)) center/100% 2px no-repeat}
+.eli5{margin:22px 0;padding:20px 24px;border:2px solid var(--sage);border-radius:28px 4px 28px 4px;background:linear-gradient(135deg,#fffaf0,#f1ead0);box-shadow:inset 0 0 0 5px #fbf4e2,inset 0 0 0 6px var(--gold);font-size:18px}
+.eli5 h2{margin:0 0 6px;font:italic 400 22px Georgia,serif;color:var(--sage)}
+figure{margin:22px 0}figcaption{font:italic 13px Georgia,serif;color:#5a4a3a;margin-top:6px;text-align:center}
+canvas{display:block;width:100%;border:3px solid var(--gold);border-radius:18px;box-shadow:0 0 0 5px #fbf4e2,0 0 0 6px var(--plum)}
+canvas#sim{aspect-ratio:3/2;background:radial-gradient(ellipse at 50% 40%,#fffaf0,#efe4c6)}
+canvas#art{aspect-ratio:3/2;background:#efe4c6}
+#stat,#emer{font:13px ui-monospace,Menlo,monospace;color:#4a3a2a;min-height:1.4em;text-align:center}
+.t{display:inline-block;padding:0 8px;font:700 11px Georgia,serif;border:1px solid var(--ink);border-radius:9px}.LIT{background:#a9d49a}.AMBER{background:#f1cd73}.WALL{background:var(--rose);color:#fff}.MODEL{background:#e5d3e0}
+h3{font:italic 400 22px Georgia,serif;color:var(--plum);border-bottom:2px solid var(--gold);display:inline-block}
+code{word-break:break-all;font-size:11px}a{color:var(--plum);font-weight:700}
+.list{columns:2}.note{font-size:13px;color:#5a4a3a}
+body.thumb{background:#efe4c6}body.thumb main{margin:0;padding:0;max-width:none;border:0;border-radius:0;box-shadow:none;background:none}body.thumb main::before,body.thumb main::after{display:none}body.thumb main>*:not(.pf){display:none}body.thumb .pf{margin:0}body.thumb .pf figcaption,body.thumb #emer{display:none}body.thumb canvas#art{height:100vh;width:100vw;aspect-ratio:auto;border:0;border-radius:0;box-shadow:none}
+</style></head><body><main>
+<p class="kick"><span class="t MODEL">MODEL</span> panel XV of XV · Mayhem · keeper ERIS</p>
+<h1>The Sorting Ants</h1>
+<p><b>The fifteenth panel frames the other fourteen: each re-proved in turn, a nest of ants sorting two kinds of eggs into piles with no plan and no boss, and a blind colony posing as emergent, rejected.</b></p>
+<div class="eli5"><h2>Explain it like I'm five</h2>This is the frame around all the other pictures. First it re-checks every picture&#x27;s maths. Then it opens an ant nest. Eggs of two colours are scattered everywhere. Each ant follows two tiny rules: if you find an egg that&#x27;s lonely, with few of its own kind nearby, pick it up; if you&#x27;re carrying an egg and find a spot crowded with its own kind, put it down. No ant knows the plan, and there is no boss. But watch: the eggs gather into neat piles, colour by colour. Ants that pick up and drop eggs completely at random never make piles. That&#x27;s emergence: the nest is tidy, but no ant tidied it.<br><br><b>And the little dots crawling on the golden picture?</b> They're a colony of tiny creatures. Each one can only sniff a little way ahead, left and right, and walks toward the strongest smell, leaving its own smell behind. Nobody is the boss. Together they find the gold leaf and the busiest swirls and build roads between them. That's <i>emergence</i>: the crowd does something no single creature planned.</div>
+<figure><canvas id="sim" aria-label="The Sorting Ants, live"></canvas><figcaption>Fig. 1. The subject, drawn live.</figcaption></figure>
+<p id="stat"></p>
+<p id="proof">checking…</p>
+<figure class="pf"><canvas id="art" aria-label="an Art Nouveau panel made on this load, with the colony foraging on it"></canvas><figcaption>The panel: an original Art Nouveau work generated on this load (halo, whiplash stems, gilded flowers; never the same twice) and a colony of 600 agents foraging on its gilding and line-work.</figcaption></figure>
+<p id="emer"></p>
+<h3>The longer label</h3><p>Panel XV runs the fourteen subject checks of panels I–XIV in this page, then the brood-sorting model of Deneubourg, Goss, Franks, Sendova-Franks, Detrain and Chrétien (1991): unloaded ants pick up an item with probability (k₁/(k₁ + f))² and laden ants drop it with (f/(k₂ + f))², where f is the local fraction of like items (k₁ = 0.1, k₂ = 0.3); 24 ants, 320 items of two types, 120,000 steps on a 40 × 40 torus. Like-neighbours per item must at least double (it goes from about 0.7 to about 4.9), while a control with constant pick/drop probability stays near its start. Finally a colony of blind foragers is run through the emergence test and must be rejected. The drawing runs the nest live.</p>
+<p><b>The colony.</b> Each agent smells the trail-plus-picture field at three points ahead, turns toward the strongest, steps, and lays trail; the trail diffuses and fades (a Physarum model after Jeff Jones, 2010). Here the food is the panel’s gold leaf and the places its lines crowd together. Emergence is proved on load against a colony of blind agents, the known-bad, which must not show it.</p>
+<p class="note">Motion is slow and nothing flashes; if your device asks for reduced motion the animation slows to a crawl.</p>
+<h3>The fourteen panels</h3><ol class="list" type="I"><li><a href="twin-primes.html">The Twin Primes</a></li><li><a href="giant-component.html">The Giant Component</a></li><li><a href="platonic-solids.html">The Five Platonic Solids</a></li><li><a href="central-limit.html">The Bell of Many Dice</a></li><li><a href="bertrand-chords.html">Bertrand&#x27;s Three Chords</a></li><li><a href="euler-gamma.html">Euler&#x27;s Constant γ</a></li><li><a href="ramsey-party.html">The Ramsey Party</a></li><li><a href="farey-fractions.html">The Farey Garland</a></li><li><a href="stable-marriage.html">The Stable Dance</a></li><li><a href="resistor-grid.html">The Endless Resistor Net</a></li><li><a href="lagrange-points.html">The Five Still Points</a></li><li><a href="four-squares.html">Jacobi&#x27;s Four Squares</a></li><li><a href="picks-theorem.html">Pick&#x27;s Pin Board</a></li><li><a href="gamblers-ruin.html">The Gambler&#x27;s Ruin</a></li></ol>
+<p><span class="t LIT">LIT</span> the subject and the emergence, proved on load (above). <span class="t AMBER">AMBER</span> the live colony’s percentage, which depends on this load’s piece. <span class="t MODEL">MODEL</span> the panel and the Art Nouveau style are ornament.</p>
+<p><small>seal <code>ba0c09393d9d7a01a21a5ccdcc34e232cfde6d2488c4a865362abc37dba26470</code> = sha256(name|slug|blurb) · <a href="../../index.html">back to Mayhem</a></small></p>
+</main>
+<script>
+// UKIYO_LIB: fourteen woodblock subjects, the agent colony that forages on every print, and the fifteenth (the colony of colonies).
+const UKIYO_LIB=(function(){
+  'use strict';
+  const PI=Math.PI, TAU=2*PI, hyp=Math.hypot;
+  const lcg=seed=>{ let s=seed>>>0; return ()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; };
+  // ============ THE COLONY: Physarum-style agents (sense ahead-left-right, turn to the strongest, deposit, trail diffuses) ============
+  function colony({W,H,food,N=500,R,sense=true,SD=5,SA=.6,RA=.45,dep=1,decay=.9}){
+    const trail=new Float32Array(W*H), tmp=new Float32Array(W*H), visits=new Float32Array(W*H), A=[];
+    for(let i=0;i<N;i++) A.push({x:R()*W,y:R()*H,a:R()*TAU});
+    const at=(x,y)=>{ x=((x%W)+W)%W|0; y=((y%H)+H)%H|0; return y*W+x; };
+    const smell=(x,y)=>{ const i=at(x,y); return trail[i]+8*food[i]; };
+    function step(){ for(const g of A){ if(sense){ const f=smell(g.x+Math.cos(g.a)*SD,g.y+Math.sin(g.a)*SD), l=smell(g.x+Math.cos(g.a-SA)*SD,g.y+Math.sin(g.a-SA)*SD), r=smell(g.x+Math.cos(g.a+SA)*SD,g.y+Math.sin(g.a+SA)*SD);
+          if(f>=l&&f>=r){} else if(l>r) g.a-=RA; else if(r>l) g.a+=RA; else g.a+=(R()<.5?-1:1)*RA; } else g.a+=(R()-.5)*2*RA;
+        g.x=(g.x+Math.cos(g.a)+W)%W; g.y=(g.y+Math.sin(g.a)+H)%H; const i=at(g.x,g.y); trail[i]+=dep*(1+2*food[i]); visits[i]++; }
+      for(let y=0;y<H;y++) for(let x=0;x<W;x++){ let s=0; for(let dy=-1;dy<=1;dy++) for(let dx=-1;dx<=1;dx++) s+=trail[at(x+dx,y+dy)]; tmp[y*W+x]=s/9*decay; } trail.set(tmp); }
+    function stats(){ const idx=[...food.keys()].sort((a,b)=>food[b]-food[a]), top=new Set(idx.slice(0,Math.round(W*H*.1))); let on=0,all=0; visits.forEach((v,i)=>{ all+=v; if(top.has(i)) on+=v; }); return {onTop:all?on/all:0}; }
+    return {A,trail,visits,step,stats,W,H}; }
+  function synthFood(W,H,R){ const f=new Float32Array(W*H), blobs=[...Array(5)].map(()=>[R()*W,R()*H,4+R()*8]); for(let y=0;y<H;y++) for(let x=0;x<W;x++){ let v=0; for(const [bx,by,s] of blobs) v+=Math.exp(-((x-bx)**2+(y-by)**2)/(2*s*s)); v+=Math.exp(-((y-H*.5-Math.sin(x/W*TAU)*H*.2)**2)/8)*.8; f[y*W+x]=Math.min(1,v); } return f; }
+  function checkEmergence(mk=colony){ const R=lcg(77), W=90, H=60, food=synthFood(W,H,R); const run=sense=>{ const c=mk({W,H,food,N:400,R:lcg(sense?5:6),sense}); for(let s=0;s<260;s++) c.step(); return c.stats().onTop; };
+    const on=run(true), off=run(false); if(on<.38) throw Error('with sensing the colony spent only '+(on*100).toFixed(0)+'% of its time on the richest 10%'); if(off>.18) throw Error('control: blind agents crowded the food anyway ('+(off*100).toFixed(0)+'%)');
+    return 'emergence: 400 agents that only sniff ahead-left-right and follow each other’s trails spend '+(on*100).toFixed(0)+'% of their time on the richest 10% of the picture; blind agents (control, the known-bad) spend '+(off*100).toFixed(0)+'%, about chance'; }
+
+  // ============ THE FOURTEEN ============
+  const gcd=(a,b)=>b?gcd(b,a%b):a;
+  function checkCoprime(){ const N=3000, phi=new Int32Array(N+1).map((_,i)=>i); for(let i=2;i<=N;i++) if(phi[i]===i) for(let j=i;j<=N;j+=i) phi[j]-=phi[j]/i; let S=0; for(let n=1;n<=N;n++) S+=phi[n]; const frac=(2*S-1)/(N*N), want=6/(PI*PI);
+    let direct=0; for(let a=1;a<=300;a++) for(let b=1;b<=300;b++) if(gcd(a,b)===1) direct++; let S3=0; for(let n=1;n<=300;n++) S3+=phi[n]; if(direct!==2*S3-1) throw Error('totient count disagrees with gcd count');
+    if(Math.abs(frac-want)>.001) throw Error('coprime fraction '+frac.toFixed(5)+' vs 6/π² = '+want.toFixed(5));
+    return 'of all '+N*N+' pairs up to 3,000, a fraction '+frac.toFixed(5)+' share no factor (6/π² = '+want.toFixed(5)+'); the totient count equals a direct gcd count of 90,000 pairs'; }
+  function magic(n){ const M=[...Array(n)].map(()=>new Array(n).fill(0)); if(n%2){ let i=0,j=(n-1)/2; for(let k=1;k<=n*n;k++){ M[i][j]=k; const ni=(i-1+n)%n, nj=(j+1)%n; if(M[ni][nj]){ i=(i+1)%n; } else { i=ni; j=nj; } } }
+    else if(n%4===0){ for(let i=0;i<n;i++) for(let j=0;j<n;j++){ const v=i*n+j+1, keep=((i%4===0||i%4===3)&&(j%4===0||j%4===3))||((i%4===1||i%4===2)&&(j%4===1||j%4===2)); M[i][j]=keep?n*n+1-v:v; } } return M; }
+  function checkMagic(f=magic){ const ns=[3,4,5,7,8,9,11,12,13,15,16]; for(const n of ns){ const M=f(n), T=n*(n*n+1)/2, seen=new Set(); let d1=0,d2=0; for(let i=0;i<n;i++){ let r=0,c=0; for(let j=0;j<n;j++){ r+=M[i][j]; c+=M[j][i]; seen.add(M[i][j]); } if(r!==T||c!==T) throw Error(n+'×'+n+' row '+i+' sums '+r+' and column '+i+' sums '+c+', both should be '+T); d1+=M[i][i]; d2+=M[i][n-1-i]; }
+      if(d1!==T||d2!==T) throw Error(n+'×'+n+' diagonal off'); if(seen.size!==n*n||Math.min(...seen)!==1||Math.max(...seen)!==n*n) throw Error(n+'×'+n+' does not use 1…n² once each'); }
+    return 'eleven squares from 3×3 to 16×16 (every odd size, and every multiple of 4): each uses 1…n² exactly once, and every row, column and both diagonals add to n(n²+1)/2'; }
+  function sorts(a){ const c={ins:0,merge:0,inv:0}; const b=a.slice(); for(let i=1;i<b.length;i++){ let j=i; while(j>0&&b[j-1]>b[j]){ [b[j-1],b[j]]=[b[j],b[j-1]]; j--; c.ins++; } }
+    const ms=x=>{ if(x.length<2) return x; const m=x.length>>1, L=ms(x.slice(0,m)), Rr=ms(x.slice(m)), o=[]; let i=0,j=0; while(i<L.length&&j<Rr.length){ c.merge++; if(L[i]<=Rr[j]) o.push(L[i++]); else { o.push(Rr[j++]); c.inv+=L.length-i; } } return o.concat(L.slice(i),Rr.slice(j)); };
+    const m=ms(a); return {b,m,c}; }
+  function checkSorts(f=sorts){ const R=lcg(13); for(let t=0;t<200;t++){ const n=1+(R()*300|0), a=[...Array(n)].map(()=>R()*1000|0), r=f(a), s=a.slice().sort((x,y)=>x-y);
+      if(r.b.some((v,i)=>v!==s[i])||r.m.some((v,i)=>v!==s[i])) throw Error('a sort returned an unsorted list'); if(r.c.ins!==r.c.inv) throw Error('insertion-sort swaps '+r.c.ins+' ≠ inversions '+r.c.inv); if(r.c.merge>n*Math.ceil(Math.log2(Math.max(2,n)))) throw Error('merge sort compared too often'); }
+    return '200 random lists up to 300 long: insertion sort and merge sort both return sorted lists; insertion’s swap count equals the number of out-of-order pairs exactly, and merge sort never needs more than n·⌈log₂n⌉ comparisons'; }
+  const PW={G:60,N0:51,K:15,g:9.81}; const pwLen=k=>PW.g*Math.pow(PW.G/(TAU*(PW.N0+k)),2);
+  function checkPendWave(L=pwLen){ for(let k=0;k<PW.K;k++){ const T=TAU*Math.sqrt(L(k)/PW.g), cycles=PW.G/T; if(Math.abs(cycles-(PW.N0+k))>1e-9) throw Error('pendulum '+k+' swings '+cycles.toFixed(4)+' times in 60 s'); }
+    for(let k=0;k<PW.K;k++){ const T=TAU*Math.sqrt(L(k)/PW.g), p60=((60/T)%1+1)%1, p30=((30/T)%1+1)%1, d=x=>Math.min(x,1-x); if(d(p60)>1e-9) throw Error('pendulum '+k+' not realigned at 60 s');
+      if((PW.N0+k)%2 ? Math.abs(p30-.5)>1e-9 : d(p30)>1e-9) throw Error('pendulum '+k+' not in its alternating row at 30 s'); }
+    return '15 pendulums with lengths g·(60/(2π(51+k)))²: pendulum k swings exactly 51+k times a minute, so at 30 s they split into two alternating rows and at 60 s they all line up again'; }
+  function newton(zr,zi,max=60){ let k=0; for(;k<max;k++){ const r2=zr*zr-zi*zi, i2=2*zr*zi, fr=zr*r2-zi*i2-1, fi=zr*i2+zi*r2, dr=3*r2, di=3*i2, m=dr*dr+di*di; if(m<1e-30) return {root:-1,k}; const qr=(fr*dr+fi*di)/m, qi=(fi*dr-fr*di)/m; zr-=qr; zi-=qi; if(qr*qr+qi*qi<1e-28) break; }
+    const roots=[[1,0],[-.5,Math.sqrt(3)/2],[-.5,-Math.sqrt(3)/2]]; let best=-1,bd=1e-6; roots.forEach((r,i)=>{ const d=hyp(zr-r[0],zi-r[1]); if(d<bd){ bd=d; best=i; } }); return {root:best,k,zr,zi}; }
+  function checkNewton(f=newton){ const R=lcg(9); let conv=0; const cnt=[0,0,0]; for(let i=0;i<3000;i++){ const r=f(R()*4-2,R()*4-2); if(r.root>=0){ conv++; cnt[r.root]++; } } if(conv<2990) throw Error('only '+conv+' of 3000 starts found a root');
+    let z=1.3, e=[]; for(let k=0;k<5;k++){ z=z-(z*z*z-1)/(3*z*z); e.push(Math.abs(z-1)); } const ratio=e[3]/(e[2]*e[2]); if(Math.abs(ratio-1)>.05) throw Error('convergence is not quadratic (ratio '+ratio.toFixed(3)+')');
+    if(Math.min(...cnt)<800) throw Error('the three basins are lopsided');
+    return conv+' of 3,000 random starts reach a cube root of 1 (basins '+cnt.join(' / ')+', a threefold symmetry); near the root the error squares each step: e₄/e₃² = '+ratio.toFixed(3)+' (theory |f″/2f′| = 1)'; }
+  function maze(W,H,R){ const vis=new Uint8Array(W*H), E=[], st=[0]; vis[0]=1; while(st.length){ const c=st[st.length-1], x=c%W, y=(c/W)|0, nb=[]; for(const [dx,dy] of [[1,0],[-1,0],[0,1],[0,-1]]){ const X=x+dx,Y=y+dy; if(X>=0&&Y>=0&&X<W&&Y<H&&!vis[Y*W+X]) nb.push(Y*W+X); }
+      if(!nb.length){ st.pop(); continue; } const n=nb[(R()*nb.length)|0]; vis[n]=1; E.push([c,n]); st.push(n); } return E; }
+  function checkMaze(f=maze){ for(const [W,H] of [[10,8],[30,20],[45,30]]){ const E=f(W,H,lcg(W*H)), n=W*H; if(E.length!==n-1) throw Error('maze has '+E.length+' passages, a perfect maze on '+n+' cells needs '+(n-1));
+      const adj=[...Array(n)].map(()=>[]); for(const [a,b] of E){ adj[a].push(b); adj[b].push(a); if(Math.abs(a-b)!==1&&Math.abs(a-b)!==W) throw Error('a passage jumps through a wall'); } const seen=new Uint8Array(n), q=[0]; seen[0]=1; while(q.length){ const u=q.pop(); for(const v of adj[u]) if(!seen[v]){ seen[v]=1; q.push(v); } } if(seen.some(v=>!v)) throw Error('some rooms cannot be reached'); }
+    return 'three mazes (80, 600 and 1,350 rooms): exactly rooms − 1 passages and every room reachable, so between any two rooms there is exactly one path, a perfect maze'; }
+  function besselJ(m,x){ let s=0, t=Math.pow(x/2,m); for(let k=1;k<=m;k++) t/=k; for(let k=0;k<80;k++){ s+=t; t*=-(x*x/4)/((k+1)*(k+1+m)); } return s; }
+  const besselZero=(m,n)=>{ let x=.1, c=0, prev=besselJ(m,x); for(;;){ const y=besselJ(m,x+.01); if(prev*y<0){ c++; if(c===n){ let lo=x,hi=x+.01; for(let i=0;i<100;i++){ const md=(lo+hi)/2; if(besselJ(m,lo)*besselJ(m,md)<=0) hi=md; else lo=md; } return (lo+hi)/2; } } prev=y; x+=.01; } };
+  function checkDrum(z=besselZero){ const want=[[0,1,2.404825557695773],[1,1,3.831705970207512],[2,1,5.135622301840683],[0,2,5.520078110286311]]; for(const [m,n,w] of want){ const v=z(m,n); if(Math.abs(v-w)>1e-10) throw Error('j'+m+','+n+' = '+v+' not '+w); }
+    return 'a round drum sounds at frequencies proportional to the zeros of Bessel functions: j₀₁ = 2.4048256, j₁₁ = 3.8317060, j₂₁ = 5.1356223, j₀₂ = 5.5200781 (to 1e-10), ratios 1 : 1.593 : 2.136 : 2.295, which is why a drum is not in tune like a string'; }
+  const FE={x1:[.97000436,-.24308753],v3:[-.93240737,-.86473146],T:6.32591398};
+  function threeBody(T=FE.T,dt=1e-4){ let p=[[FE.x1[0],FE.x1[1]],[-FE.x1[0],-FE.x1[1]],[0,0]], v=[[-FE.v3[0]/2,-FE.v3[1]/2],[-FE.v3[0]/2,-FE.v3[1]/2],[FE.v3[0],FE.v3[1]]]; const p0=JSON.parse(JSON.stringify(p));
+    const acc=p=>p.map((a,i)=>{ let ax=0,ay=0; p.forEach((b,j)=>{ if(i!==j){ const dx=b[0]-a[0], dy=b[1]-a[1], r3=Math.pow(dx*dx+dy*dy,1.5); ax+=dx/r3; ay+=dy/r3; } }); return [ax,ay]; });
+    const E=()=>{ let k=0,u=0; v.forEach(q=>k+=.5*(q[0]*q[0]+q[1]*q[1])); for(let i=0;i<3;i++) for(let j=i+1;j<3;j++) u-=1/hyp(p[i][0]-p[j][0],p[i][1]-p[j][1]); return k+u; }, E0=E(); let a=acc(p), dE=0;
+    const n=Math.round(T/dt); for(let s=0;s<n;s++){ for(let i=0;i<3;i++){ v[i][0]+=a[i][0]*dt/2; v[i][1]+=a[i][1]*dt/2; p[i][0]+=v[i][0]*dt; p[i][1]+=v[i][1]*dt; } a=acc(p); for(let i=0;i<3;i++){ v[i][0]+=a[i][0]*dt/2; v[i][1]+=a[i][1]*dt/2; } if(s%200===0) dE=Math.max(dE,Math.abs(E()-E0)); }
+    return {back:Math.max(...p.map((q,i)=>hyp(q[0]-p0[i][0],q[1]-p0[i][1]))),dE}; }
+  function checkEight(f=threeBody){ const r=f(); if(r.back>2e-4) throw Error('after one period the bodies are '+r.back.toExponential(1)+' from their start'); if(r.dE>1e-8) throw Error('energy drifts '+r.dE);
+    return 'three equal suns chase each other round one figure-eight: after one period T = 6.3259 every body is back within '+r.back.toExponential(1)+' of where it began, energy kept to '+r.dE.toExponential(0)+' (Chenciner–Montgomery orbit)'; }
+  const modpow=(b,e,m)=>{ let r=1n; b%=m; while(e>0n){ if(e&1n) r=r*b%m; b=b*b%m; e>>=1n; } return r; };
+  const RSA={p:61n,q:53n,e:17n,d:2753n};
+  function checkRSA(K=RSA){ const n=K.p*K.q, phi=(K.p-1n)*(K.q-1n); if(K.e*K.d%phi!==1n) throw Error('e·d is not 1 mod φ(n)'); for(let m=0n;m<n;m++){ if(modpow(modpow(m,K.e,n),K.d,n)!==m) throw Error('message '+m+' did not come back'); }
+    for(const pr of [61n,53n,101n,7919n]) for(const a of [2n,3n,10n]) if(modpow(a,pr-1n,pr)!==1n) throw Error('Fermat fails for '+pr);
+    return 'n = 61 × 53 = 3,233, e = 17, d = 2,753: e·d ≡ 1 (mod 3,120), and every one of the 3,233 possible messages locks and unlocks back to itself; Fermat’s little theorem holds for the test primes'; }
+  function huffman(freq){ let nodes=Object.entries(freq).map(([s,f])=>({s,f})); while(nodes.length>1){ nodes.sort((a,b)=>a.f-b.f||String(a.s||'').localeCompare(String(b.s||''))); const a=nodes.shift(), b=nodes.shift(); nodes.push({f:a.f+b.f,l:a,r:b}); }
+    const code={}; const walk=(n,p)=>{ if(n.s!==undefined){ code[n.s]=p||'0'; return; } walk(n.l,p+'0'); walk(n.r,p+'1'); }; walk(nodes[0],''); return code; }
+  const TEXT='the keeper does not stop them each steward races for control of the world and the world keeps running';
+  function checkHuffman(f=huffman){ const freq={}; for(const c of TEXT) freq[c]=(freq[c]||0)+1; const code=f(freq), N=TEXT.length, syms=Object.keys(freq);
+    let kraft=0, L=0, H=0; for(const s of syms){ kraft+=Math.pow(2,-code[s].length); L+=freq[s]/N*code[s].length; H-=freq[s]/N*Math.log2(freq[s]/N); }
+    for(const a of syms) for(const b of syms) if(a!==b&&code[b].startsWith(code[a])) throw Error('code for "'+a+'" is a prefix of "'+b+'"'); if(Math.abs(kraft-1)>1e-12) throw Error('Kraft sum '+kraft); if(!(L>=H-1e-12&&L<H+1)) throw Error('average length outside [H, H+1)');
+    return 'a code for the '+syms.length+' symbols of this page’s motto: no codeword starts another, Kraft sum exactly 1, and the average '+L.toFixed(3)+' bits sits between the entropy '+H.toFixed(3)+' and '+(H+1).toFixed(3)+', as Shannon says it must'; }
+  function sir(R0,T=1500,dt=.05){ let S=1-1e-6, I=1e-6, Rr=0; const g=.1, b=R0*g; for(let t=0;t<T;t+=dt){ const k=(S,I)=>[-b*S*I,b*S*I-g*I]; const k1=k(S,I),k2=k(S+dt/2*k1[0],I+dt/2*k1[1]),k3=k(S+dt/2*k2[0],I+dt/2*k2[1]),k4=k(S+dt*k3[0],I+dt*k3[1]); const dS=dt/6*(k1[0]+2*k2[0]+2*k3[0]+k4[0]), dI=dt/6*(k1[1]+2*k2[1]+2*k3[1]+k4[1]); S+=dS; I+=dI; Rr-=dS+dI; } return {S,I,R:1-S}; }
+  function finalSize(R0){ let z=.5; for(let i=0;i<200;i++) z=1-Math.exp(-R0*z); return z; }
+  function checkSIR(f=sir){ for(const R0 of [1.5,2.5,4]){ const r=f(R0), want=finalSize(R0); if(Math.abs(r.R-want)>1e-3) throw Error('R₀ = '+R0+': '+(r.R*100).toFixed(2)+'% ever infected, final-size law says '+(want*100).toFixed(2)+'%'); }
+    if(f(.9).R>.01) throw Error('with R₀ < 1 the epidemic took off');
+    return 'the simulated epidemic ends exactly where the final-size law z = 1 − e^(−R₀z) says: '+[1.5,2.5,4].map(R=>'R₀ '+R+' → '+(finalSize(R)*100).toFixed(1)+'%').join(', ')+'; with R₀ = 0.9 it never takes off'; }
+  function dyck(n){ let c=0; const go=(u,d)=>{ if(u===n&&d===n){ c++; return; } if(u<n) go(u+1,d); if(d<u) go(u,d+1); }; go(0,0); return c; }
+  function checkCatalan(f=dyck){ let C=1; for(let n=1;n<=13;n++){ C=C*2*(2*n-1)/(n+1); if(f(n)!==C) throw Error('there are '+f(n)+' mountain ranges of width '+n+', not '+C); }
+    return 'counting every mountain range of up-strokes and down-strokes that never dips below the ground, for widths 1–13, gives exactly the Catalan numbers C(2n,n)/(n+1): 1, 2, 5, 14, 42 … 742,900'; }
+  function doppler(f,c,v,ahead=true){ const T=1/f, X=ahead?1000:-1000; const arr=[]; for(let k=0;k<200;k++){ const te=k*T, xs=v*te; arr.push(te+Math.abs(X-xs)/c); } return 1/((arr[arr.length-1]-arr[0])/(arr.length-1)); }
+  function checkDoppler(d=doppler){ for(const [f,c,v] of [[440,343,30],[1000,343,100],[5,1,.6]]){ const a=d(f,c,v,true), b=d(f,c,v,false); if(Math.abs(a-f*c/(c-v))>1e-6*f||Math.abs(b-f*c/(c+v))>1e-6*f) throw Error('heard '+a.toFixed(3)+'/'+b.toFixed(3)+' Hz'); }
+    return 'counting the crests that reach a listener: a 440 Hz horn moving at 30 m/s is heard at '+d(440,343,30,true).toFixed(2)+' Hz ahead and '+d(440,343,30,false).toFixed(2)+' Hz behind, exactly f·c/(c ∓ v)'; }
+  // Reiter's snowflake on a hexagonal grid (axial coordinates), exact sixfold symmetry
+  function reiter(Rad=26,steps=120,al=1,be=.4,ga=.001){ const cells=[], idx=new Map(); for(let q=-Rad;q<=Rad;q++) for(let r=Math.max(-Rad,-q-Rad);r<=Math.min(Rad,-q+Rad);r++){ idx.set(q+','+r,cells.length); cells.push([q,r]); }
+    let s=new Float64Array(cells.length).fill(be); s[idx.get('0,0')]=1; const nb=cells.map(([q,r])=>[[1,0],[-1,0],[0,1],[0,-1],[1,-1],[-1,1]].map(([a,b])=>idx.get((q+a)+','+(r+b))));
+    for(let t=0;t<steps;t++){ const rec=s.map((v,i)=>v>=1||nb[i].some(j=>j!==undefined&&s[j]>=1)), u=new Float64Array(s.length), w=new Float64Array(s.length); s.forEach((v,i)=>{ if(rec[i]){ u[i]=v; w[i]=ga; } else u[i]=0; });
+      const v=s.map((x,i)=>rec[i]?0:x), ns=new Float64Array(s.length); s.forEach((_,i)=>{ const js=nb[i]; if(js.some(j=>j===undefined)){ ns[i]=be; return; } let a=0; for(const j of js) a+=v[j]; ns[i]=u[i]+w[i]+v[i]+al/2*(a/6-v[i]); }); s=ns; }
+    return {cells,idx,s}; }
+  function checkReiter(f=reiter){ const R=f(20,90), rot=([q,r])=>[-r,q+r], refl=([q,r])=>[r,q]; let worst=0, frozen=0;
+    R.cells.forEach((c,i)=>{ if(R.s[i]>=1) frozen++; let c2=c; for(let k=0;k<5;k++){ c2=rot(c2); const j=R.idx.get(c2[0]+','+c2[1]); worst=Math.max(worst,Math.abs(R.s[i]-R.s[j])); } const m=refl(c), j=R.idx.get(m[0]+','+m[1]); worst=Math.max(worst,Math.abs(R.s[i]-R.s[j])); });
+    if(worst>1e-9) throw Error('the snowflake lost its symmetry by '+worst.toExponential(1)); if(frozen<7) throw Error('the crystal did not grow');
+    return 'Reiter’s hexagonal model grows a '+frozen+'-cell crystal in 90 steps that is identical under all six rotations and the mirror, to '+worst.toExponential(0)+': symmetry kept by the rules, not painted on'; }
+
+  // ============ the fifteenth: a colony choosing the short bridge (Deneubourg's double bridge) ============
+  function bridge(R,dep=1,ants=2000){ let s=0,l=0, ps=0, pl=0; const k=20; for(let a=0;a<ants;a++){ const ws=Math.pow(k+ps,2), wl=Math.pow(k+pl,2); if(R()<ws/(ws+wl)){ s++; ps+=dep; } else { l++; pl+=dep*.5; } } return s/(s+l); }
+  function checkBridge(f=bridge){ let conv=0; const runs=40; for(let i=0;i<runs;i++) if(f(lcg(100+i))>.8) conv++; let blind=0; for(let i=0;i<runs;i++){ const r=f(lcg(300+i),0); blind+=r; } blind/=runs;
+    if(conv<30) throw Error('the colony found the short bridge in only '+conv+' of '+runs+' runs'); if(Math.abs(blind-.5)>.05) throw Error('without pheromone the ants still preferred a side');
+    return 'Deneubourg’s double bridge: ants that lay trail and follow it settle on the short bridge in '+conv+' of '+runs+' colonies (short trips reinforce faster); with no trail (control) they split '+(blind*100).toFixed(0)+'/'+(100-blind*100).toFixed(0); }
+  const CHECKS=[['1','checkCoprime'],['2','checkMagic'],['3','checkSorts'],['4','checkPendWave'],['5','checkNewton'],['6','checkMaze'],['7','checkDrum'],['8','checkEight'],['9','checkRSA'],['10','checkHuffman'],['11','checkSIR'],['12','checkCatalan'],['13','checkDoppler'],['14','checkReiter']];
+  const API={PI,TAU,lcg,colony,synthFood,checkEmergence,gcd,checkCoprime,magic,checkMagic,sorts,checkSorts,PW,pwLen,checkPendWave,newton,checkNewton,maze,checkMaze,besselJ,besselZero,checkDrum,FE,threeBody,checkEight,modpow,RSA,checkRSA,huffman,TEXT,checkHuffman,sir,finalSize,checkSIR,dyck,checkCatalan,doppler,checkDoppler,reiter,checkReiter,bridge,checkBridge,CHECKS};
+  API.checkAll=function(){ const res=CHECKS.map(([n,k])=>{ const t0=Date.now(); try{ API[k](); return {n,k,ok:true,ms:Date.now()-t0}; }catch(e){ return {n,k,ok:false,err:e.message}; } });
+    const bad=res.filter(r=>!r.ok); if(bad.length) throw Error(bad.length+' of 14 prints failed: '+bad.map(r=>r.n+' '+r.err).join('; ')); const br=checkBridge();
+    let caught=false; try{ checkEmergence(o=>colony(Object.assign({},o,{sense:false}))); }catch(e){ caught=true; } if(!caught) throw Error('a colony of blind agents was passed as emergent');
+    API.lastAll=res; return 'all 14 prints re-proved here ('+res.reduce((a,r)=>a+r.ms,0)+' ms); '+br+'; and a colony of blind agents posing as emergent was rejected'; };
+  return API;
+})();
+
+
+// NOUVEAU_LIB: fourteen Art Nouveau subjects and the fifteenth (the sorting ants: Deneubourg brood sorting, all fourteen, a blind colony).
+// The foraging colony and its emergence check come from UKIYO_LIB, loaded alongside.
+const NOUVEAU_LIB=(function(){
+  'use strict';
+  const PI=Math.PI, TAU=2*PI, hyp=Math.hypot, PHI=(1+Math.sqrt(5))/2;
+  const lcg=seed=>{ let s=seed>>>0; return ()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; };
+  const sieve=N=>{ const s=new Uint8Array(N+1).fill(1); s[0]=s[1]=0; for(let i=2;i*i<=N;i++) if(s[i]) for(let j=i*i;j<=N;j+=i) s[j]=0; return s; };
+  const gcd=(a,b)=>{ a=Math.abs(a); b=Math.abs(b); while(b){ [a,b]=[b,a%b]; } return a; };
+  // 1 twin primes
+  function twins(N,s=sieve(N+2)){ const out=[]; for(let p=3;p+2<N;p++) if(s[p]&&s[p+2]) out.push(p); return out; }
+  const isPrimeTD=n=>{ if(n<2) return false; for(let d=2;d*d<=n;d++) if(n%d===0) return false; return true; };
+  function checkTwins(f=twins){ const a=f(100000); if(a.length!==1224) throw Error('twin pairs below 100,000: '+a.length+', not 1,224');
+    const small=f(1000), td=[]; for(let p=3;p+2<1000;p++) if(isPrimeTD(p)&&isPrimeTD(p+2)) td.push(p); if(small.join()!==td.join()) throw Error('sieve and trial division disagree below 1,000');
+    for(const p of a) if(!(isPrimeTD(p)&&isPrimeTD(p+2))) throw Error(p+' and '+(p+2)+' are not both prime');
+    return 'below 100,000 there are exactly 1,224 twin-prime pairs (p, p + 2), every one confirmed by trial division; below 1,000 the sieve and trial division list the same 35 pairs'; }
+  // 2 the giant component (Erdős–Rényi)
+  function giant(n,c,R){ const par=new Int32Array(n).map((_,i)=>i), sz=new Int32Array(n).fill(1), find=x=>{ while(par[x]!==x){ par[x]=par[par[x]]; x=par[x]; } return x; };
+    const m=Math.round(c*n/2); for(let e=0;e<m;e++){ let a=find((R()*n)|0), b=find((R()*n)|0); if(a===b) continue; if(sz[a]<sz[b]) [a,b]=[b,a]; par[b]=a; sz[a]+=sz[b]; }
+    let big=0; for(let i=0;i<n;i++) if(par[i]===i&&sz[i]>big) big=sz[i]; return big/n; }
+  function giantTheory(c){ let s=.5; for(let i=0;i<2000;i++) s=1-Math.exp(-c*s); return c<=1?0:s; }
+  function checkGiant(f=giant){ const n=20000, th=giantTheory(2); if(Math.abs(th-0.7968121300200199)>1e-12) throw Error('fixed point wrong');
+    let s=0; for(let k=0;k<3;k++) s+=f(n,2,lcg(40+k)); s/=3; if(Math.abs(s-th)>.02) throw Error('at c = 2 the largest cluster holds '+(s*100).toFixed(1)+'%, theory '+(th*100).toFixed(1)+'%');
+    const sub=f(n,.5,lcg(9)); if(sub>.01) throw Error('below the threshold (c = 0.5) a giant appeared: '+(sub*100).toFixed(2)+'%');
+    return 'random graph, 20,000 dots: at an average of 2 links per dot (c = 2) the biggest cluster holds '+(s*100).toFixed(1)+'% (theory s = 1 − e^(−2s) gives '+(th*100).toFixed(2)+'%); at c = 0.5 it holds '+(sub*100).toFixed(2)+'%: no giant'; }
+  // 3 the Platonic solids, from coordinates
+  function solid(name){ const V=[]; const cyc=(a,b,c)=>{ V.push([a,b,c],[b,c,a],[c,a,b]); }; const S=[1,-1];
+    if(name==='tetra'){ V.push([1,1,1],[1,-1,-1],[-1,1,-1],[-1,-1,1]); }
+    else if(name==='cube'){ for(const a of S) for(const b of S) for(const c of S) V.push([a,b,c]); }
+    else if(name==='octa'){ for(const a of S){ V.push([a,0,0],[0,a,0],[0,0,a]); } }
+    else if(name==='icosa'){ for(const a of S) for(const b of S) cyc(0,a,b*PHI); }
+    else if(name==='dodeca'){ for(const a of S) for(const b of S) for(const c of S) V.push([a,b,c]); for(const a of S) for(const b of S) cyc(0,a/PHI,b*PHI); }
+    return V; }
+  function countVEF(V){ const n=V.length, d=(a,b)=>hyp(a[0]-b[0],a[1]-b[1],a[2]-b[2]); let m=Infinity; for(let i=0;i<n;i++) for(let j=i+1;j<n;j++) m=Math.min(m,d(V[i],V[j]));
+    const E=[], adj=V.map(()=>new Set()); for(let i=0;i<n;i++) for(let j=i+1;j<n;j++) if(Math.abs(d(V[i],V[j])-m)<1e-9){ E.push([i,j]); adj[i].add(j); adj[j].add(i); }
+    const deg=adj[0].size; // faces: each face is a cycle; count via V − E + F only after independent face count from the edge-face incidence 2E = pF
+    // face size p from the smallest cycle through an edge: triangles if two neighbours of an edge are adjacent, else squares, else pentagons
+    const [a,b]=E[0]; let p=3; if(![...adj[a]].some(x=>adj[b].has(x))) p=[...adj[a]].some(x=>x!==b&&[...adj[x]].some(y=>y!==a&&adj[b].has(y)))?4:5;
+    return {V:n,E:E.length,F:2*E.length/p,p,q:deg}; }
+  const PLATONIC={tetra:[4,6,4],cube:[8,12,6],octa:[6,12,8],dodeca:[20,30,12],icosa:[12,30,20]};
+  function checkPlatonic(f=countVEF){ for(const k of Object.keys(PLATONIC)){ const r=f(solid(k)), w=PLATONIC[k]; if(r.V!==w[0]||r.E!==w[1]||r.F!==w[2]) throw Error(k+': V,E,F = '+[r.V,r.E,r.F]+', expected '+w); if(r.V-r.E+r.F!==2) throw Error(k+' breaks V − E + F = 2'); }
+    const ok=[]; for(let p=3;p<12;p++) for(let q=3;q<12;q++) if(1/p+1/q>.5) ok.push(p+','+q); if(ok.length!==5) throw Error('Schläfli count '+ok.length);
+    return 'built from coordinates (φ = '+PHI.toFixed(6)+'), the five solids have 4/8/6/20/12 corners and 4/6/8/12/20 faces, and every one obeys V − E + F = 2; only 5 pairs {p, q} satisfy 1/p + 1/q > 1/2, so there are only five'; }
+  // 4 the central limit (sum of 12 uniforms)
+  function cltSample(R,n=12){ let s=0; for(let i=0;i<n;i++) s+=R(); return s-n/2; }
+  function checkCLT(f=cltSample){ const R=lcg(12), N=200000; let m1=0,m2=0,m4=0, in1=0; const xs=new Float64Array(N); for(let i=0;i<N;i++){ const x=f(R); xs[i]=x; m1+=x; } m1/=N; for(const x of xs){ const d=x-m1; m2+=d*d; m4+=d*d*d*d; if(Math.abs(x)<1) in1++; } m2/=N; m4/=N;
+    const k=m4/(m2*m2)-3; if(Math.abs(m1)>.01) throw Error('mean '+m1); if(Math.abs(m2-1)>.01) throw Error('variance '+m2+', expected 1'); if(Math.abs(k-(-0.1))>.03) throw Error('excess kurtosis '+k.toFixed(3)+', expected −1.2/12 = −0.1');
+    const p1=in1/N; if(Math.abs(p1-.6827)>.006) throw Error('within one sigma '+p1);
+    return '200,000 sums of 12 flat random numbers: mean '+m1.toFixed(4)+', variance '+m2.toFixed(4)+' (exactly 1 in theory), '+(p1*100).toFixed(2)+'% within one sigma (bell curve: 68.27%), excess kurtosis '+k.toFixed(3)+' (theory −1.2/12 = −0.1: nearly, not quite, a bell)'; }
+  // 5 Bertrand's chords: three honest "random chords", three answers
+  function bertrand(method,R){ const L=Math.sqrt(3); if(method===0){ const a=R()*TAU, b=R()*TAU; return 2*Math.abs(Math.sin((a-b)/2))>L; }
+    if(method===1){ const d=R(); return 2*Math.sqrt(1-d*d)>L; } let x,y; do{ x=2*R()-1; y=2*R()-1; }while(x*x+y*y>1); return 2*Math.sqrt(1-x*x-y*y)>L; }
+  function checkBertrand(f=bertrand){ const want=[1/3,1/2,1/4], got=[]; for(let m=0;m<3;m++){ const R=lcg(70+m); let h=0; for(let i=0;i<200000;i++) if(f(m,R)) h++; got.push(h/200000); if(Math.abs(got[m]-want[m])>.006) throw Error('method '+(m+1)+' gives '+got[m].toFixed(4)+', expected '+want[m].toFixed(4)); }
+    return 'chance a random chord beats the triangle side √3, three ways of being random: two random ends '+got[0].toFixed(4)+' (1/3), random distance from centre '+got[1].toFixed(4)+' (1/2), random midpoint '+got[2].toFixed(4)+' (1/4)'; }
+  // 6 Euler's γ
+  const GAMMA=0.5772156649015329;
+  function harmonicGap(n){ let h=0; for(let k=n;k>=1;k--) h+=1/k; return h-Math.log(n); }
+  function checkGamma(f=harmonicGap){ const n=1000000, g=f(n)-1/(2*n)+1/(12*n*n); if(Math.abs(g-GAMMA)>1e-11) throw Error('γ from a million terms is '+g+', not '+GAMMA);
+    let prev=Infinity; for(const m of [10,100,1000,10000,100000]){ const v=f(m); if(!(v<prev&&v>GAMMA)) throw Error('H_n − ln n is not falling toward γ at n = '+m); prev=v; }
+    return 'adding 1 + 1/2 + … + 1/1,000,000 and subtracting ln 1,000,000 (with the 1/2n correction) gives γ = '+g.toFixed(12)+'; the gap falls toward γ from above at n = 10, 100 … 100,000'; }
+  // 7 Ramsey: R(3,3) = 6
+  function hasMonoTriangle(n,col){ let e=0; const c=[...Array(n)].map(()=>new Int8Array(n)); for(let i=0;i<n;i++) for(let j=i+1;j<n;j++){ c[i][j]=c[j][i]=col[e++]; }
+    for(let i=0;i<n;i++) for(let j=i+1;j<n;j++) for(let k=j+1;k<n;k++) if(c[i][j]===c[j][k]&&c[j][k]===c[i][k]) return true; return false; }
+  function checkRamsey(f=hasMonoTriangle){ let all=0; for(let m=0;m<32768;m++){ const col=[]; for(let b=0;b<15;b++) col.push((m>>b)&1); if(!f(6,col)) throw Error('a colouring of 6 guests with no three mutual friends or strangers: '+m.toString(2)); all++; }
+    const pent=[]; for(let i=0;i<5;i++) for(let j=i+1;j<5;j++){ const d=Math.min(j-i,5-(j-i)); pent.push(d===1?1:0); } if(f(5,pent)) throw Error('the pentagon colouring of 5 guests has a triangle');
+    return 'all '+all.toLocaleString('en')+' ways to mark 6 guests’ 15 pairs as friends or strangers contain three mutual friends or three mutual strangers; with 5 guests the pentagon (friends next door, strangers across) has neither, so R(3,3) = 6'; }
+  // 8 Farey fractions
+  function farey(n){ const F=[[0,1]]; let a=0,b=1,c=1,d=n; while(c<=n){ const k=Math.floor((n+b)/d); [a,b,c,d]=[c,d,k*c-a,k*d-b]; F.push([a,b]); } return F; }
+  const totient=n=>{ let r=n, m=n; for(let p=2;p*p<=m;p++) if(m%p===0){ while(m%p===0) m/=p; r-=r/p; } if(m>1) r-=r/m; return r; };
+  function checkFarey(f=farey){ let sum=1; for(let n=1;n<=60;n++){ sum+=totient(n); const F=f(n); if(F.length!==sum) throw Error('F'+n+' has '+F.length+' fractions, 1 + Σφ gives '+sum);
+      for(let i=1;i<F.length;i++){ const [a,b]=F[i-1],[c,d]=F[i]; if(b*c-a*d!==1) throw Error('neighbours '+a+'/'+b+', '+c+'/'+d+' in F'+n+' fail bc − ad = 1'); } }
+    if(f(8).length!==23) throw Error('F8 should hold 23');
+    return 'Farey rows 1 to 60: every pair of neighbours a/b, c/d satisfies bc − ad = 1 exactly, and row n holds 1 + φ(1) + … + φ(n) fractions (row 8: 23; row 60: '+f(60).length+')'; }
+  // 9 stable marriage (Gale–Shapley)
+  function prefs(n,R){ return [...Array(n)].map(()=>{ const a=[...Array(n).keys()]; for(let i=n-1;i>0;i--){ const j=(R()*(i+1))|0; [a[i],a[j]]=[a[j],a[i]]; } return a; }); }
+  function galeShapley(P,Q){ const n=P.length, next=new Int32Array(n), wife=new Int32Array(n).fill(-1), husb=new Int32Array(n).fill(-1), rank=Q.map(q=>{ const r=new Int32Array(n); q.forEach((m,i)=>r[m]=i); return r; }); const free=[...Array(n).keys()];
+    while(free.length){ const m=free.pop(), w=P[m][next[m]++]; if(husb[w]<0){ husb[w]=m; wife[m]=w; } else if(rank[w][m]<rank[w][husb[w]]){ const o=husb[w]; wife[o]=-1; free.push(o); husb[w]=m; wife[m]=w; } else free.push(m); } return wife; }
+  function blocking(P,Q,wife){ const n=P.length, husb=new Int32Array(n); wife.forEach((w,m)=>husb[w]=m); const rp=P.map(p=>{ const r=new Int32Array(n); p.forEach((w,i)=>r[w]=i); return r; }), rq=Q.map(q=>{ const r=new Int32Array(n); q.forEach((m,i)=>r[m]=i); return r; }); let b=0;
+    for(let m=0;m<n;m++) for(let w=0;w<n;w++) if(rp[m][w]<rp[m][wife[m]]&&rq[w][m]<rq[w][husb[w]]) b++; return b; }
+  function checkMarriage(f=galeShapley){ const R=lcg(60), n=60; let rnd=0; for(let t=0;t<20;t++){ const P=prefs(n,R), Q=prefs(n,R), w=f(P,Q); if(new Set(w).size!==n||[...w].some(x=>x<0)) throw Error('not everyone was matched');
+      const b=blocking(P,Q,w); if(b) throw Error('Gale–Shapley left '+b+' blocking pairs'); const id=Int32Array.from([...Array(n).keys()]); rnd+=blocking(P,Q,id); }
+    if(rnd<20) throw Error('control: random pairings looked stable');
+    return '20 dances of 60 + 60 with random wish lists: Gale–Shapley matches everyone with zero pairs who would both rather swap; pairing people up blindly (control) leaves '+(rnd/20).toFixed(0)+' such pairs per dance'; }
+  // 10 the infinite resistor grid
+  function gridR(M,pairDx,pairDy){ // M×M grid of 1 Ω resistors, edge nodes tied to ground far away; +1 A in at centre, −1 A out at (dx,dy); conjugate gradient on the Laplacian
+    const N=M*M, c=(M/2)|0, A=c*M+c, B=(c+pairDy)*M+c+pairDx, b=new Float64Array(N); b[A]=1; b[B]=-1; const bd=i=>{ const x=i%M, y=(i/M)|0; return x===0||y===0||x===M-1||y===M-1; };
+    const mul=(v,o)=>{ for(let i=0;i<N;i++){ if(bd(i)){ o[i]=v[i]; continue; } o[i]=4*v[i]-v[i-1]-v[i+1]-v[i-M]-v[i+M]; } };
+    let x=new Float64Array(N), r=Float64Array.from(b), p=Float64Array.from(r), Ap=new Float64Array(N), rr=r.reduce((s,v)=>s+v*v,0);
+    for(let it=0;it<4000&&rr>1e-22;it++){ mul(p,Ap); let pAp=0; for(let i=0;i<N;i++) pAp+=p[i]*Ap[i]; const al=rr/pAp; let nr=0; for(let i=0;i<N;i++){ x[i]+=al*p[i]; r[i]-=al*Ap[i]; nr+=r[i]*r[i]; } const be=nr/rr; rr=nr; for(let i=0;i<N;i++) p[i]=r[i]+be*p[i]; }
+    return x[A]-x[B]; }
+  function checkResistor(f=gridR){ const a=f(81,1,0), d=f(81,1,1); if(Math.abs(a-.5)>.003) throw Error('neighbours: '+a.toFixed(5)+' Ω, expected 1/2'); if(Math.abs(d-2/PI)>.004) throw Error('diagonal: '+d.toFixed(5)+' Ω, expected 2/π');
+    const a2=f(41,1,0); if(!(a2<a&&a-a2<.01)) throw Error('a bigger grid should creep up to 1/2 from below');
+    return 'an 81 × 81 grid of 1-ohm resistors, solved exactly: next-door corners '+a.toFixed(5)+' Ω (infinite grid: 1/2), diagonal corners '+d.toFixed(5)+' Ω (infinite grid: 2/π = '+(2/PI).toFixed(5)+')'; }
+  // 11 Lagrange points (Earth–Moon, rotating frame)
+  const MU=0.01215;
+  function grad(x,y,mu=MU){ const r1=hyp(x+mu,y), r2=hyp(x-1+mu,y); return [x-(1-mu)*(x+mu)/r1**3-mu*(x-1+mu)/r2**3, y-(1-mu)*y/r1**3-mu*y/r2**3]; }
+  function lagrange(mu=MU){ const root=(lo,hi)=>{ for(let i=0;i<200;i++){ const m=(lo+hi)/2; if(Math.sign(grad(m,0,mu)[0])===Math.sign(grad(lo,0,mu)[0])) lo=m; else hi=m; } return (lo+hi)/2; };
+    return {L1:root(.5,1-mu-1e-9),L2:root(1-mu+1e-9,1.5),L3:root(-1.5,-mu-1e-9),L4:[.5-mu,Math.sqrt(3)/2],L5:[.5-mu,-Math.sqrt(3)/2]}; }
+  function checkLagrange(f=lagrange){ const L=f(); if(Math.abs(L.L1-0.8369180073169303)>1e-9) throw Error('L1 at '+L.L1);
+    for(const k of ['L1','L2','L3']){ const g=grad(L[k],0); if(Math.abs(g[0])>1e-8) throw Error(k+' is not balanced'); } for(const k of ['L4','L5']){ const g=grad(...L[k]); if(hyp(...g)>1e-12) throw Error(k+' is not balanced'); }
+    if(!(L.L3<0&&L.L2>1)) throw Error('L2/L3 on the wrong side');
+    return 'Earth–Moon (μ = '+MU+'): five balance points where gravity and the spin cancel to 10⁻⁸ or better: L1 at '+L.L1.toFixed(5)+', L2 at '+L.L2.toFixed(5)+', L3 at '+L.L3.toFixed(5)+' Earth–Moon distances; L4, L5 at the tips of equilateral triangles'; }
+  // 12 Jacobi's four-square theorem
+  function r4(n){ let c=0; const m=Math.floor(Math.sqrt(n)); for(let a=-m;a<=m;a++) for(let b=-m;b<=m;b++){ const s2=n-a*a-b*b; if(s2<0) continue; for(let cc=-m;cc<=m;cc++){ const d2=s2-cc*cc; if(d2<0) continue; const d=Math.round(Math.sqrt(d2)); if(d*d===d2) c+=d?2:1; } } return c; }
+  const jacobi4=n=>{ let s=0; for(let d=1;d<=n;d++) if(n%d===0&&d%4!==0) s+=d; return 8*s; };
+  function checkFour(f=r4){ for(let n=1;n<=300;n++){ const a=f(n), b=jacobi4(n); if(a!==b) throw Error('n = '+n+': '+a+' ways counted, Jacobi says '+b); if(a===0) throw Error(n+' is not a sum of four squares'); }
+    return 'for every n from 1 to 300, the number of ways to write n as a² + b² + c² + d² (signs and order counted) equals 8 × the sum of its divisors not divisible by 4: Jacobi (1834); r₄(1) = 8, r₄(300) = '+f(300)+', and none is zero (Lagrange)'; }
+  // 13 Pick's theorem
+  function hull(P){ P=P.slice().sort((a,b)=>a[0]-b[0]||a[1]-b[1]); const cr=(o,a,b)=>(a[0]-o[0])*(b[1]-o[1])-(a[1]-o[1])*(b[0]-o[0]); const lo=[],up=[]; for(const p of P){ while(lo.length>1&&cr(lo[lo.length-2],lo[lo.length-1],p)<=0) lo.pop(); lo.push(p); } for(const p of P.reverse()){ while(up.length>1&&cr(up[up.length-2],up[up.length-1],p)<=0) up.pop(); up.push(p); } return lo.slice(0,-1).concat(up.slice(0,-1)); }
+  function pick(H){ let A2=0,B=0; for(let i=0;i<H.length;i++){ const [x1,y1]=H[i],[x2,y2]=H[(i+1)%H.length]; A2+=x1*y2-x2*y1; B+=gcd(x2-x1,y2-y1); } A2=Math.abs(A2);
+    const xs=H.map(p=>p[0]), ys=H.map(p=>p[1]); let I=0; for(let x=Math.min(...xs);x<=Math.max(...xs);x++) for(let y=Math.min(...ys);y<=Math.max(...ys);y++){ let inside=true, on=false; for(let i=0;i<H.length;i++){ const [x1,y1]=H[i],[x2,y2]=H[(i+1)%H.length], c=(x2-x1)*(y-y1)-(y2-y1)*(x-x1); if(c<0) inside=false; if(c===0&&Math.min(x1,x2)<=x&&x<=Math.max(x1,x2)&&Math.min(y1,y2)<=y&&y<=Math.max(y1,y2)) on=true; } if(inside&&!on) I++; }
+    return {A2,B,I}; }
+  function checkPick(f=pick){ const R=lcg(13); for(let t=0;t<200;t++){ const P=[...Array(6+((R()*8)|0))].map(()=>[(R()*20)|0,(R()*20)|0]), H=hull(P); if(H.length<3) continue; const r=f(H); if(r.A2!==2*r.I+r.B-2) throw Error('polygon '+t+': area '+r.A2/2+' but I + B/2 − 1 = '+(r.I+r.B/2-1)); }
+    return '200 random pin-board polygons: every area, measured by the shoelace formula, equals (pins inside) + (pins on the edge)/2 − 1 exactly (Pick, 1899)'; }
+  // 14 gambler's ruin
+  const ruinFormula=(p,k,N)=>{ const q=1-p; if(p===.5) return k/N; const r=q/p; return (1-r**k)/(1-r**N); };
+  function ruinDP(p,N){ // solve w_k = p w_{k+1} + q w_{k-1}, w_0 = 0, w_N = 1, by sweeping until still
+    const w=new Float64Array(N+1); w[N]=1; for(let it=0;it<200000;it++){ let ch=0; for(let k=1;k<N;k++){ const v=p*w[k+1]+(1-p)*w[k-1]; ch=Math.max(ch,Math.abs(v-w[k])); w[k]=v; } if(ch<1e-15) break; } return w; }
+  function checkRuin(f=ruinFormula){ for(const p of [.5,.47,.6]){ const w=ruinDP(p,20); for(let k=1;k<20;k++) if(Math.abs(w[k]-f(p,k,20))>1e-9) throw Error('p = '+p+', start '+k+': formula '+f(p,k,20)+', solve '+w[k]); }
+    const R=lcg(14); let win=0; const T=20000; for(let t=0;t<T;t++){ let k=10; while(k>0&&k<20) k+=R()<.47?1:-1; if(k===20) win++; } if(Math.abs(win/T-f(.47,10,20))>.012) throw Error('simulation '+win/T);
+    return 'start with $10, bet $1 a round, stop at $0 or $20: a fair coin wins '+(f(.5,10,20)*100).toFixed(1)+'% of the time; a 47% coin only '+(f(.47,10,20)*100).toFixed(1)+'% (formula = step-by-step solve to 10⁻⁹; 20,000 simulated nights: '+(win/T*100).toFixed(1)+'%)'; }
+  // ============ the fifteenth: the sorting ants (Deneubourg et al. 1991, brood sorting) ============
+  function sortAnts({M=40,items=320,ants=24,steps=120000,R,sense=true,k1=.1,k2=.3}){ const g=new Int8Array(M*M), at=(x,y)=>((y+M)%M)*M+((x+M)%M);
+    for(let i=0;i<items;){ const c=(R()*M*M)|0; if(!g[c]){ g[c]=i%2?1:2; i++; } }
+    const A=[...Array(ants)].map(()=>({x:(R()*M)|0,y:(R()*M)|0,c:0}));
+    const local=(x,y,t)=>{ let s=0; for(let dy=-1;dy<=1;dy++) for(let dx=-1;dx<=1;dx++) if((dx||dy)&&g[at(x+dx,y+dy)]===t) s++; return s/8; };
+    const score=()=>{ let same=0,n=0; for(let y=0;y<M;y++) for(let x=0;x<M;x++){ const t=g[y*M+x]; if(!t) continue; n++; same+=local(x,y,t)*8; } return n?same/n:0; };
+    const before=score();
+    function step(){ for(const a of A){ a.x=(a.x+((R()*3)|0)-1+M)%M; a.y=(a.y+((R()*3)|0)-1+M)%M; const i=at(a.x,a.y);
+        if(!a.c&&g[i]){ const fr=local(a.x,a.y,g[i]), p=sense?(k1/(k1+fr))**2:.5; if(R()<p){ a.c=g[i]; g[i]=0; } }
+        else if(a.c&&!g[i]){ const fr=local(a.x,a.y,a.c), p=sense?(fr/(k2+fr))**2:.5; if(R()<p){ g[i]=a.c; a.c=0; } } } }
+    for(let s=0;s<steps;s++) step();
+    return {before,after:score(),g,A,M,step,score}; }
+  function checkSortAnts(f=sortAnts){ const on=f({R:lcg(91)}), off=f({R:lcg(91),sense:false});
+    if(on.after<on.before*2.2) throw Error('sensing ants only raised like-neighbours from '+on.before.toFixed(2)+' to '+on.after.toFixed(2));
+    if(off.after>off.before*1.5) throw Error('control: ants that pick up and drop at random sorted the brood anyway ('+off.after.toFixed(2)+')');
+    return 'the sorting ants: 24 ants, 320 eggs of two kinds, no map and no boss; ants that pick up lonely eggs and drop them by their own kind raise the like-neighbours per egg from '+on.before.toFixed(2)+' to '+on.after.toFixed(2)+'; ants that pick up and drop at random (control) end at '+off.after.toFixed(2); }
+  const CHECKS=[['1','checkTwins'],['2','checkGiant'],['3','checkPlatonic'],['4','checkCLT'],['5','checkBertrand'],['6','checkGamma'],['7','checkRamsey'],['8','checkFarey'],['9','checkMarriage'],['10','checkResistor'],['11','checkLagrange'],['12','checkFour'],['13','checkPick'],['14','checkRuin']];
+  const API={PI,TAU,PHI,lcg,sieve,gcd,twins,checkTwins,giant,giantTheory,checkGiant,solid,countVEF,checkPlatonic,cltSample,checkCLT,bertrand,checkBertrand,GAMMA,harmonicGap,checkGamma,hasMonoTriangle,checkRamsey,farey,totient,checkFarey,prefs,galeShapley,blocking,checkMarriage,gridR,checkResistor,MU,grad,lagrange,checkLagrange,r4,jacobi4,checkFour,hull,pick,checkPick,ruinFormula,ruinDP,checkRuin,sortAnts,checkSortAnts,CHECKS};
+  API.checkAll=function(U){ const res=CHECKS.map(([n,k])=>{ const t0=Date.now(); try{ API[k](); return {n,k,ok:true,ms:Date.now()-t0}; }catch(e){ return {n,k,ok:false,err:e.message}; } });
+    const bad=res.filter(r=>!r.ok); if(bad.length) throw Error(bad.length+' of 14 failed: '+bad.map(r=>r.n+' '+r.err).join('; ')); const sa=checkSortAnts();
+    let caught=false; try{ U.checkEmergence(o=>U.colony(Object.assign({},o,{sense:false}))); }catch(e){ caught=true; } if(!caught) throw Error('a blind colony was passed as emergent');
+    API.lastAll=res; return 'all 14 re-proved here ('+res.reduce((a,r)=>a+r.ms,0)+' ms); '+sa+'; and a blind colony posing as emergent was rejected'; };
+  return API;
+})();
+
+
+const NAME="The Sorting Ants",SLUG="the-sorting-ants",BLURB="The fifteenth panel frames the other fourteen: each re-proved in turn, a nest of ants sorting two kinds of eggs into piles with no plan and no boss, and a blind colony posing as emergent, rejected.",SEAL="ba0c09393d9d7a01a21a5ccdcc34e232cfde6d2488c4a865362abc37dba26470";
+(async()=>{ 'use strict'; const U=UKIYO_LIB, N=NOUVEAU_LIB, p=document.getElementById('proof'), thumb=/[?&]thumb=1/.test(location.search); if(thumb) document.body.classList.add('thumb');
+  const rnd=()=>{ const u=new Uint32Array(1); crypto.getRandomValues(u); return u[0]/4294967296; };
+  try{ const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(NAME+'|'+SLUG+'|'+BLURB)); const h=[...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join(''); if(h!==SEAL) throw Error('seal mismatch');
+    const subj=thumb?'':String(N.checkAll(U)), emer=thumb?'':U.checkEmergence(); p.innerHTML='<span class="t LIT">LIT</span> self-check passed: seal recomputed; '+subj.replace(/[<&]/g,'')+(emer?'<br><span class="t LIT">LIT</span> '+emer.replace(/[<&]/g,''):''); }
+  catch(e){ p.innerHTML='<span class="t WALL">FAIL</span> '+String(e.message).replace(/[<&]/g,''); throw e; }
+  const V3=(k,yaw,pitch,dist)=>{ const cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch), sc=Math.min(k.w,k.h)/7;
+    return v=>{ const x=v[0]*cy-v[1]*sy, y0=v[0]*sy+v[1]*cy, y=y0*cp-v[2]*sp, z=y0*sp+v[2]*cp, f=dist/(dist+y); return [k.w/2+x*sc*f, k.h/2-z*sc*f, y, f]; }; };
+  const mk=id=>{ const c=document.getElementById(id), k={c,g:c.getContext('2d'),w:0,h:0}; const size=()=>{ const d=Math.min(2,devicePixelRatio||1); k.w=c.clientWidth||600; k.h=c.clientHeight||400; c.width=Math.round(k.w*d); c.height=Math.round(k.h*d); k.g.setTransform(d,0,0,d,0,0); }; size(); addEventListener('resize',size); return k; };
+  const ks=mk('sim'), ka=mk('art'), st=document.getElementById('stat'), em=document.getElementById('emer');
+  
+  // ---------- THE PANEL: an original Art Nouveau piece made on load (MODEL); the colony forages on its gilding and its tightest line-work ----------
+  function makePiece(W,H,kind){ const c=document.createElement('canvas'); c.width=W; c.height=H; const g=c.getContext('2d'), R=rnd;
+    const pal=[['#f2e6cc','#dcd3a8','#9fb38a'],['#f4e8d4','#e9cdb7','#b98aa0'],['#efe7cf','#cfdcc0','#86a7a0']][(R()*3)|0];
+    const bg=g.createLinearGradient(0,0,0,H); bg.addColorStop(0,pal[0]); bg.addColorStop(.6,pal[1]); bg.addColorStop(1,pal[2]); g.fillStyle=bg; g.fillRect(0,0,W,H);
+    const hx=W*(.3+.4*R()), hy=H*(.32+.2*R()), hr=H*(.24+.08*R());
+    // the halo (after Mucha): concentric rings and a mosaic band
+    g.save(); g.beginPath(); g.arc(hx,hy,hr,0,7); g.fillStyle='rgba(255,248,226,.85)'; g.fill(); for(let k=0;k<3;k++){ g.beginPath(); g.arc(hx,hy,hr*(1-k*.12),0,7); g.strokeStyle=k===1?'#c9a227':'#6d2e5b'; g.lineWidth=k===1?5:1.6; g.stroke(); }
+    const tiles=28+((R()*16)|0); for(let i=0;i<tiles;i++){ const a=i/tiles*6.283, a2=(i+.8)/tiles*6.283; g.beginPath(); g.arc(hx,hy,hr*.86,a,a2); g.arc(hx,hy,hr*.74,a2,a,true); g.closePath(); g.fillStyle=i%2?'#c9a227':'#5f8a55'; g.fill(); } g.restore();
+    // whiplash tendrils: tapering cubic curves, the signature line of the style
+    const stems=5+((R()*4)|0); for(let s=0;s<stems;s++){ let x=W*R(), y=H+10, ang=-Math.PI/2+(R()-.5)*.6, w=7+R()*5; const col=R()<.5?'#3e5a34':'#6d2e5b', pts=[];
+      for(let k=0;k<70;k++){ ang+=Math.sin(k*.12+s)*.09+(R()-.5)*.05; x+=Math.cos(ang)*5; y+=Math.sin(ang)*5; pts.push([x,y]); }
+      for(let k=1;k<pts.length;k++){ const f=1-k/pts.length; g.strokeStyle=col; g.lineCap='round'; g.lineWidth=w*f+.8; g.beginPath(); g.moveTo(...pts[k-1]); g.lineTo(...pts[k]); g.stroke(); }
+      const [ex,ey]=pts[pts.length-1]; const curl=8+R()*10; g.beginPath(); for(let a=0;a<9;a+=.2){ const r=curl*(1-a/9); g.lineTo(ex+Math.cos(a+ang)*r,ey+Math.sin(a+ang)*r); } g.strokeStyle=col; g.lineWidth=1.6; g.stroke();
+      // a flower on some stems: gilded petals
+      if(R()<.75){ const [fx,fy]=pts[(30+R()*30)|0], pr=8+R()*8, np=kind==='lily'?6:kind==='peacock'?9:5; for(let p=0;p<np;p++){ const a=p/np*6.283+R()*.2; g.save(); g.translate(fx,fy); g.rotate(a); g.beginPath(); g.ellipse(pr*.9,0,pr,pr*.42,0,0,7); g.fillStyle=p%2?'#c9a227':'#e3c770'; g.fill(); g.strokeStyle='#6d2e5b'; g.lineWidth=1.2; g.stroke(); g.restore(); } g.beginPath(); g.arc(fx,fy,pr*.35,0,7); g.fillStyle='#c2604f'; g.fill(); }
+      if(kind==='peacock'&&R()<.6){ const [fx,fy]=pts[(20+R()*40)|0]; for(let k=3;k>0;k--){ g.beginPath(); g.ellipse(fx,fy,k*4,k*6,ang,0,7); g.fillStyle=['#2f7f7a','#c9a227','#3e5a34'][k-1]; g.fill(); } } }
+    // the arch and frame: double gold line, rounded top
+    g.strokeStyle='#c9a227'; g.lineWidth=7; g.beginPath(); g.moveTo(10,H-10); g.lineTo(10,H*.32); g.quadraticCurveTo(10,10,W/2,10); g.quadraticCurveTo(W-10,10,W-10,H*.32); g.lineTo(W-10,H-10); g.closePath(); g.stroke();
+    g.strokeStyle='#6d2e5b'; g.lineWidth=1.6; g.beginPath(); g.moveTo(20,H-20); g.lineTo(20,H*.34); g.quadraticCurveTo(20,20,W/2,20); g.quadraticCurveTo(W-20,20,W-20,H*.34); g.lineTo(W-20,H-20); g.closePath(); g.stroke();
+    return c; }
+  function pieceFood(cv,GW,GH){ const t=document.createElement('canvas'); t.width=GW*2; t.height=GH*2; const x=t.getContext('2d'); x.drawImage(cv,0,0,GW*2,GH*2); const d=x.getImageData(0,0,GW*2,GH*2).data, W2=GW*2, L=i=>(d[4*i]+d[4*i+1]+d[4*i+2])/765, E=new Float32Array(GW*GH);
+    const Ac=new Float32Array(GW*GH); for(let y=0;y<GH;y++) for(let xx=0;xx<GW;xx++){ const i0=(2*y)*W2+2*xx, r=d[4*i0], gg=d[4*i0+1], b=d[4*i0+2]; Ac[y*GW+xx]=(r-b>80&&gg-b>40&&r<235)?1:0; }
+    for(let y=0;y<GH;y++) for(let xx=0;xx<GW;xx++){ let e=0; for(let dy=0;dy<2;dy++) for(let dx=0;dx<2;dx++){ const i=(2*y+dy)*W2+2*xx+dx; if(2*xx+dx+1<W2) e+=Math.abs(L(i)-L(i+1)); if(2*y+dy+1<GH*2) e+=Math.abs(L(i)-L(i+W2)); } E[y*GW+xx]=e; }
+    const F=new Float32Array(GW*GH); let mx=0; for(let y=0;y<GH;y++) for(let xx=0;xx<GW;xx++){ let s=0,n=0; for(let dy=-3;dy<=3;dy++) for(let dx=-3;dx<=3;dx++){ const X=xx+dx, Y=y+dy; if(X>=0&&Y>=0&&X<GW&&Y<GH){ s+=E[Y*GW+X]+Ac[Y*GW+X]*.5; n++; } } F[y*GW+xx]=s/n; if(F[y*GW+xx]>mx) mx=F[y*GW+xx]; }
+    for(let i=0;i<F.length;i++) F[i]=Math.max(Math.pow(F[i]/(mx||1),2)*.7,Ac[i]*.9); return F; }
+
+  const PW=480, PH=320, GW=120, GH=80; let piece, colony, made=0; function remake(){ piece=makePiece(PW,PH,"arch"); colony=U.colony({W:GW,H:GH,food:pieceFood(piece,GW,GH),N:600,R:rnd}); made=performance.now(); } remake();
+  const frame=thumb?null:(function(){ const INKC='#2b2118', CREAM='#f4ecd8', GOLD='#c9a227', SAGE='#5f8a55', PLUM='#6d2e5b', ROSE='#c2604f', TEAL='#2f7f7a', MOSS='#3e5a34';
+  const ln=(g,a,b,c=INKC,w=1.6,al=1)=>{ g.globalAlpha=al; g.strokeStyle=c; g.lineWidth=w; g.lineCap='round'; g.beginPath(); g.moveTo(a[0],a[1]); g.lineTo(b[0],b[1]); g.stroke(); g.globalAlpha=1; };
+  const poly=(g,P,c=INKC,w=1.6,close=false,fill=null,al=1)=>{ g.globalAlpha=al; g.beginPath(); P.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])); if(close) g.closePath(); if(fill){ g.fillStyle=fill; g.fill(); } if(c){ g.strokeStyle=c; g.lineWidth=w; g.lineJoin='round'; g.stroke(); } g.globalAlpha=1; };
+  const disc=(g,p,r,f,c=INKC,w=1.4,al=1)=>{ g.globalAlpha=al; g.beginPath(); g.arc(p[0],p[1],Math.max(.5,r),0,7); if(f){ g.fillStyle=f; g.fill(); } if(c){ g.strokeStyle=c; g.lineWidth=w; g.stroke(); } g.globalAlpha=1; };
+  const txt=(g,s,p,c=INKC,sz=12)=>{ g.fillStyle=c; g.font='italic '+sz+'px Georgia,serif'; g.fillText(s,p[0],p[1]); };let S=N.sortAnts({R:Math.random,steps:0}), t=0, base=S.score(); const res=N.lastAll||N.CHECKS.map(()=>({ok:true}));
+  return k2=>{ t+=.003; for(let i=0;i<70;i++) S.step(); if(++this.f%1500===0){ S=N.sortAnts({R:Math.random,steps:0}); base=S.score(); } const g=k2.g; g.clearRect(0,0,k2.w,k2.h); const cam=V3(k2,Math.sin(t*.4)*.3,1.0,10), M=S.M, sc=5.2/M;
+    for(let i=0;i<M*M;i++){ const v=S.g[i]; if(!v) continue; const q=cam([(i%M-M/2)*sc,((i/M|0)-M/2)*sc,0]); disc(g,q,3.1*q[3],v===1?GOLD:PLUM,null); }
+    for(const a of S.A){ const q=cam([(a.x-M/2)*sc,(a.y-M/2)*sc,.15]); disc(g,q,2.2,a.c?(a.c===1?GOLD:PLUM):INKC,INKC,1); }
+    for(let i=0;i<14;i++){ const x=k2.w*.05+i*k2.w*.065; g.fillStyle=res[i].ok?SAGE:'#999'; g.fillRect(x,k2.h*.93,k2.w*.055,8); }
+    return 'like-neighbours per egg '+S.score().toFixed(2)+' (started '+base.toFixed(2)+') · no ant knows the plan · green tiles: the fourteen panels, all re-proved'; }; }).call({f:0});
+  const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
+  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%6))) return;
+    if(frame){ const s=frame(ks); if(s) st.textContent=s; }
+    if(performance.now()-made>45000) remake(); colony.step(); const g=ka.g; g.clearRect(0,0,ka.w,ka.h); g.drawImage(piece,0,0,ka.w,ka.h);
+    const T=colony.trail; let mx=0; for(let i=0;i<T.length;i+=7) if(T[i]>mx) mx=T[i]; const cw=ka.w/GW, chh=ka.h/GH; g.fillStyle='#c9a227';
+    for(let i=0;i<T.length;i++){ const v=T[i]/(mx||1); if(v>.14){ g.globalAlpha=Math.min(.6,v*.75); g.fillRect((i%GW)*cw,((i/GW)|0)*chh,cw,chh); } } g.globalAlpha=1; g.fillStyle='#6d2e5b'; for(const a of colony.A) g.fillRect(a.x*cw-1.2,a.y*chh-1.2,2.4,2.4);
+    if(!thumb&&(f++%30===0)) em.textContent='live colony (AMBER): '+(colony.stats().onTop*100).toFixed(0)+'% of its visits so far fall on the richest 10% of this panel (chance would be 10%)'; })();
+})();
+</script></body></html>

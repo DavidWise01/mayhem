@@ -1,0 +1,1 @@
+{"slug": "the-sorting-ants", "seal": "ba0c09393d9d7a01a21a5ccdcc34e232cfde6d2488c4a865362abc37dba26470", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

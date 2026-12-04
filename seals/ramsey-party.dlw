@@ -1,0 +1,1 @@
+{"slug": "ramsey-party", "seal": "36cde73e38306964432cfaadfc6313bf83c97dc7564c790bef98092c828d4985", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

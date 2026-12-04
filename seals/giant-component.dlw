@@ -1,0 +1,1 @@
+{"slug": "giant-component", "seal": "f5eb218f8ecd20dc6ba56a1a83d7eb0d0500495222869fb1cdebfc8daa379e2d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

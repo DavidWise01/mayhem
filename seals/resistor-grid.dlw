@@ -1,0 +1,1 @@
+{"slug": "resistor-grid", "seal": "b7f8700c62d7be735dfd72c5d8876bb59886ee7eff77e76437e3e035bc3fc20d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

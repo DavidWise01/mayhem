@@ -1,0 +1,1 @@
+{"slug": "platonic-solids", "seal": "85ed5ff33cd19c68dfd9bb93d82f42956df4fea3d0e519ad4ede911eebc623ab", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

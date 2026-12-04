@@ -1,0 +1,1 @@
+{"slug": "farey-fractions", "seal": "68c30ee0c0e59515fcfbbf70651879d5fa5a621c9de66b4360316ea257cc83da", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
