@@ -1,0 +1,1 @@
+{"slug": "three-polarizers", "seal": "89afdc0678a4f7ad76ea0591c00567dce36eb1615639b348c97055f095504411", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

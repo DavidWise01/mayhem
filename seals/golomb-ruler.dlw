@@ -1,0 +1,1 @@
+{"slug": "golomb-ruler", "seal": "ba446d3761154dfe62de740bc7067456db288472fc90c3d4f9f8c4defa35d4e7", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "fast-fourier", "seal": "7d4a6e6902166eee157ca42370ede7848a45996592269beb0ae286e1de3da64f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

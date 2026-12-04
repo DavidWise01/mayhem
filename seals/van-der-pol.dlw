@@ -1,0 +1,1 @@
+{"slug": "van-der-pol", "seal": "18b64186d64a293874353b88c44b71077950cf31f06c13ce4cdf6614f9ea727a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

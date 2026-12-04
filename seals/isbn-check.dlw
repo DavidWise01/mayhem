@@ -1,0 +1,1 @@
+{"slug": "isbn-check", "seal": "b5073e2d9336b8c617c9359ee46940b55fd4ec2b5c2c386b92d6ed1b04e0cad9", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

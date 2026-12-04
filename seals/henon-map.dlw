@@ -1,0 +1,1 @@
+{"slug": "henon-map", "seal": "a21a33246635f4877fc04aa88302c07d9c6d6cf43a7b20f2a3cf6afb5bea8731", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
