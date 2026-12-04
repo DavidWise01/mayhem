@@ -1,0 +1,1 @@
+{"slug": "erdos-szekeres", "seal": "ddc34896e2cebc112f2d8555477fbe3e4c0abadbfbc5ea92c6ab4d95fc442418", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

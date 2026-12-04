@@ -1,0 +1,1 @@
+{"slug": "sylvester-gallai", "seal": "1ab16ac1097e8e145e9a48dbbf5dc8a60565fce113e9c2fbdf0e7e5b2c3bbf51", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
