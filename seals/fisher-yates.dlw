@@ -1,0 +1,1 @@
+{"slug": "fisher-yates", "seal": "5cf825242bddaedd9a8e038a7427b7ab898601268501339c59dc337f6c12ff75", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

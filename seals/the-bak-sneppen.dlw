@@ -1,0 +1,1 @@
+{"slug": "the-bak-sneppen", "seal": "51f639e45eb51f57ea5abb0f749e3689fdaae3193d9fbdb8151107c1b0559f7b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

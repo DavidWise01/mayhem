@@ -1,0 +1,1 @@
+{"slug": "union-find", "seal": "a68d69326d6ec6d1a6ea046c15a49e38cb9e35090cab5f4794429e67d63720de", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

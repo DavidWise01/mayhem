@@ -1,0 +1,1 @@
+{"slug": "hungarian-method", "seal": "d4acf8a56e97217ea0ce2f99bbdb6e130038f8aeae0cd402de44b06c53f819b1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

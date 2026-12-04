@@ -1,0 +1,1 @@
+{"slug": "consistent-hashing", "seal": "3a90f3baa6817ccfa65c6657793c1bb970dcc860e159e0e360c6b8c01272c604", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

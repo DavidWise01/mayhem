@@ -1,0 +1,1 @@
+{"slug": "max-flow", "seal": "9327e642c3f02a2a230f3c4d7edc99536b4aaf9470f9ecb6f6ff6ddc529d55cc", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
