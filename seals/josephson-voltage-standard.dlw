@@ -1,0 +1,1 @@
+{"slug": "josephson-voltage-standard", "seal": "2f68317241a0bb505cfffd5682085fb49000920fd8e491de9d2243c4f417eac7", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

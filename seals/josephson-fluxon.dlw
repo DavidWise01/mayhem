@@ -1,0 +1,1 @@
+{"slug": "josephson-fluxon", "seal": "55c1eee45d6295062ab8c2c5968532aef7500da91ddbdb4f7e6e9c52fe55c77d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

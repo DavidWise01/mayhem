@@ -1,0 +1,1 @@
+{"slug": "josephson-inductance", "seal": "683242ac28504fa5c7cbd5d1314a4fc85524a505e1459d53c32296d733814829", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

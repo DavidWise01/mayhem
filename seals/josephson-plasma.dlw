@@ -1,0 +1,1 @@
+{"slug": "josephson-plasma", "seal": "3ce6a3c5202f64acbbcce395d5d509133261098b3a1fb6304db9a0bf35ab2737", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
