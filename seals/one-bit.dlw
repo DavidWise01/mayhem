@@ -1,0 +1,1 @@
+{"slug": "one-bit", "seal": "69d31747ae1f922ae864ec59db814cd4d7a095df0c8172885d27664495df7f51", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

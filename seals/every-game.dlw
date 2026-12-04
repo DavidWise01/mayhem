@@ -1,0 +1,1 @@
+{"slug": "every-game", "seal": "c79668bb338271bd7da4605dee07d58e8cd972c3bd1809562aaae7c1da78cca5", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

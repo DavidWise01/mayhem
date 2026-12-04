@@ -1,0 +1,1 @@
+{"slug": "capacity", "seal": "7dfd12a3918a84789d30aa062436edbc9b0b865f4a696a7db2bc7355c994cede", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

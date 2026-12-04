@@ -1,0 +1,1 @@
+{"slug": "juggling", "seal": "f4d7f319efe6842fa33fda0e1fcc3af7ada37958aa5642025443fb5c2d954dfb", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

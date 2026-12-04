@@ -1,0 +1,1 @@
+{"slug": "the-one-time-pad", "seal": "9801cb8880f7bb12de65bf1d204b47d78b3de968f1e12d0c153a0cf6aed2d6a2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

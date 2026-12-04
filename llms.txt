@@ -2728,3 +2728,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-04 · Alan Turing (Swiss international)
 - 13 pages on Turing (machines, the universal machine, the diagonal, Enigma, cribs, decibans, computable numbers, zeta zeros, morphogenesis, phyllotaxis, Church, program proof, key space) plus one (01-14), each with a Turing pattern grown on load; page 14 grows a pattern from noise and carries the cumulative ledger (348 claims, 276 planted faults, 0 unresolved).
+
+## 2026-12-04 · Base 2 and Claude Shannon (circuit board)
+- 13 pages on information theory and Shannon (bits, relays, entropy, Huffman, typical sets, repetition, Hamming, capacity, sampling, one-time pad, Theseus, juggling, game trees) plus one (01-14), each with a circuit board routed on load; page 14 is Kuramoto synchronisation and carries the cumulative ledger (362 claims, 291 planted faults, 0 unresolved).
