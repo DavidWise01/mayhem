@@ -159,8 +159,9 @@ let HERO=null;
 try{ HERO=hero(THREE,S,C); }catch(e){ paintProof('<span class="t WALL">FAIL</span> '+e.message,true); throw e; }
 function tick(){
  if(HERO&&HERO.userData.play&&!HERO.userData.done){
-  const run=HERO.userData.run, e=run.log[HERO.userData.step++];
-  if(e&&e.accepted) setRadius(HERO.userData.silver, e.radius);
+  const run=HERO.userData.run, U=HERO.userData; if(U.t0===undefined) U.t0=performance.now();
+  const due=Math.min(run.log.length,1+Math.floor((performance.now()-U.t0)/40));
+  while(U.step<due){ const e=run.log[U.step++]; if(e&&e.accepted) setRadius(HERO.userData.silver, e.radius); }
   if(HERO.userData.step>=run.log.length){
    setRadius(HERO.userData.silver, run.r); HERO.userData.done=true;
    const eye=new THREE.Vector3(run.eye[0],run.eye[1],run.eye[2]);

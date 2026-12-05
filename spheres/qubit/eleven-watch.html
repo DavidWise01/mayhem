@@ -149,7 +149,7 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const box=document.getElementById('v3');
 const W=box.clientWidth||800, Hh=box.clientHeight||560;
 const R=new THREE.WebGLRenderer({antialias:true, powerPreference:'high-performance'});
-R.setPixelRatio(3);
+R.setPixelRatio(Math.min(2,window.devicePixelRatio||1));
 R.setSize(W,Hh);
 R.outputColorSpace=THREE.SRGBColorSpace;
 R.toneMapping=THREE.ACESFilmicToneMapping;
@@ -311,8 +311,9 @@ try{
 }
 function tick(){
   if(HERO&&HERO.userData.play&&!HERO.userData.done){
-    const run=HERO.userData.run, e=run.log[HERO.userData.step++];
-    if(e&&e.accepted) HERO.userData.apply(e.value);
+    const run=HERO.userData.run, U=HERO.userData; if(U.t0===undefined) U.t0=performance.now();
+    const due=Math.min(run.log.length,1+Math.floor((performance.now()-U.t0)/40));
+    while(U.step<due){ const e=run.log[U.step++]; if(e&&e.accepted) U.apply(e.value); }
     if(HERO.userData.step>=run.log.length){
       HERO.userData.apply(run.value);
       HERO.userData.done=true;
