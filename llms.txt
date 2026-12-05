@@ -2797,3 +2797,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-05 · The ancients III, 360 BCE - 720 CE (pottery, papyrus, bronze, bamboo, mosaic, palm leaf, vellum)
 - 13 canvases, one per 90-year slot: Eudoxus (hippopede, retrograde), Aristarchus (dichotomy), Hipparchus (chord table), the Antikythera maker (lunar gear train 254/19), Liu Xin (pi 3.1547; no year 0), Menelaus (transversal theorem), Ptolemy (cyclic quadrilateral), Liu Hui (polygon doubling), Theon (sexagesimal sqrt 4500), Hypatia (stereographic projection), Aryabhata (sine differences), Brahmagupta (Pell 92; cyclic area), Bede (532-year Easter cycle). Page 14: 2D Ising vs Onsager; cumulative ledger 670/621/0.
+
+## 2026-12-05 · Slots IV, 810-1890 (glazed tile, palm leaf, vellum, print)
+- 13 canvases, one per 90-year slot: al-Khwarizmi (completing the square), Thabit ibn Qurra (amicable numbers), Abu'l-Wafa (sin 1/2 degree), Omar Khayyam (Jalali calendar), Bhaskara II (chakravala, N = 61), al-Tusi (Tusi couple), Oresme (harmonic series), al-Kashi (pi to 16 decimals), Tartaglia (cubic), Napier (logarithms), Jacob Bernoulli (law of large numbers), Gauss (reciprocity, 17-gon), Poincare (chaos, Henon-Heiles). Page 14: site percolation; cumulative ledger 684/636/0.

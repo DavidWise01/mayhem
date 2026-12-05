@@ -1,0 +1,1 @@
+{"slug": "poincare-chaos", "seal": "3d614d84dd15564f97fdcfc9205a1c08e0707d68a3c728f2c6ce573cc5f01594", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
