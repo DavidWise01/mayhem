@@ -2734,3 +2734,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-05 · Emmy Noether (stained glass)
 - 13 pages on Noether (symmetry gives conservation: energy, momentum, angular momentum, Kepler areas, Laplace-Runge-Lenz, centre of mass, charge, the tennis-racket flip, a string, Kirchhoff; invariants; ascending chains; drum degeneracy) plus one (01-14), each with a rose window made on load; page 14 is spontaneous symmetry breaking (Ising) and carries the cumulative ledger (376 claims, 306 planted faults, 0 unresolved).
+
+## 2026-12-05 · Archimedes of Syracuse (Roman mosaic)
+- 13 pages on Archimedes (lever, pi bounds, circle area, parabola quadrature, sphere and cylinder, the crown, centroids, spiral, Sand Reckoner, Cattle Problem, Archimedean solids, burning mirror, the Method) plus one (01-14), each on a mosaic laid on load; page 14 is the Vicsek shoal and carries the cumulative ledger (390 claims, 321 planted faults, 0 unresolved).

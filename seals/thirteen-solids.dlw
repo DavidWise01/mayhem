@@ -1,0 +1,1 @@
+{"slug": "thirteen-solids", "seal": "6a4bf03ac7e430e4c2b6ed75b83eda6bf83f60edff45c0b8e06ecd05af4d5f4c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

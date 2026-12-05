@@ -1,0 +1,1 @@
+{"slug": "the-sand-reckoner", "seal": "e72fe588314779d5b6a0b5f9f931174ae211114faee467295b4cb4ba18dc6909", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

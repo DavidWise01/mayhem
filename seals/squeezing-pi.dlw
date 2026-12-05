@@ -1,0 +1,1 @@
+{"slug": "squeezing-pi", "seal": "3bb204a2ed5182d4624121d7ea78b6887f1fc73a56249fc0a92818638d20b595", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
