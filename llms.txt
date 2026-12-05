@@ -2731,3 +2731,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-04 · Base 2 and Claude Shannon (circuit board)
 - 13 pages on information theory and Shannon (bits, relays, entropy, Huffman, typical sets, repetition, Hamming, capacity, sampling, one-time pad, Theseus, juggling, game trees) plus one (01-14), each with a circuit board routed on load; page 14 is Kuramoto synchronisation and carries the cumulative ledger (362 claims, 291 planted faults, 0 unresolved).
+
+## 2026-12-05 · Emmy Noether (stained glass)
+- 13 pages on Noether (symmetry gives conservation: energy, momentum, angular momentum, Kepler areas, Laplace-Runge-Lenz, centre of mass, charge, the tennis-racket flip, a string, Kirchhoff; invariants; ascending chains; drum degeneracy) plus one (01-14), each with a rose window made on load; page 14 is spontaneous symmetry breaking (Ising) and carries the cumulative ledger (376 claims, 306 planted faults, 0 unresolved).

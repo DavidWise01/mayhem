@@ -1,0 +1,1 @@
+{"slug": "equal-areas", "seal": "41f7658e27ee3645c9d904f9e988665704891571d2432d996c1c79f0083b94a1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "the-spinning-book", "seal": "270bb47c585b552750465977c9a2e774922c5e3ba9513d74ddcacb295c7ed358", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
