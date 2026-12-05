@@ -1,0 +1,1 @@
+{"slug": "the-lamb-oseen-vortex", "seal": "7ee079592c1577a5a16643874eb10acf5d065f355d689f07b0b72ad7b11d1d26", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

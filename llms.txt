@@ -2761,3 +2761,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-05 · The toroids wing, keeper Patricia (insular illumination)
 - 13 leaves on toroids (Earnshaw ring, vortex pair, Hopf fibration, safety factor, Clairaut geodesics, Willmore torus, hoop pendulum, Betti numbers, KAM tori, doughnut cooking, twist and writhe, coil ripple, Life glider on a torus) plus one (01-14), each on an interlace drawn on load; page 14 is Patricia finding the least confining twist and carries the cumulative ledger (502 claims, 441 planted faults, 0 unresolved).
+
+## 2026-12-05 · Navier-Stokes, nested as braces, boxes and rings (ebru marbling)
+- 13 sheets of real flow solvers in three shells: braces kept by Jane (Poiseuille, Stokes first problem, Leray projection, d Alembert paradox), boxes kept by Toph (Taylor-Green, energy budget, inviscid invariants, lid-driven cavity) and rings kept by Patricia (Taylor-Couette, Lamb-Oseen, Kelvin vortex polygon, Ekman spiral, Burgers vortex), plus one (01-14), each on marbling computed on load; page 14 is the 2D inverse cascade with a linear control and carries the cumulative ledger (516 claims, 456 planted faults, 0 unresolved).

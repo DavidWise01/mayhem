@@ -1,0 +1,1 @@
+{"slug": "the-pressure-brace", "seal": "16d7747620eb518c61b1edbb97027b04bfde7679bed2de391780ec74fc540f66", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
