@@ -1,0 +1,1 @@
+{"slug": "the-ultraviolet-catastrophe", "seal": "9d88f25679f476502d658363cee1f5e8afd11b234b74e75d1d35dd5fccb166aa", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
