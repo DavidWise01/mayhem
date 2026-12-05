@@ -1,0 +1,1 @@
+{"slug": "rings-in-phase-space", "seal": "49302969168a43e4faf4f2bbe59c9c816c2b9793b73233d743152c8e2c8bfd73", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "clairauts-straight-lines", "seal": "0155724cb17331036e5ae69335b6150285f7410b4509d292e0ecde386f2581c3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

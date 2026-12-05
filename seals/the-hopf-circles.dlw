@@ -1,0 +1,1 @@
+{"slug": "the-hopf-circles", "seal": "836fdbef81c56325ab100d7f8505afdd6cd1c5a3a7b9f095ac510f438ca843ec", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

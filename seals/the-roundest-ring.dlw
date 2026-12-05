@@ -1,0 +1,1 @@
+{"slug": "the-roundest-ring", "seal": "67265950274fbef71876a7d080f00bb78404476b3465548cb83d44f6a1084814", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

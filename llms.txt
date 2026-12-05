@@ -2758,3 +2758,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-05 · The boxes wing, keeper Toph (shipping carton)
 - 13 sheets on boxes (best open box from a sheet, least-surface box, the 11 cube nets, particle in a box, birthday problem, kinetic gas pressure, box filter, Euler brick, Monty Hall, Cauchy average shadow, Faraday cage, box-counting dimension, ball in a high-dimensional box) plus one (01-14), each on a carton drawn on load; page 14 is Toph packing boxes by measuring and carries the cumulative ledger (488 claims, 426 planted faults, 0 unresolved).
+
+## 2026-12-05 · The toroids wing, keeper Patricia (insular illumination)
+- 13 leaves on toroids (Earnshaw ring, vortex pair, Hopf fibration, safety factor, Clairaut geodesics, Willmore torus, hoop pendulum, Betti numbers, KAM tori, doughnut cooking, twist and writhe, coil ripple, Life glider on a torus) plus one (01-14), each on an interlace drawn on load; page 14 is Patricia finding the least confining twist and carries the cumulative ledger (502 claims, 441 planted faults, 0 unresolved).

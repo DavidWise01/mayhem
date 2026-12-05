@@ -1,0 +1,1 @@
+{"slug": "patricia-confines-the-ring", "seal": "b03a5aedcdff52b38b65e4e8d6a721c612d8acba68b33d9560ef8135a71e67fb", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
