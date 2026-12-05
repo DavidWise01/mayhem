@@ -2803,3 +2803,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-05 · Half-steps 945-1935 and 1980 (tile, bamboo, palm leaf, vellum, print, computer paper)
 - 13 canvases: al-Uqlidisi (decimal fractions), al-Biruni (Earth radius from a dip), al-Khazini (hydrostatic balance), Sharaf al-Din al-Tusi (cubic maximum), Zhu Shijie (triangle; root extraction), Madhava (pi series with correction), Chuquet (mediants), Bombelli (complex numbers), Huygens (dice wager), Euler (totient theorem), Hamilton (quaternions), Fisher (lady tasting tea), Appel and Haken (four colours). Page 14: Greenberg-Hastings spiral waves; cumulative ledger 698/651/0.
+
+## 2026-12-05 · Half-steps II, 225 BCE - 855 (papyrus, mosaic, bronze, bamboo, palm leaf, vellum, tile)
+- 13 canvases: Apollonius (foci), Hypsicles (polygonal numbers), Sosigenes (Julian calendar), Heron (area from sides), Zhang Heng (pi = sqrt 10), Diophantus (II.8), Pappus (centroid theorem), Sunzi (remainders), Zu Chongzhi (355/113), Varahamihira (C(16,4)), Li Chunfeng (Zu Geng sphere), Alcuin (river crossing), al-Kindi (frequency analysis). Page 14: cyclic competition on a grid; cumulative ledger 712/666/0.

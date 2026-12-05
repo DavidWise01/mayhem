@@ -1,0 +1,1 @@
+{"slug": "li-chunfeng-zu-geng-sphere", "seal": "5b9ef283d484712e50655681884e49ae8904102536190fe36e6c487ff222c4f1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

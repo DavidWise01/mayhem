@@ -1,0 +1,1 @@
+{"slug": "pappus-torus", "seal": "93d204861144c5e75ff386e2443025aeea58316b8148c98ed26d556235d1b8c2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
