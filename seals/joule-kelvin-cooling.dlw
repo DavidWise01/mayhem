@@ -1,0 +1,1 @@
+{"slug": "joule-kelvin-cooling", "seal": "8779c109ff2c2a8932339dc98e0b735c9ef5a92d7bbae06d65e664038abbbaa8", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

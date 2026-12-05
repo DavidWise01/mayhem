@@ -1,0 +1,1 @@
+{"slug": "the-carnot-engine", "seal": "c7920cc2ba429c1dc0c215e461e8b5ef713ea26d4cee2b988ae45693145f4aed", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

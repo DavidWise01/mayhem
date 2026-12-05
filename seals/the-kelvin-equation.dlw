@@ -1,0 +1,1 @@
+{"slug": "the-kelvin-equation", "seal": "c155d40b518c169da8be74be32acfcd298021adc1feabc80e45678e06ef1c1b7", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

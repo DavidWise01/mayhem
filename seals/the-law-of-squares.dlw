@@ -1,0 +1,1 @@
+{"slug": "the-law-of-squares", "seal": "c384498aff69e90919d7347136f45b4cb98f33bcd7704058cf892dcb822042fb", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

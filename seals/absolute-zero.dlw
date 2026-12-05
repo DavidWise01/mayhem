@@ -1,0 +1,1 @@
+{"slug": "absolute-zero", "seal": "122e4ffd7af1e492b10bae4904a3cd90410391275430beab1ffdd9014c4bb564", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
