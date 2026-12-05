@@ -1,0 +1,1 @@
+{"slug": "julia-sets", "seal": "a3415dcada794397da569d454d8792503ff5d69d07fca2ad96e222bcde735d37", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

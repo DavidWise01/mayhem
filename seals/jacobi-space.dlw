@@ -1,0 +1,1 @@
+{"slug": "jacobi-space", "seal": "a89731100f44ad8d1001bebd2a7b15be85d5525b795b61defdbc7ec35f79faa3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
