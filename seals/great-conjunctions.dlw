@@ -1,0 +1,1 @@
+{"slug": "great-conjunctions", "seal": "904d50b0309c01e56258d98738afe98c17a3b827e6b4becc73fba768afdd0a47", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "ellipses", "seal": "d0fd3b48792aa33f1bf4787126b798f75b127cacde39aaa85a614f3e993e1180", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

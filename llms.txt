@@ -2737,3 +2737,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-05 · Archimedes of Syracuse (Roman mosaic)
 - 13 pages on Archimedes (lever, pi bounds, circle area, parabola quadrature, sphere and cylinder, the crown, centroids, spiral, Sand Reckoner, Cattle Problem, Archimedean solids, burning mirror, the Method) plus one (01-14), each on a mosaic laid on load; page 14 is the Vicsek shoal and carries the cumulative ledger (390 claims, 321 planted faults, 0 unresolved).
+
+## 2026-12-05 · Johannes Kepler (celestial atlas)
+- 13 pages on Kepler (third law, Kepler equation, ellipses and areas, nested solids, sphere packing, snowflake symmetry, wine barrel, inverse-square light, star polyhedra, Kepler triangle, planetary harmonies, cannonball pyramids, great conjunctions) plus one (01-14), each on a star chart engraved on load; page 14 is Lloyd relaxation to a honeycomb and carries the cumulative ledger (404 claims, 336 planted faults, 0 unresolved).

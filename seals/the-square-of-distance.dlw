@@ -1,0 +1,1 @@
+{"slug": "the-square-of-distance", "seal": "c298e3e84625603133cb62db02c0705b310159117d445490c948ce654893bf5d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
