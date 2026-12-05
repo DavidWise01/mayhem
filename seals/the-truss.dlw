@@ -1,0 +1,1 @@
+{"slug": "the-truss", "seal": "93c9fe5a1c43e1943070dfefa51427dcc550b19cdc4ddccb1647fdbb58cd8443", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "the-best-brace-angle", "seal": "f06d3791bf1c9273a343cfd939d2f307bc14a83b0bb6f4e3aa2606717b67036c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

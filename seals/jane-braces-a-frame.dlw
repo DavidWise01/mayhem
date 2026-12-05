@@ -1,0 +1,1 @@
+{"slug": "jane-braces-a-frame", "seal": "91f3ce23467f08b3971afdfa11ba8f366762f6e8757db63ced9b593b46ff821d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

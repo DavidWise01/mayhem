@@ -1,0 +1,1 @@
+{"slug": "balanced-braces", "seal": "c3ae5d5cd11b124487bc414860d0fea481c09c5bca61e0385a3c6935b583a60b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

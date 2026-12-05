@@ -2752,3 +2752,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-05 · The torus from outside in, {{brace[[box((torroid))]]}} (constructivist poster)
 - 13 sheets on the torus in three nested shells: what holds a ring (pressure vessel, flywheel inertia, burst speed, plasma drift), the glued box (Euler characteristic, wrapping lines, seven-colour map, random walk) and the curved ring (Pappus, Gauss-Bonnet, Villarceau circles, torus knots, toroidal coil field), plus one (01-14), each on a poster drawn on load; page 14 is Kuramoto synchronisation on the N-torus and carries the cumulative ledger (460 claims, 396 planted faults, 0 unresolved).
+
+## 2026-12-05 · The braces wing, keeper Jane (engineer blueprint)
+- 13 sheets on braces (triangle rigidity, Bolker-Crapo grid bracing, the braced column, the inverted chain, guy wires, the tensegrity prism, the best brace angle, the Warren truss, orthodontic archwires, balanced braces and Catalan numbers, set partitions and Bell numbers, the wobbly table, the tuned mass damper) plus one (01-14), each on a blueprint drawn on load; page 14 is Jane bracing a 5x5 frame by measuring and carries the cumulative ledger (474 claims, 411 planted faults, 0 unresolved).
