@@ -1,0 +1,1 @@
+{"slug": "counting-the-modes", "seal": "2eec48cd5727fd64b6a86c40249587ca609b652a377e0e25d8126dc1dd361ca2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

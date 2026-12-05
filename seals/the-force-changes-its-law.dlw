@@ -1,0 +1,1 @@
+{"slug": "the-force-changes-its-law", "seal": "bc90c84ee77459c365866f9a38dc2db7f41f9f9afe1834e6826710978a71473f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

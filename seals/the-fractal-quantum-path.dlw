@@ -1,0 +1,1 @@
+{"slug": "the-fractal-quantum-path", "seal": "96ec0c30fccb6ddd45e1e4272f3d15d8b64d3da3f479918b6d3648b8c56eaa30", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

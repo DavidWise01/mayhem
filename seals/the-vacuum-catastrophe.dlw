@@ -1,0 +1,1 @@
+{"slug": "the-vacuum-catastrophe", "seal": "fc0336ded5ef43b3a9e109e5ef8089538e832a9d54d8106fa8b274503653775a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

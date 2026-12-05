@@ -1,0 +1,1 @@
+{"slug": "the-casimir-pressure", "seal": "6e817991c5d4d8bdad697b4d3ae88d2f3f436e17f0edade4d9feab1f1f4083bf", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
