@@ -1,0 +1,1 @@
+{"slug": "genes-that-travel-together", "seal": "61a7da5e1fdd4bef6471521d45884f19fafeffbecd7a7787a2d550ac3e59a120", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

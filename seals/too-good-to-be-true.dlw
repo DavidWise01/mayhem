@@ -1,0 +1,1 @@
+{"slug": "too-good-to-be-true", "seal": "6fc8e2216ca065d69192d8638866266848e7879bd3c1baa71bd358d9c01a285b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

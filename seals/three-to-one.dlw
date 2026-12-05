@@ -1,0 +1,1 @@
+{"slug": "three-to-one", "seal": "ad6357ad46ffab6e3250bab08f6508cf045b7aaf1555a5fe68c3f8e8940f0757", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

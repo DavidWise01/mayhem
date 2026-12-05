@@ -2743,3 +2743,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-05 · Marie Curie and radioactivity (Art Deco)
 - 13 pages on radioactivity (decay law, memorylessness, Poisson counting, the curie, secular equilibrium, radiocarbon, shielding, Curie law, Curie point, half-life fitting, U-Pb ages, radium heat, Geiger-Nuttall) plus one (01-14), each on a Deco panel made on load; page 14 is the ensemble origin of the half-life and carries the cumulative ledger (418 claims, 351 planted faults, 0 unresolved).
+
+## 2026-12-05 · Gregor Mendel, and an audit (Moravian folk embroidery)
+- 13 pages on Mendel and the audit of his numbers (seven 3:1 traits, chi-square, 9:3:3:1, Punnett square, test cross, trihybrid, Fisher on the 2:1 trap and the too-good fit, scatter, drift, linkage, the bell from many genes, power) plus one (01-14), each on an embroidery stitched on load; page 14 is Hardy-Weinberg in one generation and carries the cumulative ledger (432 claims, 366 planted faults, 0 unresolved).

@@ -1,0 +1,1 @@
+{"slug": "three-traits", "seal": "4a87ce3d136fcbb31fdcc190611f2331abc24cb5ce10218a57d1dc8b0e6e3f70", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

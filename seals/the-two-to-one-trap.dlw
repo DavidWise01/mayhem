@@ -1,0 +1,1 @@
+{"slug": "the-two-to-one-trap", "seal": "7c87b952fdaf58c10c80096b3a3e8157afa9443b2a3cde26afa00d8dd9a8d69a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
