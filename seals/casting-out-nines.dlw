@@ -1,0 +1,1 @@
+{"slug": "casting-out-nines", "seal": "fa3ad340fe6fcc6deb3c75118801450b90dbf0a23d80d6596ccf7a7c9e78e70d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

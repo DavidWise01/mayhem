@@ -1,0 +1,1 @@
+{"slug": "einstein-mercury", "seal": "235f98d6106fdd33c7ea02d7b6a8f1d6d10644bce387cc9895a5bf42f816e71b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

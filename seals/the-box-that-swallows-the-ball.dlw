@@ -1,0 +1,1 @@
+{"slug": "the-box-that-swallows-the-ball", "seal": "bbe463cf93375e623a2c80073b02222cf39ecffa1acaee60ace7e0c3af0c7a79", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

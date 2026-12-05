@@ -1,0 +1,1 @@
+{"slug": "the-swinging-hoop", "seal": "9ead10095bfa7ca91ad803dd3940ec59d6c26ac7976309ff320f033a9b4f4684", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

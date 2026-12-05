@@ -1,0 +1,1 @@
+{"slug": "the-difference-engine", "seal": "a2cc9aac41abb2e137488fafddaf38bd85790386ec5afd20f3643d68ab6ee190", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

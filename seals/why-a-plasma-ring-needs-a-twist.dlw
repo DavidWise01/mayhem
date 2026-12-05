@@ -1,0 +1,1 @@
+{"slug": "why-a-plasma-ring-needs-a-twist", "seal": "8b4c337d2eb4694597ef8912a1f408a43e6488653cdacc87553d186bce1c6b37", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

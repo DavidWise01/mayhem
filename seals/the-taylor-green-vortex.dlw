@@ -1,0 +1,1 @@
+{"slug": "the-taylor-green-vortex", "seal": "21d93d9dd61200b65f665811d712fbf11bb4f318e4f8cfd3f0a7f90f31689ea9", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

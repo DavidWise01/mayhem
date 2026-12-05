@@ -1,0 +1,1 @@
+{"slug": "josephson-fraunhofer", "seal": "f6e059e83a8a468c0b3c7a0d9d339e53bd6c0ab66c77b767c974b477f36b238d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

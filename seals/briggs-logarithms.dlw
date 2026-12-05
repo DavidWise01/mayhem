@@ -1,0 +1,1 @@
+{"slug": "briggs-logarithms", "seal": "6979ec19658a9d44974a0c2b410777c407ddbe2e09089d0435637e1050db98dc", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

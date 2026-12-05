@@ -1,0 +1,1 @@
+{"slug": "highly-composite", "seal": "03dba003a809ebba04de5592f9f5d8f04947cb74f49e93b7c728d07c96604b87", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "light-with-depth", "seal": "8ba0b05507f943f212774a5c86c92057a4a79bfe539ef67352c8d46f920f2847", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "julia-escape-radius", "seal": "1e7c365961bd9d30ba121b3a7090aa5c18e7d70db6e3326191c6228f99416a00", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "the-rings-holes-counted", "seal": "cc702ed81aa71fa3e4e48d372f8ba6214c42a1050cfb5f6ce09cb2d2e0d7681e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "josephson-dc", "seal": "20bb5dde45be7cb1e5e76d5e7b1224e05bc4e1b592e77ae4c92ca832f9d49316", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "mandelbrot-bulbs", "seal": "bdadceb184df4f037fd5db332f9d33cb3759f04f96b244fc923effc54b680b7e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "church-and-turing", "seal": "f48daee2f159d4242e5426b3a55664b60592564830d1840d760880a315f562c2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "world-soul-scale", "seal": "1b78cac00007f9f83bff8ef8d8bb1a9b72573ec360e72ea1b08dcb1c15ffaacc", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

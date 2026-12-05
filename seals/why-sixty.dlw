@@ -1,0 +1,1 @@
+{"slug": "why-sixty", "seal": "32b61567461d837b0bc90ced4e41a1019eca5a8aaaa6b84231a6357e48c1fc96", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

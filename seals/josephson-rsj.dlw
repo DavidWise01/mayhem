@@ -1,0 +1,1 @@
+{"slug": "josephson-rsj", "seal": "280feb72a941fb8a7d018930a18df2e258c4f04db34b47545a9e96e945a51a15", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "the-braced-column", "seal": "2c2cf1cfbed9d356483940ffc08d7832488636e1b7ee80b6ef5a5aecf4da2d98", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

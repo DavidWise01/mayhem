@@ -1,0 +1,1 @@
+{"slug": "the-riemann-lebesgue-lemma", "seal": "d786ea6c887c8c568b2e49073b6ccc4f061c8198b1c76df597df17d0c36e4841", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

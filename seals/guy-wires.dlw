@@ -1,0 +1,1 @@
+{"slug": "guy-wires", "seal": "4e328b71c0722e36040b7a2c07ca49d7a120e0bab748012bdec0b36e9babe028", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

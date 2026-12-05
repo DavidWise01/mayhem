@@ -1,0 +1,1 @@
+{"slug": "platonic-duals", "seal": "1e738d40dfc85418fea79a9dfdee72dd8e367cd7b9c26518bbd6cbf1ac0500cf", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

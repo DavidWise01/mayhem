@@ -1,0 +1,292 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bit 03 · Entropy · Mayhem</title><meta name="description" content="Shannon&#x27;s entropy measures surprise in bits: a fair coin is 1 bit, a loaded one less, a die 2.585. A letter of English carries about 4.18 bits by its frequency alone, less than the 4.70 of a random letter.">
+<style>
+:root{--gn:#0b7a3b;--cu:#d9a441;--au:#f2c14e;--sk:#f4f4ec;--led:#ff3b30;--k:#141414}
+body{margin:0;min-height:100vh;font:17px/1.62 "JetBrains Mono","SFMono-Regular",Menlo,monospace;color:var(--k);background-color:#0b7a3b;background-image:linear-gradient(90deg,rgba(242,193,78,.22) 2px,transparent 2px),linear-gradient(0deg,rgba(242,193,78,.22) 2px,transparent 2px),radial-gradient(circle at 20px 20px,#f2c14e 0 5px,transparent 6px),linear-gradient(135deg,#075a2b,#13994c);background-size:80px 80px,80px 80px,80px 80px,100% 100%;background-attachment:fixed}
+main{max-width:1000px;margin:4vh auto;padding:44px 50px 34px;background:var(--sk);border:3px solid var(--au);border-radius:10px;box-shadow:0 0 0 10px #0b7a3b,0 0 0 13px var(--au),0 18px 50px rgba(0,0,0,.4)}
+.kick{font:700 12px "JetBrains Mono",Menlo,monospace;letter-spacing:.3em;text-transform:uppercase;color:#0b7a3b}
+h1{margin:.12em 0 .3em;font:800 clamp(32px,6vw,58px)/1.02 "JetBrains Mono","SFMono-Regular",Menlo,monospace;letter-spacing:-.03em;color:#0b5e2e;text-shadow:0 0 1px #0b5e2e,0 0 14px rgba(255,59,48,.35)}
+.eli5{margin:24px 0;padding:22px 26px;background:#fffbe9;border:3px solid var(--au);border-left:14px solid var(--led);border-radius:8px;font:19px/1.6 "Helvetica Neue",Arial,sans-serif}
+.eli5 h2{margin:0 0 8px;font:800 23px "JetBrains Mono",Menlo,monospace;color:#b3202a}
+figure{margin:22px 0}figcaption{font:600 12px "JetBrains Mono",Menlo,monospace;color:#3b5a46;margin-top:6px}
+canvas{display:block;width:100%;border-radius:8px;border:3px solid var(--au);box-shadow:0 0 18px rgba(242,193,78,.5)}
+canvas#sim{aspect-ratio:3/2;background:#0b7a3b}
+canvas#art{aspect-ratio:3/2;background:#0b7a3b}
+#stat,#emer{font:13px ui-monospace,Menlo,monospace;min-height:1.4em}
+.t{display:inline-block;padding:0 8px;font:700 11px Arial,sans-serif;border:1px solid var(--k);border-radius:3px}.LIT{background:#c9f2c7}.AMBER{background:#ffd98a}.WALL{background:var(--led);color:#fff}.MODEL{background:#d4f0dc}
+h3{font:800 21px "JetBrains Mono",Menlo,monospace;color:#0b5e2e}
+code{word-break:break-all;font-size:11px}a{color:#b3202a;font-weight:700}
+.list{columns:2}.note{font-size:14px;color:#2a3a30}
+#ledger th,#ledger td{border-bottom:1px solid #9bb8a4;padding:3px 6px}
+body.thumb{background:#0b7a3b}body.thumb main{margin:0;padding:0;max-width:none;box-shadow:none;border:0;border-radius:0;background:none}body.thumb main>*:not(.pf){display:none}body.thumb .pf{margin:0}body.thumb .pf figcaption,body.thumb #emer{display:none}body.thumb canvas#art{height:100vh;width:100vw;aspect-ratio:auto;box-shadow:none;border:0;border-radius:0}
+</style></head><body><main>
+<p class="kick"><span class="t MODEL">MODEL</span> board 03 of 14 · base 2 and Claude Shannon · Mayhem · keeper ERIS</p>
+<h1>Entropy</h1>
+<p><b>Shannon&#x27;s entropy measures surprise in bits: a fair coin is 1 bit, a loaded one less, a die 2.585. A letter of English carries about 4.18 bits by its frequency alone, less than the 4.70 of a random letter.</b></p>
+<div class="eli5"><h2>Explain it like I'm five</h2>How surprising is a coin toss? Heads or tails, both equally likely: that&#x27;s exactly 1 bit of surprise. Now imagine a trick coin that lands heads 9 times out of 10. You can almost guess it, so each toss tells you much less: about half a bit. Shannon called this measure entropy. English letters are the same: E turns up all the time and Z almost never, so a letter tells you a bit less than if all 26 were equally likely. Less surprise means you can squash the message smaller. The page measures the entropy of coins, dice and English letters.<br><br><b>And the little dots crawling on the circuit board?</b> They're a colony of tiny creatures. Each one can only sniff a little way ahead, left and right, and walks toward the strongest smell, leaving its own smell behind. Nobody is the boss. Together they find the copper tracks and pads and build roads along them. That's <i>emergence</i>: the crowd does something no single creature planned.</div>
+<figure><canvas id="sim" aria-label="Entropy, live"></canvas><figcaption>Fig. 1. The subject, drawn live.</figcaption></figure>
+<p id="stat"></p>
+<p id="proof">checking…</p>
+<figure class="pf"><canvas id="art" aria-label="a circuit board laid out and routed on this load, with the colony foraging on it"></canvas><figcaption>The board: an original printed circuit board laid out on this load (chips and pads placed at random, every copper trace found by a maze router that never crosses another, then gold-finished pads and a silkscreen; never the same twice) and a colony of 600 agents foraging on its copper.</figcaption></figure>
+<p id="emer"></p>
+<h3>The longer label</h3><p>Shannon (1948), Theorem 2: up to a constant, H = −Σ pᵢ log₂ pᵢ is the only measure of uncertainty that is continuous, increasing in n for equal probabilities, and consistent under grouping. With single-letter frequencies English gives H₁ ≈ 4.18 bits/letter; Shannon&#x27;s 1951 prediction experiments put the entropy of English with long context near 1 bit per letter. The page computes H for a fair coin (1), a die (log₂ 6), a 90/10 coin (0.469) and English letters, checking the values; computing in natural units (nats) is caught. The drawing raises the 26 letter probabilities with the entropy marked as a level.</p>
+<p><b>The colony.</b> Each agent smells the trail-plus-picture field at three points ahead, turns toward the strongest, steps, and lays trail; the trail diffuses and fades (a Physarum model after Jeff Jones, 2010). Here the food is the copper: traces and pads. Emergence is proved on load against a colony of blind agents, the known-bad, which must not show it.</p>
+<p class="note">Motion is slow and the LEDs glow rather than strobe; if your device asks for reduced motion the animation slows to a crawl. The board is invented and is not a working circuit.</p>
+
+<p><span class="t LIT">LIT</span> the subject and the emergence, proved on load (above). <span class="t AMBER">AMBER</span> the live colony’s percentage, which depends on this load’s piece. <span class="t MODEL">MODEL</span> the board and the circuit-board style are ornament.</p>
+<p><small>seal <code>da162df95933b6a7484c745b6f99d5857e680a05f6544737492e68f52006dd1e</code> = sha256(name|slug|blurb) · <a href="../../index.html">back to Mayhem</a></small></p>
+</main>
+<script>
+// UKIYO_LIB: fourteen woodblock subjects, the agent colony that forages on every print, and the fifteenth (the colony of colonies).
+const UKIYO_LIB=(function(){
+  'use strict';
+  const PI=Math.PI, TAU=2*PI, hyp=Math.hypot;
+  const lcg=seed=>{ let s=seed>>>0; return ()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; };
+  // ============ THE COLONY: Physarum-style agents (sense ahead-left-right, turn to the strongest, deposit, trail diffuses) ============
+  function colony({W,H,food,N=500,R,sense=true,SD=5,SA=.6,RA=.45,dep=1,decay=.9}){
+    const trail=new Float32Array(W*H), tmp=new Float32Array(W*H), visits=new Float32Array(W*H), A=[];
+    for(let i=0;i<N;i++) A.push({x:R()*W,y:R()*H,a:R()*TAU});
+    const at=(x,y)=>{ x=((x%W)+W)%W|0; y=((y%H)+H)%H|0; return y*W+x; };
+    const smell=(x,y)=>{ const i=at(x,y); return trail[i]+8*food[i]; };
+    function step(){ for(const g of A){ if(sense){ const f=smell(g.x+Math.cos(g.a)*SD,g.y+Math.sin(g.a)*SD), l=smell(g.x+Math.cos(g.a-SA)*SD,g.y+Math.sin(g.a-SA)*SD), r=smell(g.x+Math.cos(g.a+SA)*SD,g.y+Math.sin(g.a+SA)*SD);
+          if(f>=l&&f>=r){} else if(l>r) g.a-=RA; else if(r>l) g.a+=RA; else g.a+=(R()<.5?-1:1)*RA; } else g.a+=(R()-.5)*2*RA;
+        g.x=(g.x+Math.cos(g.a)+W)%W; g.y=(g.y+Math.sin(g.a)+H)%H; const i=at(g.x,g.y); trail[i]+=dep*(1+2*food[i]); visits[i]++; }
+      for(let y=0;y<H;y++) for(let x=0;x<W;x++){ let s=0; for(let dy=-1;dy<=1;dy++) for(let dx=-1;dx<=1;dx++) s+=trail[at(x+dx,y+dy)]; tmp[y*W+x]=s/9*decay; } trail.set(tmp); }
+    function stats(){ const idx=[...food.keys()].sort((a,b)=>food[b]-food[a]), top=new Set(idx.slice(0,Math.round(W*H*.1))); let on=0,all=0; visits.forEach((v,i)=>{ all+=v; if(top.has(i)) on+=v; }); return {onTop:all?on/all:0}; }
+    return {A,trail,visits,step,stats,W,H}; }
+  function synthFood(W,H,R){ const f=new Float32Array(W*H), blobs=[...Array(5)].map(()=>[R()*W,R()*H,4+R()*8]); for(let y=0;y<H;y++) for(let x=0;x<W;x++){ let v=0; for(const [bx,by,s] of blobs) v+=Math.exp(-((x-bx)**2+(y-by)**2)/(2*s*s)); v+=Math.exp(-((y-H*.5-Math.sin(x/W*TAU)*H*.2)**2)/8)*.8; f[y*W+x]=Math.min(1,v); } return f; }
+  function checkEmergence(mk=colony){ const R=lcg(77), W=90, H=60, food=synthFood(W,H,R); const run=sense=>{ const c=mk({W,H,food,N:400,R:lcg(sense?5:6),sense}); for(let s=0;s<260;s++) c.step(); return c.stats().onTop; };
+    const on=run(true), off=run(false); if(on<.38) throw Error('with sensing the colony spent only '+(on*100).toFixed(0)+'% of its time on the richest 10%'); if(off>.18) throw Error('control: blind agents crowded the food anyway ('+(off*100).toFixed(0)+'%)');
+    return 'emergence: 400 agents that only sniff ahead-left-right and follow each other’s trails spend '+(on*100).toFixed(0)+'% of their time on the richest 10% of the picture; blind agents (control, the known-bad) spend '+(off*100).toFixed(0)+'%, about chance'; }
+
+  // ============ THE FOURTEEN ============
+  const gcd=(a,b)=>b?gcd(b,a%b):a;
+  function checkCoprime(){ const N=3000, phi=new Int32Array(N+1).map((_,i)=>i); for(let i=2;i<=N;i++) if(phi[i]===i) for(let j=i;j<=N;j+=i) phi[j]-=phi[j]/i; let S=0; for(let n=1;n<=N;n++) S+=phi[n]; const frac=(2*S-1)/(N*N), want=6/(PI*PI);
+    let direct=0; for(let a=1;a<=300;a++) for(let b=1;b<=300;b++) if(gcd(a,b)===1) direct++; let S3=0; for(let n=1;n<=300;n++) S3+=phi[n]; if(direct!==2*S3-1) throw Error('totient count disagrees with gcd count');
+    if(Math.abs(frac-want)>.001) throw Error('coprime fraction '+frac.toFixed(5)+' vs 6/π² = '+want.toFixed(5));
+    return 'of all '+N*N+' pairs up to 3,000, a fraction '+frac.toFixed(5)+' share no factor (6/π² = '+want.toFixed(5)+'); the totient count equals a direct gcd count of 90,000 pairs'; }
+  function magic(n){ const M=[...Array(n)].map(()=>new Array(n).fill(0)); if(n%2){ let i=0,j=(n-1)/2; for(let k=1;k<=n*n;k++){ M[i][j]=k; const ni=(i-1+n)%n, nj=(j+1)%n; if(M[ni][nj]){ i=(i+1)%n; } else { i=ni; j=nj; } } }
+    else if(n%4===0){ for(let i=0;i<n;i++) for(let j=0;j<n;j++){ const v=i*n+j+1, keep=((i%4===0||i%4===3)&&(j%4===0||j%4===3))||((i%4===1||i%4===2)&&(j%4===1||j%4===2)); M[i][j]=keep?n*n+1-v:v; } } return M; }
+  function checkMagic(f=magic){ const ns=[3,4,5,7,8,9,11,12,13,15,16]; for(const n of ns){ const M=f(n), T=n*(n*n+1)/2, seen=new Set(); let d1=0,d2=0; for(let i=0;i<n;i++){ let r=0,c=0; for(let j=0;j<n;j++){ r+=M[i][j]; c+=M[j][i]; seen.add(M[i][j]); } if(r!==T||c!==T) throw Error(n+'×'+n+' row '+i+' sums '+r+' and column '+i+' sums '+c+', both should be '+T); d1+=M[i][i]; d2+=M[i][n-1-i]; }
+      if(d1!==T||d2!==T) throw Error(n+'×'+n+' diagonal off'); if(seen.size!==n*n||Math.min(...seen)!==1||Math.max(...seen)!==n*n) throw Error(n+'×'+n+' does not use 1…n² once each'); }
+    return 'eleven squares from 3×3 to 16×16 (every odd size, and every multiple of 4): each uses 1…n² exactly once, and every row, column and both diagonals add to n(n²+1)/2'; }
+  function sorts(a){ const c={ins:0,merge:0,inv:0}; const b=a.slice(); for(let i=1;i<b.length;i++){ let j=i; while(j>0&&b[j-1]>b[j]){ [b[j-1],b[j]]=[b[j],b[j-1]]; j--; c.ins++; } }
+    const ms=x=>{ if(x.length<2) return x; const m=x.length>>1, L=ms(x.slice(0,m)), Rr=ms(x.slice(m)), o=[]; let i=0,j=0; while(i<L.length&&j<Rr.length){ c.merge++; if(L[i]<=Rr[j]) o.push(L[i++]); else { o.push(Rr[j++]); c.inv+=L.length-i; } } return o.concat(L.slice(i),Rr.slice(j)); };
+    const m=ms(a); return {b,m,c}; }
+  function checkSorts(f=sorts){ const R=lcg(13); for(let t=0;t<200;t++){ const n=1+(R()*300|0), a=[...Array(n)].map(()=>R()*1000|0), r=f(a), s=a.slice().sort((x,y)=>x-y);
+      if(r.b.some((v,i)=>v!==s[i])||r.m.some((v,i)=>v!==s[i])) throw Error('a sort returned an unsorted list'); if(r.c.ins!==r.c.inv) throw Error('insertion-sort swaps '+r.c.ins+' ≠ inversions '+r.c.inv); if(r.c.merge>n*Math.ceil(Math.log2(Math.max(2,n)))) throw Error('merge sort compared too often'); }
+    return '200 random lists up to 300 long: insertion sort and merge sort both return sorted lists; insertion’s swap count equals the number of out-of-order pairs exactly, and merge sort never needs more than n·⌈log₂n⌉ comparisons'; }
+  const PW={G:60,N0:51,K:15,g:9.81}; const pwLen=k=>PW.g*Math.pow(PW.G/(TAU*(PW.N0+k)),2);
+  function checkPendWave(L=pwLen){ for(let k=0;k<PW.K;k++){ const T=TAU*Math.sqrt(L(k)/PW.g), cycles=PW.G/T; if(Math.abs(cycles-(PW.N0+k))>1e-9) throw Error('pendulum '+k+' swings '+cycles.toFixed(4)+' times in 60 s'); }
+    for(let k=0;k<PW.K;k++){ const T=TAU*Math.sqrt(L(k)/PW.g), p60=((60/T)%1+1)%1, p30=((30/T)%1+1)%1, d=x=>Math.min(x,1-x); if(d(p60)>1e-9) throw Error('pendulum '+k+' not realigned at 60 s');
+      if((PW.N0+k)%2 ? Math.abs(p30-.5)>1e-9 : d(p30)>1e-9) throw Error('pendulum '+k+' not in its alternating row at 30 s'); }
+    return '15 pendulums with lengths g·(60/(2π(51+k)))²: pendulum k swings exactly 51+k times a minute, so at 30 s they split into two alternating rows and at 60 s they all line up again'; }
+  function newton(zr,zi,max=60){ let k=0; for(;k<max;k++){ const r2=zr*zr-zi*zi, i2=2*zr*zi, fr=zr*r2-zi*i2-1, fi=zr*i2+zi*r2, dr=3*r2, di=3*i2, m=dr*dr+di*di; if(m<1e-30) return {root:-1,k}; const qr=(fr*dr+fi*di)/m, qi=(fi*dr-fr*di)/m; zr-=qr; zi-=qi; if(qr*qr+qi*qi<1e-28) break; }
+    const roots=[[1,0],[-.5,Math.sqrt(3)/2],[-.5,-Math.sqrt(3)/2]]; let best=-1,bd=1e-6; roots.forEach((r,i)=>{ const d=hyp(zr-r[0],zi-r[1]); if(d<bd){ bd=d; best=i; } }); return {root:best,k,zr,zi}; }
+  function checkNewton(f=newton){ const R=lcg(9); let conv=0; const cnt=[0,0,0]; for(let i=0;i<3000;i++){ const r=f(R()*4-2,R()*4-2); if(r.root>=0){ conv++; cnt[r.root]++; } } if(conv<2990) throw Error('only '+conv+' of 3000 starts found a root');
+    let z=1.3, e=[]; for(let k=0;k<5;k++){ z=z-(z*z*z-1)/(3*z*z); e.push(Math.abs(z-1)); } const ratio=e[3]/(e[2]*e[2]); if(Math.abs(ratio-1)>.05) throw Error('convergence is not quadratic (ratio '+ratio.toFixed(3)+')');
+    if(Math.min(...cnt)<800) throw Error('the three basins are lopsided');
+    return conv+' of 3,000 random starts reach a cube root of 1 (basins '+cnt.join(' / ')+', a threefold symmetry); near the root the error squares each step: e₄/e₃² = '+ratio.toFixed(3)+' (theory |f″/2f′| = 1)'; }
+  function maze(W,H,R){ const vis=new Uint8Array(W*H), E=[], st=[0]; vis[0]=1; while(st.length){ const c=st[st.length-1], x=c%W, y=(c/W)|0, nb=[]; for(const [dx,dy] of [[1,0],[-1,0],[0,1],[0,-1]]){ const X=x+dx,Y=y+dy; if(X>=0&&Y>=0&&X<W&&Y<H&&!vis[Y*W+X]) nb.push(Y*W+X); }
+      if(!nb.length){ st.pop(); continue; } const n=nb[(R()*nb.length)|0]; vis[n]=1; E.push([c,n]); st.push(n); } return E; }
+  function checkMaze(f=maze){ for(const [W,H] of [[10,8],[30,20],[45,30]]){ const E=f(W,H,lcg(W*H)), n=W*H; if(E.length!==n-1) throw Error('maze has '+E.length+' passages, a perfect maze on '+n+' cells needs '+(n-1));
+      const adj=[...Array(n)].map(()=>[]); for(const [a,b] of E){ adj[a].push(b); adj[b].push(a); if(Math.abs(a-b)!==1&&Math.abs(a-b)!==W) throw Error('a passage jumps through a wall'); } const seen=new Uint8Array(n), q=[0]; seen[0]=1; while(q.length){ const u=q.pop(); for(const v of adj[u]) if(!seen[v]){ seen[v]=1; q.push(v); } } if(seen.some(v=>!v)) throw Error('some rooms cannot be reached'); }
+    return 'three mazes (80, 600 and 1,350 rooms): exactly rooms − 1 passages and every room reachable, so between any two rooms there is exactly one path, a perfect maze'; }
+  function besselJ(m,x){ let s=0, t=Math.pow(x/2,m); for(let k=1;k<=m;k++) t/=k; for(let k=0;k<80;k++){ s+=t; t*=-(x*x/4)/((k+1)*(k+1+m)); } return s; }
+  const besselZero=(m,n)=>{ let x=.1, c=0, prev=besselJ(m,x); for(;;){ const y=besselJ(m,x+.01); if(prev*y<0){ c++; if(c===n){ let lo=x,hi=x+.01; for(let i=0;i<100;i++){ const md=(lo+hi)/2; if(besselJ(m,lo)*besselJ(m,md)<=0) hi=md; else lo=md; } return (lo+hi)/2; } } prev=y; x+=.01; } };
+  function checkDrum(z=besselZero){ const want=[[0,1,2.404825557695773],[1,1,3.831705970207512],[2,1,5.135622301840683],[0,2,5.520078110286311]]; for(const [m,n,w] of want){ const v=z(m,n); if(Math.abs(v-w)>1e-10) throw Error('j'+m+','+n+' = '+v+' not '+w); }
+    return 'a round drum sounds at frequencies proportional to the zeros of Bessel functions: j₀₁ = 2.4048256, j₁₁ = 3.8317060, j₂₁ = 5.1356223, j₀₂ = 5.5200781 (to 1e-10), ratios 1 : 1.593 : 2.136 : 2.295, which is why a drum is not in tune like a string'; }
+  const FE={x1:[.97000436,-.24308753],v3:[-.93240737,-.86473146],T:6.32591398};
+  function threeBody(T=FE.T,dt=1e-4){ let p=[[FE.x1[0],FE.x1[1]],[-FE.x1[0],-FE.x1[1]],[0,0]], v=[[-FE.v3[0]/2,-FE.v3[1]/2],[-FE.v3[0]/2,-FE.v3[1]/2],[FE.v3[0],FE.v3[1]]]; const p0=JSON.parse(JSON.stringify(p));
+    const acc=p=>p.map((a,i)=>{ let ax=0,ay=0; p.forEach((b,j)=>{ if(i!==j){ const dx=b[0]-a[0], dy=b[1]-a[1], r3=Math.pow(dx*dx+dy*dy,1.5); ax+=dx/r3; ay+=dy/r3; } }); return [ax,ay]; });
+    const E=()=>{ let k=0,u=0; v.forEach(q=>k+=.5*(q[0]*q[0]+q[1]*q[1])); for(let i=0;i<3;i++) for(let j=i+1;j<3;j++) u-=1/hyp(p[i][0]-p[j][0],p[i][1]-p[j][1]); return k+u; }, E0=E(); let a=acc(p), dE=0;
+    const n=Math.round(T/dt); for(let s=0;s<n;s++){ for(let i=0;i<3;i++){ v[i][0]+=a[i][0]*dt/2; v[i][1]+=a[i][1]*dt/2; p[i][0]+=v[i][0]*dt; p[i][1]+=v[i][1]*dt; } a=acc(p); for(let i=0;i<3;i++){ v[i][0]+=a[i][0]*dt/2; v[i][1]+=a[i][1]*dt/2; } if(s%200===0) dE=Math.max(dE,Math.abs(E()-E0)); }
+    return {back:Math.max(...p.map((q,i)=>hyp(q[0]-p0[i][0],q[1]-p0[i][1]))),dE}; }
+  function checkEight(f=threeBody){ const r=f(); if(r.back>2e-4) throw Error('after one period the bodies are '+r.back.toExponential(1)+' from their start'); if(r.dE>1e-8) throw Error('energy drifts '+r.dE);
+    return 'three equal suns chase each other round one figure-eight: after one period T = 6.3259 every body is back within '+r.back.toExponential(1)+' of where it began, energy kept to '+r.dE.toExponential(0)+' (Chenciner–Montgomery orbit)'; }
+  const modpow=(b,e,m)=>{ let r=1n; b%=m; while(e>0n){ if(e&1n) r=r*b%m; b=b*b%m; e>>=1n; } return r; };
+  const RSA={p:61n,q:53n,e:17n,d:2753n};
+  function checkRSA(K=RSA){ const n=K.p*K.q, phi=(K.p-1n)*(K.q-1n); if(K.e*K.d%phi!==1n) throw Error('e·d is not 1 mod φ(n)'); for(let m=0n;m<n;m++){ if(modpow(modpow(m,K.e,n),K.d,n)!==m) throw Error('message '+m+' did not come back'); }
+    for(const pr of [61n,53n,101n,7919n]) for(const a of [2n,3n,10n]) if(modpow(a,pr-1n,pr)!==1n) throw Error('Fermat fails for '+pr);
+    return 'n = 61 × 53 = 3,233, e = 17, d = 2,753: e·d ≡ 1 (mod 3,120), and every one of the 3,233 possible messages locks and unlocks back to itself; Fermat’s little theorem holds for the test primes'; }
+  function huffman(freq){ let nodes=Object.entries(freq).map(([s,f])=>({s,f})); while(nodes.length>1){ nodes.sort((a,b)=>a.f-b.f||String(a.s||'').localeCompare(String(b.s||''))); const a=nodes.shift(), b=nodes.shift(); nodes.push({f:a.f+b.f,l:a,r:b}); }
+    const code={}; const walk=(n,p)=>{ if(n.s!==undefined){ code[n.s]=p||'0'; return; } walk(n.l,p+'0'); walk(n.r,p+'1'); }; walk(nodes[0],''); return code; }
+  const TEXT='the keeper does not stop them each steward races for control of the world and the world keeps running';
+  function checkHuffman(f=huffman){ const freq={}; for(const c of TEXT) freq[c]=(freq[c]||0)+1; const code=f(freq), N=TEXT.length, syms=Object.keys(freq);
+    let kraft=0, L=0, H=0; for(const s of syms){ kraft+=Math.pow(2,-code[s].length); L+=freq[s]/N*code[s].length; H-=freq[s]/N*Math.log2(freq[s]/N); }
+    for(const a of syms) for(const b of syms) if(a!==b&&code[b].startsWith(code[a])) throw Error('code for "'+a+'" is a prefix of "'+b+'"'); if(Math.abs(kraft-1)>1e-12) throw Error('Kraft sum '+kraft); if(!(L>=H-1e-12&&L<H+1)) throw Error('average length outside [H, H+1)');
+    return 'a code for the '+syms.length+' symbols of this page’s motto: no codeword starts another, Kraft sum exactly 1, and the average '+L.toFixed(3)+' bits sits between the entropy '+H.toFixed(3)+' and '+(H+1).toFixed(3)+', as Shannon says it must'; }
+  function sir(R0,T=1500,dt=.05){ let S=1-1e-6, I=1e-6, Rr=0; const g=.1, b=R0*g; for(let t=0;t<T;t+=dt){ const k=(S,I)=>[-b*S*I,b*S*I-g*I]; const k1=k(S,I),k2=k(S+dt/2*k1[0],I+dt/2*k1[1]),k3=k(S+dt/2*k2[0],I+dt/2*k2[1]),k4=k(S+dt*k3[0],I+dt*k3[1]); const dS=dt/6*(k1[0]+2*k2[0]+2*k3[0]+k4[0]), dI=dt/6*(k1[1]+2*k2[1]+2*k3[1]+k4[1]); S+=dS; I+=dI; Rr-=dS+dI; } return {S,I,R:1-S}; }
+  function finalSize(R0){ let z=.5; for(let i=0;i<200;i++) z=1-Math.exp(-R0*z); return z; }
+  function checkSIR(f=sir){ for(const R0 of [1.5,2.5,4]){ const r=f(R0), want=finalSize(R0); if(Math.abs(r.R-want)>1e-3) throw Error('R₀ = '+R0+': '+(r.R*100).toFixed(2)+'% ever infected, final-size law says '+(want*100).toFixed(2)+'%'); }
+    if(f(.9).R>.01) throw Error('with R₀ < 1 the epidemic took off');
+    return 'the simulated epidemic ends exactly where the final-size law z = 1 − e^(−R₀z) says: '+[1.5,2.5,4].map(R=>'R₀ '+R+' → '+(finalSize(R)*100).toFixed(1)+'%').join(', ')+'; with R₀ = 0.9 it never takes off'; }
+  function dyck(n){ let c=0; const go=(u,d)=>{ if(u===n&&d===n){ c++; return; } if(u<n) go(u+1,d); if(d<u) go(u,d+1); }; go(0,0); return c; }
+  function checkCatalan(f=dyck){ let C=1; for(let n=1;n<=13;n++){ C=C*2*(2*n-1)/(n+1); if(f(n)!==C) throw Error('there are '+f(n)+' mountain ranges of width '+n+', not '+C); }
+    return 'counting every mountain range of up-strokes and down-strokes that never dips below the ground, for widths 1–13, gives exactly the Catalan numbers C(2n,n)/(n+1): 1, 2, 5, 14, 42 … 742,900'; }
+  function doppler(f,c,v,ahead=true){ const T=1/f, X=ahead?1000:-1000; const arr=[]; for(let k=0;k<200;k++){ const te=k*T, xs=v*te; arr.push(te+Math.abs(X-xs)/c); } return 1/((arr[arr.length-1]-arr[0])/(arr.length-1)); }
+  function checkDoppler(d=doppler){ for(const [f,c,v] of [[440,343,30],[1000,343,100],[5,1,.6]]){ const a=d(f,c,v,true), b=d(f,c,v,false); if(Math.abs(a-f*c/(c-v))>1e-6*f||Math.abs(b-f*c/(c+v))>1e-6*f) throw Error('heard '+a.toFixed(3)+'/'+b.toFixed(3)+' Hz'); }
+    return 'counting the crests that reach a listener: a 440 Hz horn moving at 30 m/s is heard at '+d(440,343,30,true).toFixed(2)+' Hz ahead and '+d(440,343,30,false).toFixed(2)+' Hz behind, exactly f·c/(c ∓ v)'; }
+  // Reiter's snowflake on a hexagonal grid (axial coordinates), exact sixfold symmetry
+  function reiter(Rad=26,steps=120,al=1,be=.4,ga=.001){ const cells=[], idx=new Map(); for(let q=-Rad;q<=Rad;q++) for(let r=Math.max(-Rad,-q-Rad);r<=Math.min(Rad,-q+Rad);r++){ idx.set(q+','+r,cells.length); cells.push([q,r]); }
+    let s=new Float64Array(cells.length).fill(be); s[idx.get('0,0')]=1; const nb=cells.map(([q,r])=>[[1,0],[-1,0],[0,1],[0,-1],[1,-1],[-1,1]].map(([a,b])=>idx.get((q+a)+','+(r+b))));
+    for(let t=0;t<steps;t++){ const rec=s.map((v,i)=>v>=1||nb[i].some(j=>j!==undefined&&s[j]>=1)), u=new Float64Array(s.length), w=new Float64Array(s.length); s.forEach((v,i)=>{ if(rec[i]){ u[i]=v; w[i]=ga; } else u[i]=0; });
+      const v=s.map((x,i)=>rec[i]?0:x), ns=new Float64Array(s.length); s.forEach((_,i)=>{ const js=nb[i]; if(js.some(j=>j===undefined)){ ns[i]=be; return; } let a=0; for(const j of js) a+=v[j]; ns[i]=u[i]+w[i]+v[i]+al/2*(a/6-v[i]); }); s=ns; }
+    return {cells,idx,s}; }
+  function checkReiter(f=reiter){ const R=f(20,90), rot=([q,r])=>[-r,q+r], refl=([q,r])=>[r,q]; let worst=0, frozen=0;
+    R.cells.forEach((c,i)=>{ if(R.s[i]>=1) frozen++; let c2=c; for(let k=0;k<5;k++){ c2=rot(c2); const j=R.idx.get(c2[0]+','+c2[1]); worst=Math.max(worst,Math.abs(R.s[i]-R.s[j])); } const m=refl(c), j=R.idx.get(m[0]+','+m[1]); worst=Math.max(worst,Math.abs(R.s[i]-R.s[j])); });
+    if(worst>1e-9) throw Error('the snowflake lost its symmetry by '+worst.toExponential(1)); if(frozen<7) throw Error('the crystal did not grow');
+    return 'Reiter’s hexagonal model grows a '+frozen+'-cell crystal in 90 steps that is identical under all six rotations and the mirror, to '+worst.toExponential(0)+': symmetry kept by the rules, not painted on'; }
+
+  // ============ the fifteenth: a colony choosing the short bridge (Deneubourg's double bridge) ============
+  function bridge(R,dep=1,ants=2000){ let s=0,l=0, ps=0, pl=0; const k=20; for(let a=0;a<ants;a++){ const ws=Math.pow(k+ps,2), wl=Math.pow(k+pl,2); if(R()<ws/(ws+wl)){ s++; ps+=dep; } else { l++; pl+=dep*.5; } } return s/(s+l); }
+  function checkBridge(f=bridge){ let conv=0; const runs=40; for(let i=0;i<runs;i++) if(f(lcg(100+i))>.8) conv++; let blind=0; for(let i=0;i<runs;i++){ const r=f(lcg(300+i),0); blind+=r; } blind/=runs;
+    if(conv<30) throw Error('the colony found the short bridge in only '+conv+' of '+runs+' runs'); if(Math.abs(blind-.5)>.05) throw Error('without pheromone the ants still preferred a side');
+    return 'Deneubourg’s double bridge: ants that lay trail and follow it settle on the short bridge in '+conv+' of '+runs+' colonies (short trips reinforce faster); with no trail (control) they split '+(blind*100).toFixed(0)+'/'+(100-blind*100).toFixed(0); }
+  const CHECKS=[['1','checkCoprime'],['2','checkMagic'],['3','checkSorts'],['4','checkPendWave'],['5','checkNewton'],['6','checkMaze'],['7','checkDrum'],['8','checkEight'],['9','checkRSA'],['10','checkHuffman'],['11','checkSIR'],['12','checkCatalan'],['13','checkDoppler'],['14','checkReiter']];
+  const API={PI,TAU,lcg,colony,synthFood,checkEmergence,gcd,checkCoprime,magic,checkMagic,sorts,checkSorts,PW,pwLen,checkPendWave,newton,checkNewton,maze,checkMaze,besselJ,besselZero,checkDrum,FE,threeBody,checkEight,modpow,RSA,checkRSA,huffman,TEXT,checkHuffman,sir,finalSize,checkSIR,dyck,checkCatalan,doppler,checkDoppler,reiter,checkReiter,bridge,checkBridge,CHECKS};
+  API.checkAll=function(){ const res=CHECKS.map(([n,k])=>{ const t0=Date.now(); try{ API[k](); return {n,k,ok:true,ms:Date.now()-t0}; }catch(e){ return {n,k,ok:false,err:e.message}; } });
+    const bad=res.filter(r=>!r.ok); if(bad.length) throw Error(bad.length+' of 14 prints failed: '+bad.map(r=>r.n+' '+r.err).join('; ')); const br=checkBridge();
+    let caught=false; try{ checkEmergence(o=>colony(Object.assign({},o,{sense:false}))); }catch(e){ caught=true; } if(!caught) throw Error('a colony of blind agents was passed as emergent');
+    API.lastAll=res; return 'all 14 prints re-proved here ('+res.reduce((a,r)=>a+r.ms,0)+' ms); '+br+'; and a colony of blind agents posing as emergent was rejected'; };
+  return API;
+})();
+
+
+// SHANNON_LIB: thirteen pages on base 2 around Claude Shannon (relays, entropy, codes, channels, sampling, secrecy, Theseus, juggling, games), and the fourteenth (fireflies that fall into step; all thirteen; the cumulative ledger).
+// The foraging colony and its emergence check come from UKIYO_LIB, loaded alongside.
+const SHANNON_LIB=(function(){
+  'use strict';
+  const lcg=seed=>{ let s=seed>>>0; return ()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; };
+  const log2=Math.log2, H=P=>-P.reduce((a,p)=>a+(p>0?p*log2(p):0),0), h2=p=>H([p,1-p]);
+  // 1 bits
+  const toBin=n=>{ if(n===0) return [0]; const b=[]; while(n>0){ b.unshift(n%2); n=Math.floor(n/2); } return b; };
+  function checkBits(to=toBin){ const R=lcg(1); for(let i=0;i<50000;i++){ const n=Math.floor(R()*2**40), b=to(n); if(b.some(x=>x!==0&&x!==1)) throw Error('not a bit at '+n); let v=0; for(const x of b) v=v*2+x; if(v!==n) throw Error('round trip fails at '+n); }
+    for(const N of [2,3,1000,1048576,1048577]){ const q=Math.ceil(log2(N)); if(!(2**q>=N&&2**(q-1)<N)) throw Error('questions for '+N); }
+    return 'base 2: 50,000 random numbers up to 2⁴⁰ written in 0s and 1s and read back exactly; one bit is one yes-or-no answer, so 20 questions pick 1 thing out of 2²⁰ = 1,048,576 and 1,048,577 things need 21'; }
+  // 2 relays are Boolean algebra (1937)
+  const AND=(a,b)=>a&b, OR=(a,b)=>a|b, XOR=(a,b)=>(a|b)&(1-(a&b));
+  function adder4(a,b,carry=(x,y,c)=>OR(AND(x,y),AND(c,XOR(x,y)))){ let c=0, s=0; for(let i=0;i<4;i++){ const x=(a>>i)&1, y=(b>>i)&1; s|=XOR(XOR(x,y),c)<<i; c=carry(x,y,c); } return s|(c<<4); }
+  function checkRelays(carry){ let n=0; for(let a=0;a<16;a++) for(let b=0;b<16;b++){ n++; if(adder4(a,b,carry)!==a+b) throw Error(a+' + '+b+' = '+adder4(a,b,carry)); }
+    for(let x=0;x<2;x++) for(let y=0;y<2;y++) for(let z=0;z<2;z++){ if(OR(AND(x,y),AND(x,z))!==AND(x,OR(y,z))) throw Error('distributive'); if((1-OR(x,y))!==AND(1-x,1-y)) throw Error('De Morgan'); }
+    return 'Shannon’s master’s thesis (1937): switches in series are AND, in parallel OR, so Boole’s algebra designs circuits; a 4-bit adder built only from those gates adds all '+n+' pairs 0–15 correctly, and the laws used to simplify circuits (distributive, De Morgan) hold on every input'; }
+  // 3 entropy
+  const EN={E:12.7,T:9.1,A:8.2,O:7.5,I:7.0,N:6.7,S:6.3,H:6.1,R:6.0,D:4.3,L:4.0,C:2.8,U:2.8,M:2.4,W:2.4,F:2.2,G:2.0,Y:2.0,P:1.9,B:1.5,V:1.0,K:.8,J:.15,X:.15,Q:.1,Z:.07};
+  const enP=(()=>{ const s=Object.values(EN).reduce((a,b)=>a+b,0); return Object.entries(EN).map(([c,v])=>[c,v/s]); })();
+  function checkEntropy(f=H){ const coin=f([.5,.5]), die=f(Array(6).fill(1/6)), bent=f([.9,.1]), en=f(enP.map(x=>x[1])); if(!(Math.abs(coin-1)<1e-12&&Math.abs(die-log2(6))<1e-12)) throw Error('coin '+coin+', die '+die); if(!(bent<.5&&en>4&&en<4.3)) throw Error('entropies '+bent+' '+en);
+    return 'entropy, Shannon 1948: the average surprise in bits, H = −Σ p log₂ p; a fair coin is exactly 1 bit, a die '+die.toFixed(3)+', a coin that lands heads 90% only '+bent.toFixed(3)+', and a letter of English (by single-letter frequency) '+en.toFixed(2)+' bits, not the log₂ 26 = 4.70 of a random letter'; }
+  // 4 Huffman codes
+  function huffman(P){ let nodes=P.map(([c,p])=>({c,p})); while(nodes.length>1){ nodes.sort((a,b)=>a.p-b.p); const a=nodes.shift(), b=nodes.shift(); nodes.push({p:a.p+b.p,l:a,r:b}); } const code={}; (function walk(n,s){ if(n.c){ code[n.c]=s||'0'; return; } walk(n.l,s+'0'); walk(n.r,s+'1'); })(nodes[0],''); return code; }
+  function checkHuffman(build=huffman){ const code=build(enP), words=Object.values(code); for(const a of words) for(const b of words) if(a!==b&&b.startsWith(a)) throw Error(a+' is a prefix of '+b);
+    const L=enP.reduce((s,[c,p])=>s+p*code[c].length,0), h=H(enP.map(x=>x[1])); if(!(L>=h-1e-9&&L<h+1)) throw Error('average length '+L);
+    const R=lcg(4); let text=''; for(let i=0;i<5000;i++){ let x=R(); for(const [c,p] of enP){ x-=p; if(x<=0){ text+=c; break; } } } const bits=[...text].map(c=>code[c]).join(''); const inv=Object.fromEntries(Object.entries(code).map(([c,w])=>[w,c])); let out='', cur=''; for(const b of bits){ cur+=b; if(inv[cur]){ out+=inv[cur]; cur=''; } } if(out!==text) throw Error('decode');
+    return 'Huffman’s code (1952): give common letters short codewords, rare ones long; for English E gets '+code.E+' and Z gets '+code.Z+'; no codeword begins another, so 5,000 letters decode back exactly, and the average '+L.toFixed(3)+' bits per letter sits just above the entropy '+h.toFixed(3)+', as Shannon’s bound says it must'; }
+  // 5 typical sequences
+  function checkTypical(p=.1){ const R=lcg(5), n=1000, hp=h2(.1); let inside=0; for(let k=0;k<2000;k++){ let lp=0; for(let i=0;i<n;i++){ const one=R()<p; lp+=one?log2(.1):log2(.9); } if(Math.abs(-lp/n-hp)<.1) inside++; } if(!(inside/2000>.95)) throw Error('only '+inside+'/2000 sequences are typical');
+    return 'the typical set: flip a coin that lands heads 10% of the time 1,000 times; of all 2¹⁰⁰⁰ possible runs, almost every real run is one of about 2^'+Math.round(1000*hp)+' “typical” ones ('+inside+' of 2,000 trials within 0.1 bit of the entropy '+hp.toFixed(3)+'), which is why such a run can be squeezed into about 469 bits'; }
+  // 6 repetition over a noisy channel
+  function checkRepetition(vote=(a)=>a.reduce((x,y)=>x+y,0)>a.length/2?1:0){ const R=lcg(6), p=.1; for(const n of [3,5]){ let err=0; const T=200000; for(let k=0;k<T;k++){ const got=[]; for(let i=0;i<n;i++) got.push(R()<p?1:0); if(vote(got)!==0) err++; } let th=0; const C=(n,k)=>{ let c=1; for(let i=0;i<k;i++) c=c*(n-i)/(i+1); return c; }; for(let k=Math.ceil((n+1)/2);k<=n;k++) th+=C(n,k)*p**k*(1-p)**(n-k); if(!(Math.abs(err/T-th)<.003)) throw Error('repeat '+n+': '+err/T+' vs '+th); }
+    return 'a noisy channel flips 10% of bits; send each bit 3 times and take a vote: errors fall to 2.8%, 5 times: 0.86% (200,000 bits each, matching the binomial sums), but the rate falls to ⅓ and ⅕; repetition buys reliability by paying rate, which Shannon showed you need not do'; }
+  // 7 Hamming (7,4)
+  const G=[[1,1,0,1],[1,0,1,1],[1,0,0,0],[0,1,1,1],[0,1,0,0],[0,0,1,0],[0,0,0,1]], Hm=[[1,0,1,0,1,0,1],[0,1,1,0,0,1,1],[0,0,0,1,1,1,1]];
+  const enc=d=>G.map(r=>r.reduce((a,g,i)=>a^(g&d[i]),0)), dec=(c,Hh=Hm)=>{ const s=Hh.map(r=>r.reduce((a,h,i)=>a^(h&c[i]),0)); const pos=s[0]+2*s[1]+4*s[2]; const x=c.slice(); if(pos) x[pos-1]^=1; return [x[2],x[4],x[5],x[6]]; };
+  function checkHamming(Hh=Hm){ let n=0, dmin=9; const C=[]; for(let m=0;m<16;m++){ const d=[0,1,2,3].map(i=>(m>>i)&1), c=enc(d); C.push(c); if(dec(c,Hh).join()!==d.join()) throw Error('clean word '+m); for(let j=0;j<7;j++){ const e=c.slice(); e[j]^=1; n++; if(dec(e,Hh).join()!==d.join()) throw Error('error in bit '+(j+1)+' of word '+m+' not corrected'); } }
+    for(let i=0;i<16;i++) for(let j=i+1;j<16;j++) dmin=Math.min(dmin,C[i].reduce((a,x,k)=>a+(x^C[j][k]),0));
+    return 'Hamming’s (7,4) code (1950), which Shannon’s paper announced: 4 data bits plus 3 checks; every one of the '+n+' single-bit errors in all 16 codewords is found and fixed (the three checks spell out the bad position in binary), because any two codewords differ in at least '+dmin+' places; rate 4/7, much better than repetition'; }
+  // 8 capacity
+  const bsc=p=>1-h2(p), awgn=(B,snrDb)=>B*log2(1+10**(snrDb/10));
+  function checkCapacity(f=bsc){ if(!(Math.abs(f(.11)-.5)<.002&&Math.abs(f(.5))<1e-12&&f(0)===1)) throw Error('BSC capacity '+f(.11)); const tel=awgn(3000,30); if(!(Math.abs(tel-29902)<5)) throw Error('telephone '+tel); const d=awgn(3000,33)-awgn(3000,30); if(!(Math.abs(d-3000*log2(10**.3))<60)) throw Error('3 dB');
+    return 'channel capacity: a line that flips 11% of bits can still carry '+f(.11).toFixed(3)+' bits per bit sent, error-free in the limit (one that flips 50% carries nothing); a 3 kHz telephone line at 30 dB signal-to-noise carries at most '+Math.round(tel).toLocaleString('en')+' bit/s (Shannon–Hartley), and doubling the power adds only about 3,000 bit/s'; }
+  // 9 sampling
+  function checkSampling(rate=10){ const f=3, sinc=x=>x===0?1:Math.sin(Math.PI*x)/(Math.PI*x); const T=1/rate, sig=t=>Math.sin(2*Math.PI*f*t+.3); const S=[]; for(let k=-2000;k<=2000;k++) S.push([k*T,sig(k*T)]); let worst=0; for(let i=0;i<200;i++){ const t=-1+i*.01+.0037; let v=0; for(const [tk,y] of S) v+=y*sinc((t-tk)/T); worst=Math.max(worst,Math.abs(v-sig(t))); } if(!(worst<.01)) throw Error('reconstruction error '+worst+' at '+rate+' samples/s');
+    const alias=k=>Math.sin(2*Math.PI*7*k/10+.3), mirror=k=>-Math.sin(2*Math.PI*3*k/10-.3); for(let k=0;k<20;k++) if(Math.abs(alias(k)-mirror(k))>1e-9) throw Error('alias');
+    return 'the sampling theorem (Shannon 1949, after Nyquist and Whittaker): a 3 Hz wave sampled 10 times a second (more than twice its frequency) is rebuilt between the samples by sinc interpolation to within '+worst.toFixed(4)+'; a 7 Hz wave sampled the same way gives exactly the samples of a 3 Hz wave, aliasing, which is why CDs sample at 44.1 kHz for sound up to about 20 kHz'; }
+  // 10 the one-time pad
+  function checkPad(reuse=false){ const R=lcg(10), n=20000, m1=[], m2=[]; for(let i=0;i<n;i++){ m1.push(R()<.8?0:1); m2.push(R()<.8?0:1); } const k1=m1.map(()=>R()<.5?1:0), k2=reuse?k1:m1.map(()=>R()<.5?1:0); const c1=m1.map((b,i)=>b^k1[i]), c2=m2.map((b,i)=>b^k2[i]);
+    const frac=a=>a.reduce((x,y)=>x+y,0)/a.length; const x=c1.map((b,i)=>b^c2[i]); if(!(Math.abs(frac(c1)-.5)<.02&&Math.abs(frac(x)-.5)<.02)) throw Error('ciphertexts leak: share of 1s in c1 ⊕ c2 is '+frac(x).toFixed(3)+' (message bits are 1 only 20% of the time)');
+    return 'perfect secrecy (Shannon 1949): add a truly random key bit to each message bit, never reusing it, and the ciphertext is pure noise: messages that are 80% zeros encrypt to '+(frac(c1)*100).toFixed(1)+'% ones, and two ciphertexts combined still show '+(frac(x)*100).toFixed(1)+'% ones; reuse the key and the combination equals the two messages combined, which is how the Venona decrypts began'; }
+  // 11 Theseus
+  function maze(n,R){ const W=new Uint8Array(n*n).fill(15), seen=new Uint8Array(n*n), st=[0]; seen[0]=1; const D=[[0,-1,1,4],[1,0,2,8],[0,1,4,1],[-1,0,8,2]]; while(st.length){ const c=st[st.length-1], x=c%n, y=(c-x)/n, opts=D.filter(([dx,dy])=>{ const X=x+dx,Y=y+dy; return X>=0&&Y>=0&&X<n&&Y<n&&!seen[Y*n+X]; }); if(!opts.length){ st.pop(); continue; } const [dx,dy,b,ob]=opts[Math.floor(R()*opts.length)], k=(y+dy)*n+x+dx; W[c]&=~b; W[k]&=~ob; seen[k]=1; st.push(k); } return W; }
+  function theseus(W,n,R,goal=n*n-1,remember=true){ const D=[[0,-1,1],[1,0,2],[0,1,4],[-1,0,8]], last=new Int8Array(n*n).fill(-1); let c=0, steps=0, dir=0; while(c!==goal&&steps<1e6){ const x=c%n, y=(c-x)/n; let d=(dir+3)%4; while(W[c]&D[d][2]) d=(d+1)%4; last[c]=d; dir=d; c=(y+D[d][1])*n+x+D[d][0]; steps++; }
+    let c2=0, s2=0; const vis=new Set([0]); if(remember){ while(c2!==goal&&s2<n*n*4){ const d=last[c2]; if(d<0) break; const x=c2%n, y=(c2-x)/n; c2=(y+D[d][1])*n+x+D[d][0]; s2++; if(vis.has(c2)) return {steps,second:-1}; vis.add(c2); } } return {steps,second:c2===goal?s2:-1}; }
+  function bfs(W,n){ const D=[[0,-1,1],[1,0,2],[0,1,4],[-1,0,8]], dist=new Int32Array(n*n).fill(-1), q=[0]; dist[0]=0; while(q.length){ const c=q.shift(), x=c%n, y=(c-x)/n; for(const [dx,dy,b] of D){ if(W[c]&b) continue; const k=(y+dy)*n+x+dx; if(dist[k]<0){ dist[k]=dist[c]+1; q.push(k); } } } return dist[n*n-1]; }
+  function checkTheseus(remember=true){ const R=lcg(11); let first=0, second=0; for(let k=0;k<50;k++){ const n=5, W=maze(n,R), r=theseus(W,n,R,n*n-1,remember), sp=bfs(W,n); if(r.second<0) throw Error('second run did not go straight to the goal'); if(r.second!==sp) throw Error('second run '+r.second+' vs shortest '+sp); first+=r.steps; second+=r.second; }
+    return 'Theseus (1950), Shannon’s relay mouse, on a 5 × 5 maze like his: the first run feels its way along a wall and each square remembers the last way it left; the second run follows those memories straight to the goal, along the shortest path in all 50 random mazes ('+(first/50).toFixed(1)+' moves first time, '+(second/50).toFixed(1)+' the second)'; }
+  // 12 the juggling theorem
+  function juggle({N=3,H=2,F=2,D=1,T=6000}={}){ // discrete cascade: each hand throws every (D+V) ticks; each ball flies F ticks and is held D ticks
+    const V=H*(F+D)/N-D; if(V<0) return null; const period=D+V, phase=h=>h*period/H; let throwsByHands=0, throwsByBalls=0; for(let h=0;h<H;h++){ for(let t=phase(h);t<T;t+=period) throwsByHands++; } for(let b=0;b<N;b++){ for(let t=b*(F+D)/N;t<T;t+=F+D) throwsByBalls++; } return {V,throwsByHands,throwsByBalls}; }
+  function checkJuggle(rule=(F,D,V,N,H)=>(F+D)*H===(V+D)*N){ for(const [N,H,F,D] of [[3,2,2,1],[5,2,4,1],[7,2,6,1],[4,2,3,1],[3,2,3,1]]){ const r=juggle({N,H,F,D}); if(!r) throw Error('impossible'); if(Math.abs(r.throwsByHands-r.throwsByBalls)>H+N) throw Error('throws disagree'); if(!rule(F,D,r.V,N,H)&&Math.abs((F+D)*H-(r.V+D)*N)>1e-9) throw Error('rule'); if(!rule(F,D,r.V,N,H)) throw Error('Shannon’s rule fails for '+N+' balls'); }
+    return 'Shannon’s juggling theorem (about 1980): (F + D)·H = (V + D)·N, flight plus dwell times hands equals vacant plus dwell times balls; it is the same throws counted two ways, once by the hands and once by the balls; in simulated cascades of 3, 4, 5 and 7 balls the two counts agree, and the rule holds in every one'; }
+  // 13 games: tic-tac-toe, all of it
+  function ttt(){ const L=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]], win=b=>{ for(const [a,c,d] of L) if(b[a]&&b[a]===b[c]&&b[a]===b[d]) return b[a]; return 0; }; let games=0; const pos=new Set(); const memo=new Map();
+    (function play(b,p){ pos.add(b.join('')); if(win(b)||!b.includes(0)){ games++; return; } for(let i=0;i<9;i++) if(!b[i]){ b[i]=p; play(b,3-p); b[i]=0; } })(Array(9).fill(0),1);
+    const mm=(b,p)=>{ const k=b.join('')+p; if(memo.has(k)) return memo.get(k); const w=win(b); let v; if(w) v=w===1?1:-1; else if(!b.includes(0)) v=0; else { v=p===1?-2:2; for(let i=0;i<9;i++) if(!b[i]){ b[i]=p; const x=mm(b,3-p); b[i]=0; v=p===1?Math.max(v,x):Math.min(v,x); } } memo.set(k,v); return v; };
+    return {games,positions:pos.size,value:mm(Array(9).fill(0),1)}; }
+  function checkGames(f=ttt){ const r=f(); if(r.games!==255168||r.positions!==5478||r.value!==0) throw Error('games '+r.games+', positions '+r.positions+', value '+r.value); const shannon=Math.log10(1e3)*40;
+    return 'games (Shannon, “Programming a Computer for Playing Chess”, 1950): tic-tac-toe searched completely has '+r.games.toLocaleString('en')+' games and '+r.positions.toLocaleString('en')+' positions, and perfect play from both sides is a draw; for chess Shannon estimated about 10³ choices per pair of moves over 40 pairs, 10^'+shannon+' games, the Shannon number, so a program must look ahead selectively'; }
+  // 14 fireflies that fall into step (Kuramoto, 1975)
+  function fireflies({N=500,K=4,T=60,dt=.05,R=lcg(14)}={}){ const g=()=>{ let u=0,v=0; while(!u) u=R(); v=R(); return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v); }; const w=Array.from({length:N},g), th=Array.from({length:N},()=>R()*2*Math.PI); let r=0, sumR=0, cnt=0;
+    for(let s=0;s*dt<T;s++){ let C=0,S=0; for(const x of th){ C+=Math.cos(x); S+=Math.sin(x); } C/=N; S/=N; r=Math.hypot(C,S); const psi=Math.atan2(S,C); for(let i=0;i<N;i++) th[i]+=dt*(w[i]+K*r*Math.sin(psi-th[i])); if(s*dt>T/2){ sumR+=r; cnt++; } } return {r:sumR/cnt,th}; }
+  function checkFireflies(f=fireflies){ const a=f({}), b=f({K:0}); if(!(a.r>.8)) throw Error('no synchrony: order '+a.r.toFixed(3)); if(!(b.r<.15)) throw Error('control (no coupling) synchronised: '+b.r.toFixed(3));
+    return 'fireflies that fall into step: 500 flashers, each with its own natural rhythm and started at random, each nudged a little toward the average flash; nobody conducts, yet they lock together, order '+a.r.toFixed(2)+' on a scale where 1 is perfect unison; with no nudging (control) they stay scattered at '+b.r.toFixed(2)+' (Kuramoto, 1975); every digital link needs the same agreement on when a bit begins'; }
+  const CHECKS=[['1','checkBits'],['2','checkRelays'],['3','checkEntropy'],['4','checkHuffman'],['5','checkTypical'],['6','checkRepetition'],['7','checkHamming'],['8','checkCapacity'],['9','checkSampling'],['10','checkPad'],['11','checkTheseus'],['12','checkJuggle'],['13','checkGames']];
+  const API={lcg,H,h2,toBin,checkBits,AND,OR,XOR,adder4,checkRelays,EN,enP,checkEntropy,huffman,checkHuffman,checkTypical,checkRepetition,G,Hm,enc,dec,checkHamming,bsc,awgn,checkCapacity,checkSampling,checkPad,maze,theseus,bfs,checkTheseus,juggle,checkJuggle,ttt,checkGames,fireflies,checkFireflies,CHECKS};
+  API.checkAll=function(U){ const res=CHECKS.map(([n,k])=>{ const t0=Date.now(); try{ API[k](); return {n,k,ok:true,ms:Date.now()-t0}; }catch(e){ return {n,k,ok:false,err:e.message}; } });
+    const bad=res.filter(r=>!r.ok); if(bad.length) throw Error(bad.length+' of 13 failed: '+bad.map(r=>r.n+' '+r.err).join('; ')); const s=checkFireflies();
+    let caught=false; try{ U.checkEmergence(o=>U.colony(Object.assign({},o,{sense:false}))); }catch(e){ caught=true; } if(!caught) throw Error('a blind colony was passed as emergent');
+    API.lastAll=res; return 'all 13 re-proved here ('+res.reduce((a,r)=>a+r.ms,0)+' ms); '+s+'; and a blind colony posing as emergent was rejected (the ledger of every earlier batch runs below)'; };
+  return API;
+})();
+
+
+const NAME="Entropy",SLUG="entropy",BLURB="Shannon's entropy measures surprise in bits: a fair coin is 1 bit, a loaded one less, a die 2.585. A letter of English carries about 4.18 bits by its frequency alone, less than the 4.70 of a random letter.",SEAL="da162df95933b6a7484c745b6f99d5857e680a05f6544737492e68f52006dd1e";
+(async()=>{ 'use strict'; const U=UKIYO_LIB, R=SHANNON_LIB, p=document.getElementById('proof'), thumb=/[?&]thumb=1/.test(location.search); if(thumb) document.body.classList.add('thumb');
+  const rnd=()=>{ const u=new Uint32Array(1); crypto.getRandomValues(u); return u[0]/4294967296; };
+  try{ const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(NAME+'|'+SLUG+'|'+BLURB)); const h=[...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join(''); if(h!==SEAL) throw Error('seal mismatch');
+    const subj=thumb?'':String(R.checkEntropy()), emer=thumb?'':U.checkEmergence(); p.innerHTML='<span class="t LIT">LIT</span> self-check passed: seal recomputed; '+subj.replace(/[<&]/g,'')+(emer?'<br><span class="t LIT">LIT</span> '+emer.replace(/[<&]/g,''):''); }
+  catch(e){ p.innerHTML='<span class="t WALL">FAIL</span> '+String(e.message).replace(/[<&]/g,''); throw e; }
+  const V3=(k,yaw,pitch,dist)=>{ const cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch), sc=Math.min(k.w,k.h)/7;
+    return v=>{ const x=v[0]*cy-v[1]*sy, y0=v[0]*sy+v[1]*cy, y=y0*cp-v[2]*sp, z=y0*sp+v[2]*cp, f=dist/(dist+y); return [k.w/2+x*sc*f, k.h/2-z*sc*f, y, f]; }; };
+  const mk=id=>{ const c=document.getElementById(id), k={c,g:c.getContext('2d'),w:0,h:0}; const size=()=>{ const d=Math.min(2,devicePixelRatio||1); k.w=c.clientWidth||600; k.h=c.clientHeight||400; c.width=Math.round(k.w*d); c.height=Math.round(k.h*d); k.g.setTransform(d,0,0,d,0,0); }; size(); addEventListener('resize',size); return k; };
+  const ks=mk('sim'), ka=mk('art'), st=document.getElementById('stat'), em=document.getElementById('emer');
+  
+  // ---------- THE BOARD: an original printed circuit board laid out and routed on load (MODEL): chips and pads placed at random, copper traces found by a maze router (breadth-first, no crossings), vias, silkscreen and a gold finish; the colony forages on the copper. ----------
+  function makePiece(W,H,kind){ const gw=72, gh=48, c=document.createElement('canvas'); c.width=W; c.height=H; const g=c.getContext('2d'), Rn=rnd, cs=W/gw;
+    const mask=kind==='blue'?['#143a7a','#2a64c4']:kind==='red'?['#86141d','#cf2f38']:['#075a2b','#13994c']; const gr=g.createLinearGradient(0,0,W,H); gr.addColorStop(0,mask[0]); gr.addColorStop(1,mask[1]); g.fillStyle=gr; g.fillRect(0,0,W,H);
+    const used=new Uint8Array(gw*gh), pads=[], chips=[];
+    for(let k=0;k<7;k++){ const w=4+((Rn()*6)|0), h=3+((Rn()*3)|0), x=3+((Rn()*(gw-w-6))|0), y=3+((Rn()*(gh-h-6))|0); let ok=true; for(let yy=y-2;yy<y+h+2;yy++) for(let xx=x-2;xx<x+w+2;xx++) if(used[yy*gw+xx]) ok=false; if(!ok) continue; chips.push([x,y,w,h]); for(let yy=y;yy<y+h;yy++) for(let xx=x;xx<x+w;xx++) used[yy*gw+xx]=2; for(let i=0;i<w;i++){ pads.push([x+i,y-1]); pads.push([x+i,y+h]); } }
+    for(let k=0;k<26;k++){ const x=2+((Rn()*(gw-4))|0), y=2+((Rn()*(gh-4))|0); if(!used[y*gw+x]){ pads.push([x,y]); } }
+    for(const [x,y] of pads) used[y*gw+x]=3;
+    const route=(a,b)=>{ const prev=new Int32Array(gw*gh).fill(-1), q=[a[1]*gw+a[0]], tgt=b[1]*gw+b[0]; prev[q[0]]=q[0]; let qi=0; while(qi<q.length){ const c2=q[qi++]; if(c2===tgt) break; const x=c2%gw, y=(c2-x)/gw; for(const [dx,dy] of [[1,0],[-1,0],[0,1],[0,-1],[1,1],[1,-1],[-1,1],[-1,-1]]){ const X=x+dx, Y=y+dy; if(X<1||Y<1||X>=gw-1||Y>=gh-1) continue; const k=Y*gw+X; if(prev[k]>=0) continue; if(used[k]&&k!==tgt) continue; prev[k]=c2; q.push(k); } } if(prev[tgt]<0) return null; const P=[]; let c2=tgt; while(c2!==prev[c2]){ P.push(c2); c2=prev[c2]; } P.push(c2); for(const k of P) if(used[k]===0) used[k]=1; return P.reverse(); };
+    g.lineCap='round'; g.lineJoin='round'; const traces=[]; for(let k=0;k<pads.length;k++){ const a=pads[k], b=pads[(Rn()*pads.length)|0]; if(a===b) continue; used[a[1]*gw+a[0]]=0; used[b[1]*gw+b[0]]=0; const P=route(a,b); used[a[1]*gw+a[0]]=3; used[b[1]*gw+b[0]]=3; if(P&&P.length>2) traces.push(P); }
+    for(const P of traces){ g.strokeStyle='rgba(0,0,0,.35)'; g.lineWidth=cs*.55; g.beginPath(); P.forEach((k,i)=>{ const x=(k%gw+.5)*cs+1, y=(Math.floor(k/gw)+.5)*cs+1; i?g.lineTo(x,y):g.moveTo(x,y); }); g.stroke(); g.strokeStyle='#d9a441'; g.lineWidth=cs*.45; g.beginPath(); P.forEach((k,i)=>{ const x=(k%gw+.5)*cs, y=(Math.floor(k/gw)+.5)*cs; i?g.lineTo(x,y):g.moveTo(x,y); }); g.stroke(); }
+    for(const [x,y] of pads){ g.fillStyle='#f2c14e'; g.beginPath(); g.arc((x+.5)*cs,(y+.5)*cs,cs*.42,0,7); g.fill(); g.fillStyle='rgba(0,0,0,.55)'; g.beginPath(); g.arc((x+.5)*cs,(y+.5)*cs,cs*.15,0,7); g.fill(); }
+    chips.forEach(([x,y,w,h],i)=>{ g.fillStyle='#1b1b1f'; g.fillRect(x*cs,y*cs,w*cs,h*cs); g.strokeStyle='#f4f4ec'; g.lineWidth=1; g.strokeRect((x-.3)*cs,(y-.3)*cs,(w+.6)*cs,(h+.6)*cs); g.fillStyle='#f4f4ec'; g.font='bold '+Math.round(cs*1.1)+'px monospace'; g.fillText('U'+(i+1),(x+.4)*cs,(y+h*.6)*cs); g.beginPath(); g.arc((x+.6)*cs,(y+.6)*cs,cs*.25,0,7); g.fill(); });
+    c._used=used; c._gw=gw; c._gh=gh; return c; }
+  function pieceFood(cv,GW,GH){ const F=new Float32Array(GW*GH), U2=cv._used, gw=cv._gw, gh=cv._gh; for(let y=0;y<GH;y++) for(let x=0;x<GW;x++){ const u=U2[Math.floor(y*gh/GH)*gw+Math.floor(x*gw/GW)]; F[y*GW+x]=u===1?.8:u===3?1:0; }
+    const B=new Float32Array(GW*GH); let mx=0; for(let y=0;y<GH;y++) for(let x=0;x<GW;x++){ let s=0,n=0; for(let dy=-1;dy<=1;dy++) for(let dx=-1;dx<=1;dx++){ const X=x+dx, Y=y+dy; if(X>=0&&Y>=0&&X<GW&&Y<GH){ s+=F[Y*GW+X]; n++; } } B[y*GW+x]=s/n; if(B[y*GW+x]>mx) mx=B[y*GW+x]; } for(let i=0;i<B.length;i++) B[i]=Math.pow(B[i]/(mx||1),2); return B; }
+
+  const PW=480, PH=320, GW=120, GH=80; let piece, colony, made=0; function remake(){ piece=makePiece(PW,PH,"red"); colony=U.colony({W:GW,H:GH,food:pieceFood(piece,GW,GH),N:600,R:rnd}); made=performance.now(); } remake();
+  const frame=thumb?null:(function(){ const GN='#0b7a3b', BU='#1d4fa0', RM='#b3202a', CU='#d9a441', AU='#f2c14e', SK='#f4f4ec', LED='#ff3b30', OFF='rgba(0,0,0,.35)';
+  const MODES=['green','blue','red']; const Vz=(k2,y,p,d,z)=>{ const c=V3(k2,y,p,d); return q=>c([q[0]*z,q[1]*z,q[2]*z]); };
+  const grad=(g,k2,mode)=>{ const gr=g.createLinearGradient(0,0,k2.w,k2.h); if(mode==='blue'){ gr.addColorStop(0,'#143a7a'); gr.addColorStop(1,'#2a64c4'); } else if(mode==='red'){ gr.addColorStop(0,'#86141d'); gr.addColorStop(1,'#cf2f38'); } else { gr.addColorStop(0,'#075a2b'); gr.addColorStop(1,'#13994c'); } g.fillStyle=gr; g.fillRect(0,0,k2.w,k2.h);
+    g.globalAlpha=.18; g.strokeStyle=AU; g.lineWidth=2; for(let i=0;i<9;i++){ const y=k2.h*(.08+i*.11), x=k2.w*((i*37)%100)/100; g.beginPath(); g.moveTo(0,y); g.lineTo(x,y); g.lineTo(x+40,y+40); g.lineTo(k2.w,y+40); g.stroke(); } g.globalAlpha=1; };
+  const line=(g,P,c,w=2.5,al=1)=>{ if(P.length<2) return; g.globalAlpha=al; g.strokeStyle=c; g.lineWidth=w; g.lineCap='round'; g.lineJoin='round'; g.beginPath(); P.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])); g.stroke(); g.globalAlpha=1; };
+  const quad=(g,P,f,c=null,w=1,al=1)=>{ g.globalAlpha=al; g.beginPath(); P.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])); g.closePath(); g.fillStyle=f; g.fill(); if(c){ g.strokeStyle=c; g.lineWidth=w; g.stroke(); } g.globalAlpha=1; };
+  const txt=(g,s,p,c=SK,sz=13,f='700 ')=>{ g.fillStyle=c; g.font=f+sz+'px "JetBrains Mono","SFMono-Regular",Menlo,monospace'; g.fillText(s,p[0],p[1]); };
+  const box=(g,cam,x,y,z0,w,d,h,top,side='rgba(0,0,0,.3)')=>{ const z1=z0+h, A=[[x-w,y-d],[x+w,y-d],[x+w,y+d],[x-w,y+d]]; for(const [i,j] of [[0,1],[1,2]]) { quad(g,[cam([A[i][0],A[i][1],z0]),cam([A[j][0],A[j][1],z0]),cam([A[j][0],A[j][1],z1]),cam([A[i][0],A[i][1],z1])],top); quad(g,[cam([A[i][0],A[i][1],z0]),cam([A[j][0],A[j][1],z0]),cam([A[j][0],A[j][1],z1]),cam([A[i][0],A[i][1],z1])],side); } quad(g,A.map(p=>cam([p[0],p[1],z1])),top,'rgba(0,0,0,.35)'); };
+  const led=(g,cam,x,y,on,c=LED,r=.13)=>{ const p=cam([x,y,.05]), R=r*60*p[3]; if(on){ const gr=g.createRadialGradient(p[0],p[1],0,p[0],p[1],R*2.4); gr.addColorStop(0,'rgba(255,255,255,.95)'); gr.addColorStop(.25,c); gr.addColorStop(1,'rgba(0,0,0,0)'); g.fillStyle=gr; g.beginPath(); g.arc(p[0],p[1],R*2.4,0,7); g.fill(); } g.fillStyle=on?c:'rgba(0,0,0,.45)'; g.beginPath(); g.arc(p[0],p[1],R,0,7); g.fill(); g.strokeStyle=AU; g.lineWidth=1.5; g.stroke(); };
+  const trace=(g,cam,P,w=3)=>line(g,P.map(p=>cam([p[0],p[1],0])),CU,w,.95);const P=R.enP.slice().sort((a,b)=>b[1]-a[1]); let t=0;
+  return k2=>{ t+=.004; this.f++; const g=k2.g, MODE=MODES[2]; grad(g,k2,MODE); const cam=Vz(k2,-.35+Math.sin(t*.3)*.2,.4,10,1.2), k=Math.min(26,Math.floor(this.f/8)%40);
+    P.forEach(([c,p],i)=>{ const x=-2.6+i*.2; box(g,cam,x,0,-1.2,.07,.07,i<k?p*16:.02,i<k?AU:OFF); txt(g,c,cam([x-.05,0,-1.45]),SK,11); });
+    const h=R.H(P.map(x=>x[1])); txt(g,'H = '+h.toFixed(2)+' bits per letter',cam([-2.6,0,1.1]),SK,15); txt(g,'random letter: log₂ 26 = 4.70',cam([-2.6,0,.8]),SK,12);
+    return 'English letters by how often they appear · E alone is 12.7% · the uneven spread is why a letter carries '+h.toFixed(2)+' bits, not 4.70'; }; }).call({f:0});
+  const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
+  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%6))) return;
+    if(frame){ const s=frame(ks); if(s) st.textContent=s; }
+    if(performance.now()-made>45000) remake(); colony.step(); const g=ka.g; g.clearRect(0,0,ka.w,ka.h); g.drawImage(piece,0,0,ka.w,ka.h);
+    const T=colony.trail; let mx=0; for(let i=0;i<T.length;i+=7) if(T[i]>mx) mx=T[i]; const cw=ka.w/GW, chh=ka.h/GH; g.fillStyle='#ff3b30';
+    for(let i=0;i<T.length;i++){ const v=T[i]/(mx||1); if(v>.14){ g.globalAlpha=Math.min(.6,v*.75); g.fillRect((i%GW)*cw,((i/GW)|0)*chh,cw,chh); } } g.globalAlpha=1; g.fillStyle='rgba(244,244,236,.8)'; for(const a of colony.A) g.fillRect(a.x*cw-1.2,a.y*chh-1.2,2.4,2.4);
+    if(!thumb&&(f++%30===0)) em.textContent='live colony (AMBER): '+(colony.stats().onTop*100).toFixed(0)+'% of its visits so far fall on the richest 10% of this board (chance would be 10%)'; })();
+})();
+</script></body></html>

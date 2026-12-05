@@ -1,0 +1,1 @@
+{"slug": "typical-runs", "seal": "1e1afda095d4725720e1e26eea15217dc5bbf773b6aa6429b2dc2f27978634f1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

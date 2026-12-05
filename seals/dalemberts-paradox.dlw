@@ -1,0 +1,1 @@
+{"slug": "dalemberts-paradox", "seal": "1a069121bacefbbd04ac07c57d5a50a6dcabbcd5a0dfbc788ba15c23fda6a7f5", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

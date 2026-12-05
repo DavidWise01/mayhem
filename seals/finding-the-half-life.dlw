@@ -1,0 +1,1 @@
+{"slug": "finding-the-half-life", "seal": "5f51a88f53211c3a7596237b442832d21da1f6d39b02361e9f30ad4da64ef5a2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

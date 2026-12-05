@@ -1,0 +1,1 @@
+{"slug": "why-doughnuts-have-holes", "seal": "47a49befa7f1156db12184f3602ac34fe2106ca3b2e717c767e35250e851edd9", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

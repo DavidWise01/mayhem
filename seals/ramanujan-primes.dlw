@@ -1,0 +1,1 @@
+{"slug": "ramanujan-primes", "seal": "a75df3907877d21769f3e22a2cda07e6a849454d2d498a16c732167cbfd84c26", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

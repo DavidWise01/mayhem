@@ -1,0 +1,1 @@
+{"slug": "the-balance-point", "seal": "3c93a20cae964e732a9dcac6ebc83eb7c773c94030052b0243144b8912ff223a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

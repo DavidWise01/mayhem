@@ -1,0 +1,1 @@
+{"slug": "sixty-on-your-wrist", "seal": "a0a2be528f842d1a8a64642f33914f1d25fbba26554ce80368a73a48f269f649", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

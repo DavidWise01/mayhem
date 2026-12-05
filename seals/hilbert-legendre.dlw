@@ -1,0 +1,1 @@
+{"slug": "hilbert-legendre", "seal": "abe653823afd345bfd2692991bb9d818433329bb8156003616b53f0732e6d68d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

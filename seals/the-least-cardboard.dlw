@@ -1,0 +1,1 @@
+{"slug": "the-least-cardboard", "seal": "573a904b19c58f62bcc8f36f2096f2d9573a6e3985666ae89b93bcf4943d0849", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

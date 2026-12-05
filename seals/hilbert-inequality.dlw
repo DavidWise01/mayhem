@@ -1,0 +1,1 @@
+{"slug": "hilbert-inequality", "seal": "6baba49757657e325512ba414b9973242c98a6a24678da7bec47dd1b9b9508bb", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

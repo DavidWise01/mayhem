@@ -1,0 +1,1 @@
+{"slug": "the-brownian-tree", "seal": "d7270ebafc13e897151418548f8efffaddfa17d18e818b4ba5942c16b7c851c9", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

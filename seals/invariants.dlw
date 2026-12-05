@@ -1,0 +1,1 @@
+{"slug": "invariants", "seal": "44360c2c5183da52a84e37eb3da468aed4b27a0606275f10c95f956bf434af82", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "theseus", "seal": "6a074b515776bdf9f8d09f2682032595cb79428a0c69189101b7576c17777bb5", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

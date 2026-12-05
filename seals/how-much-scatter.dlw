@@ -1,0 +1,1 @@
+{"slug": "how-much-scatter", "seal": "003bea0b0d2ce787b7266dbe0e79b4b57be212d66cc48cad89fb1ff4d0d59f0e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

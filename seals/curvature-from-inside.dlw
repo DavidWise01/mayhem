@@ -1,0 +1,1 @@
+{"slug": "curvature-from-inside", "seal": "de17c55cdcf52cd4c418eca06e49fed2ce41b7c5b5ac55952f6acd5aad1633b1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

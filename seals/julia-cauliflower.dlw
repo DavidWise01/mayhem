@@ -1,0 +1,1 @@
+{"slug": "julia-cauliflower", "seal": "7d14b0d392c2e117cc4075c2b65ce3f824c4d0e27eeebbc4ee1d0317f726917f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

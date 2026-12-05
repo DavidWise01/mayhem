@@ -1,0 +1,1 @@
+{"slug": "birthday-attack", "seal": "7f668b3ca30c1b3abc6df83a7eaaf99047d744f1e54ef92cf5397e9011b52fb6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

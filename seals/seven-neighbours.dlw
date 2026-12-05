@@ -1,0 +1,1 @@
+{"slug": "seven-neighbours", "seal": "b02b7fcfe7fc3aaf38247910d0b84676dfb19504c1f37184d9ef669d274af781", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "two-ways-to-write-a-half", "seal": "2ede1c7a26f6b6b8e311957f32f1e27f1c873379c44b0c203142a0a6b0e2f7b7", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

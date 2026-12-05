@@ -1,0 +1,1 @@
+{"slug": "the-cattle-of-the-sun", "seal": "ba2267a87b7f725c35bedaad82b87bc0089e47be99a82b779ae66013363ad998", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

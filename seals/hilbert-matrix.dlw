@@ -1,0 +1,1 @@
+{"slug": "hilbert-matrix", "seal": "f81d4ee6c3cbad8df5b945155fec7724ddbc074ed9a936448f039f33528c388d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

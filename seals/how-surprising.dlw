@@ -1,0 +1,1 @@
+{"slug": "how-surprising", "seal": "df8ccc93f1abbbaa0e62fd021ef39564dfec3141e94b188a3e38d06d1272a00f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

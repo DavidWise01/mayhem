@@ -1,0 +1,1 @@
+{"slug": "star-polyhedra", "seal": "1eaa341ed6494dace25f861a0c429df8706bd4c5805d2d13c32093d3effc2977", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

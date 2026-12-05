@@ -1,0 +1,1 @@
+{"slug": "bertrand-box", "seal": "f8718fe8f43cac72a38afdfd89343d384dd2158875a62fa39d9d7cebd73f9dfa", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

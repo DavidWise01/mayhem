@@ -1,0 +1,1 @@
+{"slug": "short-codes-for-common-letters", "seal": "ac80fdfb1c65eaee1f6f435a02a4b7668e4a7abb14825a166f4b4e459e2b3d3a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

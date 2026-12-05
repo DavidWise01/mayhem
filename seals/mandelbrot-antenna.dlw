@@ -1,0 +1,1 @@
+{"slug": "mandelbrot-antenna", "seal": "e26bb814f0be1e53f9de46f2b84e8507fbab732ad33cf1d1b0de90f5ccf75c6b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

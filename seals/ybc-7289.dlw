@@ -1,0 +1,1 @@
+{"slug": "ybc-7289", "seal": "0aedb5b9a4e4cf5cc8d6bb0736b2e89dfc0f8c27e30b7c8faceb6a7fc3a20bd5", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

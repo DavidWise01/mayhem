@@ -1,0 +1,1 @@
+{"slug": "pappus-doughnut", "seal": "f7643d1837deaddc95e73ad96da862e9c395d3f0317a4fdda2510955ddd42854", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

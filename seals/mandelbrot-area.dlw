@@ -1,0 +1,1 @@
+{"slug": "mandelbrot-area", "seal": "e335349204e5dcec6a7ede078615419b8585a73a4ab59f2c2d25d395d3d0479d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

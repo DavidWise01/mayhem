@@ -1,0 +1,1 @@
+{"slug": "radix-economy", "seal": "0813354271dba5264c714cb9db757361923b24329eab211cc5c86c6e752a57e5", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

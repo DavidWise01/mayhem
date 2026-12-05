@@ -1,0 +1,1 @@
+{"slug": "josephson-gap", "seal": "051ac1d566e4b9cab1671325840689aba713cda9ef97c8cf239a8f0f78ab495f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

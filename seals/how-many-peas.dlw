@@ -1,0 +1,1 @@
+{"slug": "how-many-peas", "seal": "8747d0309c6f5582139e4ecb56af64fbdac80c0f7a355f0e37ac20b0019e3a6d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

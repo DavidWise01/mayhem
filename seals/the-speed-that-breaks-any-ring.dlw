@@ -1,0 +1,1 @@
+{"slug": "the-speed-that-breaks-any-ring", "seal": "1f666cd60c667a0dfc66db5399a02bdbca92dc1942dafd5d9f802f1205b05349", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

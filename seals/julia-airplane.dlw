@@ -1,0 +1,1 @@
+{"slug": "julia-airplane", "seal": "8ba02ce3a70ac6fe0587a5b07b8d01d435b5c192a7e71d8c12a3737ab175d5c3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

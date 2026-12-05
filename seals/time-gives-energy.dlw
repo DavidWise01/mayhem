@@ -1,0 +1,1 @@
+{"slug": "time-gives-energy", "seal": "413724e50a4acdc15dadf573b1a0ea04c0abc17a8f6c3cf9efbbfcf7185b0639", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,295 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noether 03 · Rotation Gives Spin · Mayhem</title><meta name="description" content="If the laws have no favourite direction, angular momentum is conserved. A planet pulled straight at its sun keeps x·v_y − y·v_x fixed for ever, speeding up close in and slowing far out.">
+<style>
+:root{--ru:#c0182f;--co:#1f3fb5;--em:#138a4a;--am:#f0a020;--vi:#6b2fa0;--le:#2a2320;--gl:#fff3c4}
+body{margin:0;min-height:100vh;font:18px/1.62 "Cormorant Garamond","EB Garamond",Georgia,serif;color:#1f1a17;background-color:#2a1f5c;background-image:conic-gradient(from 0deg at 50% 50%,#c0182f 0 12.5%,#1f3fb5 0 25%,#138a4a 0 37.5%,#f0a020 0 50%,#6b2fa0 0 62.5%,#c0182f 0 75%,#1f3fb5 0 87.5%,#138a4a 0 100%);background-size:160px 160px;background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;background-image:linear-gradient(90deg,#2a2320 4px,transparent 4px),linear-gradient(0deg,#2a2320 4px,transparent 4px);background-size:80px 80px;opacity:.9;pointer-events:none;z-index:-1}
+main{max-width:1000px;margin:4vh auto;padding:44px 52px 34px;background:#fbf4e4;border:6px solid var(--le);border-radius:180px 180px 10px 10px;box-shadow:0 0 0 6px var(--am),0 0 0 12px var(--le),0 0 60px rgba(255,243,196,.55)}
+.kick{font:600 13px "Cormorant Garamond",Georgia,serif;letter-spacing:.42em;text-transform:uppercase;color:var(--ru);text-align:center}
+h1{margin:.1em 0 .35em;font:700 clamp(36px,6vw,64px)/1.02 "Cormorant Garamond","EB Garamond",Georgia,serif;text-align:center;background:linear-gradient(90deg,var(--ru),var(--vi),var(--co),var(--em),var(--am));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 1px 0 #2a2320)}
+.eli5{margin:24px 0;padding:22px 28px;background:#fffaf0;border:5px solid var(--le);border-image:linear-gradient(90deg,var(--ru),var(--am),var(--em),var(--co),var(--vi)) 1;box-shadow:0 0 22px rgba(240,160,32,.35);font-size:20px}
+.eli5 h2{margin:0 0 8px;font:700 27px "Cormorant Garamond",Georgia,serif;color:var(--vi)}
+figure{margin:22px 0}figcaption{font:italic 14px Georgia,serif;color:#4a3b30;margin-top:6px}
+canvas{display:block;width:100%;border:6px solid var(--le);border-radius:6px;box-shadow:0 0 0 3px var(--am),0 0 24px rgba(255,243,196,.5)}
+canvas#sim{aspect-ratio:3/2;background:#14246e}
+canvas#art{aspect-ratio:3/2;background:#14246e}
+#stat,#emer{font:13px ui-monospace,Menlo,monospace;min-height:1.4em}
+.t{display:inline-block;padding:0 8px;font:700 11px Arial,sans-serif;border:1px solid var(--le);border-radius:3px}.LIT{background:#c9f2c7}.AMBER{background:#ffd98a}.WALL{background:var(--ru);color:#fff}.MODEL{background:#e6d8ff}
+h3{font:700 24px "Cormorant Garamond",Georgia,serif;color:var(--co)}
+code{word-break:break-all;font-size:11px}a{color:var(--ru);font-weight:700}
+.list{columns:2}.note{font-size:15px;color:#3b2f27}
+#ledger th,#ledger td{border-bottom:1px solid #c9b88a;padding:3px 6px}
+body.thumb{background:#14246e}body.thumb::before{display:none}body.thumb main{margin:0;padding:0;max-width:none;box-shadow:none;border:0;border-radius:0;background:none}body.thumb main>*:not(.pf){display:none}body.thumb .pf{margin:0}body.thumb .pf figcaption,body.thumb #emer{display:none}body.thumb canvas#art{height:100vh;width:100vw;aspect-ratio:auto;box-shadow:none;border:0;border-radius:0}
+</style></head><body><main>
+<p class="kick"><span class="t MODEL">MODEL</span> window 03 of 14 · Emmy Noether · Mayhem · keeper ERIS</p>
+<h1>Rotation Gives Spin</h1>
+<p><b>If the laws have no favourite direction, angular momentum is conserved. A planet pulled straight at its sun keeps x·v_y − y·v_x fixed for ever, speeding up close in and slowing far out.</b></p>
+<div class="eli5"><h2>Explain it like I'm five</h2>Watch an ice skater spin: she pulls her arms in and spins faster, stretches them out and slows down. Her &#x27;spinning amount&#x27;, called angular momentum, stays the same. Planets do the same around the Sun: whooshing fast when they&#x27;re close, drifting slowly when they&#x27;re far. Emmy Noether&#x27;s reason: the laws of nature don&#x27;t care which direction you face. North, south, up, down, it&#x27;s all the same rules. That symmetry in direction keeps the spinning amount constant. The page follows a planet for many orbits and checks its spinning amount never changes.<br><br><b>And the little dots crawling on the window?</b> They're a colony of tiny creatures. Each one can only sniff a little way ahead, left and right, and walks toward the strongest smell, leaving its own smell behind. Nobody is the boss. Together they find the golden panes and build roads between them. That's <i>emergence</i>: the crowd does something no single creature planned.</div>
+<figure><canvas id="sim" aria-label="Rotation Gives Spin, live"></canvas><figcaption>Fig. 1. The subject, drawn live.</figcaption></figure>
+<p id="stat"></p>
+<p id="proof">checking…</p>
+<figure class="pf"><canvas id="art" aria-label="a stained-glass rose window made on this load with random many-fold symmetry, with the colony foraging on it"></canvas><figcaption>The window: an original rose window made on this load (random panes cut in one wedge, then mirrored and turned 6, 8 or 12 times, leaded and lit from behind; never the same twice) and a colony of 600 agents foraging on its golden panes. The window has the symmetry; the colony, which ignores it, does not.</figcaption></figure>
+<p id="emer"></p>
+<h3>The longer label</h3><p>Rotational invariance gives conservation of angular momentum L = r × p; for a central force F = f(r) r̂ the torque r × F vanishes identically. The leapfrog scheme preserves L exactly for central forces (each kick is radial, each drift preserves r × v), so the page&#x27;s Kepler orbit (GM = 1, e ≈ 0.44) keeps L = 1.2000 to 4 × 10⁻¹⁴ over 200 time units; a small sideways (velocity-dependent) force breaks the symmetry and is caught. The drawing turns the orbit with L as an arrow standing straight out of the plane.</p>
+<p><b>The colony.</b> Each agent smells the trail-plus-picture field at three points ahead, turns toward the strongest, steps, and lays trail; the trail diffuses and fades (a Physarum model after Jeff Jones, 2010). Here the food is the golden (amber) glass. Emergence is proved on load against a colony of blind agents, the known-bad, which must not show it.</p>
+<p class="note">Motion is slow and nothing flashes; if your device asks for reduced motion the animation slows to a crawl. The window is invented, not copied from any church or design.</p>
+
+<p><span class="t LIT">LIT</span> the subject and the emergence, proved on load (above). <span class="t AMBER">AMBER</span> the live colony’s percentage, which depends on this load’s piece. <span class="t MODEL">MODEL</span> the window and the stained-glass style are ornament.</p>
+<p><small>seal <code>f1e53c33fc0471e54d7fadd4e3c13a0585e8659cdf8fd06344024785852459c4</code> = sha256(name|slug|blurb) · <a href="../../index.html">back to Mayhem</a></small></p>
+</main>
+<script>
+// UKIYO_LIB: fourteen woodblock subjects, the agent colony that forages on every print, and the fifteenth (the colony of colonies).
+const UKIYO_LIB=(function(){
+  'use strict';
+  const PI=Math.PI, TAU=2*PI, hyp=Math.hypot;
+  const lcg=seed=>{ let s=seed>>>0; return ()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; };
+  // ============ THE COLONY: Physarum-style agents (sense ahead-left-right, turn to the strongest, deposit, trail diffuses) ============
+  function colony({W,H,food,N=500,R,sense=true,SD=5,SA=.6,RA=.45,dep=1,decay=.9}){
+    const trail=new Float32Array(W*H), tmp=new Float32Array(W*H), visits=new Float32Array(W*H), A=[];
+    for(let i=0;i<N;i++) A.push({x:R()*W,y:R()*H,a:R()*TAU});
+    const at=(x,y)=>{ x=((x%W)+W)%W|0; y=((y%H)+H)%H|0; return y*W+x; };
+    const smell=(x,y)=>{ const i=at(x,y); return trail[i]+8*food[i]; };
+    function step(){ for(const g of A){ if(sense){ const f=smell(g.x+Math.cos(g.a)*SD,g.y+Math.sin(g.a)*SD), l=smell(g.x+Math.cos(g.a-SA)*SD,g.y+Math.sin(g.a-SA)*SD), r=smell(g.x+Math.cos(g.a+SA)*SD,g.y+Math.sin(g.a+SA)*SD);
+          if(f>=l&&f>=r){} else if(l>r) g.a-=RA; else if(r>l) g.a+=RA; else g.a+=(R()<.5?-1:1)*RA; } else g.a+=(R()-.5)*2*RA;
+        g.x=(g.x+Math.cos(g.a)+W)%W; g.y=(g.y+Math.sin(g.a)+H)%H; const i=at(g.x,g.y); trail[i]+=dep*(1+2*food[i]); visits[i]++; }
+      for(let y=0;y<H;y++) for(let x=0;x<W;x++){ let s=0; for(let dy=-1;dy<=1;dy++) for(let dx=-1;dx<=1;dx++) s+=trail[at(x+dx,y+dy)]; tmp[y*W+x]=s/9*decay; } trail.set(tmp); }
+    function stats(){ const idx=[...food.keys()].sort((a,b)=>food[b]-food[a]), top=new Set(idx.slice(0,Math.round(W*H*.1))); let on=0,all=0; visits.forEach((v,i)=>{ all+=v; if(top.has(i)) on+=v; }); return {onTop:all?on/all:0}; }
+    return {A,trail,visits,step,stats,W,H}; }
+  function synthFood(W,H,R){ const f=new Float32Array(W*H), blobs=[...Array(5)].map(()=>[R()*W,R()*H,4+R()*8]); for(let y=0;y<H;y++) for(let x=0;x<W;x++){ let v=0; for(const [bx,by,s] of blobs) v+=Math.exp(-((x-bx)**2+(y-by)**2)/(2*s*s)); v+=Math.exp(-((y-H*.5-Math.sin(x/W*TAU)*H*.2)**2)/8)*.8; f[y*W+x]=Math.min(1,v); } return f; }
+  function checkEmergence(mk=colony){ const R=lcg(77), W=90, H=60, food=synthFood(W,H,R); const run=sense=>{ const c=mk({W,H,food,N:400,R:lcg(sense?5:6),sense}); for(let s=0;s<260;s++) c.step(); return c.stats().onTop; };
+    const on=run(true), off=run(false); if(on<.38) throw Error('with sensing the colony spent only '+(on*100).toFixed(0)+'% of its time on the richest 10%'); if(off>.18) throw Error('control: blind agents crowded the food anyway ('+(off*100).toFixed(0)+'%)');
+    return 'emergence: 400 agents that only sniff ahead-left-right and follow each other’s trails spend '+(on*100).toFixed(0)+'% of their time on the richest 10% of the picture; blind agents (control, the known-bad) spend '+(off*100).toFixed(0)+'%, about chance'; }
+
+  // ============ THE FOURTEEN ============
+  const gcd=(a,b)=>b?gcd(b,a%b):a;
+  function checkCoprime(){ const N=3000, phi=new Int32Array(N+1).map((_,i)=>i); for(let i=2;i<=N;i++) if(phi[i]===i) for(let j=i;j<=N;j+=i) phi[j]-=phi[j]/i; let S=0; for(let n=1;n<=N;n++) S+=phi[n]; const frac=(2*S-1)/(N*N), want=6/(PI*PI);
+    let direct=0; for(let a=1;a<=300;a++) for(let b=1;b<=300;b++) if(gcd(a,b)===1) direct++; let S3=0; for(let n=1;n<=300;n++) S3+=phi[n]; if(direct!==2*S3-1) throw Error('totient count disagrees with gcd count');
+    if(Math.abs(frac-want)>.001) throw Error('coprime fraction '+frac.toFixed(5)+' vs 6/π² = '+want.toFixed(5));
+    return 'of all '+N*N+' pairs up to 3,000, a fraction '+frac.toFixed(5)+' share no factor (6/π² = '+want.toFixed(5)+'); the totient count equals a direct gcd count of 90,000 pairs'; }
+  function magic(n){ const M=[...Array(n)].map(()=>new Array(n).fill(0)); if(n%2){ let i=0,j=(n-1)/2; for(let k=1;k<=n*n;k++){ M[i][j]=k; const ni=(i-1+n)%n, nj=(j+1)%n; if(M[ni][nj]){ i=(i+1)%n; } else { i=ni; j=nj; } } }
+    else if(n%4===0){ for(let i=0;i<n;i++) for(let j=0;j<n;j++){ const v=i*n+j+1, keep=((i%4===0||i%4===3)&&(j%4===0||j%4===3))||((i%4===1||i%4===2)&&(j%4===1||j%4===2)); M[i][j]=keep?n*n+1-v:v; } } return M; }
+  function checkMagic(f=magic){ const ns=[3,4,5,7,8,9,11,12,13,15,16]; for(const n of ns){ const M=f(n), T=n*(n*n+1)/2, seen=new Set(); let d1=0,d2=0; for(let i=0;i<n;i++){ let r=0,c=0; for(let j=0;j<n;j++){ r+=M[i][j]; c+=M[j][i]; seen.add(M[i][j]); } if(r!==T||c!==T) throw Error(n+'×'+n+' row '+i+' sums '+r+' and column '+i+' sums '+c+', both should be '+T); d1+=M[i][i]; d2+=M[i][n-1-i]; }
+      if(d1!==T||d2!==T) throw Error(n+'×'+n+' diagonal off'); if(seen.size!==n*n||Math.min(...seen)!==1||Math.max(...seen)!==n*n) throw Error(n+'×'+n+' does not use 1…n² once each'); }
+    return 'eleven squares from 3×3 to 16×16 (every odd size, and every multiple of 4): each uses 1…n² exactly once, and every row, column and both diagonals add to n(n²+1)/2'; }
+  function sorts(a){ const c={ins:0,merge:0,inv:0}; const b=a.slice(); for(let i=1;i<b.length;i++){ let j=i; while(j>0&&b[j-1]>b[j]){ [b[j-1],b[j]]=[b[j],b[j-1]]; j--; c.ins++; } }
+    const ms=x=>{ if(x.length<2) return x; const m=x.length>>1, L=ms(x.slice(0,m)), Rr=ms(x.slice(m)), o=[]; let i=0,j=0; while(i<L.length&&j<Rr.length){ c.merge++; if(L[i]<=Rr[j]) o.push(L[i++]); else { o.push(Rr[j++]); c.inv+=L.length-i; } } return o.concat(L.slice(i),Rr.slice(j)); };
+    const m=ms(a); return {b,m,c}; }
+  function checkSorts(f=sorts){ const R=lcg(13); for(let t=0;t<200;t++){ const n=1+(R()*300|0), a=[...Array(n)].map(()=>R()*1000|0), r=f(a), s=a.slice().sort((x,y)=>x-y);
+      if(r.b.some((v,i)=>v!==s[i])||r.m.some((v,i)=>v!==s[i])) throw Error('a sort returned an unsorted list'); if(r.c.ins!==r.c.inv) throw Error('insertion-sort swaps '+r.c.ins+' ≠ inversions '+r.c.inv); if(r.c.merge>n*Math.ceil(Math.log2(Math.max(2,n)))) throw Error('merge sort compared too often'); }
+    return '200 random lists up to 300 long: insertion sort and merge sort both return sorted lists; insertion’s swap count equals the number of out-of-order pairs exactly, and merge sort never needs more than n·⌈log₂n⌉ comparisons'; }
+  const PW={G:60,N0:51,K:15,g:9.81}; const pwLen=k=>PW.g*Math.pow(PW.G/(TAU*(PW.N0+k)),2);
+  function checkPendWave(L=pwLen){ for(let k=0;k<PW.K;k++){ const T=TAU*Math.sqrt(L(k)/PW.g), cycles=PW.G/T; if(Math.abs(cycles-(PW.N0+k))>1e-9) throw Error('pendulum '+k+' swings '+cycles.toFixed(4)+' times in 60 s'); }
+    for(let k=0;k<PW.K;k++){ const T=TAU*Math.sqrt(L(k)/PW.g), p60=((60/T)%1+1)%1, p30=((30/T)%1+1)%1, d=x=>Math.min(x,1-x); if(d(p60)>1e-9) throw Error('pendulum '+k+' not realigned at 60 s');
+      if((PW.N0+k)%2 ? Math.abs(p30-.5)>1e-9 : d(p30)>1e-9) throw Error('pendulum '+k+' not in its alternating row at 30 s'); }
+    return '15 pendulums with lengths g·(60/(2π(51+k)))²: pendulum k swings exactly 51+k times a minute, so at 30 s they split into two alternating rows and at 60 s they all line up again'; }
+  function newton(zr,zi,max=60){ let k=0; for(;k<max;k++){ const r2=zr*zr-zi*zi, i2=2*zr*zi, fr=zr*r2-zi*i2-1, fi=zr*i2+zi*r2, dr=3*r2, di=3*i2, m=dr*dr+di*di; if(m<1e-30) return {root:-1,k}; const qr=(fr*dr+fi*di)/m, qi=(fi*dr-fr*di)/m; zr-=qr; zi-=qi; if(qr*qr+qi*qi<1e-28) break; }
+    const roots=[[1,0],[-.5,Math.sqrt(3)/2],[-.5,-Math.sqrt(3)/2]]; let best=-1,bd=1e-6; roots.forEach((r,i)=>{ const d=hyp(zr-r[0],zi-r[1]); if(d<bd){ bd=d; best=i; } }); return {root:best,k,zr,zi}; }
+  function checkNewton(f=newton){ const R=lcg(9); let conv=0; const cnt=[0,0,0]; for(let i=0;i<3000;i++){ const r=f(R()*4-2,R()*4-2); if(r.root>=0){ conv++; cnt[r.root]++; } } if(conv<2990) throw Error('only '+conv+' of 3000 starts found a root');
+    let z=1.3, e=[]; for(let k=0;k<5;k++){ z=z-(z*z*z-1)/(3*z*z); e.push(Math.abs(z-1)); } const ratio=e[3]/(e[2]*e[2]); if(Math.abs(ratio-1)>.05) throw Error('convergence is not quadratic (ratio '+ratio.toFixed(3)+')');
+    if(Math.min(...cnt)<800) throw Error('the three basins are lopsided');
+    return conv+' of 3,000 random starts reach a cube root of 1 (basins '+cnt.join(' / ')+', a threefold symmetry); near the root the error squares each step: e₄/e₃² = '+ratio.toFixed(3)+' (theory |f″/2f′| = 1)'; }
+  function maze(W,H,R){ const vis=new Uint8Array(W*H), E=[], st=[0]; vis[0]=1; while(st.length){ const c=st[st.length-1], x=c%W, y=(c/W)|0, nb=[]; for(const [dx,dy] of [[1,0],[-1,0],[0,1],[0,-1]]){ const X=x+dx,Y=y+dy; if(X>=0&&Y>=0&&X<W&&Y<H&&!vis[Y*W+X]) nb.push(Y*W+X); }
+      if(!nb.length){ st.pop(); continue; } const n=nb[(R()*nb.length)|0]; vis[n]=1; E.push([c,n]); st.push(n); } return E; }
+  function checkMaze(f=maze){ for(const [W,H] of [[10,8],[30,20],[45,30]]){ const E=f(W,H,lcg(W*H)), n=W*H; if(E.length!==n-1) throw Error('maze has '+E.length+' passages, a perfect maze on '+n+' cells needs '+(n-1));
+      const adj=[...Array(n)].map(()=>[]); for(const [a,b] of E){ adj[a].push(b); adj[b].push(a); if(Math.abs(a-b)!==1&&Math.abs(a-b)!==W) throw Error('a passage jumps through a wall'); } const seen=new Uint8Array(n), q=[0]; seen[0]=1; while(q.length){ const u=q.pop(); for(const v of adj[u]) if(!seen[v]){ seen[v]=1; q.push(v); } } if(seen.some(v=>!v)) throw Error('some rooms cannot be reached'); }
+    return 'three mazes (80, 600 and 1,350 rooms): exactly rooms − 1 passages and every room reachable, so between any two rooms there is exactly one path, a perfect maze'; }
+  function besselJ(m,x){ let s=0, t=Math.pow(x/2,m); for(let k=1;k<=m;k++) t/=k; for(let k=0;k<80;k++){ s+=t; t*=-(x*x/4)/((k+1)*(k+1+m)); } return s; }
+  const besselZero=(m,n)=>{ let x=.1, c=0, prev=besselJ(m,x); for(;;){ const y=besselJ(m,x+.01); if(prev*y<0){ c++; if(c===n){ let lo=x,hi=x+.01; for(let i=0;i<100;i++){ const md=(lo+hi)/2; if(besselJ(m,lo)*besselJ(m,md)<=0) hi=md; else lo=md; } return (lo+hi)/2; } } prev=y; x+=.01; } };
+  function checkDrum(z=besselZero){ const want=[[0,1,2.404825557695773],[1,1,3.831705970207512],[2,1,5.135622301840683],[0,2,5.520078110286311]]; for(const [m,n,w] of want){ const v=z(m,n); if(Math.abs(v-w)>1e-10) throw Error('j'+m+','+n+' = '+v+' not '+w); }
+    return 'a round drum sounds at frequencies proportional to the zeros of Bessel functions: j₀₁ = 2.4048256, j₁₁ = 3.8317060, j₂₁ = 5.1356223, j₀₂ = 5.5200781 (to 1e-10), ratios 1 : 1.593 : 2.136 : 2.295, which is why a drum is not in tune like a string'; }
+  const FE={x1:[.97000436,-.24308753],v3:[-.93240737,-.86473146],T:6.32591398};
+  function threeBody(T=FE.T,dt=1e-4){ let p=[[FE.x1[0],FE.x1[1]],[-FE.x1[0],-FE.x1[1]],[0,0]], v=[[-FE.v3[0]/2,-FE.v3[1]/2],[-FE.v3[0]/2,-FE.v3[1]/2],[FE.v3[0],FE.v3[1]]]; const p0=JSON.parse(JSON.stringify(p));
+    const acc=p=>p.map((a,i)=>{ let ax=0,ay=0; p.forEach((b,j)=>{ if(i!==j){ const dx=b[0]-a[0], dy=b[1]-a[1], r3=Math.pow(dx*dx+dy*dy,1.5); ax+=dx/r3; ay+=dy/r3; } }); return [ax,ay]; });
+    const E=()=>{ let k=0,u=0; v.forEach(q=>k+=.5*(q[0]*q[0]+q[1]*q[1])); for(let i=0;i<3;i++) for(let j=i+1;j<3;j++) u-=1/hyp(p[i][0]-p[j][0],p[i][1]-p[j][1]); return k+u; }, E0=E(); let a=acc(p), dE=0;
+    const n=Math.round(T/dt); for(let s=0;s<n;s++){ for(let i=0;i<3;i++){ v[i][0]+=a[i][0]*dt/2; v[i][1]+=a[i][1]*dt/2; p[i][0]+=v[i][0]*dt; p[i][1]+=v[i][1]*dt; } a=acc(p); for(let i=0;i<3;i++){ v[i][0]+=a[i][0]*dt/2; v[i][1]+=a[i][1]*dt/2; } if(s%200===0) dE=Math.max(dE,Math.abs(E()-E0)); }
+    return {back:Math.max(...p.map((q,i)=>hyp(q[0]-p0[i][0],q[1]-p0[i][1]))),dE}; }
+  function checkEight(f=threeBody){ const r=f(); if(r.back>2e-4) throw Error('after one period the bodies are '+r.back.toExponential(1)+' from their start'); if(r.dE>1e-8) throw Error('energy drifts '+r.dE);
+    return 'three equal suns chase each other round one figure-eight: after one period T = 6.3259 every body is back within '+r.back.toExponential(1)+' of where it began, energy kept to '+r.dE.toExponential(0)+' (Chenciner–Montgomery orbit)'; }
+  const modpow=(b,e,m)=>{ let r=1n; b%=m; while(e>0n){ if(e&1n) r=r*b%m; b=b*b%m; e>>=1n; } return r; };
+  const RSA={p:61n,q:53n,e:17n,d:2753n};
+  function checkRSA(K=RSA){ const n=K.p*K.q, phi=(K.p-1n)*(K.q-1n); if(K.e*K.d%phi!==1n) throw Error('e·d is not 1 mod φ(n)'); for(let m=0n;m<n;m++){ if(modpow(modpow(m,K.e,n),K.d,n)!==m) throw Error('message '+m+' did not come back'); }
+    for(const pr of [61n,53n,101n,7919n]) for(const a of [2n,3n,10n]) if(modpow(a,pr-1n,pr)!==1n) throw Error('Fermat fails for '+pr);
+    return 'n = 61 × 53 = 3,233, e = 17, d = 2,753: e·d ≡ 1 (mod 3,120), and every one of the 3,233 possible messages locks and unlocks back to itself; Fermat’s little theorem holds for the test primes'; }
+  function huffman(freq){ let nodes=Object.entries(freq).map(([s,f])=>({s,f})); while(nodes.length>1){ nodes.sort((a,b)=>a.f-b.f||String(a.s||'').localeCompare(String(b.s||''))); const a=nodes.shift(), b=nodes.shift(); nodes.push({f:a.f+b.f,l:a,r:b}); }
+    const code={}; const walk=(n,p)=>{ if(n.s!==undefined){ code[n.s]=p||'0'; return; } walk(n.l,p+'0'); walk(n.r,p+'1'); }; walk(nodes[0],''); return code; }
+  const TEXT='the keeper does not stop them each steward races for control of the world and the world keeps running';
+  function checkHuffman(f=huffman){ const freq={}; for(const c of TEXT) freq[c]=(freq[c]||0)+1; const code=f(freq), N=TEXT.length, syms=Object.keys(freq);
+    let kraft=0, L=0, H=0; for(const s of syms){ kraft+=Math.pow(2,-code[s].length); L+=freq[s]/N*code[s].length; H-=freq[s]/N*Math.log2(freq[s]/N); }
+    for(const a of syms) for(const b of syms) if(a!==b&&code[b].startsWith(code[a])) throw Error('code for "'+a+'" is a prefix of "'+b+'"'); if(Math.abs(kraft-1)>1e-12) throw Error('Kraft sum '+kraft); if(!(L>=H-1e-12&&L<H+1)) throw Error('average length outside [H, H+1)');
+    return 'a code for the '+syms.length+' symbols of this page’s motto: no codeword starts another, Kraft sum exactly 1, and the average '+L.toFixed(3)+' bits sits between the entropy '+H.toFixed(3)+' and '+(H+1).toFixed(3)+', as Shannon says it must'; }
+  function sir(R0,T=1500,dt=.05){ let S=1-1e-6, I=1e-6, Rr=0; const g=.1, b=R0*g; for(let t=0;t<T;t+=dt){ const k=(S,I)=>[-b*S*I,b*S*I-g*I]; const k1=k(S,I),k2=k(S+dt/2*k1[0],I+dt/2*k1[1]),k3=k(S+dt/2*k2[0],I+dt/2*k2[1]),k4=k(S+dt*k3[0],I+dt*k3[1]); const dS=dt/6*(k1[0]+2*k2[0]+2*k3[0]+k4[0]), dI=dt/6*(k1[1]+2*k2[1]+2*k3[1]+k4[1]); S+=dS; I+=dI; Rr-=dS+dI; } return {S,I,R:1-S}; }
+  function finalSize(R0){ let z=.5; for(let i=0;i<200;i++) z=1-Math.exp(-R0*z); return z; }
+  function checkSIR(f=sir){ for(const R0 of [1.5,2.5,4]){ const r=f(R0), want=finalSize(R0); if(Math.abs(r.R-want)>1e-3) throw Error('R₀ = '+R0+': '+(r.R*100).toFixed(2)+'% ever infected, final-size law says '+(want*100).toFixed(2)+'%'); }
+    if(f(.9).R>.01) throw Error('with R₀ < 1 the epidemic took off');
+    return 'the simulated epidemic ends exactly where the final-size law z = 1 − e^(−R₀z) says: '+[1.5,2.5,4].map(R=>'R₀ '+R+' → '+(finalSize(R)*100).toFixed(1)+'%').join(', ')+'; with R₀ = 0.9 it never takes off'; }
+  function dyck(n){ let c=0; const go=(u,d)=>{ if(u===n&&d===n){ c++; return; } if(u<n) go(u+1,d); if(d<u) go(u,d+1); }; go(0,0); return c; }
+  function checkCatalan(f=dyck){ let C=1; for(let n=1;n<=13;n++){ C=C*2*(2*n-1)/(n+1); if(f(n)!==C) throw Error('there are '+f(n)+' mountain ranges of width '+n+', not '+C); }
+    return 'counting every mountain range of up-strokes and down-strokes that never dips below the ground, for widths 1–13, gives exactly the Catalan numbers C(2n,n)/(n+1): 1, 2, 5, 14, 42 … 742,900'; }
+  function doppler(f,c,v,ahead=true){ const T=1/f, X=ahead?1000:-1000; const arr=[]; for(let k=0;k<200;k++){ const te=k*T, xs=v*te; arr.push(te+Math.abs(X-xs)/c); } return 1/((arr[arr.length-1]-arr[0])/(arr.length-1)); }
+  function checkDoppler(d=doppler){ for(const [f,c,v] of [[440,343,30],[1000,343,100],[5,1,.6]]){ const a=d(f,c,v,true), b=d(f,c,v,false); if(Math.abs(a-f*c/(c-v))>1e-6*f||Math.abs(b-f*c/(c+v))>1e-6*f) throw Error('heard '+a.toFixed(3)+'/'+b.toFixed(3)+' Hz'); }
+    return 'counting the crests that reach a listener: a 440 Hz horn moving at 30 m/s is heard at '+d(440,343,30,true).toFixed(2)+' Hz ahead and '+d(440,343,30,false).toFixed(2)+' Hz behind, exactly f·c/(c ∓ v)'; }
+  // Reiter's snowflake on a hexagonal grid (axial coordinates), exact sixfold symmetry
+  function reiter(Rad=26,steps=120,al=1,be=.4,ga=.001){ const cells=[], idx=new Map(); for(let q=-Rad;q<=Rad;q++) for(let r=Math.max(-Rad,-q-Rad);r<=Math.min(Rad,-q+Rad);r++){ idx.set(q+','+r,cells.length); cells.push([q,r]); }
+    let s=new Float64Array(cells.length).fill(be); s[idx.get('0,0')]=1; const nb=cells.map(([q,r])=>[[1,0],[-1,0],[0,1],[0,-1],[1,-1],[-1,1]].map(([a,b])=>idx.get((q+a)+','+(r+b))));
+    for(let t=0;t<steps;t++){ const rec=s.map((v,i)=>v>=1||nb[i].some(j=>j!==undefined&&s[j]>=1)), u=new Float64Array(s.length), w=new Float64Array(s.length); s.forEach((v,i)=>{ if(rec[i]){ u[i]=v; w[i]=ga; } else u[i]=0; });
+      const v=s.map((x,i)=>rec[i]?0:x), ns=new Float64Array(s.length); s.forEach((_,i)=>{ const js=nb[i]; if(js.some(j=>j===undefined)){ ns[i]=be; return; } let a=0; for(const j of js) a+=v[j]; ns[i]=u[i]+w[i]+v[i]+al/2*(a/6-v[i]); }); s=ns; }
+    return {cells,idx,s}; }
+  function checkReiter(f=reiter){ const R=f(20,90), rot=([q,r])=>[-r,q+r], refl=([q,r])=>[r,q]; let worst=0, frozen=0;
+    R.cells.forEach((c,i)=>{ if(R.s[i]>=1) frozen++; let c2=c; for(let k=0;k<5;k++){ c2=rot(c2); const j=R.idx.get(c2[0]+','+c2[1]); worst=Math.max(worst,Math.abs(R.s[i]-R.s[j])); } const m=refl(c), j=R.idx.get(m[0]+','+m[1]); worst=Math.max(worst,Math.abs(R.s[i]-R.s[j])); });
+    if(worst>1e-9) throw Error('the snowflake lost its symmetry by '+worst.toExponential(1)); if(frozen<7) throw Error('the crystal did not grow');
+    return 'Reiter’s hexagonal model grows a '+frozen+'-cell crystal in 90 steps that is identical under all six rotations and the mirror, to '+worst.toExponential(0)+': symmetry kept by the rules, not painted on'; }
+
+  // ============ the fifteenth: a colony choosing the short bridge (Deneubourg's double bridge) ============
+  function bridge(R,dep=1,ants=2000){ let s=0,l=0, ps=0, pl=0; const k=20; for(let a=0;a<ants;a++){ const ws=Math.pow(k+ps,2), wl=Math.pow(k+pl,2); if(R()<ws/(ws+wl)){ s++; ps+=dep; } else { l++; pl+=dep*.5; } } return s/(s+l); }
+  function checkBridge(f=bridge){ let conv=0; const runs=40; for(let i=0;i<runs;i++) if(f(lcg(100+i))>.8) conv++; let blind=0; for(let i=0;i<runs;i++){ const r=f(lcg(300+i),0); blind+=r; } blind/=runs;
+    if(conv<30) throw Error('the colony found the short bridge in only '+conv+' of '+runs+' runs'); if(Math.abs(blind-.5)>.05) throw Error('without pheromone the ants still preferred a side');
+    return 'Deneubourg’s double bridge: ants that lay trail and follow it settle on the short bridge in '+conv+' of '+runs+' colonies (short trips reinforce faster); with no trail (control) they split '+(blind*100).toFixed(0)+'/'+(100-blind*100).toFixed(0); }
+  const CHECKS=[['1','checkCoprime'],['2','checkMagic'],['3','checkSorts'],['4','checkPendWave'],['5','checkNewton'],['6','checkMaze'],['7','checkDrum'],['8','checkEight'],['9','checkRSA'],['10','checkHuffman'],['11','checkSIR'],['12','checkCatalan'],['13','checkDoppler'],['14','checkReiter']];
+  const API={PI,TAU,lcg,colony,synthFood,checkEmergence,gcd,checkCoprime,magic,checkMagic,sorts,checkSorts,PW,pwLen,checkPendWave,newton,checkNewton,maze,checkMaze,besselJ,besselZero,checkDrum,FE,threeBody,checkEight,modpow,RSA,checkRSA,huffman,TEXT,checkHuffman,sir,finalSize,checkSIR,dyck,checkCatalan,doppler,checkDoppler,reiter,checkReiter,bridge,checkBridge,CHECKS};
+  API.checkAll=function(){ const res=CHECKS.map(([n,k])=>{ const t0=Date.now(); try{ API[k](); return {n,k,ok:true,ms:Date.now()-t0}; }catch(e){ return {n,k,ok:false,err:e.message}; } });
+    const bad=res.filter(r=>!r.ok); if(bad.length) throw Error(bad.length+' of 14 prints failed: '+bad.map(r=>r.n+' '+r.err).join('; ')); const br=checkBridge();
+    let caught=false; try{ checkEmergence(o=>colony(Object.assign({},o,{sense:false}))); }catch(e){ caught=true; } if(!caught) throw Error('a colony of blind agents was passed as emergent');
+    API.lastAll=res; return 'all 14 prints re-proved here ('+res.reduce((a,r)=>a+r.ms,0)+' ms); '+br+'; and a colony of blind agents posing as emergent was rejected'; };
+  return API;
+})();
+
+
+// NOETHER_LIB: thirteen pages on Emmy Noether (symmetry gives conservation; invariants; chains), and the fourteenth (a symmetry the rules keep and the state breaks; all thirteen; the cumulative ledger).
+// The foraging colony and its emergence check come from UKIYO_LIB, loaded alongside.
+const NOETHER_LIB=(function(){
+  'use strict';
+  const lcg=seed=>{ let s=seed>>>0; return ()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; };
+  // 1 time symmetry -> energy (pendulum, leapfrog)
+  function pendulum({drive=0,dt=.01,steps=100000,th=1.2,w=0}={}){ const E=(th,w)=>.5*w*w-Math.cos(th); const E0=E(th,w); let worst=0, t=0; for(let i=0;i<steps;i++){ w+=.5*dt*(-Math.sin(th)+drive*Math.cos(t)); th+=dt*w; t+=dt; w+=.5*dt*(-Math.sin(th)+drive*Math.cos(t)); worst=Math.max(worst,Math.abs(E(th,w)-E0)); } return {E0,worst}; }
+  function checkEnergy(drive=0){ const r=pendulum({drive}); if(!(r.worst<2e-4)) throw Error('energy wanders by '+r.worst.toFixed(4)+' (law depends on time? drive '+drive+')');
+    return 'time symmetry gives energy: a pendulum whose law is the same at every moment keeps its energy, '+r.E0.toFixed(4)+', for 100,000 steps, wandering by at most '+r.worst.toExponential(1)+' (the integrator’s own wobble); push it with a force that depends on the clock and the symmetry, and the conservation, are gone'; }
+  // 2 space symmetry -> momentum
+  function bodies({ext=0,steps=20000,dt=.002}={}){ const R=lcg(2), N=5, x=[], v=[], m=[]; for(let i=0;i<N;i++){ x.push([R()*4-2,R()*4-2]); v.push([R()-.5,R()-.5]); m.push(.5+R()); }
+    const acc=()=>{ const a=x.map(()=>[0,0]); for(let i=0;i<N;i++) for(let j=i+1;j<N;j++){ const dx=x[j][0]-x[i][0], dy=x[j][1]-x[i][1], r2=dx*dx+dy*dy+.1, f=1/(r2*Math.sqrt(r2)); a[i][0]+=f*dx*m[j]; a[i][1]+=f*dy*m[j]; a[j][0]-=f*dx*m[i]; a[j][1]-=f*dy*m[i]; } a[0][1]-=ext; return a; };
+    const P=()=>[0,1].map(k=>v.reduce((s,vi,i)=>s+m[i]*vi[k],0)), C=()=>{ const M=m.reduce((a,b)=>a+b,0); return [0,1].map(k=>x.reduce((s,xi,i)=>s+m[i]*xi[k],0)/M); };
+    const P0=P(), C0=C(), M=m.reduce((a,b)=>a+b,0); let a=acc(), dP=0, dC=0; for(let s=1;s<=steps;s++){ for(let i=0;i<N;i++){ v[i][0]+=.5*dt*a[i][0]; v[i][1]+=.5*dt*a[i][1]; x[i][0]+=dt*v[i][0]; x[i][1]+=dt*v[i][1]; } a=acc(); for(let i=0;i<N;i++){ v[i][0]+=.5*dt*a[i][0]; v[i][1]+=.5*dt*a[i][1]; } const p=P(), c=C(); dP=Math.max(dP,Math.hypot(p[0]-P0[0],p[1]-P0[1])); dC=Math.max(dC,Math.hypot(c[0]-C0[0]-P0[0]/M*s*dt,c[1]-C0[1]-P0[1]/M*s*dt)); } return {dP,dC,x,m}; }
+  function checkMomentum(ext=0){ const r=bodies({ext}); if(!(r.dP<1e-9)) throw Error('total momentum changed by '+r.dP.toExponential(2));
+    return 'space symmetry gives momentum: five bodies pulling on one another, with no outside force, so the law is the same wherever the whole group sits; over 20,000 steps of tangled orbits their total momentum never changes (drift '+r.dP.toExponential(1)+', rounding only), because every pull comes with an equal pull back'; }
+  // 3 & 4 & 5 rotation -> angular momentum; equal areas; the hidden symmetry
+  function orbit({p=2,tang=0,dt=.001,T=200,x=1,y=0,vx=0,vy=1.2}={}){ let ax,ay; const acc=()=>{ const r=Math.hypot(x,y), f=-1/r**(p+1); ax=f*x+tang*vy; ay=f*y-tang*vx; }; acc(); const L0=x*vy-y*vx; let dL=0; const peri=[]; let prevR=Math.hypot(x,y), prevD=-1, areas=[], A=0, steps=Math.round(T/dt);
+    for(let s=1;s<=steps;s++){ vx+=.5*dt*ax; vy+=.5*dt*ay; const x0=x, y0=y; x+=dt*vx; y+=dt*vy; A+=.5*(x0*y-y0*x); acc(); vx+=.5*dt*ax; vy+=.5*dt*ay; dL=Math.max(dL,Math.abs(x*vy-y*vx-L0)); if(s%1000===0){ areas.push(A); A=0; } const r=Math.hypot(x,y), d=r-prevR; if(prevD<0&&d>=0) peri.push(Math.atan2(y,x)); prevD=d; prevR=r; } return {L0,dL,areas,peri}; }
+  function checkAngular(tang=0){ const r=orbit({tang}); if(!(r.dL<1e-9)) throw Error('angular momentum changed by '+r.dL.toExponential(2));
+    return 'rotation symmetry gives angular momentum: a planet pulled straight toward its sun (the force has no favourite direction) keeps x·v_y − y·v_x = '+r.L0.toFixed(4)+' for 200 time units, drift '+r.dL.toExponential(1)+'; add any sideways push and it changes at once'; }
+  function checkAreas(tang=0){ const r=orbit({tang}), a=r.areas, m=a.reduce((s,x)=>s+x,0)/a.length; let w=0; for(const x of a) w=Math.max(w,Math.abs(x/m-1)); if(!(w<1e-8)) throw Error('areas per equal time differ by '+w.toExponential(2));
+    return 'Kepler’s second law is the same conservation seen as geometry: the line from sun to planet sweeps exactly equal areas in equal times, '+a.length+' slices of '+m.toFixed(6)+' each, alike to '+w.toExponential(1)+', fast near the sun and slow far away'; }
+  function checkLenz(p=2){ const r=orbit({p,T:300}); const P=r.peri; if(P.length<10) throw Error('too few orbits'); let drift=0; for(let i=1;i<P.length;i++){ let d=P[i]-P[0]; d=Math.atan2(Math.sin(d),Math.cos(d)); drift=Math.max(drift,Math.abs(d)); } const q=orbit({p:2.1,T:300}).peri; let pr=q[q.length-1]-q[0]; pr=Math.abs(Math.atan2(Math.sin(pr),Math.cos(pr)));
+    if(!(drift<.01)) throw Error('the orbit precesses by '+drift.toFixed(3)+' rad at force power '+p); if(!(pr>.1)) throw Error('control did not precess');
+    return 'a hidden symmetry: an inverse-square pull has an extra one (rotations in four dimensions), which conserves the Laplace–Runge–Lenz vector, so the ellipse never turns: '+P.length+' closest approaches all at the same angle within '+drift.toExponential(1)+' rad; change the law to 1/r^2.1 and the ellipse swings round ('+pr.toFixed(2)+' rad), a rosette'; }
+  // 6 boosts -> the centre of mass moves uniformly
+  function checkCentre(ext=0){ const r=bodies({ext}); if(!(r.dC<1e-8)) throw Error('the centre of mass strays by '+r.dC.toExponential(2));
+    return 'boost symmetry (the law looks the same to someone gliding past) gives a quieter conserved quantity: the centre of mass of the five bodies moves in a straight line at constant speed, off by '+r.dC.toExponential(1)+' after 20,000 steps, however wildly the bodies themselves swing'; }
+  // 7 phase symmetry -> probability (charge)
+  function schrod({absorb=0,N=256,steps=2000,dt=.002,snap=null}={}){ const L=20, h=L/N; const re=new Float64Array(N), im=new Float64Array(N), V=new Float64Array(N); for(let j=0;j<N;j++){ const x=-L/2+j*h; const env=Math.exp(-((x+3)**2)); re[j]=env*Math.cos(4*x); im[j]=env*Math.sin(4*x); V[j]=x>2&&x<2.6?6:0; }
+    const norm=()=>{ let s=0; for(let j=0;j<N;j++) s+=re[j]*re[j]+im[j]*im[j]; return s*h; }; const n0=norm(); const k=1/(2*h*h);
+    // Crank–Nicolson: (1 + i dt H/2) psi' = (1 - i dt H/2) psi, H = -1/2 d2 + V - i*absorb
+    const a=-k, bR=j=>2*k+V[j], bI=-absorb; let worst=0;
+    for(let s=0;s<steps;s++){ const rr=new Float64Array(N), ri=new Float64Array(N); for(let j=0;j<N;j++){ const lr=(j>0?re[j-1]:0)+(j<N-1?re[j+1]:0), li=(j>0?im[j-1]:0)+(j<N-1?im[j+1]:0); const Hr=a*lr+bR(j)*re[j]-bI*im[j], Hi=a*li+bR(j)*im[j]+bI*re[j]; rr[j]=re[j]+dt/2*Hi; ri[j]=im[j]-dt/2*Hr; }
+      // solve (1 + i dt/2 H) x = r with Thomas, complex
+      const cr=new Float64Array(N), ci=new Float64Array(N), dr=new Float64Array(N), di=new Float64Array(N); const offR=0, offI=dt/2*a; for(let j=0;j<N;j++){ let mR=1-dt/2*bI, mI=dt/2*bR(j); let yr=rr[j], yi=ri[j]; if(j>0){ const tr=offR*cr[j-1]-offI*ci[j-1], ti=offR*ci[j-1]+offI*cr[j-1]; mR-=tr; mI-=ti; const ur=offR*dr[j-1]-offI*di[j-1], ui=offR*di[j-1]+offI*dr[j-1]; yr-=ur; yi-=ui; } const den=mR*mR+mI*mI; cr[j]=(offR*mR+offI*mI)/den; ci[j]=(offI*mR-offR*mI)/den; dr[j]=(yr*mR+yi*mI)/den; di[j]=(yi*mR-yr*mI)/den; }
+      for(let j=N-1;j>=0;j--){ let xr=dr[j], xi=di[j]; if(j<N-1){ xr-=cr[j]*re[j+1]-ci[j]*im[j+1]; xi-=cr[j]*im[j+1]+ci[j]*re[j+1]; } re[j]=xr; im[j]=xi; } worst=Math.max(worst,Math.abs(norm()-n0)); if(snap&&s%snap.every===0) snap.frames.push(Array.from(re,(r,j)=>r*r+im[j]*im[j])); }
+    let right=0; for(let j=0;j<N;j++){ if(-L/2+j*h>2.6) right+=(re[j]*re[j]+im[j]*im[j])*h; } return {n0,worst,right:right/n0,re,im}; }
+  function checkCharge(absorb=0){ const r=schrod({absorb}); if(!(r.worst<1e-10)) throw Error('total probability changed by '+r.worst.toExponential(2));
+    return 'phase symmetry gives charge: turning every wave’s phase by the same angle changes nothing you can measure, so the total probability (in electromagnetism, the charge) is conserved; a quantum wave packet hits a barrier, '+(r.right*100).toFixed(0)+'% tunnels through, and the total stays '+r.n0.toFixed(6)+' to within '+r.worst.toExponential(1)+' over 2,000 steps'; }
+  // 8 the spinning book
+  function euler({I=[1,2,3],w=[.01,1,.01],dt=.001,T=100,sign=1}={}){ const f=w=>[(I[1]-I[2])/I[0]*w[1]*w[2]*sign,(I[2]-I[0])/I[1]*w[2]*w[0],(I[0]-I[1])/I[2]*w[0]*w[1]]; const E=w=>.5*(I[0]*w[0]**2+I[1]*w[1]**2+I[2]*w[2]**2), L2=w=>(I[0]*w[0])**2+(I[1]*w[1])**2+(I[2]*w[2])**2; const E0=E(w), L0=L2(w); let dE=0, dL=0, flips=0, prev=Math.sign(w[1]); const trace=[];
+    for(let s=0;s*dt<T;s++){ const k1=f(w), k2=f(w.map((x,i)=>x+dt/2*k1[i])), k3=f(w.map((x,i)=>x+dt/2*k2[i])), k4=f(w.map((x,i)=>x+dt*k3[i])); w=w.map((x,i)=>x+dt/6*(k1[i]+2*k2[i]+2*k3[i]+k4[i])); dE=Math.max(dE,Math.abs(E(w)/E0-1)); dL=Math.max(dL,Math.abs(L2(w)/L0-1)); if(Math.sign(w[1])!==prev){ flips++; prev=Math.sign(w[1]); } if(s%50===0) trace.push(w.slice()); } return {dE,dL,flips,trace}; }
+  function checkTop(sign=1){ const r=euler({sign}); if(!(r.dE<1e-8&&r.dL<1e-8)) throw Error('energy or |L| drifted: '+r.dE.toExponential(2)+', '+r.dL.toExponential(2)); if(r.flips<2) throw Error('no flips');
+    return 'a spinning book about its middle axis: rotation symmetry keeps its angular momentum and time symmetry its energy, both to '+Math.max(r.dE,r.dL).toExponential(0)+' over 100 time units, yet the spin flips over '+r.flips+' times (the tennis-racket or Dzhanibekov effect); conservation does not forbid tumbling, it fixes the two surfaces the motion must stay on'; }
+  // 9 invariant theory: symmetric polynomials are polynomials in the elementary ones (Newton's identities)
+  function elem(x){ const e=[1]; for(let k=1;k<=x.length;k++) e.push(0); for(const v of x) for(let k=x.length;k>=1;k--) e[k]+=e[k-1]*v; return e; }
+  function newton(e,n,c=k=>k){ const p=[n]; for(let k=1;k<=n;k++){ let s=0; for(let i=1;i<k;i++) s+=(i%2?1:-1)*e[i]*p[k-i]; s+=(k%2?1:-1)*c(k)*e[k]; p.push(s); } return p; }
+  function checkInvariants(c=k=>k){ const R=lcg(9); let worst=0; for(let t=0;t<1000;t++){ const x=Array.from({length:6},()=>R()*2-1), e=elem(x), p=newton(e,6,c); for(let k=1;k<=6;k++){ const direct=x.reduce((s,v)=>s+v**k,0); worst=Math.max(worst,Math.abs(p[k]-direct)); } } if(!(worst<1e-10)) throw Error('Newton’s identities off by '+worst.toExponential(2));
+    return 'invariants, Noether’s first subject: any polynomial that ignores the order of its six inputs (like x₁⁴ + … + x₆⁴) can be rebuilt from the six “elementary” ones (the coefficients of the polynomial with those roots); Newton’s identities do it for every power sum to the sixth, agreeing at 1,000 random points to '+worst.toExponential(0)+'; Noether proved in 1916 that for any finite symmetry group the building blocks never need degree above the group’s size'; }
+  // 10 ascending chains (Noetherian rings)
+  const omega=n=>{ let c=0; for(let p=2;p*p<=n;p++) while(n%p===0){ n/=p; c++; } return c+(n>1?1:0); };
+  const gcd=(a,b)=>{ while(b){ [a,b]=[b,a%b]; } return Math.abs(a); };
+  function checkChains(bound=omega){ const R=lcg(10); let worstRun=0, total=0; const seqs=[[720,360,180,90,45,15,5,1]]; for(let k=0;k<3000;k++){ const s=[]; for(let i=0;i<20;i++) s.push(2+Math.floor(R()*5000)); seqs.push(s); }
+    for(const s of seqs){ let g=s[0], steps=0; for(let i=1;i<s.length;i++){ const ng=gcd(g,s[i]); if(ng!==g){ if(g%ng!==0) throw Error('not a chain'); steps++; g=ng; } } total+=steps; worstRun=Math.max(worstRun,steps); if(steps>bound(s[0])) throw Error('a chain from '+s[0]+' rose '+steps+' times, more than its '+bound(s[0])+' prime factors allow'); }
+    return 'Noether’s ascending chain condition (1921): add whole numbers to a collection one by one; the collection of everything you can make from them by adding and multiplying (an ideal) grows, but only finitely often, here at most once per prime factor of the first number; in 3,001 chains the most growth was '+worstRun+' steps (720 → 360 → … → 1 uses all 7), and every chain stops'; }
+  // 11 symmetry gives degeneracy: drums
+  function levels(ratio,n=200){ const L=[]; for(let a=1;a<=40;a++) for(let b=1;b<=40;b++) L.push([(a*a)+(b*b)/(ratio*ratio),a,b]); L.sort((x,y)=>x[0]-y[0]); return L.slice(0,n); }
+  function checkDrum(rect=Math.SQRT2**.5){ const deg=L=>{ let d=0; for(let i=1;i<L.length;i++) if(Math.abs(L[i][0]-L[i-1][0])<1e-9) d++; return d; }; const sq=deg(levels(1)), re=deg(levels(rect)); if(!(sq>=60&&re===0)) throw Error('square '+sq+' repeated notes, rectangle '+re);
+    return 'symmetry makes repeats: a square drum’s first 200 notes include '+sq+' exact repeats, 80 of them because turning the square a quarter-turn swaps a pattern with its twin (the rest include arithmetic accidents, like 1² + 7² = 5² + 5²); a rectangle with sides 1 : ⁴√2 (whose squared ratio, √2, is irrational) has no such symmetry and no repeated note at all (0 of 200)'; }
+  // 12 a string keeps its energy
+  function string({damp=0,N=200,steps=10000}={}){ const c=1, h=1/N, dt=.5*h; let u=new Float64Array(N+1), up=new Float64Array(N+1); for(let j=0;j<=N;j++){ const x=j*h; u[j]=Math.exp(-(((x-.3)/.05)**2)); up[j]=u[j]; } const r2=(c*dt/h)**2;
+    const energy=(u,up)=>{ let E=0; for(let j=0;j<N;j++){ const v=(u[j]-up[j])/dt; E+=.5*v*v*h+.5*c*c*((u[j+1]-u[j])/h)*((up[j+1]-up[j])/h)*h; } return E; };
+    let E0=null, worst=0; for(let s=0;s<steps;s++){ const un=new Float64Array(N+1); for(let j=1;j<N;j++) un[j]=(2*u[j]-up[j]*(1-damp)+r2*(u[j+1]-2*u[j]+u[j-1]))/(1+damp); up=u; u=un; const E=energy(u,up); if(E0===null) E0=E; worst=Math.max(worst,Math.abs(E/E0-1)); } return {worst,u}; }
+  function checkString(damp=0){ const r=string({damp}); if(!(r.worst<1e-9)) throw Error('string energy drifted by '+r.worst.toExponential(2));
+    return 'a plucked string, a whole field of oscillators: its law is the same at every moment, so its energy (motion plus stretch) is conserved; the pulse runs back and forth 25 times over 10,000 steps and the discrete energy stays put to '+r.worst.toExponential(0)+'; add a whisper of friction and it leaks away'; }
+  // 13 Kirchhoff: charge in = charge out
+  function network({leak=0,N=30}={}){ const R=lcg(13), G=[...Array(N)].map(()=>new Float64Array(N)); for(let i=1;i<N;i++){ const j=Math.floor(R()*i), g=.5+R(); G[i][j]+=g; G[j][i]+=g; } for(let k=0;k<30;k++){ const i=Math.floor(R()*N), j=Math.floor(R()*N); if(i!==j){ const g=.5+R(); G[i][j]+=g; G[j][i]+=g; } }
+    const A=[...Array(N)].map((_,i)=>{ const r=new Float64Array(N); let s=0; for(let j=0;j<N;j++){ if(j!==i){ r[j]=-G[i][j]; s+=G[i][j]; } } r[i]=s+(i===7?leak:0); return r; }); const I=new Float64Array(N); I[0]=1; I[N-1]=-1;
+    // ground node N-1: solve reduced system
+    const n=N-1, M=A.slice(0,n).map(r=>Array.from(r.slice(0,n))), b=Array.from(I.slice(0,n)); for(let c=0;c<n;c++){ let p=c; for(let r=c+1;r<n;r++) if(Math.abs(M[r][c])>Math.abs(M[p][c])) p=r; [M[c],M[p]]=[M[p],M[c]]; [b[c],b[p]]=[b[p],b[c]]; for(let r=c+1;r<n;r++){ const f=M[r][c]/M[c][c]; for(let k=c;k<n;k++) M[r][k]-=f*M[c][k]; b[r]-=f*b[c]; } } const v=new Array(N).fill(0); for(let r=n-1;r>=0;r--){ let s=b[r]; for(let k=r+1;k<n;k++) s-=M[r][k]*v[k]; v[r]=s/M[r][r]; }
+    let worst=0; for(let i=0;i<N;i++){ let s=0; for(let j=0;j<N;j++) if(j!==i) s+=G[i][j]*(v[i]-v[j]); worst=Math.max(worst,Math.abs(s-I[i])); } return {worst,v,G}; }
+  function checkKirchhoff(leak=0){ const r=network({leak}); if(!(r.worst<1e-9)) throw Error('current at a junction does not balance by '+r.worst.toExponential(2));
+    return 'charge conservation in a circuit: 1 ampere fed into a random tangle of 30 junctions and 59 resistors; at every junction the current flowing in equals the current flowing out, to '+r.worst.toExponential(0)+' (Kirchhoff’s current law, the phase symmetry of page 7 at the scale of wires)'; }
+  // 14 broken symmetry: the Ising magnet
+  function ising({N=24,T=1.8,sweeps=600,R=lcg(14)}={}){ const s=new Int8Array(N*N).map(()=>R()<.5?1:-1), P4=Math.exp(-4/T), P8=Math.exp(-8/T); for(let w=0;w<sweeps;w++) for(let k=0;k<N*N;k++){ const i=Math.floor(R()*N*N), x=i%N, y=(i-x)/N; const nb=s[y*N+(x+1)%N]+s[y*N+(x+N-1)%N]+s[((y+1)%N)*N+x]+s[((y+N-1)%N)*N+x], dE=2*s[i]*nb; if(dE<=0||(dE===4&&R()<P4)||(dE===8&&R()<P8)) s[i]=-s[i]; } let m=0; for(const v of s) m+=v; return {m:m/(N*N),s,N}; }
+  function checkIsing(f=ising){ const cold=[], hot=[]; const R=lcg(144); for(let k=0;k<10;k++){ cold.push(f({R,T:1.8}).m); hot.push(f({R,T:3.5,sweeps:200}).m); } const med=a=>{ const b=a.map(Math.abs).sort((x,y)=>x-y); return (b[4]+b[5])/2; }; const pos=cold.filter(m=>m>.5).length, neg=cold.filter(m=>m<-.5).length;
+    if(!(med(cold)>.7)) throw Error('no order below the critical temperature: median |m| '+med(cold).toFixed(2)); if(!(pos>0&&neg>0)) throw Error('every run chose the same side ('+pos+' up, '+neg+' down): the rule is not symmetric'); if(!(med(hot)<.15)) throw Error('control (hot) ordered: '+med(hot).toFixed(2));
+    return 'a symmetry the rules keep and the state breaks: 576 tiny magnets, each preferring to match its neighbours, with no preference for up or down; cooled from random, they line up (median |m| = '+med(cold).toFixed(2)+'), '+pos+' runs choosing up and '+neg+' down, as the symmetry demands of the rules but not of any one result; hot (control) they stay disordered ('+med(hot).toFixed(2)+')'; }
+  const CHECKS=[['1','checkEnergy'],['2','checkMomentum'],['3','checkAngular'],['4','checkAreas'],['5','checkLenz'],['6','checkCentre'],['7','checkCharge'],['8','checkTop'],['9','checkInvariants'],['10','checkChains'],['11','checkDrum'],['12','checkString'],['13','checkKirchhoff']];
+  const API={lcg,pendulum,checkEnergy,bodies,checkMomentum,orbit,checkAngular,checkAreas,checkLenz,checkCentre,schrod,checkCharge,euler,checkTop,elem,newton,checkInvariants,omega,gcd,checkChains,levels,checkDrum,string,checkString,network,checkKirchhoff,ising,checkIsing,CHECKS};
+  API.checkAll=function(U){ const res=CHECKS.map(([n,k])=>{ const t0=Date.now(); try{ API[k](); return {n,k,ok:true,ms:Date.now()-t0}; }catch(e){ return {n,k,ok:false,err:e.message}; } });
+    const bad=res.filter(r=>!r.ok); if(bad.length) throw Error(bad.length+' of 13 failed: '+bad.map(r=>r.n+' '+r.err).join('; ')); const s=checkIsing();
+    let caught=false; try{ U.checkEmergence(o=>U.colony(Object.assign({},o,{sense:false}))); }catch(e){ caught=true; } if(!caught) throw Error('a blind colony was passed as emergent');
+    API.lastAll=res; return 'all 13 re-proved here ('+res.reduce((a,r)=>a+r.ms,0)+' ms); '+s+'; and a blind colony posing as emergent was rejected (the ledger of every earlier batch runs below)'; };
+  return API;
+})();
+
+
+const NAME="Rotation Gives Spin",SLUG="rotation-gives-spin",BLURB="If the laws have no favourite direction, angular momentum is conserved. A planet pulled straight at its sun keeps x\u00b7v_y \u2212 y\u00b7v_x fixed for ever, speeding up close in and slowing far out.",SEAL="f1e53c33fc0471e54d7fadd4e3c13a0585e8659cdf8fd06344024785852459c4";
+(async()=>{ 'use strict'; const U=UKIYO_LIB, R=NOETHER_LIB, p=document.getElementById('proof'), thumb=/[?&]thumb=1/.test(location.search); if(thumb) document.body.classList.add('thumb');
+  const rnd=()=>{ const u=new Uint32Array(1); crypto.getRandomValues(u); return u[0]/4294967296; };
+  try{ const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(NAME+'|'+SLUG+'|'+BLURB)); const h=[...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join(''); if(h!==SEAL) throw Error('seal mismatch');
+    const subj=thumb?'':String(R.checkAngular()), emer=thumb?'':U.checkEmergence(); p.innerHTML='<span class="t LIT">LIT</span> self-check passed: seal recomputed; '+subj.replace(/[<&]/g,'')+(emer?'<br><span class="t LIT">LIT</span> '+emer.replace(/[<&]/g,''):''); }
+  catch(e){ p.innerHTML='<span class="t WALL">FAIL</span> '+String(e.message).replace(/[<&]/g,''); throw e; }
+  const V3=(k,yaw,pitch,dist)=>{ const cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch), sc=Math.min(k.w,k.h)/7;
+    return v=>{ const x=v[0]*cy-v[1]*sy, y0=v[0]*sy+v[1]*cy, y=y0*cp-v[2]*sp, z=y0*sp+v[2]*cp, f=dist/(dist+y); return [k.w/2+x*sc*f, k.h/2-z*sc*f, y, f]; }; };
+  const mk=id=>{ const c=document.getElementById(id), k={c,g:c.getContext('2d'),w:0,h:0}; const size=()=>{ const d=Math.min(2,devicePixelRatio||1); k.w=c.clientWidth||600; k.h=c.clientHeight||400; c.width=Math.round(k.w*d); c.height=Math.round(k.h*d); k.g.setTransform(d,0,0,d,0,0); }; size(); addEventListener('resize',size); return k; };
+  const ks=mk('sim'), ka=mk('art'), st=document.getElementById('stat'), em=document.getElementById('emer');
+  
+  // ---------- THE WINDOW: an original rose window made on load (MODEL): random glass panes (a Voronoi tiling) in one wedge, mirrored and turned n times (n = 6, 8 or 12 by page), leaded and back-lit; the colony forages on the bright amber panes. ----------
+  function makePiece(W,H,kind){ const w=360, h=240, c=document.createElement('canvas'); c.width=W; c.height=H; const g=c.getContext('2d'), Rn=rnd;
+    const n={ruby:8,cobalt:12,emerald:6}[kind]||8, wedge=Math.PI/n, seeds=[]; for(let k=0;k<16;k++){ const r=.08+Rn()*.9, a=Rn()*wedge; seeds.push([r*Math.cos(a),r*Math.sin(a),(Rn()*5)|0]); } seeds.push([0,0,3]);
+    const pal=[[224,36,63],[58,95,224],[31,174,94],[246,176,48],[138,70,200]], frame=kind==='ruby'?[94,11,28]:kind==='cobalt'?[20,36,110]:[10,74,42];
+    const im=g.createImageData(w,h), d=im.data, cx=w/2, cy=h/2, R0=h*.47; const pick=new Uint8Array(w*h);
+    for(let y=0;y<h;y++) for(let x=0;x<w;x++){ const o=4*(y*w+x), dx=(x-cx)/R0, dy=(y-cy)/R0, r=Math.hypot(dx,dy); let col, lead=false, bright=0;
+      if(r>1){ const gx=Math.floor(x/30), gy=Math.floor(y/30), fx=x%30, fy=y%30; lead=fx<2||fy<2; const q=((gx*7+gy*3)%5); col=q===3?[246,176,48]:frame.map(v=>v+((gx+gy)%2)*25); bright=q===3?1:0; }
+      else if(r>.96){ lead=true; col=[42,35,32]; }
+      else { let a=Math.atan2(dy,dx); a=((a%(2*wedge))+2*wedge)%(2*wedge); if(a>wedge) a=2*wedge-a; const px=r*Math.cos(a), py=r*Math.sin(a); let b1=1e9,b2=1e9,bi=0; for(let i=0;i<seeds.length;i++){ const dd=(px-seeds[i][0])**2+(py-seeds[i][1])**2; if(dd<b1){ b2=b1; b1=dd; bi=i; } else if(dd<b2) b2=dd; } lead=Math.sqrt(b2)-Math.sqrt(b1)<.018||Math.abs(a)<.004*1/r; col=pal[seeds[bi][2]]; bright=seeds[bi][2]===3?1:0; }
+      const glow=.75+.35*(1-Math.min(1,r)); if(lead){ d[o]=42; d[o+1]=35; d[o+2]=32; } else { const tex=.92+.08*Math.sin(x*.9+y*.7)*Math.cos(y*.5); d[o]=Math.min(255,col[0]*glow*tex); d[o+1]=Math.min(255,col[1]*glow*tex); d[o+2]=Math.min(255,col[2]*glow*tex); pick[y*w+x]=bright; } d[o+3]=255; }
+    const s=document.createElement('canvas'); s.width=w; s.height=h; s.getContext('2d').putImageData(im,0,0); g.imageSmoothingEnabled=true; g.drawImage(s,0,0,W,H);
+    const gl=g.createRadialGradient(W/2,H/2,10,W/2,H/2,H*.5); gl.addColorStop(0,'rgba(255,243,196,.35)'); gl.addColorStop(1,'rgba(255,243,196,0)'); g.fillStyle=gl; g.fillRect(0,0,W,H); c._pick=pick; c._w=w; c._h=h; return c; }
+  function pieceFood(cv,GW,GH){ const F=new Float32Array(GW*GH), P=cv._pick, w=cv._w, h=cv._h; for(let y=0;y<GH;y++) for(let x=0;x<GW;x++) F[y*GW+x]=P[Math.floor(y*h/GH)*w+Math.floor(x*w/GW)];
+    const B=new Float32Array(GW*GH); let mx=0; for(let y=0;y<GH;y++) for(let x=0;x<GW;x++){ let s=0,n=0; for(let dy=-2;dy<=2;dy++) for(let dx=-2;dx<=2;dx++){ const X=x+dx, Y=y+dy; if(X>=0&&Y>=0&&X<GW&&Y<GH){ s+=F[Y*GW+X]; n++; } } B[y*GW+x]=s/n; if(B[y*GW+x]>mx) mx=B[y*GW+x]; } for(let i=0;i<B.length;i++) B[i]=Math.pow(B[i]/(mx||1),2); return B; }
+
+  const PW=480, PH=320, GW=120, GH=80; let piece, colony, made=0; function remake(){ piece=makePiece(PW,PH,"emerald"); colony=U.colony({W:GW,H:GH,food:pieceFood(piece,GW,GH),N:600,R:rnd}); made=performance.now(); } remake();
+  const frame=thumb?null:(function(){ const RU='#e0243f', CO='#3a5fe0', EM='#1fae5e', AM='#f6b030', VI='#8a46c8', LE='#2a2320', GL='#fff3c4';
+  const MODES=['ruby','cobalt','emerald']; const Vz=(k2,y,p,d,z)=>{ const c=V3(k2,y,p,d); return q=>c([q[0]*z,q[1]*z,q[2]*z]); };
+  const grad=(g,k2,mode)=>{ const C=mode==='ruby'?['#5e0b1c','#b81a36']:mode==='cobalt'?['#14246e','#3554c8']:['#0a4a2a','#18904e']; const gr=g.createRadialGradient(k2.w/2,k2.h/2,10,k2.w/2,k2.h/2,k2.w*.7); gr.addColorStop(0,C[1]); gr.addColorStop(1,C[0]); g.fillStyle=gr; g.fillRect(0,0,k2.w,k2.h);
+    g.globalAlpha=.25; g.strokeStyle=LE; g.lineWidth=3; const s=k2.w/8; for(let x=s;x<k2.w;x+=s){ g.beginPath(); g.moveTo(x,0); g.lineTo(x,k2.h); g.stroke(); } for(let y=s;y<k2.h;y+=s){ g.beginPath(); g.moveTo(0,y); g.lineTo(k2.w,y); g.stroke(); } g.globalAlpha=1; };
+  const line=(g,P,c,w=2.5,al=1)=>{ if(P.length<2) return; g.globalAlpha=al*.35; g.strokeStyle=c; g.lineWidth=w*3; g.lineCap='round'; g.lineJoin='round'; g.beginPath(); P.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])); g.stroke(); g.globalAlpha=al; g.lineWidth=w; g.stroke(); g.globalAlpha=1; };
+  const pane=(g,P,f,al=.9)=>{ g.globalAlpha=al; g.beginPath(); P.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])); g.closePath(); g.fillStyle=f; g.fill(); g.globalAlpha=1; g.strokeStyle=LE; g.lineWidth=2.5; g.stroke(); };
+  const txt=(g,s,p,c=GL,sz=14,f='600 ')=>{ g.fillStyle=c; g.font=f+sz+'px "Cormorant Garamond","EB Garamond",Georgia,serif'; g.fillText(s,p[0],p[1]); };
+  const gem=(g,cam,x,y,z,r,col)=>{ const p=cam([x,y,z]), R=r*60*p[3]; const gr=g.createRadialGradient(p[0]-R*.3,p[1]-R*.3,R*.1,p[0],p[1],R); gr.addColorStop(0,GL); gr.addColorStop(.35,col); gr.addColorStop(1,LE); g.fillStyle=gr; g.beginPath(); g.arc(p[0],p[1],R,0,7); g.fill(); g.strokeStyle=LE; g.lineWidth=2; g.stroke(); };
+  const arrow=(g,cam,a,b,c,w=3)=>{ line(g,[cam(a),cam(b)],c,w); const p=cam(b); g.fillStyle=c; g.beginPath(); g.arc(p[0],p[1],w*1.6,0,7); g.fill(); };let x=1, y=0, vx=0, vy=1.2, t=0; const T=[];
+  return k2=>{ t+=.004; for(let k=0;k<6;k++){ const dt=.005, r=Math.hypot(x,y), f=-1/(r*r*r); vx+=.5*dt*f*x; vy+=.5*dt*f*y; x+=dt*vx; y+=dt*vy; const r2=Math.hypot(x,y), f2=-1/(r2*r2*r2); vx+=.5*dt*f2*x; vy+=.5*dt*f2*y; } T.push([x,y]); if(T.length>700) T.shift();
+    const g=k2.g, MODE=MODES[2]; grad(g,k2,MODE); const cam=Vz(k2,Math.sin(t*.3)*.4,.75,9,1.25), Lz=x*vy-y*vx; line(g,T.map(p=>cam([p[0]-.6,p[1],0])),GL,1.5,.6); gem(g,cam,-.6,0,0,.25,AM); gem(g,cam,x-.6,y,0,.12,CO); line(g,[cam([-.6,0,0]),cam([x-.6,y,0])],GL,1,.5);
+    arrow(g,cam,[-.6,0,0],[-.6,0,Lz*1.2],RU,4); txt(g,'L = '+Lz.toFixed(6),cam([-.5,0,Lz*1.2+.1]),GL,15);
+    return 'the planet speeds up near the sun and slows far away · its angular momentum (red arrow) stays '+Lz.toFixed(6)+', because the pull has no favourite direction'; }; }).call({f:0});
+  const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
+  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%6))) return;
+    if(frame){ const s=frame(ks); if(s) st.textContent=s; }
+    if(performance.now()-made>45000) remake(); colony.step(); const g=ka.g; g.clearRect(0,0,ka.w,ka.h); g.drawImage(piece,0,0,ka.w,ka.h);
+    const T=colony.trail; let mx=0; for(let i=0;i<T.length;i+=7) if(T[i]>mx) mx=T[i]; const cw=ka.w/GW, chh=ka.h/GH; g.fillStyle='#fff3c4';
+    for(let i=0;i<T.length;i++){ const v=T[i]/(mx||1); if(v>.14){ g.globalAlpha=Math.min(.6,v*.75); g.fillRect((i%GW)*cw,((i/GW)|0)*chh,cw,chh); } } g.globalAlpha=1; g.fillStyle='rgba(42,35,32,.75)'; for(const a of colony.A) g.fillRect(a.x*cw-1.2,a.y*chh-1.2,2.4,2.4);
+    if(!thumb&&(f++%30===0)) em.textContent='live colony (AMBER): '+(colony.stats().onTop*100).toFixed(0)+'% of its visits so far fall on the richest 10% of this window (chance would be 10%)'; })();
+})();
+</script></body></html>

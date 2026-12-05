@@ -1,0 +1,1 @@
+{"slug": "setun-word", "seal": "086b682ec13407ef8c7b56a84f0db94ff77c219961325d6677929deb8f7af61a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

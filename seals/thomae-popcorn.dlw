@@ -1,0 +1,1 @@
+{"slug": "thomae-popcorn", "seal": "35a4b84d39d9cd78265ad0a0e8655fbc10e4671fa3b1849f743521322c0f414b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

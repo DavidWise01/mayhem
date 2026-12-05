@@ -1,0 +1,1 @@
+{"slug": "julia-brolin", "seal": "84986cd05a4195f78728928e96da768b4cc0ab06eeee15e5e0986087e60adf8d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

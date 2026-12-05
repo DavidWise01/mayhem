@@ -1,0 +1,1 @@
+{"slug": "the-method", "seal": "2c45457fc104f72e2c9a7573f38fcb62703407196e573377b733db31757d4b36", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

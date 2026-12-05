@@ -1,0 +1,1 @@
+{"slug": "the-steady-centre", "seal": "f3c77e6731838857213a9ffae8b7cfcc0556135cd83e0119fb5405dbf99ad869", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

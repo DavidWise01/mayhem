@@ -1,0 +1,1 @@
+{"slug": "the-euler-product", "seal": "346cae27819f1d6d1b091ab4856c579378b3824916b81369c7e9df801c1a1e46", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

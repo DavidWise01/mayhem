@@ -1,0 +1,1 @@
+{"slug": "the-burning-mirror", "seal": "2499e79157d12ba1a2174e4ceb2c622a4a90869c84e81e079d77bb313e57ad6a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

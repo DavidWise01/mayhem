@@ -1,0 +1,1 @@
+{"slug": "the-rearrangement-theorem", "seal": "f19494d0276879ae51ffb9ef5b72b53186d65b70931c6611f0d2e8030f188368", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

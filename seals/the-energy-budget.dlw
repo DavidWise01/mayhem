@@ -1,0 +1,1 @@
+{"slug": "the-energy-budget", "seal": "3905421bda6caa2228dcaf62ccc5e2f1979263661a5ef8e1de05c7ae8dfd90d8", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
