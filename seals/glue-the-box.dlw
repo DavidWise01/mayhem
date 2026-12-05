@@ -1,0 +1,1 @@
+{"slug": "glue-the-box", "seal": "216a21efce3a1ab98fe0d02db8ea62d5a18f129c9582b795bd17b9942ba277a2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

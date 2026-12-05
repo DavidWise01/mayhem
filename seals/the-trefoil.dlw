@@ -1,0 +1,1 @@
+{"slug": "the-trefoil", "seal": "2d9be666c223512b805b5a695a9b2f8faa31a28b49099ca83194bb0d12208372", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

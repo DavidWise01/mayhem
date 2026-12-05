@@ -2749,3 +2749,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-05 · Diatoms, living in glass (Kunstformen chromolithograph)
 - 13 pages on diatoms (shrinking frustules, the sexual size clock, blooms, their share of photosynthesis, Stokes sinking, pore gratings, gliding, diffusion-limited uptake, light with depth, Sverdrup critical depth, uptake kinetics, grazers, low Reynolds number) plus one (01-14), each on an arranged slide drawn on load; page 14 is a self-organising pore lattice and carries the cumulative ledger (446 claims, 381 planted faults, 0 unresolved).
+
+## 2026-12-05 · The torus from outside in, {{brace[[box((torroid))]]}} (constructivist poster)
+- 13 sheets on the torus in three nested shells: what holds a ring (pressure vessel, flywheel inertia, burst speed, plasma drift), the glued box (Euler characteristic, wrapping lines, seven-colour map, random walk) and the curved ring (Pappus, Gauss-Bonnet, Villarceau circles, torus knots, toroidal coil field), plus one (01-14), each on a poster drawn on load; page 14 is Kuramoto synchronisation on the N-torus and carries the cumulative ledger (460 claims, 396 planted faults, 0 unresolved).

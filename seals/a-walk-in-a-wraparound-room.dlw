@@ -1,0 +1,1 @@
+{"slug": "a-walk-in-a-wraparound-room", "seal": "3c0e9c1b70f8327514813a722aca8a4a2044ce7e6dc6170632296b067c316f17", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

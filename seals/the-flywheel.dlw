@@ -1,0 +1,1 @@
+{"slug": "the-flywheel", "seal": "3ba69a038ce07e6cf93016b6c2b1eb101a50446eeb2fda2bbe55547638a369ad", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
