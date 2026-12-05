@@ -1,0 +1,1 @@
+{"slug": "shielding", "seal": "f779835796228e27c17fd9fb2f0861dc6f39e25b7380f8c7cb7106776d496d20", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -2740,3 +2740,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-05 · Johannes Kepler (celestial atlas)
 - 13 pages on Kepler (third law, Kepler equation, ellipses and areas, nested solids, sphere packing, snowflake symmetry, wine barrel, inverse-square light, star polyhedra, Kepler triangle, planetary harmonies, cannonball pyramids, great conjunctions) plus one (01-14), each on a star chart engraved on load; page 14 is Lloyd relaxation to a honeycomb and carries the cumulative ledger (404 claims, 336 planted faults, 0 unresolved).
+
+## 2026-12-05 · Marie Curie and radioactivity (Art Deco)
+- 13 pages on radioactivity (decay law, memorylessness, Poisson counting, the curie, secular equilibrium, radiocarbon, shielding, Curie law, Curie point, half-life fitting, U-Pb ages, radium heat, Geiger-Nuttall) plus one (01-14), each on a Deco panel made on load; page 14 is the ensemble origin of the half-life and carries the cumulative ledger (418 claims, 351 planted faults, 0 unresolved).

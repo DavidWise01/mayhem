@@ -1,0 +1,1 @@
+{"slug": "counting-clicks", "seal": "a612bdbf6151a2c5136fed7a5e785b7d86b7378fc4dad5e9faa4b9aa5364e094", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

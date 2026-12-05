@@ -1,0 +1,1 @@
+{"slug": "curies-law", "seal": "5556a3683d6863ba83a570770ec125b6580a0b06471dca4a701c9547168fe47e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

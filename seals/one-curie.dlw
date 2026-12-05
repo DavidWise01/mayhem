@@ -1,0 +1,1 @@
+{"slug": "one-curie", "seal": "cacd5f78bc2910251dfa49e137878c67bc6529b0ac89b19d61d313f5144b6449", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
