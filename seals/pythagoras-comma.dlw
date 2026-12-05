@@ -1,0 +1,1 @@
+{"slug": "pythagoras-comma", "seal": "dbbad6cc0190745bc2ab4d2b6ed279dd8b6fb4218b11bb65c1b8e47f95642da9", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

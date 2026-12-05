@@ -1,0 +1,1 @@
+{"slug": "hiram-bronze-sea", "seal": "0ff1fba3a6797c8bc51f319778292ff0209fb42970853d019a4780011810fa68", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

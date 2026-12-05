@@ -2791,3 +2791,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-05 · The ancients, 2700-1620 BCE (papyrus and clay)
 - 13 canvases, one per 90-year slot: Imhotep (stepped pyramid volume), Hemiunu (seked and 44/7), the Shuruppak scribe (base-60 long division by 7), the Lagash surveyor (surveyors formula bound), Enheduanna (lunar year; 360 highly composite), Sargon's scribes (regular numbers), Gudea (lcm 60; scale plans), Shulgi (floating sexagesimal), the Reisner scribe (doubling = binary), the Moscow scribe (frustum), Hammurabi (compound doubling 3;47,13,20), YBC 7289 (root 2), Ahmes (2/n table, 256/81, 19,607). Page 14: the naming game; cumulative ledger 642/591/0.
+
+## 2026-12-05 · The ancients II, 1530-450 BCE (papyrus, bone, bronze, palm leaf, clay, pottery)
+- 13 canvases, one per 90-year slot: Amenemhet (outflow clepsydra), Senenmut (civil year, Sothic cycle), Maya (cubit rod subdivisions), Hori (ramp volume), Wu Ding's diviners (sexagenary cycle), Duke of Zhou (gnomon shadows, gougu; legend), Hiram (molten sea and pi), Lagadha (Vedanga Jyotisha yuga), Baudhayana (577/408), Nabonassar (saros), Thales (semicircle; pyramid shadow), Pythagoras (triples; comma), Hippocrates of Chios (lune). Page 14: Kuramoto synchrony; cumulative ledger 656/606/0.
