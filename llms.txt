@@ -2767,3 +2767,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-05 · Riemann (pointillism)
 - 13 canvases on Riemann (Riemann sums, the rearrangement theorem, zeta(2) and zeta(4), the Euler product, zeros on the critical line, prime counting with R(x), Cauchy-Riemann, the Riemann sphere, curvature by parallel transport, the surface of root z, the Riemann problem, the Riemann-Lebesgue lemma, the explicit formula) plus one (01-14), each on a dot painting of zeta computed on load; page 14 is zero-spacing repulsion against random points and carries the cumulative ledger (530 claims, 471 planted faults, 0 unresolved).
+
+## 2026-12-05 · Babbage (Victorian banknote engraving)
+- 13 canvases on Charles Babbage (table errors in the differences, breaking the Vigenere cipher, the engine that changes its law, the broad gauge, lighthouse codes, the tic-tac-toe machine, the conditional jump, assurance tables, why 31 digits, the mill multiplier, the division of labour, casting out elevens, the witnesses) plus one (01-14), each on an original banknote face drawn on load; page 14 evolves a card deck nobody wrote against blind search and carries the cumulative ledger (544 claims, 486 planted faults, 0 unresolved).

@@ -1,0 +1,1 @@
+{"slug": "the-broad-gauge", "seal": "c71c555387a24dccc31fda348c5aa66fede37fb0ea688a9a7d6ac1dbe6710c32", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

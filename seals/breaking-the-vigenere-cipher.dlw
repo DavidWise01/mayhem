@@ -1,0 +1,1 @@
+{"slug": "breaking-the-vigenere-cipher", "seal": "2477340120064fb692c944520a03abb0471fa13504b4742bf64a4e0a11bec291", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

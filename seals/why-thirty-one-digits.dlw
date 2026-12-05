@@ -1,0 +1,1 @@
+{"slug": "why-thirty-one-digits", "seal": "1ef69a3f37e8af151e7811f6cab7852963107111b8198b0709708a525196b074", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

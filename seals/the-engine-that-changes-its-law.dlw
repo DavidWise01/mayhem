@@ -1,0 +1,1 @@
+{"slug": "the-engine-that-changes-its-law", "seal": "2bdd22a57447e6b6a85589ebdfcfc79bff995bf0155637e1d41e53d044b11735", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

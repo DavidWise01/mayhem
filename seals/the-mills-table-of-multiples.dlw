@@ -1,0 +1,1 @@
+{"slug": "the-mills-table-of-multiples", "seal": "90bfae904d1ad2eadc093795fd80ceed864180c5dedcad52ae526c2d08552437", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
