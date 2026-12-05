@@ -1,0 +1,1 @@
+{"slug": "sums-under-a-curve", "seal": "7330fdc2368d466adb058d340d4de559da1839824f001524c5eadd9854fc3850", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

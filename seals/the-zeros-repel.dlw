@@ -1,0 +1,1 @@
+{"slug": "the-zeros-repel", "seal": "49afc25e8bc4bbfba4fbb6ee35c1b849233b146541b55d44d08c3c9ba88d73ba", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "the-riemann-problem", "seal": "24e0a89799a53eafd518b4773e01b3873a9f556f05913630525b22414ed96e9d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "the-surface-of-root-z", "seal": "d55cbecc905fd2f0121351dce0cc1d1cc8861e7fe4cf22db0711ca196270071b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
