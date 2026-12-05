@@ -1,0 +1,1 @@
+{"slug": "shuruppak-granary", "seal": "3b4035592f9a10c3fb76a1802b8637ddaf0bc6f2bfa7df1d036575a4b43f951e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

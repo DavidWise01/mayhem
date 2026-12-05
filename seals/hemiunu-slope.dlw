@@ -1,0 +1,1 @@
+{"slug": "hemiunu-slope", "seal": "7829c3e05e7299cb959e5171f6ba546592007a2e1df8680e05fcd228b54c06ed", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
