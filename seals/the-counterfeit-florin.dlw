@@ -1,0 +1,1 @@
+{"slug": "the-counterfeit-florin", "seal": "ed7ad585038a1e1adc37950d704f0533bf728446bea28f4c7fc42d4d4827019a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
