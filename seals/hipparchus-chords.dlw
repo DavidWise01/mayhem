@@ -1,0 +1,1 @@
+{"slug": "hipparchus-chords", "seal": "9f4212fcd87f52c9605050ab2497b0dd3f79849467cc89af14d082dfb4b9bbdf", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

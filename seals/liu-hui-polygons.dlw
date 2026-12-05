@@ -1,0 +1,1 @@
+{"slug": "liu-hui-polygons", "seal": "69756d71f4e1d9df93de611bef139a2d391d380bb984a13ada26fd8c1dd94a5f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

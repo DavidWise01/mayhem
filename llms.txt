@@ -2794,3 +2794,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-05 · The ancients II, 1530-450 BCE (papyrus, bone, bronze, palm leaf, clay, pottery)
 - 13 canvases, one per 90-year slot: Amenemhet (outflow clepsydra), Senenmut (civil year, Sothic cycle), Maya (cubit rod subdivisions), Hori (ramp volume), Wu Ding's diviners (sexagenary cycle), Duke of Zhou (gnomon shadows, gougu; legend), Hiram (molten sea and pi), Lagadha (Vedanga Jyotisha yuga), Baudhayana (577/408), Nabonassar (saros), Thales (semicircle; pyramid shadow), Pythagoras (triples; comma), Hippocrates of Chios (lune). Page 14: Kuramoto synchrony; cumulative ledger 656/606/0.
+
+## 2026-12-05 · The ancients III, 360 BCE - 720 CE (pottery, papyrus, bronze, bamboo, mosaic, palm leaf, vellum)
+- 13 canvases, one per 90-year slot: Eudoxus (hippopede, retrograde), Aristarchus (dichotomy), Hipparchus (chord table), the Antikythera maker (lunar gear train 254/19), Liu Xin (pi 3.1547; no year 0), Menelaus (transversal theorem), Ptolemy (cyclic quadrilateral), Liu Hui (polygon doubling), Theon (sexagesimal sqrt 4500), Hypatia (stereographic projection), Aryabhata (sine differences), Brahmagupta (Pell 92; cyclic area), Bede (532-year Easter cycle). Page 14: 2D Ising vs Onsager; cumulative ledger 670/621/0.

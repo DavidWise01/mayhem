@@ -1,0 +1,1 @@
+{"slug": "theon-square-root", "seal": "25e8cbe54b01feb2080c0bddf6c55415ae4b307a1914ede1d841597036e21c4e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

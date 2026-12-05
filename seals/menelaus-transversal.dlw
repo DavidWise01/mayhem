@@ -1,0 +1,1 @@
+{"slug": "menelaus-transversal", "seal": "b80d0fba9c0e209ea1073792ac8da7165879d64fcc417c5e19028fb9e5cb14f6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

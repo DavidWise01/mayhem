@@ -1,0 +1,1 @@
+{"slug": "eudoxus-hippopede", "seal": "841a7eec37f42a22de69555b03fc22859db0749037ffa6b546ed3d6939fed3d3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

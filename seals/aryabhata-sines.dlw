@@ -1,0 +1,1 @@
+{"slug": "aryabhata-sines", "seal": "86f5a931eb2e3536e5da46a7bfa15b0668a023bcc18fe4a5f0330fc6fd49c8f7", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
