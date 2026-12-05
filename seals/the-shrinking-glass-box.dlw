@@ -1,0 +1,1 @@
+{"slug": "the-shrinking-glass-box", "seal": "aac44a77c5e7d1b9b69370ee55e736732e8d92ab1a93bf0e5b6ad6397747e605", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

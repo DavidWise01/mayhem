@@ -1,0 +1,1 @@
+{"slug": "a-pore-lattice-nobody-draws", "seal": "a42439f85c15231c512bc7509ea600baa4aeb8c9fd3caab7e205b89bcfd63b8f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

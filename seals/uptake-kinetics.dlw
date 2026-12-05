@@ -1,0 +1,1 @@
+{"slug": "uptake-kinetics", "seal": "a682c4d18b17b64c45e8adc88e888a543808ad6ecd7e5e7128a03d9bbb1d0469", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
