@@ -1,0 +1,1 @@
+{"slug": "gabriels-horn", "seal": "a59ea738f868ccea3a20acd7cce421a9ee7a46b79740853ef021aaef10120f63", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

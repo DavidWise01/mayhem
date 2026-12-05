@@ -1,0 +1,1 @@
+{"slug": "sunflowers", "seal": "b4685d391caba9affe30df30670133c953fc85b036b58a0965c4d0813dbae0e5", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

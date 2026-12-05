@@ -1,0 +1,1 @@
+{"slug": "hardy-weinberg-in-one-generation", "seal": "b9ee0ab32aaf7ddb9b66f6b839a5d0420e9799eae0cefa28caedae8c42f04050", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

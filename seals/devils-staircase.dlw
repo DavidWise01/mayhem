@@ -1,0 +1,1 @@
+{"slug": "devils-staircase", "seal": "617a21ceec565a8215124123a1bc2ec5b7ea12344aca27d60e61a01fa9b23d0c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

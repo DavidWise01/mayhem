@@ -1,0 +1,1 @@
+{"slug": "mandelbrot-centres", "seal": "c72ca629cbb67d934249105b853e70faac03c55f1fbf2f09eaebd0b56a4baba7", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

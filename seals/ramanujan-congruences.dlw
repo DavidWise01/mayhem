@@ -1,0 +1,1 @@
+{"slug": "ramanujan-congruences", "seal": "fcdf065b415788c05e00c447716535d66190943f928b17379fc70a4c1420e1b2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

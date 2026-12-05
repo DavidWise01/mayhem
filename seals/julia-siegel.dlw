@@ -1,0 +1,1 @@
+{"slug": "julia-siegel", "seal": "065399294758f76dc0bebe62eee7a8b85b19faeca69271f7af3ca23ba2c53ec0", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

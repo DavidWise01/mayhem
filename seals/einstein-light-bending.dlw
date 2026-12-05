@@ -1,0 +1,1 @@
+{"slug": "einstein-light-bending", "seal": "e53a6e830bcfde54dd7157aaf9e118b3c21920a34f1aa3f7b2a1c6c5cd5f447b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

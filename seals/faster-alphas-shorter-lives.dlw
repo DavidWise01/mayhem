@@ -1,0 +1,1 @@
+{"slug": "faster-alphas-shorter-lives", "seal": "fe1fa1ea5585d0f3b3d554c9d3b03bd8457bc7d4dd18a7d2557ac8d94e6a2339", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

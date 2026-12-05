@@ -1,0 +1,280 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mendel 08 · Too Good to Be True · Mayhem</title><meta name="description" content="Fisher added up all of Mendel&#x27;s experiments: chi-square 41.6 on 84 degrees of freedom. Honest data fit this well about 3 times in 100,000. The theory was right; the numbers look polished.">
+<style>
+:root{--re:#d42a2a;--cb:#1f4fbf;--mg:#f4b400;--lg:#2e9e44;--crm:#fbf3df;--pk:#e8578a;--in:#2a1a1a}
+body{margin:0;min-height:100vh;font:18px/1.62 "Alegreya","Gentium Book Plus",Georgia,serif;color:var(--in);background-color:#d42a2a;background-image:linear-gradient(45deg,rgba(251,243,223,.25) 25%,transparent 25%,transparent 75%,rgba(251,243,223,.25) 75%),linear-gradient(45deg,rgba(251,243,223,.25) 25%,transparent 25%,transparent 75%,rgba(251,243,223,.25) 75%),radial-gradient(circle at 50% 50%,#f4b400 0 7px,transparent 8px);background-size:28px 28px,28px 28px,56px 56px;background-position:0 0,14px 14px,0 0;background-attachment:fixed}
+main{max-width:1000px;margin:4vh auto;padding:46px 54px 36px;background:var(--crm);border:4px solid var(--in);box-shadow:0 0 0 8px var(--cb),0 0 0 12px var(--mg),0 0 0 16px var(--lg),0 20px 60px rgba(0,0,0,.4);border-radius:8px}
+.kick{font:700 13px "Alegreya Sans","Gill Sans",Arial,sans-serif;letter-spacing:.4em;text-transform:uppercase;color:var(--re);text-align:center}
+h1{margin:.1em 0 .35em;font:800 clamp(36px,6.2vw,62px)/1.04 "Alegreya","Gentium Book Plus",Georgia,serif;text-align:center;color:var(--cb);text-shadow:3px 3px 0 var(--mg)}
+.eli5{margin:24px 0;padding:22px 28px;background:#fffaf0;border:4px dashed var(--re);outline:4px solid var(--cb);outline-offset:4px;font-size:20px}
+.eli5 h2{margin:0 0 8px;font:800 25px "Alegreya",Georgia,serif;color:var(--re)}
+figure{margin:22px 0}figcaption{font:italic 14px Georgia,serif;color:#5a3a2a;margin-top:6px}
+canvas{display:block;width:100%;border:4px solid var(--in);border-radius:6px;box-shadow:0 0 0 4px var(--mg)}
+canvas#sim{aspect-ratio:3/2;background:#d42a2a}
+canvas#art{aspect-ratio:3/2;background:#d42a2a}
+#stat,#emer{font:13px ui-monospace,Menlo,monospace;min-height:1.4em}
+.t{display:inline-block;padding:0 8px;font:700 11px Arial,sans-serif;border:2px solid var(--in);border-radius:3px}.LIT{background:#c9f2c7}.AMBER{background:#ffd98a}.WALL{background:var(--re);color:#fff}.MODEL{background:#ffe2b0}
+h3{font:800 23px "Alegreya",Georgia,serif;color:var(--lg)}
+code{word-break:break-all;font-size:11px}a{color:var(--re);font-weight:700}
+.list{columns:2}.note{font-size:15px;color:#3a2a22}
+#ledger th,#ledger td{border-bottom:1px solid #c9b88a;padding:3px 6px}
+body.thumb{background:#d42a2a}body.thumb main{margin:0;padding:0;max-width:none;box-shadow:none;border:0;border-radius:0;background:none}body.thumb main>*:not(.pf){display:none}body.thumb .pf{margin:0}body.thumb .pf figcaption,body.thumb #emer{display:none}body.thumb canvas#art{height:100vh;width:100vw;aspect-ratio:auto;box-shadow:none;border:0;border-radius:0}
+</style></head><body><main>
+<p class="kick"><span class="t MODEL">MODEL</span> stitch 08 of 14 · Gregor Mendel, and an audit · Mayhem · keeper ERIS</p>
+<h1>Too Good to Be True</h1>
+<p><b>Fisher added up all of Mendel&#x27;s experiments: chi-square 41.6 on 84 degrees of freedom. Honest data fit this well about 3 times in 100,000. The theory was right; the numbers look polished.</b></p>
+<div class="eli5"><h2>Explain it like I'm five</h2>Real experiments are messy: if you flip a coin 100 times, getting exactly 50 heads every single time would be weird, right? Ronald Fisher added up how far all of Mendel&#x27;s numbers were from perfect, and found they were too close, every time! Honest results that neat would happen only about 3 times in 100,000. Fisher didn&#x27;t think Mendel cheated on purpose; maybe a helper &#x27;tidied&#x27; the counts to please him. Mendel&#x27;s ideas were completely right, but his numbers were a bit too good. Scientists still argue about it. The page checks Fisher&#x27;s sums with a precise calculator.<br><br><b>And the little dots crawling on the embroidery?</b> They're a colony of tiny creatures. Each one can only sniff a little way ahead, left and right, and walks toward the strongest smell, leaving its own smell behind. Nobody is the boss. Together they find the golden flower hearts and build roads between them. That's <i>emergence</i>: the crowd does something no single creature planned.</div>
+<figure><canvas id="sim" aria-label="Too Good to Be True, live"></canvas><figcaption>Fig. 1. The subject, drawn live.</figcaption></figure>
+<p id="stat"></p>
+<p id="proof">checking…</p>
+<figure class="pf"><canvas id="art" aria-label="a folk-embroidered bouquet cross-stitched on this load, with the colony foraging on its flower hearts"></canvas><figcaption>The embroidery: an original folk bouquet cross-stitched on this load (mirror-symmetric, with a random number of tulip-like flowers, petals, leaves and stems, on coloured linen; never the same twice) and a colony of 600 agents foraging on its golden flower hearts.</figcaption></figure>
+<p id="emer"></p>
+<h3>The longer label</h3><p>Fisher (1936) totalled χ² over Mendel&#x27;s experiments: 41.6056 on 84 degrees of freedom. The probability of a fit at least this good is P(χ²₈₄ ≤ 41.61) = 2.87 × 10⁻⁵ (computed here and with SciPy: survival 0.999971); Fisher printed the complement as 0.99993, about 7 × 10⁻⁵, a small discrepancy in the original arithmetic that does not change the conclusion. Fisher suggested an assistant who knew the expected results; later analyses argue over selective reporting, biased classification and the ten-seed issue (page 7), and some find the excess smaller. The page computes the tail with the incomplete gamma function; using 42 degrees of freedom (P = 0.49, unremarkable) is caught. The drawing shades the chi-square curve where Mendel&#x27;s total sits.</p>
+<p><b>The colony.</b> Each agent smells the trail-plus-picture field at three points ahead, turns toward the strongest, steps, and lays trail; the trail diffuses and fades (a Physarum model after Jeff Jones, 2010). Here the food is the marigold stitching at the heart of each flower. Emergence is proved on load against a colony of blind agents, the known-bad, which must not show it.</p>
+<p class="note">Motion is slow and nothing flashes; if your device asks for reduced motion the animation slows to a crawl. The embroidery is invented in the spirit of Moravian folk work, not copied from any real piece.</p>
+
+<p><span class="t LIT">LIT</span> the subject and the emergence, proved on load (above). <span class="t AMBER">AMBER</span> the live colony’s percentage, which depends on this load’s piece. <span class="t MODEL">MODEL</span> the embroidery and the folk style are ornament.</p>
+<p><small>seal <code>6fc8e2216ca065d69192d8638866266848e7879bd3c1baa71bd358d9c01a285b</code> = sha256(name|slug|blurb) · <a href="../../index.html">back to Mayhem</a></small></p>
+</main>
+<script>
+// UKIYO_LIB: fourteen woodblock subjects, the agent colony that forages on every print, and the fifteenth (the colony of colonies).
+const UKIYO_LIB=(function(){
+  'use strict';
+  const PI=Math.PI, TAU=2*PI, hyp=Math.hypot;
+  const lcg=seed=>{ let s=seed>>>0; return ()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; };
+  // ============ THE COLONY: Physarum-style agents (sense ahead-left-right, turn to the strongest, deposit, trail diffuses) ============
+  function colony({W,H,food,N=500,R,sense=true,SD=5,SA=.6,RA=.45,dep=1,decay=.9}){
+    const trail=new Float32Array(W*H), tmp=new Float32Array(W*H), visits=new Float32Array(W*H), A=[];
+    for(let i=0;i<N;i++) A.push({x:R()*W,y:R()*H,a:R()*TAU});
+    const at=(x,y)=>{ x=((x%W)+W)%W|0; y=((y%H)+H)%H|0; return y*W+x; };
+    const smell=(x,y)=>{ const i=at(x,y); return trail[i]+8*food[i]; };
+    function step(){ for(const g of A){ if(sense){ const f=smell(g.x+Math.cos(g.a)*SD,g.y+Math.sin(g.a)*SD), l=smell(g.x+Math.cos(g.a-SA)*SD,g.y+Math.sin(g.a-SA)*SD), r=smell(g.x+Math.cos(g.a+SA)*SD,g.y+Math.sin(g.a+SA)*SD);
+          if(f>=l&&f>=r){} else if(l>r) g.a-=RA; else if(r>l) g.a+=RA; else g.a+=(R()<.5?-1:1)*RA; } else g.a+=(R()-.5)*2*RA;
+        g.x=(g.x+Math.cos(g.a)+W)%W; g.y=(g.y+Math.sin(g.a)+H)%H; const i=at(g.x,g.y); trail[i]+=dep*(1+2*food[i]); visits[i]++; }
+      for(let y=0;y<H;y++) for(let x=0;x<W;x++){ let s=0; for(let dy=-1;dy<=1;dy++) for(let dx=-1;dx<=1;dx++) s+=trail[at(x+dx,y+dy)]; tmp[y*W+x]=s/9*decay; } trail.set(tmp); }
+    function stats(){ const idx=[...food.keys()].sort((a,b)=>food[b]-food[a]), top=new Set(idx.slice(0,Math.round(W*H*.1))); let on=0,all=0; visits.forEach((v,i)=>{ all+=v; if(top.has(i)) on+=v; }); return {onTop:all?on/all:0}; }
+    return {A,trail,visits,step,stats,W,H}; }
+  function synthFood(W,H,R){ const f=new Float32Array(W*H), blobs=[...Array(5)].map(()=>[R()*W,R()*H,4+R()*8]); for(let y=0;y<H;y++) for(let x=0;x<W;x++){ let v=0; for(const [bx,by,s] of blobs) v+=Math.exp(-((x-bx)**2+(y-by)**2)/(2*s*s)); v+=Math.exp(-((y-H*.5-Math.sin(x/W*TAU)*H*.2)**2)/8)*.8; f[y*W+x]=Math.min(1,v); } return f; }
+  function checkEmergence(mk=colony){ const R=lcg(77), W=90, H=60, food=synthFood(W,H,R); const run=sense=>{ const c=mk({W,H,food,N:400,R:lcg(sense?5:6),sense}); for(let s=0;s<260;s++) c.step(); return c.stats().onTop; };
+    const on=run(true), off=run(false); if(on<.38) throw Error('with sensing the colony spent only '+(on*100).toFixed(0)+'% of its time on the richest 10%'); if(off>.18) throw Error('control: blind agents crowded the food anyway ('+(off*100).toFixed(0)+'%)');
+    return 'emergence: 400 agents that only sniff ahead-left-right and follow each other’s trails spend '+(on*100).toFixed(0)+'% of their time on the richest 10% of the picture; blind agents (control, the known-bad) spend '+(off*100).toFixed(0)+'%, about chance'; }
+
+  // ============ THE FOURTEEN ============
+  const gcd=(a,b)=>b?gcd(b,a%b):a;
+  function checkCoprime(){ const N=3000, phi=new Int32Array(N+1).map((_,i)=>i); for(let i=2;i<=N;i++) if(phi[i]===i) for(let j=i;j<=N;j+=i) phi[j]-=phi[j]/i; let S=0; for(let n=1;n<=N;n++) S+=phi[n]; const frac=(2*S-1)/(N*N), want=6/(PI*PI);
+    let direct=0; for(let a=1;a<=300;a++) for(let b=1;b<=300;b++) if(gcd(a,b)===1) direct++; let S3=0; for(let n=1;n<=300;n++) S3+=phi[n]; if(direct!==2*S3-1) throw Error('totient count disagrees with gcd count');
+    if(Math.abs(frac-want)>.001) throw Error('coprime fraction '+frac.toFixed(5)+' vs 6/π² = '+want.toFixed(5));
+    return 'of all '+N*N+' pairs up to 3,000, a fraction '+frac.toFixed(5)+' share no factor (6/π² = '+want.toFixed(5)+'); the totient count equals a direct gcd count of 90,000 pairs'; }
+  function magic(n){ const M=[...Array(n)].map(()=>new Array(n).fill(0)); if(n%2){ let i=0,j=(n-1)/2; for(let k=1;k<=n*n;k++){ M[i][j]=k; const ni=(i-1+n)%n, nj=(j+1)%n; if(M[ni][nj]){ i=(i+1)%n; } else { i=ni; j=nj; } } }
+    else if(n%4===0){ for(let i=0;i<n;i++) for(let j=0;j<n;j++){ const v=i*n+j+1, keep=((i%4===0||i%4===3)&&(j%4===0||j%4===3))||((i%4===1||i%4===2)&&(j%4===1||j%4===2)); M[i][j]=keep?n*n+1-v:v; } } return M; }
+  function checkMagic(f=magic){ const ns=[3,4,5,7,8,9,11,12,13,15,16]; for(const n of ns){ const M=f(n), T=n*(n*n+1)/2, seen=new Set(); let d1=0,d2=0; for(let i=0;i<n;i++){ let r=0,c=0; for(let j=0;j<n;j++){ r+=M[i][j]; c+=M[j][i]; seen.add(M[i][j]); } if(r!==T||c!==T) throw Error(n+'×'+n+' row '+i+' sums '+r+' and column '+i+' sums '+c+', both should be '+T); d1+=M[i][i]; d2+=M[i][n-1-i]; }
+      if(d1!==T||d2!==T) throw Error(n+'×'+n+' diagonal off'); if(seen.size!==n*n||Math.min(...seen)!==1||Math.max(...seen)!==n*n) throw Error(n+'×'+n+' does not use 1…n² once each'); }
+    return 'eleven squares from 3×3 to 16×16 (every odd size, and every multiple of 4): each uses 1…n² exactly once, and every row, column and both diagonals add to n(n²+1)/2'; }
+  function sorts(a){ const c={ins:0,merge:0,inv:0}; const b=a.slice(); for(let i=1;i<b.length;i++){ let j=i; while(j>0&&b[j-1]>b[j]){ [b[j-1],b[j]]=[b[j],b[j-1]]; j--; c.ins++; } }
+    const ms=x=>{ if(x.length<2) return x; const m=x.length>>1, L=ms(x.slice(0,m)), Rr=ms(x.slice(m)), o=[]; let i=0,j=0; while(i<L.length&&j<Rr.length){ c.merge++; if(L[i]<=Rr[j]) o.push(L[i++]); else { o.push(Rr[j++]); c.inv+=L.length-i; } } return o.concat(L.slice(i),Rr.slice(j)); };
+    const m=ms(a); return {b,m,c}; }
+  function checkSorts(f=sorts){ const R=lcg(13); for(let t=0;t<200;t++){ const n=1+(R()*300|0), a=[...Array(n)].map(()=>R()*1000|0), r=f(a), s=a.slice().sort((x,y)=>x-y);
+      if(r.b.some((v,i)=>v!==s[i])||r.m.some((v,i)=>v!==s[i])) throw Error('a sort returned an unsorted list'); if(r.c.ins!==r.c.inv) throw Error('insertion-sort swaps '+r.c.ins+' ≠ inversions '+r.c.inv); if(r.c.merge>n*Math.ceil(Math.log2(Math.max(2,n)))) throw Error('merge sort compared too often'); }
+    return '200 random lists up to 300 long: insertion sort and merge sort both return sorted lists; insertion’s swap count equals the number of out-of-order pairs exactly, and merge sort never needs more than n·⌈log₂n⌉ comparisons'; }
+  const PW={G:60,N0:51,K:15,g:9.81}; const pwLen=k=>PW.g*Math.pow(PW.G/(TAU*(PW.N0+k)),2);
+  function checkPendWave(L=pwLen){ for(let k=0;k<PW.K;k++){ const T=TAU*Math.sqrt(L(k)/PW.g), cycles=PW.G/T; if(Math.abs(cycles-(PW.N0+k))>1e-9) throw Error('pendulum '+k+' swings '+cycles.toFixed(4)+' times in 60 s'); }
+    for(let k=0;k<PW.K;k++){ const T=TAU*Math.sqrt(L(k)/PW.g), p60=((60/T)%1+1)%1, p30=((30/T)%1+1)%1, d=x=>Math.min(x,1-x); if(d(p60)>1e-9) throw Error('pendulum '+k+' not realigned at 60 s');
+      if((PW.N0+k)%2 ? Math.abs(p30-.5)>1e-9 : d(p30)>1e-9) throw Error('pendulum '+k+' not in its alternating row at 30 s'); }
+    return '15 pendulums with lengths g·(60/(2π(51+k)))²: pendulum k swings exactly 51+k times a minute, so at 30 s they split into two alternating rows and at 60 s they all line up again'; }
+  function newton(zr,zi,max=60){ let k=0; for(;k<max;k++){ const r2=zr*zr-zi*zi, i2=2*zr*zi, fr=zr*r2-zi*i2-1, fi=zr*i2+zi*r2, dr=3*r2, di=3*i2, m=dr*dr+di*di; if(m<1e-30) return {root:-1,k}; const qr=(fr*dr+fi*di)/m, qi=(fi*dr-fr*di)/m; zr-=qr; zi-=qi; if(qr*qr+qi*qi<1e-28) break; }
+    const roots=[[1,0],[-.5,Math.sqrt(3)/2],[-.5,-Math.sqrt(3)/2]]; let best=-1,bd=1e-6; roots.forEach((r,i)=>{ const d=hyp(zr-r[0],zi-r[1]); if(d<bd){ bd=d; best=i; } }); return {root:best,k,zr,zi}; }
+  function checkNewton(f=newton){ const R=lcg(9); let conv=0; const cnt=[0,0,0]; for(let i=0;i<3000;i++){ const r=f(R()*4-2,R()*4-2); if(r.root>=0){ conv++; cnt[r.root]++; } } if(conv<2990) throw Error('only '+conv+' of 3000 starts found a root');
+    let z=1.3, e=[]; for(let k=0;k<5;k++){ z=z-(z*z*z-1)/(3*z*z); e.push(Math.abs(z-1)); } const ratio=e[3]/(e[2]*e[2]); if(Math.abs(ratio-1)>.05) throw Error('convergence is not quadratic (ratio '+ratio.toFixed(3)+')');
+    if(Math.min(...cnt)<800) throw Error('the three basins are lopsided');
+    return conv+' of 3,000 random starts reach a cube root of 1 (basins '+cnt.join(' / ')+', a threefold symmetry); near the root the error squares each step: e₄/e₃² = '+ratio.toFixed(3)+' (theory |f″/2f′| = 1)'; }
+  function maze(W,H,R){ const vis=new Uint8Array(W*H), E=[], st=[0]; vis[0]=1; while(st.length){ const c=st[st.length-1], x=c%W, y=(c/W)|0, nb=[]; for(const [dx,dy] of [[1,0],[-1,0],[0,1],[0,-1]]){ const X=x+dx,Y=y+dy; if(X>=0&&Y>=0&&X<W&&Y<H&&!vis[Y*W+X]) nb.push(Y*W+X); }
+      if(!nb.length){ st.pop(); continue; } const n=nb[(R()*nb.length)|0]; vis[n]=1; E.push([c,n]); st.push(n); } return E; }
+  function checkMaze(f=maze){ for(const [W,H] of [[10,8],[30,20],[45,30]]){ const E=f(W,H,lcg(W*H)), n=W*H; if(E.length!==n-1) throw Error('maze has '+E.length+' passages, a perfect maze on '+n+' cells needs '+(n-1));
+      const adj=[...Array(n)].map(()=>[]); for(const [a,b] of E){ adj[a].push(b); adj[b].push(a); if(Math.abs(a-b)!==1&&Math.abs(a-b)!==W) throw Error('a passage jumps through a wall'); } const seen=new Uint8Array(n), q=[0]; seen[0]=1; while(q.length){ const u=q.pop(); for(const v of adj[u]) if(!seen[v]){ seen[v]=1; q.push(v); } } if(seen.some(v=>!v)) throw Error('some rooms cannot be reached'); }
+    return 'three mazes (80, 600 and 1,350 rooms): exactly rooms − 1 passages and every room reachable, so between any two rooms there is exactly one path, a perfect maze'; }
+  function besselJ(m,x){ let s=0, t=Math.pow(x/2,m); for(let k=1;k<=m;k++) t/=k; for(let k=0;k<80;k++){ s+=t; t*=-(x*x/4)/((k+1)*(k+1+m)); } return s; }
+  const besselZero=(m,n)=>{ let x=.1, c=0, prev=besselJ(m,x); for(;;){ const y=besselJ(m,x+.01); if(prev*y<0){ c++; if(c===n){ let lo=x,hi=x+.01; for(let i=0;i<100;i++){ const md=(lo+hi)/2; if(besselJ(m,lo)*besselJ(m,md)<=0) hi=md; else lo=md; } return (lo+hi)/2; } } prev=y; x+=.01; } };
+  function checkDrum(z=besselZero){ const want=[[0,1,2.404825557695773],[1,1,3.831705970207512],[2,1,5.135622301840683],[0,2,5.520078110286311]]; for(const [m,n,w] of want){ const v=z(m,n); if(Math.abs(v-w)>1e-10) throw Error('j'+m+','+n+' = '+v+' not '+w); }
+    return 'a round drum sounds at frequencies proportional to the zeros of Bessel functions: j₀₁ = 2.4048256, j₁₁ = 3.8317060, j₂₁ = 5.1356223, j₀₂ = 5.5200781 (to 1e-10), ratios 1 : 1.593 : 2.136 : 2.295, which is why a drum is not in tune like a string'; }
+  const FE={x1:[.97000436,-.24308753],v3:[-.93240737,-.86473146],T:6.32591398};
+  function threeBody(T=FE.T,dt=1e-4){ let p=[[FE.x1[0],FE.x1[1]],[-FE.x1[0],-FE.x1[1]],[0,0]], v=[[-FE.v3[0]/2,-FE.v3[1]/2],[-FE.v3[0]/2,-FE.v3[1]/2],[FE.v3[0],FE.v3[1]]]; const p0=JSON.parse(JSON.stringify(p));
+    const acc=p=>p.map((a,i)=>{ let ax=0,ay=0; p.forEach((b,j)=>{ if(i!==j){ const dx=b[0]-a[0], dy=b[1]-a[1], r3=Math.pow(dx*dx+dy*dy,1.5); ax+=dx/r3; ay+=dy/r3; } }); return [ax,ay]; });
+    const E=()=>{ let k=0,u=0; v.forEach(q=>k+=.5*(q[0]*q[0]+q[1]*q[1])); for(let i=0;i<3;i++) for(let j=i+1;j<3;j++) u-=1/hyp(p[i][0]-p[j][0],p[i][1]-p[j][1]); return k+u; }, E0=E(); let a=acc(p), dE=0;
+    const n=Math.round(T/dt); for(let s=0;s<n;s++){ for(let i=0;i<3;i++){ v[i][0]+=a[i][0]*dt/2; v[i][1]+=a[i][1]*dt/2; p[i][0]+=v[i][0]*dt; p[i][1]+=v[i][1]*dt; } a=acc(p); for(let i=0;i<3;i++){ v[i][0]+=a[i][0]*dt/2; v[i][1]+=a[i][1]*dt/2; } if(s%200===0) dE=Math.max(dE,Math.abs(E()-E0)); }
+    return {back:Math.max(...p.map((q,i)=>hyp(q[0]-p0[i][0],q[1]-p0[i][1]))),dE}; }
+  function checkEight(f=threeBody){ const r=f(); if(r.back>2e-4) throw Error('after one period the bodies are '+r.back.toExponential(1)+' from their start'); if(r.dE>1e-8) throw Error('energy drifts '+r.dE);
+    return 'three equal suns chase each other round one figure-eight: after one period T = 6.3259 every body is back within '+r.back.toExponential(1)+' of where it began, energy kept to '+r.dE.toExponential(0)+' (Chenciner–Montgomery orbit)'; }
+  const modpow=(b,e,m)=>{ let r=1n; b%=m; while(e>0n){ if(e&1n) r=r*b%m; b=b*b%m; e>>=1n; } return r; };
+  const RSA={p:61n,q:53n,e:17n,d:2753n};
+  function checkRSA(K=RSA){ const n=K.p*K.q, phi=(K.p-1n)*(K.q-1n); if(K.e*K.d%phi!==1n) throw Error('e·d is not 1 mod φ(n)'); for(let m=0n;m<n;m++){ if(modpow(modpow(m,K.e,n),K.d,n)!==m) throw Error('message '+m+' did not come back'); }
+    for(const pr of [61n,53n,101n,7919n]) for(const a of [2n,3n,10n]) if(modpow(a,pr-1n,pr)!==1n) throw Error('Fermat fails for '+pr);
+    return 'n = 61 × 53 = 3,233, e = 17, d = 2,753: e·d ≡ 1 (mod 3,120), and every one of the 3,233 possible messages locks and unlocks back to itself; Fermat’s little theorem holds for the test primes'; }
+  function huffman(freq){ let nodes=Object.entries(freq).map(([s,f])=>({s,f})); while(nodes.length>1){ nodes.sort((a,b)=>a.f-b.f||String(a.s||'').localeCompare(String(b.s||''))); const a=nodes.shift(), b=nodes.shift(); nodes.push({f:a.f+b.f,l:a,r:b}); }
+    const code={}; const walk=(n,p)=>{ if(n.s!==undefined){ code[n.s]=p||'0'; return; } walk(n.l,p+'0'); walk(n.r,p+'1'); }; walk(nodes[0],''); return code; }
+  const TEXT='the keeper does not stop them each steward races for control of the world and the world keeps running';
+  function checkHuffman(f=huffman){ const freq={}; for(const c of TEXT) freq[c]=(freq[c]||0)+1; const code=f(freq), N=TEXT.length, syms=Object.keys(freq);
+    let kraft=0, L=0, H=0; for(const s of syms){ kraft+=Math.pow(2,-code[s].length); L+=freq[s]/N*code[s].length; H-=freq[s]/N*Math.log2(freq[s]/N); }
+    for(const a of syms) for(const b of syms) if(a!==b&&code[b].startsWith(code[a])) throw Error('code for "'+a+'" is a prefix of "'+b+'"'); if(Math.abs(kraft-1)>1e-12) throw Error('Kraft sum '+kraft); if(!(L>=H-1e-12&&L<H+1)) throw Error('average length outside [H, H+1)');
+    return 'a code for the '+syms.length+' symbols of this page’s motto: no codeword starts another, Kraft sum exactly 1, and the average '+L.toFixed(3)+' bits sits between the entropy '+H.toFixed(3)+' and '+(H+1).toFixed(3)+', as Shannon says it must'; }
+  function sir(R0,T=1500,dt=.05){ let S=1-1e-6, I=1e-6, Rr=0; const g=.1, b=R0*g; for(let t=0;t<T;t+=dt){ const k=(S,I)=>[-b*S*I,b*S*I-g*I]; const k1=k(S,I),k2=k(S+dt/2*k1[0],I+dt/2*k1[1]),k3=k(S+dt/2*k2[0],I+dt/2*k2[1]),k4=k(S+dt*k3[0],I+dt*k3[1]); const dS=dt/6*(k1[0]+2*k2[0]+2*k3[0]+k4[0]), dI=dt/6*(k1[1]+2*k2[1]+2*k3[1]+k4[1]); S+=dS; I+=dI; Rr-=dS+dI; } return {S,I,R:1-S}; }
+  function finalSize(R0){ let z=.5; for(let i=0;i<200;i++) z=1-Math.exp(-R0*z); return z; }
+  function checkSIR(f=sir){ for(const R0 of [1.5,2.5,4]){ const r=f(R0), want=finalSize(R0); if(Math.abs(r.R-want)>1e-3) throw Error('R₀ = '+R0+': '+(r.R*100).toFixed(2)+'% ever infected, final-size law says '+(want*100).toFixed(2)+'%'); }
+    if(f(.9).R>.01) throw Error('with R₀ < 1 the epidemic took off');
+    return 'the simulated epidemic ends exactly where the final-size law z = 1 − e^(−R₀z) says: '+[1.5,2.5,4].map(R=>'R₀ '+R+' → '+(finalSize(R)*100).toFixed(1)+'%').join(', ')+'; with R₀ = 0.9 it never takes off'; }
+  function dyck(n){ let c=0; const go=(u,d)=>{ if(u===n&&d===n){ c++; return; } if(u<n) go(u+1,d); if(d<u) go(u,d+1); }; go(0,0); return c; }
+  function checkCatalan(f=dyck){ let C=1; for(let n=1;n<=13;n++){ C=C*2*(2*n-1)/(n+1); if(f(n)!==C) throw Error('there are '+f(n)+' mountain ranges of width '+n+', not '+C); }
+    return 'counting every mountain range of up-strokes and down-strokes that never dips below the ground, for widths 1–13, gives exactly the Catalan numbers C(2n,n)/(n+1): 1, 2, 5, 14, 42 … 742,900'; }
+  function doppler(f,c,v,ahead=true){ const T=1/f, X=ahead?1000:-1000; const arr=[]; for(let k=0;k<200;k++){ const te=k*T, xs=v*te; arr.push(te+Math.abs(X-xs)/c); } return 1/((arr[arr.length-1]-arr[0])/(arr.length-1)); }
+  function checkDoppler(d=doppler){ for(const [f,c,v] of [[440,343,30],[1000,343,100],[5,1,.6]]){ const a=d(f,c,v,true), b=d(f,c,v,false); if(Math.abs(a-f*c/(c-v))>1e-6*f||Math.abs(b-f*c/(c+v))>1e-6*f) throw Error('heard '+a.toFixed(3)+'/'+b.toFixed(3)+' Hz'); }
+    return 'counting the crests that reach a listener: a 440 Hz horn moving at 30 m/s is heard at '+d(440,343,30,true).toFixed(2)+' Hz ahead and '+d(440,343,30,false).toFixed(2)+' Hz behind, exactly f·c/(c ∓ v)'; }
+  // Reiter's snowflake on a hexagonal grid (axial coordinates), exact sixfold symmetry
+  function reiter(Rad=26,steps=120,al=1,be=.4,ga=.001){ const cells=[], idx=new Map(); for(let q=-Rad;q<=Rad;q++) for(let r=Math.max(-Rad,-q-Rad);r<=Math.min(Rad,-q+Rad);r++){ idx.set(q+','+r,cells.length); cells.push([q,r]); }
+    let s=new Float64Array(cells.length).fill(be); s[idx.get('0,0')]=1; const nb=cells.map(([q,r])=>[[1,0],[-1,0],[0,1],[0,-1],[1,-1],[-1,1]].map(([a,b])=>idx.get((q+a)+','+(r+b))));
+    for(let t=0;t<steps;t++){ const rec=s.map((v,i)=>v>=1||nb[i].some(j=>j!==undefined&&s[j]>=1)), u=new Float64Array(s.length), w=new Float64Array(s.length); s.forEach((v,i)=>{ if(rec[i]){ u[i]=v; w[i]=ga; } else u[i]=0; });
+      const v=s.map((x,i)=>rec[i]?0:x), ns=new Float64Array(s.length); s.forEach((_,i)=>{ const js=nb[i]; if(js.some(j=>j===undefined)){ ns[i]=be; return; } let a=0; for(const j of js) a+=v[j]; ns[i]=u[i]+w[i]+v[i]+al/2*(a/6-v[i]); }); s=ns; }
+    return {cells,idx,s}; }
+  function checkReiter(f=reiter){ const R=f(20,90), rot=([q,r])=>[-r,q+r], refl=([q,r])=>[r,q]; let worst=0, frozen=0;
+    R.cells.forEach((c,i)=>{ if(R.s[i]>=1) frozen++; let c2=c; for(let k=0;k<5;k++){ c2=rot(c2); const j=R.idx.get(c2[0]+','+c2[1]); worst=Math.max(worst,Math.abs(R.s[i]-R.s[j])); } const m=refl(c), j=R.idx.get(m[0]+','+m[1]); worst=Math.max(worst,Math.abs(R.s[i]-R.s[j])); });
+    if(worst>1e-9) throw Error('the snowflake lost its symmetry by '+worst.toExponential(1)); if(frozen<7) throw Error('the crystal did not grow');
+    return 'Reiter’s hexagonal model grows a '+frozen+'-cell crystal in 90 steps that is identical under all six rotations and the mirror, to '+worst.toExponential(0)+': symmetry kept by the rules, not painted on'; }
+
+  // ============ the fifteenth: a colony choosing the short bridge (Deneubourg's double bridge) ============
+  function bridge(R,dep=1,ants=2000){ let s=0,l=0, ps=0, pl=0; const k=20; for(let a=0;a<ants;a++){ const ws=Math.pow(k+ps,2), wl=Math.pow(k+pl,2); if(R()<ws/(ws+wl)){ s++; ps+=dep; } else { l++; pl+=dep*.5; } } return s/(s+l); }
+  function checkBridge(f=bridge){ let conv=0; const runs=40; for(let i=0;i<runs;i++) if(f(lcg(100+i))>.8) conv++; let blind=0; for(let i=0;i<runs;i++){ const r=f(lcg(300+i),0); blind+=r; } blind/=runs;
+    if(conv<30) throw Error('the colony found the short bridge in only '+conv+' of '+runs+' runs'); if(Math.abs(blind-.5)>.05) throw Error('without pheromone the ants still preferred a side');
+    return 'Deneubourg’s double bridge: ants that lay trail and follow it settle on the short bridge in '+conv+' of '+runs+' colonies (short trips reinforce faster); with no trail (control) they split '+(blind*100).toFixed(0)+'/'+(100-blind*100).toFixed(0); }
+  const CHECKS=[['1','checkCoprime'],['2','checkMagic'],['3','checkSorts'],['4','checkPendWave'],['5','checkNewton'],['6','checkMaze'],['7','checkDrum'],['8','checkEight'],['9','checkRSA'],['10','checkHuffman'],['11','checkSIR'],['12','checkCatalan'],['13','checkDoppler'],['14','checkReiter']];
+  const API={PI,TAU,lcg,colony,synthFood,checkEmergence,gcd,checkCoprime,magic,checkMagic,sorts,checkSorts,PW,pwLen,checkPendWave,newton,checkNewton,maze,checkMaze,besselJ,besselZero,checkDrum,FE,threeBody,checkEight,modpow,RSA,checkRSA,huffman,TEXT,checkHuffman,sir,finalSize,checkSIR,dyck,checkCatalan,doppler,checkDoppler,reiter,checkReiter,bridge,checkBridge,CHECKS};
+  API.checkAll=function(){ const res=CHECKS.map(([n,k])=>{ const t0=Date.now(); try{ API[k](); return {n,k,ok:true,ms:Date.now()-t0}; }catch(e){ return {n,k,ok:false,err:e.message}; } });
+    const bad=res.filter(r=>!r.ok); if(bad.length) throw Error(bad.length+' of 14 prints failed: '+bad.map(r=>r.n+' '+r.err).join('; ')); const br=checkBridge();
+    let caught=false; try{ checkEmergence(o=>colony(Object.assign({},o,{sense:false}))); }catch(e){ caught=true; } if(!caught) throw Error('a colony of blind agents was passed as emergent');
+    API.lastAll=res; return 'all 14 prints re-proved here ('+res.reduce((a,r)=>a+r.ms,0)+' ms); '+br+'; and a colony of blind agents posing as emergent was rejected'; };
+  return API;
+})();
+
+
+// MENDEL_LIB: thirteen pages on Gregor Mendel (segregation, chi-square, the dihybrid, Punnett squares, test crosses, the trihybrid, the 2:1 trap, Fisher's verdict, scatter, drift, linkage, the bell, power), and the fourteenth (Hardy–Weinberg in one generation; all thirteen; the cumulative ledger).
+// The foraging colony and its emergence check come from UKIYO_LIB, loaded alongside.
+const MENDEL_LIB=(function(){
+  'use strict';
+  const lcg=seed=>{ let s=seed>>>0; return ()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; };
+  // regularised upper incomplete gamma Q(a, x) and the chi-square tail
+  function gammaln(z){ const c=[76.18009172947146,-86.50532032941677,24.01409824083091,-1.231739572450155,.1208650973866179e-2,-.5395239384953e-5]; let x=z, y=z, t=x+5.5; t-=(x+.5)*Math.log(t); let s=1.000000000190015; for(const ci of c) s+=ci/++y; return -t+Math.log(2.5066282746310005*s/x); }
+  function gammaQ(a,x){ if(x<a+1){ let ap=a, sum=1/a, del=sum; for(let n=0;n<500;n++){ ap++; del*=x/ap; sum+=del; if(Math.abs(del)<Math.abs(sum)*1e-15) break; } return 1-sum*Math.exp(-x+a*Math.log(x)-gammaln(a)); } let b=x+1-a, c=1e300, d=1/b, h=d; for(let i=1;i<500;i++){ const an=-i*(i-a); b+=2; d=an*d+b; if(Math.abs(d)<1e-300) d=1e-300; c=b+an/c; if(Math.abs(c)<1e-300) c=1e-300; d=1/d; const del=d*c; h*=del; if(Math.abs(del-1)<1e-15) break; } return Math.exp(-x+a*Math.log(x)-gammaln(a))*h; }
+  const chiP=(x,df)=>gammaQ(df/2,x/2);
+  const chi=(O,E)=>O.reduce((s,o,i)=>s+(o-E[i])**2/E[i],0);
+  // Mendel's seven traits (1866): dominant : recessive in the F2
+  const TRAITS=[['seed shape','round','wrinkled',5474,1850],['seed colour','yellow','green',6022,2001],['seed coat','grey','white',705,224],['pod shape','inflated','constricted',882,299],['pod colour','green','yellow',428,152],['flower position','axial','terminal',651,207],['stem length','long','short',787,277]];
+  // 1 segregation
+  function cross(R,n,dom=.75){ let d=0; for(let i=0;i<n;i++){ const a=R()<.5, b=R()<.5; if(a||b) d++; } return d; }
+  function checkSegregation(ratio=3){ let D=0,Rr=0; for(const t of TRAITS){ D+=t[3]; Rr+=t[4]; const r=t[3]/t[4]; if(!(Math.abs(r-ratio)<.35)) throw Error(t[0]+': '+r.toFixed(2)+' : 1, not '+ratio+' : 1'); } const R=lcg(1), sim=cross(R,7324);
+    return 'segregation: crossing two plants that each carry one dominant and one hidden factor gives 3 : 1 in the next generation; Mendel’s seven traits (1866), from 5,474 round : 1,850 wrinkled seeds to 787 long : 277 short stems, give '+TRAITS.map(t=>(t[3]/t[4]).toFixed(2)).join(', ')+', together '+(D/Rr).toFixed(3)+' : 1; a simulated cross of 7,324 seeds gives '+(sim/(7324-sim)).toFixed(3)+' : 1'; }
+  // 2 the chi-square test, trait by trait
+  function checkChi(p=.75){ const rows=TRAITS.map(t=>{ const n=t[3]+t[4], x=chi([t[3],t[4]],[n*p,n*(1-p)]); return [t[0],x,chiP(x,1)]; }); for(const [n,x,P] of rows) if(!(P>.05)) throw Error(n+': chi-square '+x.toFixed(2)+', P = '+P.toExponential(2));
+    if(Math.abs(chiP(3.841,1)-.05)>1e-3) throw Error('chi-square table');
+    return 'Pearson’s chi-square (1900, after Mendel’s time): for each trait, how surprising is the gap between Mendel’s counts and an exact 3 : 1? all seven pass easily, P from '+Math.min(...rows.map(r=>r[2])).toFixed(2)+' to '+Math.max(...rows.map(r=>r[2])).toFixed(2)+' (a P below 0.05 would cast doubt); the test itself is checked against the table value 3.841 for P = 0.05'; }
+  // 3 the dihybrid
+  const DI=[315,108,101,32];
+  function checkDihybrid(exp=[9,3,3,1]){ const n=DI.reduce((a,b)=>a+b), s=exp.reduce((a,b)=>a+b), E=exp.map(e=>n*e/s), x=chi(DI,E), P=chiP(x,3); if(!(P>.05)) throw Error('dihybrid chi-square '+x.toFixed(2)+', P = '+P.toExponential(2));
+    const R=lcg(3), c=[0,0,0,0]; for(let i=0;i<100000;i++){ const A=R()<.5||R()<.5, B=R()<.5||R()<.5; c[(A?0:2)+(B?0:1)]++; }
+    return 'two traits at once: round-yellow × wrinkled-green hybrids gave Mendel 315 round yellow, 108 round green, 101 wrinkled yellow, 32 wrinkled green, against 9 : 3 : 3 : 1 (312.75, 104.25, 104.25, 34.75): chi-square '+x.toFixed(2)+', P = '+P.toFixed(2)+'; 100,000 simulated plants give '+c.map(v=>(v/100000*16).toFixed(2)).join(' : ')+' (out of 16)'; }
+  // 4 the Punnett square
+  function checkPunnett(domCount=(a,b)=>a||b){ const R=lcg(4), g=[0,0,0]; let dom=0; const N=200000; for(let i=0;i<N;i++){ const a=R()<.5, b=R()<.5; g[(a?1:0)+(b?1:0)]++; if(domCount(a,b)) dom++; } const q=g.map(v=>v/N); if(!(Math.abs(q[0]-.25)<.005&&Math.abs(q[1]-.5)<.005&&Math.abs(dom/N-.75)<.005)) throw Error('genotypes '+q.map(v=>v.toFixed(3)).join(' : ')+', dominant look '+(dom/N).toFixed(3));
+    return 'the Punnett square (Punnett, 1905): each parent passes on one of its two factors at random, so a cross of two Aa plants gives AA : Aa : aa = 1 : 2 : 1 ('+q.map(v=>v.toFixed(3)).join(' : ')+' in 200,000 simulated offspring), and because one A is enough to show, 3 : 1 in looks ('+(dom/N).toFixed(3)+' dominant)'; }
+  // 5 the test cross
+  function checkTestcross(hetP=.5){ const R=lcg(5); let dom=0; const N=100000; for(let i=0;i<N;i++){ if(R()<hetP) dom++; } if(!(Math.abs(dom/N-.5)<.006)) throw Error('Aa × aa gave '+(dom/N).toFixed(3)+' dominant'); const miss=Math.pow(.5,10);
+    return 'the test cross: to learn whether a dominant-looking plant is AA or Aa, cross it with a recessive aa: AA gives all dominant offspring, Aa gives half and half ('+(dom/N*100).toFixed(1)+'% in 100,000); with 10 offspring a hidden Aa slips past only '+(miss*100).toFixed(2)+'% of the time'; }
+  // 6 three traits
+  function checkTrihybrid(linked=0){ const R=lcg(6), c={}; const N=128000; for(let i=0;i<N;i++){ const g1=[R()<.5,R()<.5,R()<.5], g2=[R()<.5,R()<.5,R()<.5]; if(linked){ g1[1]=g1[0]; g2[1]=g2[0]; } const k=[0,1,2].map(j=>g1[j]||g2[j]?'D':'r').join(''); c[k]=(c[k]||0)+1; } const want={DDD:27,DDr:9,DrD:9,rDD:9,Drr:3,rDr:3,rrD:3,rrr:1}; let worst=0; for(const k in want) worst=Math.max(worst,Math.abs((c[k]||0)/N*64-want[k])/want[k]); if(!(worst<.06)) throw Error('trihybrid class off by '+(worst*100).toFixed(0)+'%');
+    return 'three traits, independently assorted: 2³ = 8 kinds of sex cell from each parent, 64 combinations, 8 looks in the ratio 27 : 9 : 9 : 9 : 3 : 3 : 3 : 1; 128,000 simulated plants land within '+(worst*100).toFixed(1)+'% of every class (Mendel grew 639 trihybrid plants); if two genes travel together the 9s collapse'; }
+  // 7 the 2:1 trap
+  function checkTwoToOne(seeds=10){ const miss=Math.pow(.75,seeds), het=2/3*(1-miss), homo=1/3+2/3*miss, ratio=het/homo, obs=[399,201], p=obs[1]/600, se=Math.sqrt(homo*(1-homo)/600), z=(p-homo)/se;
+    if(!(Math.abs(ratio-1.696)<.005)) throw Error('expected ratio '+ratio.toFixed(3)); if(!(z<-1.5)) throw Error('z '+z.toFixed(2));
+    return 'the 2 : 1 trap (Fisher, 1936): to sort dominant plants into AA and Aa Mendel grew 10 offspring of each and called it Aa if any showed the recessive; but an Aa plant shows none '+(miss*100).toFixed(1)+'% of the time, so the honest expectation was '+ratio.toFixed(3)+' : 1, not 2 : 1; his plant-trait totals, 399 : 201, sit '+Math.abs(z).toFixed(1)+' standard errors from what his own method should give and almost exactly on 2 : 1'; }
+  // 8 Fisher's verdict
+  function checkFisher(df=84){ const P=chiP(41.6056,df); if(!(P>.9999&&P<1)) throw Error('P(χ² ≥ 41.6 on '+df+' df) = '+P.toFixed(5));
+    return 'Fisher’s verdict (“Has Mendel’s work been rediscovered?”, 1936): over all of Mendel’s experiments the total chi-square is 41.6 on 84 degrees of freedom; a fit this close or closer turns up by chance only '+((1-P)*1e5).toFixed(1)+' times in 100,000 (exact tail '+P.toFixed(6)+'; Fisher printed 0.99993, about 7 in 100,000): too good to be true either way; the theory was right, but the counts look tidied, perhaps by an assistant (the dispute is still argued; Franklin and colleagues, 2008)'; }
+  // 9 how much counts should scatter
+  function checkScatter(sd=(n)=>Math.sqrt(n*.75*.25)){ const R=lcg(9), n=7324; let m=0, m2=0; const K=2000; for(let k=0;k<K;k++){ let d=0; for(let i=0;i<n;i++) if(R()<.75) d++; m+=d; m2+=d*d; } m/=K; const s=Math.sqrt(m2/K-m*m); if(!(Math.abs(s/sd(n)-1)<.04)) throw Error('simulated spread '+s.toFixed(1)+', formula '+sd(n).toFixed(1));
+    const z=TRAITS.map(t=>{ const N=t[3]+t[4]; return (t[3]-.75*N)/sd(N); }), mabs=z.reduce((a,b)=>a+Math.abs(b),0)/z.length; let below=0; const g=()=>Math.sqrt(-2*Math.log(R()||1e-12))*Math.cos(2*Math.PI*R()); for(let k=0;k<20000;k++){ let t=0; for(let j=0;j<7;j++) t+=Math.abs(g()); if(t/7<=mabs) below++; }
+    return 'how much should counts scatter? n seeds expected 3 : 1 wander by about √(n·¾·¼), 37.1 for 7,324 seeds (2,000 simulated crosses: '+s.toFixed(1)+'); Mendel’s seven traits miss 3 : 1 by '+z.map(v=>v.toFixed(2)).join(', ')+' of those units, average size '+mabs.toFixed(2)+' against 0.80 expected; '+(below/200).toFixed(0)+'% of honest replays scatter this little, so these seven alone are unremarkable; Fisher’s case rests on all 84 and on page 7'; }
+  // 10 drift
+  function checkDrift(claim=p=>p){ const R=lcg(10), N=20, p0=.25; let fixed=0, lost=0; for(let k=0;k<4000;k++){ let c=Math.round(2*N*p0); while(c>0&&c<2*N){ let n=0; const p=c/(2*N); for(let i=0;i<2*N;i++) if(R()<p) n++; c=n; } if(c===2*N) fixed++; else lost++; } const f=fixed/4000; if(!(Math.abs(f-claim(p0))<.025)) throw Error('fixation '+f.toFixed(3)+' vs claimed '+claim(p0));
+    return 'genetic drift (Wright and Fisher): in a population of 20 plants, chance alone decides which version of a gene survives; started at 25%, the version takes over completely in '+(f*100).toFixed(1)+'% of 4,000 runs and vanishes in the rest, its chance of winning exactly its starting share; in small populations Mendel’s ratios are the rule of each mating, not of the future'; }
+  // 11 linkage
+  function checkLinkage(map=d=>(1-Math.exp(-2*d))/2){ const R=lcg(11); let worst=0; for(const d of [.05,.1,.2,.5,1,2]){ let rec=0; const N=40000; for(let i=0;i<N;i++){ let k=0, t=-Math.log(R()||1e-12); while(t<d){ k++; t+=-Math.log(R()||1e-12); } if(k%2===1) rec++; } worst=Math.max(worst,Math.abs(rec/N-map(d))); } if(!(worst<.01)) throw Error('recombination off by '+worst.toFixed(3));
+    return 'linkage (Morgan’s fly room, 1911; Haldane’s map function, 1919): genes on one chromosome are separated only by an odd number of crossovers between them; with crossovers falling at random the share of recombinants is (1 − e^(−2d))/2, matched within '+worst.toFixed(3)+' at distances 0.05 to 2 morgans; it never exceeds ½, so genes far apart look exactly like Mendel’s independent ones'; }
+  // 12 the bell from many genes
+  function checkBell(loci=20){ const R=lcg(12), N=60000, v=[]; for(let i=0;i<N;i++){ let s=0; for(let k=0;k<2*loci;k++) if(R()<.5) s++; v.push(s); } const m=v.reduce((a,b)=>a+b)/N, s2=v.reduce((a,b)=>a+(b-m)**2,0)/N, k4=v.reduce((a,b)=>a+(b-m)**4,0)/N/(s2*s2)-3, sk=v.reduce((a,b)=>a+(b-m)**3,0)/N/Math.pow(s2,1.5); if(!(Math.abs(k4)<.1&&Math.abs(sk)<.05)) throw Error('excess kurtosis '+k4.toFixed(3)+' with '+loci+' genes');
+    return 'the bell from many genes (Fisher, 1918): height or weight comes from many Mendelian genes each adding a little; with 20 genes the trait’s spread over 60,000 plants is bell-shaped (skew '+sk.toFixed(3)+', excess kurtosis '+k4.toFixed(3)+', both 0 for a perfect bell), which reconciled Mendel’s jumps with the smooth variation Darwin’s followers measured'; }
+  // 13 how many peas?
+  function checkPower(n0){ const p0=.25, p1=1/3, za=1.6449, zb=1.6449; const n=n0||Math.ceil(((za*Math.sqrt(p0*(1-p0))+zb*Math.sqrt(p1*(1-p1)))/(p1-p0))**2); const R=lcg(13), cut=n*p0+za*Math.sqrt(n*p0*(1-p0)); let hit=0; for(let k=0;k<4000;k++){ let r=0; for(let i=0;i<n;i++) if(R()<p1) r++; if(r>cut) hit++; } if(!(hit/4000>.93)) throw Error('with '+n+' seeds 3 : 1 and 2 : 1 are told apart only '+(hit/40).toFixed(0)+'% of the time');
+    return 'how many peas? to tell a true 3 : 1 from a 2 : 1 with 95% confidence both ways you need about '+n+' seeds; in 4,000 simulated 2 : 1 experiments of that size the test says “not 3 : 1” '+(hit/40).toFixed(1)+'% of the time; Mendel’s hundreds to thousands per trait were enough, his ten-seed progeny tests (page 7) were not'; }
+  // 14 Hardy–Weinberg in one generation
+  function population({N=4000,gen=5,mating='random',R=lcg(14)}={}){ let pop=[]; for(let i=0;i<N;i++) pop.push(i<N/2?2:0); const hist=[];
+    for(let gnr=0;gnr<gen;gnr++){ const next=[]; for(let i=0;i<N;i++){ const a=pop[Math.floor(R()*N)]; let b; if(mating==='random') b=pop[Math.floor(R()*N)]; else { do{ b=pop[Math.floor(R()*N)]; }while(b!==a); } const ga=a===2?1:a===0?0:(R()<.5?1:0), gb=b===2?1:b===0?0:(R()<.5?1:0); next.push(ga+gb); } pop=next; const h=pop.filter(x=>x===1).length/N; hist.push(h); } const p=pop.reduce((s,x)=>s+x,0)/(2*N); return {hist,p}; }
+  function checkHardy(f=population){ const a=f({}), b=f({mating:'assortative'}); const het=a.hist[0], exp=2*a.p*(1-a.p); if(!(Math.abs(het-.5)<.03&&Math.abs(a.hist[4]-exp)<.035)) throw Error('random mating: heterozygotes '+het.toFixed(3)+' after one generation');
+    if(!(b.hist[4]<.2)) throw Error('control (like mates like) reached '+b.hist[4].toFixed(3)+' heterozygotes');
+    return 'Hardy–Weinberg (1908) in one generation: start with 4,000 plants that are all AA or all aa (no Aa at all); let them pair at random, and in a single generation '+(het*100).toFixed(1)+'% are Aa, the 2pq = 50% that the law predicts, and it stays there ('+(a.hist[4]*100).toFixed(1)+'% at generation 5) with no one arranging it; when like pairs only with like (control), Aa stays rare ('+(b.hist[4]*100).toFixed(1)+'%)'; }
+  const CHECKS=[['1','checkSegregation'],['2','checkChi'],['3','checkDihybrid'],['4','checkPunnett'],['5','checkTestcross'],['6','checkTrihybrid'],['7','checkTwoToOne'],['8','checkFisher'],['9','checkScatter'],['10','checkDrift'],['11','checkLinkage'],['12','checkBell'],['13','checkPower']];
+  const API={lcg,gammaQ,chiP,chi,TRAITS,DI,checkSegregation,checkChi,checkDihybrid,checkPunnett,checkTestcross,checkTrihybrid,checkTwoToOne,checkFisher,checkScatter,checkDrift,checkLinkage,checkBell,checkPower,population,checkHardy,CHECKS};
+  API.checkAll=function(U){ const res=CHECKS.map(([n,k])=>{ const t0=Date.now(); try{ API[k](); return {n,k,ok:true,ms:Date.now()-t0}; }catch(e){ return {n,k,ok:false,err:e.message}; } });
+    const bad=res.filter(r=>!r.ok); if(bad.length) throw Error(bad.length+' of 13 failed: '+bad.map(r=>r.n+' '+r.err).join('; ')); const s=checkHardy();
+    let caught=false; try{ U.checkEmergence(o=>U.colony(Object.assign({},o,{sense:false}))); }catch(e){ caught=true; } if(!caught) throw Error('a blind colony was passed as emergent');
+    API.lastAll=res; return 'all 13 re-proved here ('+res.reduce((a,r)=>a+r.ms,0)+' ms); '+s+'; and a blind colony posing as emergent was rejected (the ledger of every earlier batch runs below)'; };
+  return API;
+})();
+
+
+const NAME="Too Good to Be True",SLUG="too-good-to-be-true",BLURB="Fisher added up all of Mendel's experiments: chi-square 41.6 on 84 degrees of freedom. Honest data fit this well about 3 times in 100,000. The theory was right; the numbers look polished.",SEAL="6fc8e2216ca065d69192d8638866266848e7879bd3c1baa71bd358d9c01a285b";
+(async()=>{ 'use strict'; const U=UKIYO_LIB, R=MENDEL_LIB, p=document.getElementById('proof'), thumb=/[?&]thumb=1/.test(location.search); if(thumb) document.body.classList.add('thumb');
+  const rnd=()=>{ const u=new Uint32Array(1); crypto.getRandomValues(u); return u[0]/4294967296; };
+  try{ const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(NAME+'|'+SLUG+'|'+BLURB)); const h=[...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join(''); if(h!==SEAL) throw Error('seal mismatch');
+    const subj=thumb?'':String(R.checkFisher()), emer=thumb?'':U.checkEmergence(); p.innerHTML='<span class="t LIT">LIT</span> self-check passed: seal recomputed; '+subj.replace(/[<&]/g,'')+(emer?'<br><span class="t LIT">LIT</span> '+emer.replace(/[<&]/g,''):''); }
+  catch(e){ p.innerHTML='<span class="t WALL">FAIL</span> '+String(e.message).replace(/[<&]/g,''); throw e; }
+  const V3=(k,yaw,pitch,dist)=>{ const cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch), sc=Math.min(k.w,k.h)/7;
+    return v=>{ const x=v[0]*cy-v[1]*sy, y0=v[0]*sy+v[1]*cy, y=y0*cp-v[2]*sp, z=y0*sp+v[2]*cp, f=dist/(dist+y); return [k.w/2+x*sc*f, k.h/2-z*sc*f, y, f]; }; };
+  const mk=id=>{ const c=document.getElementById(id), k={c,g:c.getContext('2d'),w:0,h:0}; const size=()=>{ const d=Math.min(2,devicePixelRatio||1); k.w=c.clientWidth||600; k.h=c.clientHeight||400; c.width=Math.round(k.w*d); c.height=Math.round(k.h*d); k.g.setTransform(d,0,0,d,0,0); }; size(); addEventListener('resize',size); return k; };
+  const ks=mk('sim'), ka=mk('art'), st=document.getElementById('stat'), em=document.getElementById('emer');
+  
+  // ---------- THE EMBROIDERY: an original folk bouquet cross-stitched on load (MODEL): mirror-symmetric, with a random number of tulip-like flowers, petals, leaves and stems, stitched in red, cobalt, pink, marigold and green on coloured linen; the colony forages on the marigold flower hearts. ----------
+  function makePiece(W,H,kind){ const c=document.createElement('canvas'); c.width=W; c.height=H; const g=c.getContext('2d'), Rn=rnd, gw=72, gh=48, s=W/gw;
+    const lin=kind==='cobalt'?['#183f9c','#2f62d8']:kind==='green'?['#1f7a33','#38b04f']:['#a81e1e','#e23434']; g.fillStyle=lin[1]; g.fillRect(0,0,W,H); g.globalAlpha=.2; g.fillStyle=lin[0]; for(let y=0;y<H;y+=s/2) for(let x=((y/(s/2))%2)*s/4;x<W;x+=s/2) g.fillRect(x,y,s/4,s/4); g.globalAlpha=1;
+    const PAL={red:['#fbf3df','#2f62d8','#f7bd1c','#5fd36f','#ffb3c8'],cobalt:['#fbf3df','#e23434','#f7bd1c','#5fd36f','#ffb3c8'],green:['#fbf3df','#e23434','#f7bd1c','#2f62d8','#ffb3c8']}[kind]||['#fbf3df','#2f62d8','#f7bd1c','#5fd36f','#ffb3c8'];
+    const grid=new Int8Array(gw*gh).fill(-1); const put=(x,y,ci)=>{ if(x<0||y<0||x>=gw||y>=gh) return; grid[y*gw+x]=ci; grid[y*gw+(gw-1-x)]=ci; };
+    const flowers=[]; const nf=2+((Rn()*3)|0); for(let i=0;i<nf;i++) flowers.push([4+Rn()*(gw/2-8),6+Rn()*(gh-16),3+Rn()*4,3+((Rn()*4)|0),(Rn()*2)|0]); flowers.push([gw/2-.5,8+Rn()*8,5+Rn()*3,4+((Rn()*3)|0),2]);
+    const base=[gw/2-.5,gh-3];
+    for(const [fx,fy] of flowers){ const n=30; for(let k=0;k<=n;k++){ const t=k/n, x=Math.round(fx+(base[0]-fx)*t+Math.sin(t*3.14)*(fx<gw/2?-3:3)), y=Math.round(fy+(base[1]-fy)*t); put(Math.min(x,gw/2-1|0),y,3); } }
+    for(let i=0;i<6;i++){ const lx=gw/2-4-Rn()*14, ly=gh*.45+Rn()*gh*.4, a=-.6+Rn()*.4, L=4+Rn()*5; for(let u=0;u<L;u+=.5) for(let v=-1.5;v<=1.5;v+=.5){ if(Math.abs(v)>1.6*Math.sin(Math.PI*u/L)) continue; put(Math.round(lx+u*Math.cos(a)-v*Math.sin(a)-L/2),Math.round(ly+u*Math.sin(a)+v*Math.cos(a)),3); } }
+    for(const [fx,fy,R0,k,ci] of flowers) for(let y=-R0-1;y<=R0+1;y++) for(let x=-R0-1;x<=R0+1;x++){ const r=Math.hypot(x,y), th=Math.atan2(y,x), lim=R0*(.62+.38*Math.abs(Math.cos(k*th/2))); if(r<=R0*.38) put(Math.round(fx+x),Math.round(fy+y),2); else if(r<=lim) put(Math.round(fx+x),Math.round(fy+y),r>lim-1.2?0:(ci===2?4:ci===1?1:4)); }
+    for(let x=0;x<gw;x++){ if(x%3!==1) continue; put(x,1,2); put(x,gh-2,2); }
+    for(let y=0;y<gh;y++) for(let x=0;x<gw;x++){ const ci=grid[y*gw+x]; if(ci<0) continue; const cx=x*s+s/2, cy=y*s+s/2; g.strokeStyle=PAL[ci]; g.lineWidth=s*.32; g.lineCap='round'; g.beginPath(); g.moveTo(cx-s*.36,cy-s*.36); g.lineTo(cx+s*.36,cy+s*.36); g.moveTo(cx+s*.36,cy-s*.36); g.lineTo(cx-s*.36,cy+s*.36); g.stroke(); }
+    c._grid=grid; c._gw=gw; c._gh=gh; return c; }
+  function pieceFood(cv,GW,GH){ const F=new Float32Array(GW*GH), G=cv._grid, gw=cv._gw, gh=cv._gh; for(let y=0;y<GH;y++) for(let x=0;x<GW;x++) F[y*GW+x]=G[Math.floor(y*gh/GH)*gw+Math.floor(x*gw/GW)]===2?1:0;
+    const B=new Float32Array(GW*GH); let mx=0; for(let y=0;y<GH;y++) for(let x=0;x<GW;x++){ let s=0,n=0; for(let dy=-2;dy<=2;dy++) for(let dx=-2;dx<=2;dx++){ const X=x+dx, Y=y+dy; if(X>=0&&Y>=0&&X<GW&&Y<GH){ s+=F[Y*GW+X]; n++; } } B[y*GW+x]=s/n; if(B[y*GW+x]>mx) mx=B[y*GW+x]; } for(let i=0;i<B.length;i++) B[i]=Math.pow(B[i]/(mx||1),2); return B; }
+
+  const PW=480, PH=320, GW=120, GH=80; let piece, colony, made=0; function remake(){ piece=makePiece(PW,PH,"cobalt"); colony=U.colony({W:GW,H:GH,food:pieceFood(piece,GW,GH),N:600,R:rnd}); made=performance.now(); } remake();
+  const frame=thumb?null:(function(){ const RE='#e23434', CB='#2f62d8', MG='#f7bd1c', LG='#38b04f', CRM='#fbf3df', PK='#ef6a99', IN='#2a1a1a';
+  const MODES=['red','cobalt','green']; const Vz=(k2,y,p,d,z)=>{ const c=V3(k2,y,p,d); return q=>c([q[0]*z,q[1]*z,q[2]*z]); };
+  const grad=(g,k2,mode)=>{ const C=mode==='cobalt'?['#183f9c','#2f62d8']:mode==='green'?['#1f7a33','#38b04f']:['#a81e1e','#e23434']; g.fillStyle=C[1]; g.fillRect(0,0,k2.w,k2.h); g.globalAlpha=.18; g.fillStyle=C[0]; const s=6; for(let y=0;y<k2.h;y+=s) for(let x=(y/s%2)*s/2;x<k2.w;x+=s) g.fillRect(x,y,s/2,s/2); g.globalAlpha=1;
+    g.strokeStyle=CRM; g.globalAlpha=.55; g.lineWidth=3; const b=18; for(let x=b;x<k2.w-b;x+=14){ g.beginPath(); g.moveTo(x,b); g.lineTo(x+7,b+7); g.lineTo(x+14,b); g.stroke(); g.beginPath(); g.moveTo(x,k2.h-b); g.lineTo(x+7,k2.h-b-7); g.lineTo(x+14,k2.h-b); g.stroke(); } g.globalAlpha=1; };
+  const line=(g,P,c,w=2.5,al=1)=>{ if(P.length<2) return; g.globalAlpha=al; g.strokeStyle=c; g.lineWidth=w; g.lineCap='round'; g.lineJoin='round'; g.beginPath(); P.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])); g.stroke(); g.globalAlpha=1; };
+  const fill=(g,P,f,al=.95,st=IN)=>{ g.globalAlpha=al; g.beginPath(); P.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])); g.closePath(); g.fillStyle=f; g.fill(); g.globalAlpha=1; if(st){ g.strokeStyle=st; g.lineWidth=1.5; g.stroke(); } };
+  const txt=(g,s,p,c=CRM,sz=14,f='700 ')=>{ g.fillStyle=c; g.font=f+sz+'px "Alegreya Sans","Gill Sans","Trebuchet MS",Arial,sans-serif'; g.fillText(s,p[0],p[1]); };
+  const pea=(g,cam,x,y,z,r,col,wr=false)=>{ const p=cam([x,y,z]), R=Math.max(2,r*60*p[3]); g.fillStyle=col; g.beginPath(); if(wr){ for(let i=0;i<=12;i++){ const a=i/12*6.28, rr=R*(.82+.18*Math.cos(5*a)); i?g.lineTo(p[0]+rr*Math.cos(a),p[1]+rr*Math.sin(a)):g.moveTo(p[0]+rr*Math.cos(a),p[1]+rr*Math.sin(a)); } } else g.arc(p[0],p[1],R,0,7); g.fill(); g.strokeStyle=IN; g.lineWidth=1.2; g.stroke(); };
+  const bar=(g,cam,x,z0,h,w,col)=>fill(g,[[x-w,0,z0],[x+w,0,z0],[x+w,0,z0+h],[x-w,0,z0+h]].map(q=>cam(q)),col);
+  const axes=(g,cam,x0,x1,z0,z1)=>line(g,[cam([x0,0,z1]),cam([x0,0,z0]),cam([x1,0,z0])],CRM,2,.9);
+  const stitch=(g,p,s,col)=>{ g.strokeStyle=col; g.lineWidth=Math.max(1.5,s*.35); g.beginPath(); g.moveTo(p[0]-s/2,p[1]-s/2); g.lineTo(p[0]+s/2,p[1]+s/2); g.moveTo(p[0]+s/2,p[1]-s/2); g.lineTo(p[0]-s/2,p[1]+s/2); g.stroke(); };const df=84; let t=0; const lg=(()=>{ let s=0; for(let i=1;i<42;i++) s+=Math.log(i); return s; })(); const f=x=>Math.exp((df/2-1)*Math.log(x)-x/2-42*Math.log(2)-lg);
+  return k2=>{ t+=.004; this.f++; const g=k2.g, MODE=MODES[1]; grad(g,k2,MODE); const cam=Vz(k2,-.25+Math.sin(t*.3)*.15,.3,10,1.15), X=x=>-2.6+x/160*5.2, sc=2.4/f(82);
+    axes(g,cam,-2.6,2.6,-1.3,1.3); const C=[]; for(let x=1;x<=160;x+=1) C.push(cam([X(x),0,-1.3+f(x)*sc])); line(g,C,CRM,3);
+    const S=[cam([X(1),0,-1.3])]; for(let x=1;x<=41.6;x+=.5) S.push(cam([X(x),0,-1.3+f(x)*sc])); S.push(cam([X(41.6),0,-1.3])); fill(g,S,MG,.9,null); line(g,[cam([X(41.6),0,-1.3]),cam([X(41.6),0,.6])],MG,2.5); txt(g,'Mendel: 41.6',cam([X(41.6)-.3,0,.75]),MG,15); txt(g,'expected near 84',cam([X(84)-.4,0,1.15]),CRM,13);
+    return 'how often honest data on 84 degrees of freedom fit this well: the gold sliver, 2.9 in 100,000 · Mendel’s total chi-square 41.6, where about 84 is typical · too good to be true'; }; }).call({f:0});
+  const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
+  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%6))) return;
+    if(frame){ const s=frame(ks); if(s) st.textContent=s; }
+    if(performance.now()-made>45000) remake(); colony.step(); const g=ka.g; g.clearRect(0,0,ka.w,ka.h); g.drawImage(piece,0,0,ka.w,ka.h);
+    const T=colony.trail; let mx=0; for(let i=0;i<T.length;i+=7) if(T[i]>mx) mx=T[i]; const cw=ka.w/GW, chh=ka.h/GH; g.fillStyle='#2a1a1a';
+    for(let i=0;i<T.length;i++){ const v=T[i]/(mx||1); if(v>.14){ g.globalAlpha=Math.min(.6,v*.75); g.fillRect((i%GW)*cw,((i/GW)|0)*chh,cw,chh); } } g.globalAlpha=1; g.fillStyle='rgba(251,243,223,.85)'; for(const a of colony.A) g.fillRect(a.x*cw-1.2,a.y*chh-1.2,2.4,2.4);
+    if(!thumb&&(f++%30===0)) em.textContent='live colony (AMBER): '+(colony.stats().onTop*100).toFixed(0)+'% of its visits so far fall on the richest 10% of this embroidery (chance would be 10%)'; })();
+})();
+</script></body></html>

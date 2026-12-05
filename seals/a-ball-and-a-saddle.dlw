@@ -1,0 +1,1 @@
+{"slug": "a-ball-and-a-saddle", "seal": "9bb567238beb667dc5e6b41a6888ce9648fe23ab369e7a5483cc836ee1702d56", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

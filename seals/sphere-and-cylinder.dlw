@@ -1,0 +1,1 @@
+{"slug": "sphere-and-cylinder", "seal": "b12e8641b3eb7327f94acd7132267b17a1704cddf497fdb0367315dc74dbfadf", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

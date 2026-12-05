@@ -1,0 +1,1 @@
+{"slug": "sampling", "seal": "fb77df4abb04c1cabb8d549c1efb8cabb82b8957bc147142dee10b4055d1ecd6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

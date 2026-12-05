@@ -1,0 +1,1 @@
+{"slug": "music-of-the-planets", "seal": "32374f3d4984d5e00a7df2d11bbc88502beec9cfd0c8b3c7ec0774caa5ffca57", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

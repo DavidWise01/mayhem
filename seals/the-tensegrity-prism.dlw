@@ -1,0 +1,1 @@
+{"slug": "the-tensegrity-prism", "seal": "7baf595add359e94291406549aa4b3748f8e1e79738e932dd1e767869b525924", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

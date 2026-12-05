@@ -1,0 +1,1 @@
+{"slug": "einstein-solid", "seal": "0b6997ca570457d1eb1ecc0134835c4051b32649a2aefe5cbc080663705f380a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

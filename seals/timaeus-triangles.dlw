@@ -1,0 +1,1 @@
+{"slug": "timaeus-triangles", "seal": "6e3854610de59e992b621e84ef2a8e25fbb30e9531cf5588507b334e26793563", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

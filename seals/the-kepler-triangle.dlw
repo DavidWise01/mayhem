@@ -1,0 +1,1 @@
+{"slug": "the-kepler-triangle", "seal": "ed0a1d05cd59730648a73e2adfe85e5039fe75632533adad0c7adb46cf63c133", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

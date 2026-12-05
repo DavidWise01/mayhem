@@ -1,0 +1,1 @@
+{"slug": "a-law-no-atom-obeys", "seal": "3fe4d996cbd6f1ffdcd06ee4d90d335c41edaa6d737208a587956347148d8ec2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

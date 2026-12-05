@@ -1,0 +1,1 @@
+{"slug": "josephson-transmon", "seal": "26af0b26ce9b426058fabd1423a5c8beabea37cb5f130bdd7282e7d28a4f0875", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

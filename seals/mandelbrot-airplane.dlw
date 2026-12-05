@@ -1,0 +1,1 @@
+{"slug": "mandelbrot-airplane", "seal": "e25523a72632804cd20ea47749d05df41994e4de166af6a15e72318a0b9c4317", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

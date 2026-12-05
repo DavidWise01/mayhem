@@ -1,0 +1,1 @@
+{"slug": "hilbert-entscheidung", "seal": "baacb4529d0ccb93e83b951fbdcffce483b9189768dd440b44fba258a8323e32", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

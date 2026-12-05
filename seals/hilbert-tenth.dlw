@@ -1,0 +1,1 @@
+{"slug": "hilbert-tenth", "seal": "a3766cc4525c311fb3038d2bf3227b4cfbbeed9c859593a86d12b86e6505cfca", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "eleven-nets-of-a-cube", "seal": "8b6a3daa2f98a8b524d457d86811c3f8b70e539e9f1e1022414c6e7814ebc828", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

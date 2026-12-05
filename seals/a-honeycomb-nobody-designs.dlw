@@ -1,0 +1,1 @@
+{"slug": "a-honeycomb-nobody-designs", "seal": "1c0d8da7d0c9bbd6c98c3dc2556e36c5b2976b5ab36c768e7a94ebe3db335e7d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

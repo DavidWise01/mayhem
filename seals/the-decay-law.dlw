@@ -1,0 +1,1 @@
+{"slug": "the-decay-law", "seal": "219398ea1a9d2be74c7575dc0179c6ac754375ad7ea6a82de8c9582bba40dd1d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "the-impulsively-started-plate", "seal": "4f3f36b96be01bde0e11fbbdb8c6b3c20464c63ee9e6016100610d5250ecd5f4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

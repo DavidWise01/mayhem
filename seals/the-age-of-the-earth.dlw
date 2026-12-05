@@ -1,0 +1,1 @@
+{"slug": "the-age-of-the-earth", "seal": "e022cecc71b1610e3940a9b07a304ddb73ad86b1f745770a87428044cebe1b6e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "ramanujan-ellipse", "seal": "af3b01a2dabca098b3c00b3d3a898011c55aaa302dbdcdcfe9ee1c8b52a04db7", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "the-critical-depth", "seal": "31819faf907a9aecfbf3e952e3d2b38a2296dfc35e9783416337da5e8bc7e0d4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

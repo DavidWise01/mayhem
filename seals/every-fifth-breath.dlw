@@ -1,0 +1,1 @@
+{"slug": "every-fifth-breath", "seal": "e1722d063e1986820c8bf2d0def100a93c36c0be1488d5d578cdf17657da920b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

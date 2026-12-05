@@ -1,0 +1,1 @@
+{"slug": "hilbert-transform", "seal": "ca4f0471a4b2fe33602f260ceb90896ac8c5b45657aa153b37af339c6f0e1fd9", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

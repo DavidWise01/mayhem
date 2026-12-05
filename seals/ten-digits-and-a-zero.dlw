@@ -1,0 +1,1 @@
+{"slug": "ten-digits-and-a-zero", "seal": "1c818aa0fdae81bc13190913fe5b5aca1c0f394494021142a673bd4ca5243371", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

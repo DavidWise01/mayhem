@@ -1,0 +1,1 @@
+{"slug": "computable-numbers", "seal": "fd9e15e1c3a0dac3afcf28dbbc9ee0da0902d21c80a5378693a99009645bed1b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

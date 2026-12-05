@@ -1,0 +1,1 @@
+{"slug": "grazers", "seal": "d812912b85bacf3ed74a7b5c015af77cb5dec8050ebe4601b1934656605e6da2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

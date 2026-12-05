@@ -1,0 +1,1 @@
+{"slug": "josephson-squid", "seal": "e507f15fccff7bc930406c07d30b8f0ac372f94aa09b5942554dd90eff4387a4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

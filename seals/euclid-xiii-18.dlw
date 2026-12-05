@@ -1,0 +1,1 @@
+{"slug": "euclid-xiii-18", "seal": "1b2fe42b440c37e3b5f6208153d909d7df65e46e308fbf6be82b2e68b3b55786", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

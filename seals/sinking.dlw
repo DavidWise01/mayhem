@@ -1,0 +1,1 @@
+{"slug": "sinking", "seal": "0414b3a0d9168464e1468bfffb1900b8eb339a64e3c24ed5cf8c3f78abbc2cd6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

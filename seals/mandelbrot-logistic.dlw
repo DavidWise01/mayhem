@@ -1,0 +1,1 @@
+{"slug": "mandelbrot-logistic", "seal": "0724085243073de8767c0d4130f8e103f248a112bdb7fb2f23e8069cb05dd4f2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

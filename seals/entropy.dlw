@@ -1,0 +1,1 @@
+{"slug": "entropy", "seal": "da162df95933b6a7484c745b6f99d5857e680a05f6544737492e68f52006dd1e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

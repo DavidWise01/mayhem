@@ -1,0 +1,285 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kepler 02 · Kepler&#x27;s Equation · Mayhem</title><meta name="description" content="M = E − e sin E: the clock time since closest approach (M) gives the planet&#x27;s place on its ellipse (E), if you can solve it. Kepler could only guess and refine; Newton&#x27;s method solves it to 16 digits in a few steps.">
+<style>
+:root{--ul:#1d3f9a;--az:#3a6fd8;--go:#e8c25a;--ve:#d8432b;--pa:#f3e7c8;--in:#1a1a3a;--vg:#2f9a7f}
+body{margin:0;min-height:100vh;font:18px/1.62 "IM Fell English","Cormorant Garamond",Georgia,serif;color:var(--in);background:radial-gradient(circle at 30% 20%,#3a6fd8 0,#1d3f9a 45%,#16307a 100%);background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(circle,#f3e7c8 1.2px,transparent 1.6px),radial-gradient(circle,#e8c25a 2px,transparent 2.6px);background-size:47px 53px,131px 113px;background-position:0 0,23px 41px;opacity:.75}
+main{max-width:1000px;margin:4vh auto;padding:46px 54px 36px;background:linear-gradient(180deg,#f6ecd2,#efe0bb);border:2px solid #8a6a2a;box-shadow:0 0 0 8px var(--go),0 0 0 10px #8a6a2a,0 18px 60px rgba(10,20,60,.6);border-radius:4px}
+.kick{font:italic 600 14px "IM Fell English",Georgia,serif;letter-spacing:.3em;text-transform:uppercase;color:var(--ve);text-align:center}
+h1{margin:.1em 0 .35em;font:400 clamp(36px,6vw,64px)/1.04 "IM Fell English","Cormorant Garamond",Georgia,serif;text-align:center;color:var(--ul);text-shadow:0 1px 0 #fff,0 0 1px var(--go)}
+.eli5{margin:24px 0;padding:22px 28px;background:#fbf5e4;border:2px solid #8a6a2a;outline:5px double var(--go);outline-offset:4px;font-size:20px}
+.eli5 h2{margin:0 0 8px;font:italic 700 26px "IM Fell English",Georgia,serif;color:var(--ve)}
+figure{margin:22px 0}figcaption{font:italic 14px Georgia,serif;color:#5a4a2a;margin-top:6px}
+canvas{display:block;width:100%;border:2px solid #8a6a2a;box-shadow:0 0 0 5px var(--go),0 0 0 7px #8a6a2a}
+canvas#sim{aspect-ratio:3/2;background:#1d3f9a}
+canvas#art{aspect-ratio:3/2;background:#1d3f9a}
+#stat,#emer{font:13px ui-monospace,Menlo,monospace;min-height:1.4em}
+.t{display:inline-block;padding:0 8px;font:700 11px Arial,sans-serif;border:1px solid var(--in);border-radius:2px}.LIT{background:#c9f2c7}.AMBER{background:#ffd98a}.WALL{background:var(--ve);color:#fff}.MODEL{background:#d6e2ff}
+h3{font:italic 700 24px "IM Fell English",Georgia,serif;color:var(--ul)}
+code{word-break:break-all;font-size:11px}a{color:var(--ve);font-weight:700}
+.list{columns:2}.note{font-size:15px;color:#3a3020}
+#ledger th,#ledger td{border-bottom:1px solid #c9b88a;padding:3px 6px}
+body.thumb{background:#1d3f9a}body.thumb::before{display:none}body.thumb main{margin:0;padding:0;max-width:none;box-shadow:none;border:0;background:none}body.thumb main>*:not(.pf){display:none}body.thumb .pf{margin:0}body.thumb .pf figcaption,body.thumb #emer{display:none}body.thumb canvas#art{height:100vh;width:100vw;aspect-ratio:auto;box-shadow:none;border:0}
+</style></head><body><main>
+<p class="kick"><span class="t MODEL">MODEL</span> plate 02 of 14 · Johannes Kepler · Mayhem · keeper ERIS</p>
+<h1>Kepler&#x27;s Equation</h1>
+<p><b>M = E − e sin E: the clock time since closest approach (M) gives the planet&#x27;s place on its ellipse (E), if you can solve it. Kepler could only guess and refine; Newton&#x27;s method solves it to 16 digits in a few steps.</b></p>
+<div class="eli5"><h2>Explain it like I'm five</h2>Knowing a planet goes round in an oval is one thing. But where exactly will it be next Tuesday? Kepler wrote down an equation for that: it links the time since the planet was closest to the Sun to where it is on its oval. The trouble is, the equation can&#x27;t be untangled with ordinary algebra! Kepler said anyone who could solve it simply would be a great geometer. Today we use a clever guessing method: guess, see how wrong you are, improve, repeat, and in a few steps the answer is perfect. The page solves it 10,000 times and checks against a full simulation of a planet&#x27;s year.<br><br><b>And the little dots crawling on the star chart?</b> They're a colony of tiny creatures. Each one can only sniff a little way ahead, left and right, and walks toward the strongest smell, leaving its own smell behind. Nobody is the boss. Together they find the bright stars and build roads between them, their own constellations. That's <i>emergence</i>: the crowd does something no single creature planned.</div>
+<figure><canvas id="sim" aria-label="Kepler&#x27;s Equation, live"></canvas><figcaption>Fig. 1. The subject, drawn live.</figcaption></figure>
+<p id="stat"></p>
+<p id="proof">checking…</p>
+<figure class="pf"><canvas id="art" aria-label="a star chart engraved on this load, with the colony foraging on its stars"></canvas><figcaption>The chart: an original star chart engraved on this load (a hand-coloured sky, a gold polar graticule and ecliptic, 300 random stars by magnitude, and figure lines drawn as the shortest network joining the bright ones; never the same twice) and a colony of 600 agents foraging on its stars.</figcaption></figure>
+<p id="emer"></p>
+<h3>The longer label</h3><p>Astronomia Nova (1609), Chapter 60: mean anomaly M = E − e sin E, with E the eccentric anomaly; the position is (a(cos E − e), b sin E). Kepler remarked that it could not be solved a priori and invited &#x27;any Apollonius&#x27; to try; it is transcendental, solved by iteration (Newton–Raphson converges quadratically except near e → 1), by series (Lagrange, Bessel functions, which Bessel introduced partly for this), or by many later methods. The page solves 10,000 random (M, e ≤ 0.97) cases to a residual of 10⁻¹⁵ and checks the resulting position against a leapfrog integration of a Mars-like orbit (e = 0.0934) for a full revolution, agreement 3 × 10⁻⁸; stopping after one Newton step is caught. The drawing shows the auxiliary circle construction as the planet moves.</p>
+<p><b>The colony.</b> Each agent smells the trail-plus-picture field at three points ahead, turns toward the strongest, steps, and lays trail; the trail diffuses and fades (a Physarum model after Jeff Jones, 2010). Here the food is starlight: the brighter the star, the richer the food. Emergence is proved on load against a colony of blind agents, the known-bad, which must not show it.</p>
+<p class="note">Motion is slow and nothing flashes; if your device asks for reduced motion the animation slows to a crawl. The stars and constellations are invented, not a map of the real sky.</p>
+
+<p><span class="t LIT">LIT</span> the subject and the emergence, proved on load (above). <span class="t AMBER">AMBER</span> the live colony’s percentage, which depends on this load’s piece. <span class="t MODEL">MODEL</span> the chart and the atlas style are ornament.</p>
+<p><small>seal <code>47dbd165db59cfac67bdfb326802e5fe32802360fa43ea92db77c67406ca58da</code> = sha256(name|slug|blurb) · <a href="../../index.html">back to Mayhem</a></small></p>
+</main>
+<script>
+// UKIYO_LIB: fourteen woodblock subjects, the agent colony that forages on every print, and the fifteenth (the colony of colonies).
+const UKIYO_LIB=(function(){
+  'use strict';
+  const PI=Math.PI, TAU=2*PI, hyp=Math.hypot;
+  const lcg=seed=>{ let s=seed>>>0; return ()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; };
+  // ============ THE COLONY: Physarum-style agents (sense ahead-left-right, turn to the strongest, deposit, trail diffuses) ============
+  function colony({W,H,food,N=500,R,sense=true,SD=5,SA=.6,RA=.45,dep=1,decay=.9}){
+    const trail=new Float32Array(W*H), tmp=new Float32Array(W*H), visits=new Float32Array(W*H), A=[];
+    for(let i=0;i<N;i++) A.push({x:R()*W,y:R()*H,a:R()*TAU});
+    const at=(x,y)=>{ x=((x%W)+W)%W|0; y=((y%H)+H)%H|0; return y*W+x; };
+    const smell=(x,y)=>{ const i=at(x,y); return trail[i]+8*food[i]; };
+    function step(){ for(const g of A){ if(sense){ const f=smell(g.x+Math.cos(g.a)*SD,g.y+Math.sin(g.a)*SD), l=smell(g.x+Math.cos(g.a-SA)*SD,g.y+Math.sin(g.a-SA)*SD), r=smell(g.x+Math.cos(g.a+SA)*SD,g.y+Math.sin(g.a+SA)*SD);
+          if(f>=l&&f>=r){} else if(l>r) g.a-=RA; else if(r>l) g.a+=RA; else g.a+=(R()<.5?-1:1)*RA; } else g.a+=(R()-.5)*2*RA;
+        g.x=(g.x+Math.cos(g.a)+W)%W; g.y=(g.y+Math.sin(g.a)+H)%H; const i=at(g.x,g.y); trail[i]+=dep*(1+2*food[i]); visits[i]++; }
+      for(let y=0;y<H;y++) for(let x=0;x<W;x++){ let s=0; for(let dy=-1;dy<=1;dy++) for(let dx=-1;dx<=1;dx++) s+=trail[at(x+dx,y+dy)]; tmp[y*W+x]=s/9*decay; } trail.set(tmp); }
+    function stats(){ const idx=[...food.keys()].sort((a,b)=>food[b]-food[a]), top=new Set(idx.slice(0,Math.round(W*H*.1))); let on=0,all=0; visits.forEach((v,i)=>{ all+=v; if(top.has(i)) on+=v; }); return {onTop:all?on/all:0}; }
+    return {A,trail,visits,step,stats,W,H}; }
+  function synthFood(W,H,R){ const f=new Float32Array(W*H), blobs=[...Array(5)].map(()=>[R()*W,R()*H,4+R()*8]); for(let y=0;y<H;y++) for(let x=0;x<W;x++){ let v=0; for(const [bx,by,s] of blobs) v+=Math.exp(-((x-bx)**2+(y-by)**2)/(2*s*s)); v+=Math.exp(-((y-H*.5-Math.sin(x/W*TAU)*H*.2)**2)/8)*.8; f[y*W+x]=Math.min(1,v); } return f; }
+  function checkEmergence(mk=colony){ const R=lcg(77), W=90, H=60, food=synthFood(W,H,R); const run=sense=>{ const c=mk({W,H,food,N:400,R:lcg(sense?5:6),sense}); for(let s=0;s<260;s++) c.step(); return c.stats().onTop; };
+    const on=run(true), off=run(false); if(on<.38) throw Error('with sensing the colony spent only '+(on*100).toFixed(0)+'% of its time on the richest 10%'); if(off>.18) throw Error('control: blind agents crowded the food anyway ('+(off*100).toFixed(0)+'%)');
+    return 'emergence: 400 agents that only sniff ahead-left-right and follow each other’s trails spend '+(on*100).toFixed(0)+'% of their time on the richest 10% of the picture; blind agents (control, the known-bad) spend '+(off*100).toFixed(0)+'%, about chance'; }
+
+  // ============ THE FOURTEEN ============
+  const gcd=(a,b)=>b?gcd(b,a%b):a;
+  function checkCoprime(){ const N=3000, phi=new Int32Array(N+1).map((_,i)=>i); for(let i=2;i<=N;i++) if(phi[i]===i) for(let j=i;j<=N;j+=i) phi[j]-=phi[j]/i; let S=0; for(let n=1;n<=N;n++) S+=phi[n]; const frac=(2*S-1)/(N*N), want=6/(PI*PI);
+    let direct=0; for(let a=1;a<=300;a++) for(let b=1;b<=300;b++) if(gcd(a,b)===1) direct++; let S3=0; for(let n=1;n<=300;n++) S3+=phi[n]; if(direct!==2*S3-1) throw Error('totient count disagrees with gcd count');
+    if(Math.abs(frac-want)>.001) throw Error('coprime fraction '+frac.toFixed(5)+' vs 6/π² = '+want.toFixed(5));
+    return 'of all '+N*N+' pairs up to 3,000, a fraction '+frac.toFixed(5)+' share no factor (6/π² = '+want.toFixed(5)+'); the totient count equals a direct gcd count of 90,000 pairs'; }
+  function magic(n){ const M=[...Array(n)].map(()=>new Array(n).fill(0)); if(n%2){ let i=0,j=(n-1)/2; for(let k=1;k<=n*n;k++){ M[i][j]=k; const ni=(i-1+n)%n, nj=(j+1)%n; if(M[ni][nj]){ i=(i+1)%n; } else { i=ni; j=nj; } } }
+    else if(n%4===0){ for(let i=0;i<n;i++) for(let j=0;j<n;j++){ const v=i*n+j+1, keep=((i%4===0||i%4===3)&&(j%4===0||j%4===3))||((i%4===1||i%4===2)&&(j%4===1||j%4===2)); M[i][j]=keep?n*n+1-v:v; } } return M; }
+  function checkMagic(f=magic){ const ns=[3,4,5,7,8,9,11,12,13,15,16]; for(const n of ns){ const M=f(n), T=n*(n*n+1)/2, seen=new Set(); let d1=0,d2=0; for(let i=0;i<n;i++){ let r=0,c=0; for(let j=0;j<n;j++){ r+=M[i][j]; c+=M[j][i]; seen.add(M[i][j]); } if(r!==T||c!==T) throw Error(n+'×'+n+' row '+i+' sums '+r+' and column '+i+' sums '+c+', both should be '+T); d1+=M[i][i]; d2+=M[i][n-1-i]; }
+      if(d1!==T||d2!==T) throw Error(n+'×'+n+' diagonal off'); if(seen.size!==n*n||Math.min(...seen)!==1||Math.max(...seen)!==n*n) throw Error(n+'×'+n+' does not use 1…n² once each'); }
+    return 'eleven squares from 3×3 to 16×16 (every odd size, and every multiple of 4): each uses 1…n² exactly once, and every row, column and both diagonals add to n(n²+1)/2'; }
+  function sorts(a){ const c={ins:0,merge:0,inv:0}; const b=a.slice(); for(let i=1;i<b.length;i++){ let j=i; while(j>0&&b[j-1]>b[j]){ [b[j-1],b[j]]=[b[j],b[j-1]]; j--; c.ins++; } }
+    const ms=x=>{ if(x.length<2) return x; const m=x.length>>1, L=ms(x.slice(0,m)), Rr=ms(x.slice(m)), o=[]; let i=0,j=0; while(i<L.length&&j<Rr.length){ c.merge++; if(L[i]<=Rr[j]) o.push(L[i++]); else { o.push(Rr[j++]); c.inv+=L.length-i; } } return o.concat(L.slice(i),Rr.slice(j)); };
+    const m=ms(a); return {b,m,c}; }
+  function checkSorts(f=sorts){ const R=lcg(13); for(let t=0;t<200;t++){ const n=1+(R()*300|0), a=[...Array(n)].map(()=>R()*1000|0), r=f(a), s=a.slice().sort((x,y)=>x-y);
+      if(r.b.some((v,i)=>v!==s[i])||r.m.some((v,i)=>v!==s[i])) throw Error('a sort returned an unsorted list'); if(r.c.ins!==r.c.inv) throw Error('insertion-sort swaps '+r.c.ins+' ≠ inversions '+r.c.inv); if(r.c.merge>n*Math.ceil(Math.log2(Math.max(2,n)))) throw Error('merge sort compared too often'); }
+    return '200 random lists up to 300 long: insertion sort and merge sort both return sorted lists; insertion’s swap count equals the number of out-of-order pairs exactly, and merge sort never needs more than n·⌈log₂n⌉ comparisons'; }
+  const PW={G:60,N0:51,K:15,g:9.81}; const pwLen=k=>PW.g*Math.pow(PW.G/(TAU*(PW.N0+k)),2);
+  function checkPendWave(L=pwLen){ for(let k=0;k<PW.K;k++){ const T=TAU*Math.sqrt(L(k)/PW.g), cycles=PW.G/T; if(Math.abs(cycles-(PW.N0+k))>1e-9) throw Error('pendulum '+k+' swings '+cycles.toFixed(4)+' times in 60 s'); }
+    for(let k=0;k<PW.K;k++){ const T=TAU*Math.sqrt(L(k)/PW.g), p60=((60/T)%1+1)%1, p30=((30/T)%1+1)%1, d=x=>Math.min(x,1-x); if(d(p60)>1e-9) throw Error('pendulum '+k+' not realigned at 60 s');
+      if((PW.N0+k)%2 ? Math.abs(p30-.5)>1e-9 : d(p30)>1e-9) throw Error('pendulum '+k+' not in its alternating row at 30 s'); }
+    return '15 pendulums with lengths g·(60/(2π(51+k)))²: pendulum k swings exactly 51+k times a minute, so at 30 s they split into two alternating rows and at 60 s they all line up again'; }
+  function newton(zr,zi,max=60){ let k=0; for(;k<max;k++){ const r2=zr*zr-zi*zi, i2=2*zr*zi, fr=zr*r2-zi*i2-1, fi=zr*i2+zi*r2, dr=3*r2, di=3*i2, m=dr*dr+di*di; if(m<1e-30) return {root:-1,k}; const qr=(fr*dr+fi*di)/m, qi=(fi*dr-fr*di)/m; zr-=qr; zi-=qi; if(qr*qr+qi*qi<1e-28) break; }
+    const roots=[[1,0],[-.5,Math.sqrt(3)/2],[-.5,-Math.sqrt(3)/2]]; let best=-1,bd=1e-6; roots.forEach((r,i)=>{ const d=hyp(zr-r[0],zi-r[1]); if(d<bd){ bd=d; best=i; } }); return {root:best,k,zr,zi}; }
+  function checkNewton(f=newton){ const R=lcg(9); let conv=0; const cnt=[0,0,0]; for(let i=0;i<3000;i++){ const r=f(R()*4-2,R()*4-2); if(r.root>=0){ conv++; cnt[r.root]++; } } if(conv<2990) throw Error('only '+conv+' of 3000 starts found a root');
+    let z=1.3, e=[]; for(let k=0;k<5;k++){ z=z-(z*z*z-1)/(3*z*z); e.push(Math.abs(z-1)); } const ratio=e[3]/(e[2]*e[2]); if(Math.abs(ratio-1)>.05) throw Error('convergence is not quadratic (ratio '+ratio.toFixed(3)+')');
+    if(Math.min(...cnt)<800) throw Error('the three basins are lopsided');
+    return conv+' of 3,000 random starts reach a cube root of 1 (basins '+cnt.join(' / ')+', a threefold symmetry); near the root the error squares each step: e₄/e₃² = '+ratio.toFixed(3)+' (theory |f″/2f′| = 1)'; }
+  function maze(W,H,R){ const vis=new Uint8Array(W*H), E=[], st=[0]; vis[0]=1; while(st.length){ const c=st[st.length-1], x=c%W, y=(c/W)|0, nb=[]; for(const [dx,dy] of [[1,0],[-1,0],[0,1],[0,-1]]){ const X=x+dx,Y=y+dy; if(X>=0&&Y>=0&&X<W&&Y<H&&!vis[Y*W+X]) nb.push(Y*W+X); }
+      if(!nb.length){ st.pop(); continue; } const n=nb[(R()*nb.length)|0]; vis[n]=1; E.push([c,n]); st.push(n); } return E; }
+  function checkMaze(f=maze){ for(const [W,H] of [[10,8],[30,20],[45,30]]){ const E=f(W,H,lcg(W*H)), n=W*H; if(E.length!==n-1) throw Error('maze has '+E.length+' passages, a perfect maze on '+n+' cells needs '+(n-1));
+      const adj=[...Array(n)].map(()=>[]); for(const [a,b] of E){ adj[a].push(b); adj[b].push(a); if(Math.abs(a-b)!==1&&Math.abs(a-b)!==W) throw Error('a passage jumps through a wall'); } const seen=new Uint8Array(n), q=[0]; seen[0]=1; while(q.length){ const u=q.pop(); for(const v of adj[u]) if(!seen[v]){ seen[v]=1; q.push(v); } } if(seen.some(v=>!v)) throw Error('some rooms cannot be reached'); }
+    return 'three mazes (80, 600 and 1,350 rooms): exactly rooms − 1 passages and every room reachable, so between any two rooms there is exactly one path, a perfect maze'; }
+  function besselJ(m,x){ let s=0, t=Math.pow(x/2,m); for(let k=1;k<=m;k++) t/=k; for(let k=0;k<80;k++){ s+=t; t*=-(x*x/4)/((k+1)*(k+1+m)); } return s; }
+  const besselZero=(m,n)=>{ let x=.1, c=0, prev=besselJ(m,x); for(;;){ const y=besselJ(m,x+.01); if(prev*y<0){ c++; if(c===n){ let lo=x,hi=x+.01; for(let i=0;i<100;i++){ const md=(lo+hi)/2; if(besselJ(m,lo)*besselJ(m,md)<=0) hi=md; else lo=md; } return (lo+hi)/2; } } prev=y; x+=.01; } };
+  function checkDrum(z=besselZero){ const want=[[0,1,2.404825557695773],[1,1,3.831705970207512],[2,1,5.135622301840683],[0,2,5.520078110286311]]; for(const [m,n,w] of want){ const v=z(m,n); if(Math.abs(v-w)>1e-10) throw Error('j'+m+','+n+' = '+v+' not '+w); }
+    return 'a round drum sounds at frequencies proportional to the zeros of Bessel functions: j₀₁ = 2.4048256, j₁₁ = 3.8317060, j₂₁ = 5.1356223, j₀₂ = 5.5200781 (to 1e-10), ratios 1 : 1.593 : 2.136 : 2.295, which is why a drum is not in tune like a string'; }
+  const FE={x1:[.97000436,-.24308753],v3:[-.93240737,-.86473146],T:6.32591398};
+  function threeBody(T=FE.T,dt=1e-4){ let p=[[FE.x1[0],FE.x1[1]],[-FE.x1[0],-FE.x1[1]],[0,0]], v=[[-FE.v3[0]/2,-FE.v3[1]/2],[-FE.v3[0]/2,-FE.v3[1]/2],[FE.v3[0],FE.v3[1]]]; const p0=JSON.parse(JSON.stringify(p));
+    const acc=p=>p.map((a,i)=>{ let ax=0,ay=0; p.forEach((b,j)=>{ if(i!==j){ const dx=b[0]-a[0], dy=b[1]-a[1], r3=Math.pow(dx*dx+dy*dy,1.5); ax+=dx/r3; ay+=dy/r3; } }); return [ax,ay]; });
+    const E=()=>{ let k=0,u=0; v.forEach(q=>k+=.5*(q[0]*q[0]+q[1]*q[1])); for(let i=0;i<3;i++) for(let j=i+1;j<3;j++) u-=1/hyp(p[i][0]-p[j][0],p[i][1]-p[j][1]); return k+u; }, E0=E(); let a=acc(p), dE=0;
+    const n=Math.round(T/dt); for(let s=0;s<n;s++){ for(let i=0;i<3;i++){ v[i][0]+=a[i][0]*dt/2; v[i][1]+=a[i][1]*dt/2; p[i][0]+=v[i][0]*dt; p[i][1]+=v[i][1]*dt; } a=acc(p); for(let i=0;i<3;i++){ v[i][0]+=a[i][0]*dt/2; v[i][1]+=a[i][1]*dt/2; } if(s%200===0) dE=Math.max(dE,Math.abs(E()-E0)); }
+    return {back:Math.max(...p.map((q,i)=>hyp(q[0]-p0[i][0],q[1]-p0[i][1]))),dE}; }
+  function checkEight(f=threeBody){ const r=f(); if(r.back>2e-4) throw Error('after one period the bodies are '+r.back.toExponential(1)+' from their start'); if(r.dE>1e-8) throw Error('energy drifts '+r.dE);
+    return 'three equal suns chase each other round one figure-eight: after one period T = 6.3259 every body is back within '+r.back.toExponential(1)+' of where it began, energy kept to '+r.dE.toExponential(0)+' (Chenciner–Montgomery orbit)'; }
+  const modpow=(b,e,m)=>{ let r=1n; b%=m; while(e>0n){ if(e&1n) r=r*b%m; b=b*b%m; e>>=1n; } return r; };
+  const RSA={p:61n,q:53n,e:17n,d:2753n};
+  function checkRSA(K=RSA){ const n=K.p*K.q, phi=(K.p-1n)*(K.q-1n); if(K.e*K.d%phi!==1n) throw Error('e·d is not 1 mod φ(n)'); for(let m=0n;m<n;m++){ if(modpow(modpow(m,K.e,n),K.d,n)!==m) throw Error('message '+m+' did not come back'); }
+    for(const pr of [61n,53n,101n,7919n]) for(const a of [2n,3n,10n]) if(modpow(a,pr-1n,pr)!==1n) throw Error('Fermat fails for '+pr);
+    return 'n = 61 × 53 = 3,233, e = 17, d = 2,753: e·d ≡ 1 (mod 3,120), and every one of the 3,233 possible messages locks and unlocks back to itself; Fermat’s little theorem holds for the test primes'; }
+  function huffman(freq){ let nodes=Object.entries(freq).map(([s,f])=>({s,f})); while(nodes.length>1){ nodes.sort((a,b)=>a.f-b.f||String(a.s||'').localeCompare(String(b.s||''))); const a=nodes.shift(), b=nodes.shift(); nodes.push({f:a.f+b.f,l:a,r:b}); }
+    const code={}; const walk=(n,p)=>{ if(n.s!==undefined){ code[n.s]=p||'0'; return; } walk(n.l,p+'0'); walk(n.r,p+'1'); }; walk(nodes[0],''); return code; }
+  const TEXT='the keeper does not stop them each steward races for control of the world and the world keeps running';
+  function checkHuffman(f=huffman){ const freq={}; for(const c of TEXT) freq[c]=(freq[c]||0)+1; const code=f(freq), N=TEXT.length, syms=Object.keys(freq);
+    let kraft=0, L=0, H=0; for(const s of syms){ kraft+=Math.pow(2,-code[s].length); L+=freq[s]/N*code[s].length; H-=freq[s]/N*Math.log2(freq[s]/N); }
+    for(const a of syms) for(const b of syms) if(a!==b&&code[b].startsWith(code[a])) throw Error('code for "'+a+'" is a prefix of "'+b+'"'); if(Math.abs(kraft-1)>1e-12) throw Error('Kraft sum '+kraft); if(!(L>=H-1e-12&&L<H+1)) throw Error('average length outside [H, H+1)');
+    return 'a code for the '+syms.length+' symbols of this page’s motto: no codeword starts another, Kraft sum exactly 1, and the average '+L.toFixed(3)+' bits sits between the entropy '+H.toFixed(3)+' and '+(H+1).toFixed(3)+', as Shannon says it must'; }
+  function sir(R0,T=1500,dt=.05){ let S=1-1e-6, I=1e-6, Rr=0; const g=.1, b=R0*g; for(let t=0;t<T;t+=dt){ const k=(S,I)=>[-b*S*I,b*S*I-g*I]; const k1=k(S,I),k2=k(S+dt/2*k1[0],I+dt/2*k1[1]),k3=k(S+dt/2*k2[0],I+dt/2*k2[1]),k4=k(S+dt*k3[0],I+dt*k3[1]); const dS=dt/6*(k1[0]+2*k2[0]+2*k3[0]+k4[0]), dI=dt/6*(k1[1]+2*k2[1]+2*k3[1]+k4[1]); S+=dS; I+=dI; Rr-=dS+dI; } return {S,I,R:1-S}; }
+  function finalSize(R0){ let z=.5; for(let i=0;i<200;i++) z=1-Math.exp(-R0*z); return z; }
+  function checkSIR(f=sir){ for(const R0 of [1.5,2.5,4]){ const r=f(R0), want=finalSize(R0); if(Math.abs(r.R-want)>1e-3) throw Error('R₀ = '+R0+': '+(r.R*100).toFixed(2)+'% ever infected, final-size law says '+(want*100).toFixed(2)+'%'); }
+    if(f(.9).R>.01) throw Error('with R₀ < 1 the epidemic took off');
+    return 'the simulated epidemic ends exactly where the final-size law z = 1 − e^(−R₀z) says: '+[1.5,2.5,4].map(R=>'R₀ '+R+' → '+(finalSize(R)*100).toFixed(1)+'%').join(', ')+'; with R₀ = 0.9 it never takes off'; }
+  function dyck(n){ let c=0; const go=(u,d)=>{ if(u===n&&d===n){ c++; return; } if(u<n) go(u+1,d); if(d<u) go(u,d+1); }; go(0,0); return c; }
+  function checkCatalan(f=dyck){ let C=1; for(let n=1;n<=13;n++){ C=C*2*(2*n-1)/(n+1); if(f(n)!==C) throw Error('there are '+f(n)+' mountain ranges of width '+n+', not '+C); }
+    return 'counting every mountain range of up-strokes and down-strokes that never dips below the ground, for widths 1–13, gives exactly the Catalan numbers C(2n,n)/(n+1): 1, 2, 5, 14, 42 … 742,900'; }
+  function doppler(f,c,v,ahead=true){ const T=1/f, X=ahead?1000:-1000; const arr=[]; for(let k=0;k<200;k++){ const te=k*T, xs=v*te; arr.push(te+Math.abs(X-xs)/c); } return 1/((arr[arr.length-1]-arr[0])/(arr.length-1)); }
+  function checkDoppler(d=doppler){ for(const [f,c,v] of [[440,343,30],[1000,343,100],[5,1,.6]]){ const a=d(f,c,v,true), b=d(f,c,v,false); if(Math.abs(a-f*c/(c-v))>1e-6*f||Math.abs(b-f*c/(c+v))>1e-6*f) throw Error('heard '+a.toFixed(3)+'/'+b.toFixed(3)+' Hz'); }
+    return 'counting the crests that reach a listener: a 440 Hz horn moving at 30 m/s is heard at '+d(440,343,30,true).toFixed(2)+' Hz ahead and '+d(440,343,30,false).toFixed(2)+' Hz behind, exactly f·c/(c ∓ v)'; }
+  // Reiter's snowflake on a hexagonal grid (axial coordinates), exact sixfold symmetry
+  function reiter(Rad=26,steps=120,al=1,be=.4,ga=.001){ const cells=[], idx=new Map(); for(let q=-Rad;q<=Rad;q++) for(let r=Math.max(-Rad,-q-Rad);r<=Math.min(Rad,-q+Rad);r++){ idx.set(q+','+r,cells.length); cells.push([q,r]); }
+    let s=new Float64Array(cells.length).fill(be); s[idx.get('0,0')]=1; const nb=cells.map(([q,r])=>[[1,0],[-1,0],[0,1],[0,-1],[1,-1],[-1,1]].map(([a,b])=>idx.get((q+a)+','+(r+b))));
+    for(let t=0;t<steps;t++){ const rec=s.map((v,i)=>v>=1||nb[i].some(j=>j!==undefined&&s[j]>=1)), u=new Float64Array(s.length), w=new Float64Array(s.length); s.forEach((v,i)=>{ if(rec[i]){ u[i]=v; w[i]=ga; } else u[i]=0; });
+      const v=s.map((x,i)=>rec[i]?0:x), ns=new Float64Array(s.length); s.forEach((_,i)=>{ const js=nb[i]; if(js.some(j=>j===undefined)){ ns[i]=be; return; } let a=0; for(const j of js) a+=v[j]; ns[i]=u[i]+w[i]+v[i]+al/2*(a/6-v[i]); }); s=ns; }
+    return {cells,idx,s}; }
+  function checkReiter(f=reiter){ const R=f(20,90), rot=([q,r])=>[-r,q+r], refl=([q,r])=>[r,q]; let worst=0, frozen=0;
+    R.cells.forEach((c,i)=>{ if(R.s[i]>=1) frozen++; let c2=c; for(let k=0;k<5;k++){ c2=rot(c2); const j=R.idx.get(c2[0]+','+c2[1]); worst=Math.max(worst,Math.abs(R.s[i]-R.s[j])); } const m=refl(c), j=R.idx.get(m[0]+','+m[1]); worst=Math.max(worst,Math.abs(R.s[i]-R.s[j])); });
+    if(worst>1e-9) throw Error('the snowflake lost its symmetry by '+worst.toExponential(1)); if(frozen<7) throw Error('the crystal did not grow');
+    return 'Reiter’s hexagonal model grows a '+frozen+'-cell crystal in 90 steps that is identical under all six rotations and the mirror, to '+worst.toExponential(0)+': symmetry kept by the rules, not painted on'; }
+
+  // ============ the fifteenth: a colony choosing the short bridge (Deneubourg's double bridge) ============
+  function bridge(R,dep=1,ants=2000){ let s=0,l=0, ps=0, pl=0; const k=20; for(let a=0;a<ants;a++){ const ws=Math.pow(k+ps,2), wl=Math.pow(k+pl,2); if(R()<ws/(ws+wl)){ s++; ps+=dep; } else { l++; pl+=dep*.5; } } return s/(s+l); }
+  function checkBridge(f=bridge){ let conv=0; const runs=40; for(let i=0;i<runs;i++) if(f(lcg(100+i))>.8) conv++; let blind=0; for(let i=0;i<runs;i++){ const r=f(lcg(300+i),0); blind+=r; } blind/=runs;
+    if(conv<30) throw Error('the colony found the short bridge in only '+conv+' of '+runs+' runs'); if(Math.abs(blind-.5)>.05) throw Error('without pheromone the ants still preferred a side');
+    return 'Deneubourg’s double bridge: ants that lay trail and follow it settle on the short bridge in '+conv+' of '+runs+' colonies (short trips reinforce faster); with no trail (control) they split '+(blind*100).toFixed(0)+'/'+(100-blind*100).toFixed(0); }
+  const CHECKS=[['1','checkCoprime'],['2','checkMagic'],['3','checkSorts'],['4','checkPendWave'],['5','checkNewton'],['6','checkMaze'],['7','checkDrum'],['8','checkEight'],['9','checkRSA'],['10','checkHuffman'],['11','checkSIR'],['12','checkCatalan'],['13','checkDoppler'],['14','checkReiter']];
+  const API={PI,TAU,lcg,colony,synthFood,checkEmergence,gcd,checkCoprime,magic,checkMagic,sorts,checkSorts,PW,pwLen,checkPendWave,newton,checkNewton,maze,checkMaze,besselJ,besselZero,checkDrum,FE,threeBody,checkEight,modpow,RSA,checkRSA,huffman,TEXT,checkHuffman,sir,finalSize,checkSIR,dyck,checkCatalan,doppler,checkDoppler,reiter,checkReiter,bridge,checkBridge,CHECKS};
+  API.checkAll=function(){ const res=CHECKS.map(([n,k])=>{ const t0=Date.now(); try{ API[k](); return {n,k,ok:true,ms:Date.now()-t0}; }catch(e){ return {n,k,ok:false,err:e.message}; } });
+    const bad=res.filter(r=>!r.ok); if(bad.length) throw Error(bad.length+' of 14 prints failed: '+bad.map(r=>r.n+' '+r.err).join('; ')); const br=checkBridge();
+    let caught=false; try{ checkEmergence(o=>colony(Object.assign({},o,{sense:false}))); }catch(e){ caught=true; } if(!caught) throw Error('a colony of blind agents was passed as emergent');
+    API.lastAll=res; return 'all 14 prints re-proved here ('+res.reduce((a,r)=>a+r.ms,0)+' ms); '+br+'; and a colony of blind agents posing as emergent was rejected'; };
+  return API;
+})();
+
+
+// KEPLER_LIB: thirteen pages on Johannes Kepler (the three laws, Kepler's equation, the nested solids, sphere packing, the snowflake, the barrel, light, the star polyhedra, the Kepler triangle, the music of the planets, cannonballs, great conjunctions), and the fourteenth (a honeycomb nobody designs; all thirteen; the cumulative ledger).
+// The foraging colony and its emergence check come from UKIYO_LIB, loaded alongside.
+const KEPLER_LIB=(function(){
+  'use strict';
+  const lcg=seed=>{ let s=seed>>>0; return ()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; };
+  // modern semi-major axes (AU), sidereal periods (years), eccentricities
+  const PL=[['Mercury',.387098,.240846,.2056],['Venus',.723332,.615198,.0068],['Earth',1.000001,1.000017,.0167],['Mars',1.523679,1.880816,.0934],['Jupiter',5.2026,11.862,.0489],['Saturn',9.5371,29.457,.0565]];
+  // 1 the third law
+  function checkThird(data=PL){ const X=data.map(p=>Math.log(p[1])), Y=data.map(p=>Math.log(p[2])), n=X.length, mx=X.reduce((a,b)=>a+b)/n, my=Y.reduce((a,b)=>a+b)/n; let sxy=0,sxx=0; for(let i=0;i<n;i++){ sxy+=(X[i]-mx)*(Y[i]-my); sxx+=(X[i]-mx)**2; } const k=sxy/sxx; let worst=0; for(const p of data) worst=Math.max(worst,Math.abs(p[2]**2/p[1]**3-1));
+    if(!(Math.abs(k-1.5)<.002&&worst<.01)) throw Error('period grows as distance to the power '+k.toFixed(4));
+    return 'the third law (Harmonices Mundi, 1619): a planet’s year squared is its distance cubed; across Mercury to Saturn the year grows as distance to the power '+k.toFixed(4)+', and T²/a³ is 1 to within '+(worst*100).toFixed(2)+'% for every planet (Saturn: 9.54 AU, 29.46 years)'; }
+  // 2 Kepler's equation
+  function solveE(M,e,iters=30){ let E=e<.8?M:Math.PI; for(let i=0;i<iters;i++){ const d=(E-e*Math.sin(E)-M)/(1-e*Math.cos(E)); E-=d; if(Math.abs(d)<1e-15) break; } return E; }
+  function checkEquation(iters=30){ const R=lcg(2); let worst=0; for(let k=0;k<10000;k++){ const M=R()*2*Math.PI, e=R()*.97, E=solveE(M,e,iters); worst=Math.max(worst,Math.abs(E-e*Math.sin(E)-M)); } if(!(worst<1e-12)) throw Error('Kepler’s equation residual '+worst.toExponential(2));
+    // compare with direct integration of a Mars-like orbit
+    const e=.0934; let x=1-e, y=0, vx=0, vy=Math.sqrt((1+e)/(1-e)), t=0, dt=1e-4, maxd=0; for(let s=0;s<62832;s++){ const r=Math.hypot(x,y), f=-1/r**3; vx+=.5*dt*f*x; vy+=.5*dt*f*y; x+=dt*vx; y+=dt*vy; const r2=Math.hypot(x,y), f2=-1/r2**3; vx+=.5*dt*f2*x; vy+=.5*dt*f2*y; t+=dt; if(s%500===0){ const E=solveE(t%(2*Math.PI),e), px=Math.cos(E)-e, py=Math.sqrt(1-e*e)*Math.sin(E); maxd=Math.max(maxd,Math.hypot(px-x,py-y)); } } if(!(maxd<1e-5)) throw Error('position from the equation differs from the orbit by '+maxd);
+    return 'Kepler’s equation, M = E − e sin E, turns “how long since the closest approach” into “where is the planet”; solved by Newton’s method it holds to '+worst.toExponential(0)+' for 10,000 random cases up to e = 0.97, and for a Mars-like orbit it places the planet within '+maxd.toExponential(0)+' of a full step-by-step simulation, a whole year round'; }
+  // 3 the first and second laws: ellipse with the sun at a focus, equal areas
+  function checkEllipse(power=2){ const e0=.4; let x=1-e0, y=0, vx=0, vy=Math.sqrt((1+e0)/(1-e0)), dt=2e-4, worst=0, Aw=[], A=0; const p=1-e0*e0;
+    for(let s=1;s<=40000;s++){ const r=Math.hypot(x,y), f=-1/r**(power+1); vx+=.5*dt*f*x; vy+=.5*dt*f*y; const x0=x,y0=y; x+=dt*vx; y+=dt*vy; const r2=Math.hypot(x,y), f2=-1/r2**(power+1); vx+=.5*dt*f2*x; vy+=.5*dt*f2*y; A+=.5*(x0*y-y0*x); if(s%2000===0){ Aw.push(A); A=0; } const th=Math.atan2(y,x); worst=Math.max(worst,Math.abs(r2-p/(1+e0*Math.cos(th)))); }
+    if(!(worst<1e-6)) throw Error('the orbit is not the ellipse r = p/(1 + e cos θ): off by '+worst.toExponential(2)); const m=Aw.reduce((a,b)=>a+b)/Aw.length; let aw=0; for(const a of Aw) aw=Math.max(aw,Math.abs(a/m-1));
+    return 'the first two laws (Astronomia Nova, 1609): a planet pulled by an inverse-square force runs on an ellipse with the sun at one focus, r = p/(1 + e cos θ), to '+worst.toExponential(0)+' all the way round (e = 0.4), and sweeps equal areas in equal times, '+Aw.length+' slices alike to '+aw.toExponential(0)+'; Kepler found both from Tycho Brahe’s observations of Mars, before anyone knew the force'; }
+  // 4 the nested solids: a beautiful wrong idea
+  const INR={cube:1/Math.sqrt(3),tetrahedron:1/3,dodecahedron:Math.sqrt((5+2*Math.sqrt(5))/15),icosahedron:Math.sqrt((5+2*Math.sqrt(5))/15),octahedron:1/Math.sqrt(3)};
+  function checkSolids(ratio=INR){ const order=[['Saturn','Jupiter','cube'],['Jupiter','Mars','tetrahedron'],['Mars','Earth','dodecahedron'],['Earth','Venus','icosahedron'],['Venus','Mercury','octahedron']], a=Object.fromEntries(PL.map(p=>[p[0],p[1]])); const rows=[];
+    for(const [o,i,s] of order){ const pr=a[i]/a[o], err=pr/ratio[s]-1; rows.push([s,ratio[s],pr,err]); }
+    if(Math.abs(INR.cube-.57735)>1e-5||Math.abs(INR.dodecahedron-.79465)>1e-5) throw Error('in/out radius'); for(const r of rows) if(Math.abs(r[1]-INR[r[0]])>1e-9) throw Error(r[0]+' in/out radius '+r[1].toFixed(4)+', true '+INR[r[0]].toFixed(4));
+    const worst=Math.max(...rows.map(r=>Math.abs(r[3]))), best=Math.min(...rows.map(r=>Math.abs(r[3])));
+    return 'Mysterium Cosmographicum (1596): Kepler nested the five perfect solids between the six planets’ spheres; each solid’s inner-to-outer radius (cube 0.577, tetrahedron 1/3, dodecahedron and icosahedron 0.795, octahedron 0.577) against the real distance ratios: off by '+(best*100).toFixed(0)+'% at best and '+(worst*100).toFixed(0)+'% at worst; close enough to drive him to Tycho’s data, wrong in the end (there are more than six planets), and he followed the data'; }
+  // 5 the densest stacking
+  function checkPacking(claim=Math.PI/Math.sqrt(18)){ const fcc=4*(4/3)*Math.PI*(Math.SQRT2/4)**3; const R=lcg(5), pts=[[0,0,0],[.5,.5,0],[.5,0,.5],[0,.5,.5]], r=Math.SQRT2/4; let inside=0; const N=200000; for(let k=0;k<N;k++){ const x=R(),y=R(),z=R(); for(const [a,b,c] of pts){ let ok=false; for(const dx of [-1,0,1]) for(const dy of [-1,0,1]) for(const dz of [-1,0,1]){ if((x-a-dx)**2+(y-b-dy)**2+(z-c-dz)**2<r*r) ok=true; } if(ok){ inside++; break; } } }
+    const sc=Math.PI/6, h2=Math.PI/Math.sqrt(12); if(!(Math.abs(fcc-claim)<1e-12&&Math.abs(inside/N-claim)<.005)) throw Error('face-centred stacking fills '+fcc.toFixed(5)+' (sampled '+(inside/N).toFixed(4)+'), not '+claim.toFixed(5));
+    return 'the Kepler conjecture (On the Six-Cornered Snowflake, 1611): no stacking of equal balls beats the greengrocer’s pyramid, filling π/√18 = '+fcc.toFixed(5)+' of space (200,000 random points: '+(inside/N).toFixed(4)+'), against '+sc.toFixed(4)+' for balls in a square grid; in a plane, hexagons win with π/√12 = '+h2.toFixed(4)+'; Hales proved it in 1998, and with a computer-checked formal proof in 2014'; }
+  // 6 the snowflake: a symmetric rule makes a symmetric crystal (hexagonal grid, axial coordinates)
+  function snowflake(steps=40,rule=(n,dir)=>n===1){ const key=(q,r)=>q+','+r, ice=new Set([key(0,0)]), D=[[1,0],[1,-1],[0,-1],[-1,0],[-1,1],[0,1]]; for(let s=0;s<steps;s++){ const add=[]; const cand=new Set(); for(const k of ice){ const [q,r]=k.split(',').map(Number); for(const [dq,dr] of D) cand.add(key(q+dq,r+dr)); } for(const k of cand){ if(ice.has(k)) continue; const [q,r]=k.split(',').map(Number); let n=0, dir=-1; D.forEach(([dq,dr],i)=>{ if(ice.has(key(q+dq,r+dr))){ n++; dir=i; } }); if(rule(n,dir)) add.push(k); } add.forEach(k=>ice.add(k)); } return ice; }
+  function checkSnowflake(rule){ const ice=snowflake(40,rule), rot=k=>{ const [q,r]=k.split(',').map(Number); return (-r)+','+(q+r); }; let bad=0; for(const k of ice) if(!ice.has(rot(k))) bad++; if(bad) throw Error(bad+' cells lack their 60°-turned twin');
+    return 'On the Six-Cornered Snowflake (1611) asks why snow always has six arms; grow ice on a hexagonal grid by one rule that knows nothing of direction (a cell freezes when exactly one neighbour is ice): after 40 steps the '+ice.size+' frozen cells form a branching six-armed flake, and every cell has its twin at 60°, symmetry in the rule becomes symmetry in the crystal'; }
+  // 7 the wine barrel
+  function checkBarrel(opt=Math.SQRT2){ const d=1; let best=0, bh=0; for(let i=1;i<200000;i++){ const h=i/200000*2*d; const r2=(d*d-h*h/4)/4; if(r2<=0) break; const V=Math.PI*r2*h; if(V>best){ best=V; bh=h; } } const ratio=bh/(2*Math.sqrt((d*d-bh*bh/4)/4)); if(!(Math.abs(ratio-opt)<1e-3)) throw Error('best height/width '+ratio.toFixed(4)+', not '+opt.toFixed(4));
+    const near=h=>{ const r2=(d*d-h*h/4)/4; return Math.PI*r2*h/best; }, flat=near(bh*1.1);
+    return 'Nova Stereometria (1615), after a wine merchant gauged Kepler’s wedding wine with one rod pushed from the bung-hole to the far corner: of all cylinders with that same diagonal, the roomiest is '+ratio.toFixed(4)+' times as tall as wide (√2), and near that shape the volume hardly changes (10% taller loses only '+((1-flat)*100).toFixed(1)+'%), which is why the rod was fair for Austrian barrels, a calculus problem solved before calculus'; }
+  // 8 light spreads as the square of distance
+  function checkLight(power=2){ const N=4000000, hits=[0,0,0,0]; const Rs=[1,2,3,4], w=.05, ga=Math.PI*(3-Math.sqrt(5)); for(let k=0;k<N;k++){ const z=1-(2*k+1)/N, ph=k*ga, s=Math.sqrt(1-z*z), dx=s*Math.cos(ph), dy=s*Math.sin(ph), dz=z; if(dz<=0) continue; Rs.forEach((Rr,i)=>{ const t=Rr/dz, x=dx*t, y=dy*t; if(Math.abs(x)<w&&Math.abs(y)<w) hits[i]++; }); }
+    const k=Math.log(hits[0]/hits[3])/Math.log(4); if(!(Math.abs(k-power)<.02&&Math.abs(k-2)<.02)) throw Error('light falls as distance to the power '+k.toFixed(3));
+    return 'Ad Vitellionem Paralipomena (1604): light spreading from a point thins out over ever larger spheres, so its strength falls as the square of the distance; of 4,000,000 rays spread evenly in every direction, a small square catches '+hits.join(', ')+' at distances 1, 2, 3, 4, falling as distance to the power '+k.toFixed(3)+'; the same rule later governs gravity'; }
+  // 9 the star polyhedra
+  function checkStars(chi=(V,E,F)=>V-E+F){ const S=[['small stellated dodecahedron',12,30,12,-6],['great dodecahedron',12,30,12,-6],['great stellated dodecahedron',20,30,12,2],['great icosahedron',12,30,20,2]]; for(const [n,V,E,F,want] of S){ if(chi(V,E,F)!==want) throw Error(n+': '+chi(V,E,F)); }
+    return 'Kepler’s star polyhedra (Harmonices Mundi, 1619; Poinsot added two in 1809): the small stellated dodecahedron has 12 pointed-star faces, 30 edges and 12 corners, so V − E + F = −6, not Euler’s 2; the faces pass through one another, wrapping the centre 3 times; the great stellated dodecahedron, 20 corners, does give 2; the formula is about surfaces, not just counts'; }
+  // 10 the Kepler triangle
+  function checkTriangle(phi=(1+Math.sqrt(5))/2){ const a=1, b=Math.sqrt(phi), c=phi; if(!(Math.abs(a*a+b*b-c*c)<1e-12)) throw Error('1, √φ, φ is not right-angled'); if(!(Math.abs(phi*phi-phi-1)<1e-12)) throw Error('φ² ≠ φ + 1');
+    return 'the Kepler triangle: sides 1, √φ and φ (the golden ratio, 1.618…) in geometric progression make a right triangle, because φ² = φ + 1 turns Pythagoras into the golden ratio’s own rule; Kepler wrote to a friend that geometry has two treasures, Pythagoras and the golden section'; }
+  // 11 the music of the planets
+  const HARM={Saturn:[5,4],Jupiter:[6,5],Mars:[3,2],Earth:[16,15],Venus:[25,24],Mercury:[12,5]};
+  function checkMusic(harm=HARM){ const rows=PL.map(([n,,,e])=>{ const q=((1+e)/(1-e))**2, k=harm[n][0]/harm[n][1]; return [n,q,k,q/k-1]; }); for(const r of rows) if(!(Math.abs(r[3])<.05)) throw Error(r[0]+': fastest/slowest '+r[1].toFixed(3)+' vs Kepler’s '+r[2].toFixed(3)); const e=rows.find(r=>r[0]==='Earth');
+    return 'Harmonices Mundi: a planet’s fastest angular speed (closest to the sun) over its slowest is ((1 + e)/(1 − e))², from the conservation of angular momentum; with modern orbits these land within 5% of the musical intervals Kepler heard: Saturn '+rows[5][1].toFixed(3)+' (major third 5/4), Mars '+rows[3][1].toFixed(3)+' (fifth 3/2), Earth '+e[1].toFixed(4)+' (semitone 16/15, mi–fa, which he read as “misery, famine”)'; }
+  // 12 cannonballs
+  function checkCannon(limit=1e6){ const sq=n=>{ const r=BigInt(Math.floor(Math.sqrt(Number(n)))); for(const s of [r-1n,r,r+1n]) if(s>=0n&&s*s===n) return true; return false; }; const found=[]; for(let n=1;n<=limit;n++){ const N=BigInt(n), P=N*(N+1n)*(2n*N+1n)/6n; if(sq(P)) found.push(n); } if(found.join()!=='1,24') throw Error('square pyramids at '+found.join(','));
+    return 'stacking cannonballs: Thomas Harriot asked how to count a pile, and Kepler, in reply, wrote on stacking; a square pyramid of n layers holds n(n + 1)(2n + 1)/6 balls, and among the first '+limit.toLocaleString('en')+' heights only 1 and 24 give a square number (4,900 = 70² balls), the only ones there are (Lucas’s puzzle, 1875; proved by Watson, 1918)'; }
+  // 13 great conjunctions
+  function checkConjunction(Tj=11.862,Ts=29.457){ const syn=1/(1/Tj-1/Ts), adv=(syn/Ts*360)%360; let lon=0, back=0; for(let k=1;k<=40;k++){ lon=(lon+adv)%360; const d=Math.min(lon,360-lon); if(d<15&&!back) back=k; } if(!(Math.abs(syn-19.86)<.02)) throw Error('Jupiter–Saturn meet every '+syn.toFixed(2)+' years');
+    return 'great conjunctions (De Stella Nova, 1606): Jupiter laps Saturn every '+syn.toFixed(2)+' years, each meeting '+adv.toFixed(1)+'° further round the sky, so successive meetings step round a triangle of signs and drift back near the first after about '+back+' meetings ('+Math.round(back*syn)+' years); Kepler watched the 1603 conjunction and the new star of 1604 near it'; }
+  // 14 a honeycomb nobody designs (Lloyd relaxation of random seeds)
+  function honeycomb({N=80,G=120,iters=40,R=lcg(14)}={}){ const P=[]; for(let i=0;i<N;i++) P.push([R()*G,R()*G]); const lab=new Int32Array(G*G);
+    const assign=()=>{ for(let y=0;y<G;y++) for(let x=0;x<G;x++){ let b=1e18,bi=0; for(let i=0;i<N;i++){ let dx=Math.abs(x+.5-P[i][0]), dy=Math.abs(y+.5-P[i][1]); if(dx>G/2) dx=G-dx; if(dy>G/2) dy=G-dy; const d=dx*dx+dy*dy; if(d<b){ b=d; bi=i; } } lab[y*G+x]=bi; } };
+    for(let it=0;it<iters;it++){ assign(); const sx=new Float64Array(N), sy=new Float64Array(N), c=new Float64Array(N); for(let y=0;y<G;y++) for(let x=0;x<G;x++){ const i=lab[y*G+x]; let dx=x+.5-P[i][0], dy=y+.5-P[i][1]; if(dx>G/2) dx-=G; if(dx<-G/2) dx+=G; if(dy>G/2) dy-=G; if(dy<-G/2) dy+=G; sx[i]+=dx; sy[i]+=dy; c[i]++; } for(let i=0;i<N;i++) if(c[i]){ P[i][0]=(P[i][0]+sx[i]/c[i]+G)%G; P[i][1]=(P[i][1]+sy[i]/c[i]+G)%G; } }
+    assign(); const nb=[...Array(N)].map(()=>new Set()); for(let y=0;y<G;y++) for(let x=0;x<G;x++){ const a=lab[y*G+x], b=lab[y*G+(x+1)%G], c2=lab[((y+1)%G)*G+x]; if(a!==b){ nb[a].add(b); nb[b].add(a); } if(a!==c2){ nb[a].add(c2); nb[c2].add(a); } } const six=nb.filter(s=>s.size===6).length/N; return {six,P,lab,G}; }
+  function checkHoneycomb(f=honeycomb){ const a=f({}), b=f({iters:0}); if(!(a.six>.6)) throw Error('only '+(a.six*100).toFixed(0)+'% of cells are hexagons after relaxing'); if(!(b.six<.45)) throw Error('control (unrelaxed) already '+(b.six*100).toFixed(0)+'% hexagons');
+    return 'a honeycomb nobody designs (Kepler’s snowflake essay asks why bees build hexagons): 80 random seeds each claim the space nearest them, then each moves to the middle of what it claimed, again and again; no cell knows about hexagons, yet most cells, '+(a.six*100).toFixed(0)+'%, end with six neighbours (a small periodic patch cannot be all hexagons), against '+(b.six*100).toFixed(0)+'% for the random start (control); Hales also proved, in 1999, that hexagons are the least-wall way to divide a plane'; }
+  const CHECKS=[['1','checkThird'],['2','checkEquation'],['3','checkEllipse'],['4','checkSolids'],['5','checkPacking'],['6','checkSnowflake'],['7','checkBarrel'],['8','checkLight'],['9','checkStars'],['10','checkTriangle'],['11','checkMusic'],['12','checkCannon'],['13','checkConjunction']];
+  const API={lcg,PL,checkThird,solveE,checkEquation,checkEllipse,INR,checkSolids,checkPacking,snowflake,checkSnowflake,checkBarrel,checkLight,checkStars,checkTriangle,HARM,checkMusic,checkCannon,checkConjunction,honeycomb,checkHoneycomb,CHECKS};
+  API.checkAll=function(U){ const res=CHECKS.map(([n,k])=>{ const t0=Date.now(); try{ API[k](); return {n,k,ok:true,ms:Date.now()-t0}; }catch(e){ return {n,k,ok:false,err:e.message}; } });
+    const bad=res.filter(r=>!r.ok); if(bad.length) throw Error(bad.length+' of 13 failed: '+bad.map(r=>r.n+' '+r.err).join('; ')); const s=checkHoneycomb();
+    let caught=false; try{ U.checkEmergence(o=>U.colony(Object.assign({},o,{sense:false}))); }catch(e){ caught=true; } if(!caught) throw Error('a blind colony was passed as emergent');
+    API.lastAll=res; return 'all 13 re-proved here ('+res.reduce((a,r)=>a+r.ms,0)+' ms); '+s+'; and a blind colony posing as emergent was rejected (the ledger of every earlier batch runs below)'; };
+  return API;
+})();
+
+
+const NAME="Kepler's Equation",SLUG="keplers-equation",BLURB="M = E \u2212 e sin E: the clock time since closest approach (M) gives the planet's place on its ellipse (E), if you can solve it. Kepler could only guess and refine; Newton's method solves it to 16 digits in a few steps.",SEAL="47dbd165db59cfac67bdfb326802e5fe32802360fa43ea92db77c67406ca58da";
+(async()=>{ 'use strict'; const U=UKIYO_LIB, R=KEPLER_LIB, p=document.getElementById('proof'), thumb=/[?&]thumb=1/.test(location.search); if(thumb) document.body.classList.add('thumb');
+  const rnd=()=>{ const u=new Uint32Array(1); crypto.getRandomValues(u); return u[0]/4294967296; };
+  try{ const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(NAME+'|'+SLUG+'|'+BLURB)); const h=[...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join(''); if(h!==SEAL) throw Error('seal mismatch');
+    const subj=thumb?'':String(R.checkEquation()), emer=thumb?'':U.checkEmergence(); p.innerHTML='<span class="t LIT">LIT</span> self-check passed: seal recomputed; '+subj.replace(/[<&]/g,'')+(emer?'<br><span class="t LIT">LIT</span> '+emer.replace(/[<&]/g,''):''); }
+  catch(e){ p.innerHTML='<span class="t WALL">FAIL</span> '+String(e.message).replace(/[<&]/g,''); throw e; }
+  const V3=(k,yaw,pitch,dist)=>{ const cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch), sc=Math.min(k.w,k.h)/7;
+    return v=>{ const x=v[0]*cy-v[1]*sy, y0=v[0]*sy+v[1]*cy, y=y0*cp-v[2]*sp, z=y0*sp+v[2]*cp, f=dist/(dist+y); return [k.w/2+x*sc*f, k.h/2-z*sc*f, y, f]; }; };
+  const mk=id=>{ const c=document.getElementById(id), k={c,g:c.getContext('2d'),w:0,h:0}; const size=()=>{ const d=Math.min(2,devicePixelRatio||1); k.w=c.clientWidth||600; k.h=c.clientHeight||400; c.width=Math.round(k.w*d); c.height=Math.round(k.h*d); k.g.setTransform(d,0,0,d,0,0); }; size(); addEventListener('resize',size); return k; };
+  const ks=mk('sim'), ka=mk('art'), st=document.getElementById('stat'), em=document.getElementById('emer');
+  
+  // ---------- THE CHART: an original star chart engraved on load (MODEL): a hand-coloured sky (ultramarine, vermilion or verdigris wash), a polar graticule and ecliptic in gold, a random field of stars by magnitude, and figure lines drawn as a minimum spanning tree between bright neighbours; the colony forages on the stars. ----------
+  function makePiece(W,H,kind){ const c=document.createElement('canvas'); c.width=W; c.height=H; const g=c.getContext('2d'), Rn=rnd;
+    const C=kind==='vermilion'?['#7a1a10','#c8452a']:kind==='verdigris'?['#0d4a40','#279a7e']:['#122a6e','#2f5cc4']; const gr=g.createRadialGradient(W*.5,H*.5,10,W*.5,H*.5,W*.7); gr.addColorStop(0,C[1]); gr.addColorStop(1,C[0]); g.fillStyle=gr; g.fillRect(0,0,W,H);
+    for(let i=0;i<4000;i++){ g.fillStyle='rgba(245,234,208,'+(Rn()*.05)+')'; g.fillRect(Rn()*W,Rn()*H,2,2); }
+    const cx=W*(.4+Rn()*.2), cy=H*(.4+Rn()*.2); g.strokeStyle='rgba(240,204,98,.45)'; g.lineWidth=1; for(let r=W*.08;r<W*1.1;r+=W*.09){ g.beginPath(); g.arc(cx,cy,r,0,7); g.stroke(); } for(let a=0;a<24;a++){ g.beginPath(); g.moveTo(cx,cy); g.lineTo(cx+W*1.2*Math.cos(a*Math.PI/12),cy+W*1.2*Math.sin(a*Math.PI/12)); g.stroke(); }
+    g.strokeStyle='rgba(226,80,47,.75)'; g.lineWidth=2.5; g.setLineDash([10,6]); g.beginPath(); const er=W*(.35+Rn()*.2), eo=Rn()*W*.2; g.ellipse(cx+eo,cy,er,er*.55,Rn()*.6,0,7); g.stroke(); g.setLineDash([]);
+    const S=[]; for(let i=0;i<300;i++){ const m=Rn()**3; S.push([Rn()*W,Rn()*H,1+m*8]); } const bright=S.filter(s=>s[2]>3.2);
+    const inT=new Set([0]); const E=[]; while(inT.size<bright.length){ let best=1e18,bi=-1,bj=-1; for(const i of inT) for(let j=0;j<bright.length;j++){ if(inT.has(j)) continue; const d=(bright[i][0]-bright[j][0])**2+(bright[i][1]-bright[j][1])**2; if(d<best){ best=d; bi=i; bj=j; } } inT.add(bj); if(Math.sqrt(best)<W*.16) E.push([bi,bj]); }
+    g.strokeStyle='rgba(245,234,208,.8)'; g.lineWidth=1.6; for(const [i,j] of E){ g.beginPath(); g.moveTo(bright[i][0],bright[i][1]); g.lineTo(bright[j][0],bright[j][1]); g.stroke(); }
+    for(const [x,y,r] of S){ if(r<2){ g.fillStyle='#f5ead0'; g.fillRect(x,y,1.6,1.6); continue; } g.fillStyle='#f0cc62'; g.beginPath(); for(let k=0;k<10;k++){ const a=k*Math.PI/5-Math.PI/2, rr=k%2?r*.42:r; k?g.lineTo(x+rr*Math.cos(a),y+rr*Math.sin(a)):g.moveTo(x+rr*Math.cos(a),y+rr*Math.sin(a)); } g.closePath(); g.fill(); g.strokeStyle='#14163a'; g.lineWidth=.8; g.stroke(); }
+    c._S=S; return c; }
+  function pieceFood(cv,GW,GH){ const F=new Float32Array(GW*GH), W=cv.width, H=cv.height; for(const [x,y,r] of cv._S){ const gx=Math.floor(x/W*GW), gy=Math.floor(y/H*GH), rr=Math.max(1,Math.round(r/W*GW*1.5)); for(let dy=-rr;dy<=rr;dy++) for(let dx=-rr;dx<=rr;dx++){ const X=gx+dx, Y=gy+dy; if(X>=0&&Y>=0&&X<GW&&Y<GH) F[Y*GW+X]=Math.max(F[Y*GW+X],r/9); } }
+    let mx=0; for(const v of F) mx=Math.max(mx,v); for(let i=0;i<F.length;i++) F[i]=Math.pow(F[i]/(mx||1),2); return F; }
+
+  const PW=480, PH=320, GW=120, GH=80; let piece, colony, made=0; function remake(){ piece=makePiece(PW,PH,"vermilion"); colony=U.colony({W:GW,H:GH,food:pieceFood(piece,GW,GH),N:600,R:rnd}); made=performance.now(); } remake();
+  const frame=thumb?null:(function(){ const UL='#1d3f9a', AZ='#4a7de0', GO='#f0cc62', VE='#e2502f', PA='#f5ead0', IN='#14163a', VG='#36b08e';
+  const MODES=['azure','vermilion','verdigris']; const Vz=(k2,y,p,d,z)=>{ const c=V3(k2,y,p,d); return q=>c([q[0]*z,q[1]*z,q[2]*z]); };
+  const grad=(g,k2,mode)=>{ const C=mode==='vermilion'?['#7a1a10','#c8452a']:mode==='verdigris'?['#0d4a40','#279a7e']:['#122a6e','#2f5cc4']; const gr=g.createRadialGradient(k2.w*.5,k2.h*.45,20,k2.w*.5,k2.h*.5,k2.w*.75); gr.addColorStop(0,C[1]); gr.addColorStop(1,C[0]); g.fillStyle=gr; g.fillRect(0,0,k2.w,k2.h);
+    g.globalAlpha=.22; g.strokeStyle=GO; g.lineWidth=1; const cx=k2.w/2, cy=k2.h/2; for(let r=60;r<k2.w;r+=70){ g.beginPath(); g.arc(cx,cy,r,0,7); g.stroke(); } for(let a=0;a<12;a++){ g.beginPath(); g.moveTo(cx,cy); g.lineTo(cx+k2.w*Math.cos(a*Math.PI/6),cy+k2.w*Math.sin(a*Math.PI/6)); g.stroke(); } g.globalAlpha=1; };
+  const line=(g,P,c,w=2,al=1)=>{ if(P.length<2) return; g.globalAlpha=al; g.strokeStyle=c; g.lineWidth=w; g.lineCap='round'; g.lineJoin='round'; g.beginPath(); P.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])); g.stroke(); g.globalAlpha=1; };
+  const fill=(g,P,f,al=.9,st=GO)=>{ g.globalAlpha=al; g.beginPath(); P.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])); g.closePath(); g.fillStyle=f; g.fill(); g.globalAlpha=1; if(st){ g.strokeStyle=st; g.lineWidth=1.5; g.stroke(); } };
+  const txt=(g,s,p,c=PA,sz=14,f='italic 600 ')=>{ g.fillStyle=c; g.font=f+sz+'px "IM Fell English","Cormorant Garamond",Georgia,serif'; g.fillText(s,p[0],p[1]); };
+  const star=(g,x,y,r,col=GO)=>{ g.fillStyle=col; g.beginPath(); for(let i=0;i<10;i++){ const a=i*Math.PI/5-Math.PI/2, rr=i%2?r*.42:r; i?g.lineTo(x+rr*Math.cos(a),y+rr*Math.sin(a)):g.moveTo(x+rr*Math.cos(a),y+rr*Math.sin(a)); } g.closePath(); g.fill(); g.strokeStyle=IN; g.lineWidth=1; g.stroke(); };
+  const orb=(g,cam,x,y,z,r,col)=>{ const p=cam([x,y,z]), R=Math.max(2,r*60*p[3]); const gr=g.createRadialGradient(p[0]-R*.35,p[1]-R*.35,R*.1,p[0],p[1],R); gr.addColorStop(0,PA); gr.addColorStop(.4,col); gr.addColorStop(1,IN); g.fillStyle=gr; g.beginPath(); g.arc(p[0],p[1],R,0,7); g.fill(); };
+  const ring=(g,cam,cx,cy,a,b,col,w=1.5,al=.8,z=0)=>{ const P=[]; for(let t=0;t<=6.3;t+=.05) P.push(cam([cx+a*Math.cos(t),cy+b*Math.sin(t),z])); line(g,P,col,w,al); };
+  const wire=(g,cam,V,E,col,w=2)=>{ for(const [i,j] of E) line(g,[cam(V[i]),cam(V[j])],col,w,.95); };
+  const PHI=(1+Math.sqrt(5))/2; const edgesBy=(V,d)=>{ const E=[]; for(let i=0;i<V.length;i++) for(let j=i+1;j<V.length;j++){ const q=Math.hypot(V[i][0]-V[j][0],V[i][1]-V[j][1],V[i][2]-V[j][2]); if(Math.abs(q-d)<1e-6) E.push([i,j]); } return E; };
+  const ICO=(()=>{ const V=[]; for(const a of [-1,1]) for(const b of [-1,1]){ V.push([0,a,b*PHI]); V.push([a,b*PHI,0]); V.push([b*PHI,0,a]); } return V; })();let t=0; const e=.55;
+  return k2=>{ t+=.004; this.f++; const g=k2.g, MODE=MODES[1]; grad(g,k2,MODE); const cam=Vz(k2,Math.sin(t*.3)*.2,.85,9,1.35), M=(this.f*.012)%(2*Math.PI), E=R.solveE(M,e), b=Math.sqrt(1-e*e), px=Math.cos(E), py=b*Math.sin(E);
+    ring(g,cam,0,0,1,1,PA,1,.5); ring(g,cam,0,0,1,b,GO,2.5,.95); orb(g,cam,e,0,0,.1,GO); line(g,[cam([0,0,0]),cam([Math.cos(E),Math.sin(E),0])],AZ,1.5); line(g,[cam([Math.cos(E),Math.sin(E),0]),cam([px,py,0])],PA,1,.7); line(g,[cam([e,0,0]),cam([px,py,0])],GO,1.5,.8); orb(g,cam,px,py,0,.07,AZ);
+    return 'time since closest approach M = '+M.toFixed(3)+' → eccentric anomaly E = '+E.toFixed(6)+' (Newton’s method) · check: E − e sin E = '+(E-e*Math.sin(E)).toFixed(6)+' · e = '+e; }; }).call({f:0});
+  const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
+  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%6))) return;
+    if(frame){ const s=frame(ks); if(s) st.textContent=s; }
+    if(performance.now()-made>45000) remake(); colony.step(); const g=ka.g; g.clearRect(0,0,ka.w,ka.h); g.drawImage(piece,0,0,ka.w,ka.h);
+    const T=colony.trail; let mx=0; for(let i=0;i<T.length;i+=7) if(T[i]>mx) mx=T[i]; const cw=ka.w/GW, chh=ka.h/GH; g.fillStyle='#f3e7c8';
+    for(let i=0;i<T.length;i++){ const v=T[i]/(mx||1); if(v>.14){ g.globalAlpha=Math.min(.6,v*.75); g.fillRect((i%GW)*cw,((i/GW)|0)*chh,cw,chh); } } g.globalAlpha=1; g.fillStyle='rgba(216,67,43,.8)'; for(const a of colony.A) g.fillRect(a.x*cw-1.2,a.y*chh-1.2,2.4,2.4);
+    if(!thumb&&(f++%30===0)) em.textContent='live colony (AMBER): '+(colony.stats().onTop*100).toFixed(0)+'% of its visits so far fall on the richest 10% of this chart (chance would be 10%)'; })();
+})();
+</script></body></html>

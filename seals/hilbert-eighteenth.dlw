@@ -1,0 +1,1 @@
+{"slug": "hilbert-eighteenth", "seal": "447aba586e10ddd64f4f0d3f57d0f986b72c9e2b1674074c30ba2385df8dc3c7", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

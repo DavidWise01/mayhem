@@ -1,0 +1,1 @@
+{"slug": "rotation-gives-spin", "seal": "f1e53c33fc0471e54d7fadd4e3c13a0585e8659cdf8fd06344024785852459c4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

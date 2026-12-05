@@ -1,0 +1,1 @@
+{"slug": "a-tenth", "seal": "ac67760a774b9cbccf0627e3112572130c1f190f8ef69db20a0062fb7328a185", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

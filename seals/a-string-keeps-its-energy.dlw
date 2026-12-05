@@ -1,0 +1,1 @@
+{"slug": "a-string-keeps-its-energy", "seal": "f0763795fd91fe99459288d6712d0716de85fa99083651f93f9448e884c550a9", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

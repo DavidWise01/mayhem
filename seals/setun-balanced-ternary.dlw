@@ -1,0 +1,1 @@
+{"slug": "setun-balanced-ternary", "seal": "3270d25e891fa148768455081314b06067903d83b24e093e37191c44aedbd2bb", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "the-parabolas-slice", "seal": "bdf951b9554fb52711b7d453cb67375ab1c5e8583f612524e831c0c22f5e5823", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

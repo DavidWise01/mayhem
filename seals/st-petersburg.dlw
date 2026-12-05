@@ -1,0 +1,1 @@
+{"slug": "st-petersburg", "seal": "722dde4528655b9bdda3674478f9ca81c31780b29f32521ba5d56bf0b134c729", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

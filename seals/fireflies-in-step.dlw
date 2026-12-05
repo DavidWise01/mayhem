@@ -1,0 +1,1 @@
+{"slug": "fireflies-in-step", "seal": "4d7c9a1c9442eefd0e13faaa53cff2f62f0b44c4f1c502ae3f1fcffbd6a77c75", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

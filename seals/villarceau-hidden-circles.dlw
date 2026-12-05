@@ -1,0 +1,1 @@
+{"slug": "villarceau-hidden-circles", "seal": "6a0c0f8b58a2f9c8877db065439ec58a49dc2fa91e3680c1fa84682b2d0a7a02", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "space-gives-momentum", "seal": "9c5f823699caabd2e480bed7b9bf3d411b6f3bf32eab710542f8aef33de61a0c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

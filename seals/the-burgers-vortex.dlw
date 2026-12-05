@@ -1,0 +1,1 @@
+{"slug": "the-burgers-vortex", "seal": "20dab374fcaa87705720cce162c489618506ff2efeb2498603c184e294705c98", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

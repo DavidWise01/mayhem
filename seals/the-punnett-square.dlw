@@ -1,0 +1,1 @@
+{"slug": "the-punnett-square", "seal": "c66b7a03c3e36b41c62ed60c4c8911fa5fc664520bce4f2e57e8d063c6c943a4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

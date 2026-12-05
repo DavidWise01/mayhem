@@ -1,0 +1,1 @@
+{"slug": "the-vortex-lattice", "seal": "b453c23b5756b14acb6b665a7ee88c47aafe2dd997c8dfe47d32fa3b659e16d2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

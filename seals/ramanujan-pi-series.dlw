@@ -1,0 +1,1 @@
+{"slug": "ramanujan-pi-series", "seal": "ea5c69dfb38cdd437760013c129594bc73eed63407953d7a2bb073e37da65f51", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

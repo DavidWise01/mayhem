@@ -1,0 +1,1 @@
+{"slug": "the-trit-war", "seal": "92eb903ca34fabc19571cb5d515b62bfcc21113eb6f83e0f0a499b0ab3ab273d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

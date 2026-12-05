@@ -1,0 +1,1 @@
+{"slug": "six-cornered-snow", "seal": "1d28f26493258a8edcd0a4e71798da098fc38eaa2675a73b53315de6a0cf7d50", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

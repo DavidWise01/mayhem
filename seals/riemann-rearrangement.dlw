@@ -1,0 +1,1 @@
+{"slug": "riemann-rearrangement", "seal": "d1aec882248ebceef3e44bf44a249e562873dd77c066a6b3f56d3783bf827078", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

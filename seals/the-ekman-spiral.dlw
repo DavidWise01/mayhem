@@ -1,0 +1,1 @@
+{"slug": "the-ekman-spiral", "seal": "cc64666d62faa67a46c28f01edf7d5fcbf79c2401bf4d26a682bc532ac2944c3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

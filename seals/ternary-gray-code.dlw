@@ -1,0 +1,1 @@
+{"slug": "ternary-gray-code", "seal": "667855f097265e8387b858beb70c919c7914dcf65108090bebdb07e0bce07c7b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

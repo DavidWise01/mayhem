@@ -1,0 +1,1 @@
+{"slug": "the-wine-barrel", "seal": "b64b0050e321b4fdf66d3a1cdaf864113007b7e4ee30e9e3d55fdf0cc7cb0295", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

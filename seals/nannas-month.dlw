@@ -1,0 +1,1 @@
+{"slug": "nannas-month", "seal": "46c53a96691d1b8e2ae89fa816f9945194d3eecf43e7c3e0dfb6908051508dbf", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

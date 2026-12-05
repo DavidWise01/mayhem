@@ -1,0 +1,1 @@
+{"slug": "mandelbrot-misiurewicz", "seal": "45a91f5726dc1d1d25b4b06f71d37a507e4035bb902b15633dd4576d40aa8555", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

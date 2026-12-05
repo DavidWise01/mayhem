@@ -1,0 +1,1 @@
+{"slug": "book-stacking", "seal": "1af7b8840e8f89927c1e8ee2d0dc933a743ab338be48318adac101bba919d994", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "enigma", "seal": "ff04fa3b504be05bee53b1e8acdb031f96c3fa12dc849da38c532beb884c87b4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

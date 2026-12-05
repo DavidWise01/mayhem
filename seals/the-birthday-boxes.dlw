@@ -1,0 +1,1 @@
+{"slug": "the-birthday-boxes", "seal": "a1b899094c8e68ecce8249424e7ed4cb0cf2cc21073e7ecfa7f37313543b99aa", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

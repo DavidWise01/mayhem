@@ -1,0 +1,1 @@
+{"slug": "phase-gives-charge", "seal": "84a619d62e296f64dd2bcdfc5b6b527b951bd52f2f88042f0fda59a1b80ef5f3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

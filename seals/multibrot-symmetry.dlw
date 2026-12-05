@@ -1,0 +1,1 @@
+{"slug": "multibrot-symmetry", "seal": "94b0da040be50e8070cd6e2c94452f0ba827cd0e8c2ebb727029b5d4f157a5aa", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "kelvins-vortex-polygon", "seal": "ff688e53840ab038b5a979d32bca369a955f9e761613aaec520ed880e914c395", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

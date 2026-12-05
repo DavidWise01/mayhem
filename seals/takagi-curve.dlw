@@ -1,0 +1,1 @@
+{"slug": "takagi-curve", "seal": "4a807788476292b599de0cd4054a7e481ccded044cf5df32bcfa78da40980b98", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

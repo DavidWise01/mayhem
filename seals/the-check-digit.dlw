@@ -1,0 +1,1 @@
+{"slug": "the-check-digit", "seal": "a586033b1adca381016f7bcc3762a41e0111de335ddcce2552ed0b2ee4005924", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

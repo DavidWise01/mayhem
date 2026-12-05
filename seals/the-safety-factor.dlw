@@ -1,0 +1,1 @@
+{"slug": "the-safety-factor", "seal": "4d34b446a5016e595f68d3b08610a9b2efe00fa88fffd4f6ee0e2d81f81594b1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
