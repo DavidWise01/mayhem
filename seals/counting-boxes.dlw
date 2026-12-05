@@ -1,0 +1,1 @@
+{"slug": "counting-boxes", "seal": "42680b3b21c5e323aaeaeaf4cddd2dcb02688ceb602cbc03aaede8d0c1bc6914", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "the-cage-that-shields", "seal": "cd8750402eaf080d84adc80a0d0b73296604533121305d473a32c2644dac154b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

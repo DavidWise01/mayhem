@@ -1,0 +1,1 @@
+{"slug": "the-euler-brick", "seal": "d9ba7a47e1d501ed4577bcb668415336913f66f5f9e5e35f41474cb032027261", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

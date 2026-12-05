@@ -1,0 +1,1 @@
+{"slug": "the-cubes-shadow", "seal": "321f6dae3b333bb5c97cb3fb39d41b5ed17c3ee8dd327afd8abdb4697ca24f32", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

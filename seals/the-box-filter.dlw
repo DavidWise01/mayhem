@@ -1,0 +1,1 @@
+{"slug": "the-box-filter", "seal": "7a0e3a4e6226217c3a375b356b3533d5da382759d2f648ff04c6397db5437ed6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
