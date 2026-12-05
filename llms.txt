@@ -2770,3 +2770,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-05 · Babbage (Victorian banknote engraving)
 - 13 canvases on Charles Babbage (table errors in the differences, breaking the Vigenere cipher, the engine that changes its law, the broad gauge, lighthouse codes, the tic-tac-toe machine, the conditional jump, assurance tables, why 31 digits, the mill multiplier, the division of labour, casting out elevens, the witnesses) plus one (01-14), each on an original banknote face drawn on load; page 14 evolves a card deck nobody wrote against blind search and carries the cumulative ledger (544 claims, 486 planted faults, 0 unresolved).
+
+## 2026-12-05 · Newton, science + alchemy (alchemical manuscript)
+- 13 canvases on Isaac Newton (the moon test, Kepler from the inverse square, the shell theorem, the prism, Newton rings, Newton method, the law of cooling, the speed of sound, the vegetation of metals, metals displacing one another, the trial of the pyx, uranium-lead transmutation, refractive power and the diamond) plus one (01-14), each on an original alchemical emblem drawn on load; page 14 is gravitational clumping against a no-attraction control and carries the cumulative ledger (558 claims, 501 planted faults, 0 unresolved).

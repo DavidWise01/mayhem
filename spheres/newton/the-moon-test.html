@@ -1,0 +1,350 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Newton 01 · The Moon Test · Mayhem</title><meta name="description" content="Does the pull that drops an apple also hold the moon? An apple falls 4.9 m in its first second. Sixty times farther out, a pull that weakens as the square of distance should pull the moon down 3,600 times less: and the moon, measured, does fall about 1.4 mm each second.">
+<style>
+:root{--ve:#c8361d;--ul:#1f3fa8;--vg:#2f8f7a;--go:#d4a017;--ik:#3a2414;--vl:#f3e6c4}
+body{margin:0;min-height:100vh;font:19px/1.62 "Cormorant Garamond","IM Fell English",Georgia,serif;color:var(--ik);background-color:#b8401f;background-image:radial-gradient(circle at 20% 15%,rgba(242,194,48,.45) 0 2px,transparent 3px),radial-gradient(circle at 70% 60%,rgba(243,230,196,.25) 0 1px,transparent 2px),linear-gradient(140deg,#1f3fa8,#7a2a8c 35%,#c8361d 65%,#2f8f7a);background-size:47px 47px,23px 23px,100% 100%;background-attachment:fixed}
+main{max-width:1000px;margin:4vh auto;padding:48px 58px 38px;background:#f3e6c4;background-image:radial-gradient(ellipse at 10% 10%,rgba(138,90,42,.12),transparent 40%),radial-gradient(ellipse at 90% 85%,rgba(138,90,42,.14),transparent 45%);border:3px solid var(--ik);box-shadow:0 0 0 8px #e8b923,0 0 0 11px var(--ik),0 0 0 24px #f3e6c4,0 0 0 27px var(--ul),0 24px 60px rgba(0,0,0,.45)}
+.kick{font:italic 600 15px "Cormorant Garamond",Georgia,serif;letter-spacing:.3em;text-transform:uppercase;color:var(--ve);text-align:center}
+h1{margin:.1em 0 .35em;font:600 clamp(36px,6vw,64px)/1.04 "Cormorant Garamond","IM Fell English",Georgia,serif;text-align:center;color:var(--ul)}
+h1::first-letter{color:var(--ve);font-size:1.3em}
+.eli5{margin:24px 0;padding:22px 28px;background:#fffaf0;border:3px solid var(--ve);box-shadow:inset 0 0 0 5px #f3e6c4,inset 0 0 0 7px #e8b923;font-size:21px}
+.eli5 h2{margin:0 0 8px;font:italic 600 28px "Cormorant Garamond",Georgia,serif;color:var(--ve)}
+figure{margin:22px 0}figcaption{font:italic 15px Georgia,serif;color:#5a3a20;margin-top:6px;text-align:center}
+canvas{display:block;width:100%;border:3px solid var(--ik);box-shadow:0 0 0 5px #e8b923,0 0 0 8px var(--ik)}
+canvas#sim{aspect-ratio:3/2;background:#7a1a0c}
+canvas#art{aspect-ratio:3/2;background:#f1e2bc}
+#stat,#emer{font:13px ui-monospace,Menlo,monospace;min-height:1.4em}
+.t{display:inline-block;padding:0 8px;font:700 11px Arial,sans-serif;border:1px solid var(--ik);border-radius:2px}.LIT{background:#c9f2c7}.AMBER{background:#ffd98a}.WALL{background:var(--ve);color:#fff}.MODEL{background:#e6dcff}
+h3{font:italic 600 26px "Cormorant Garamond",Georgia,serif;color:var(--vg)}
+code{word-break:break-all;font-size:11px}a{color:var(--ve);font-weight:700}
+.list{columns:2}.note{font-size:16px;color:#5a3a20}
+#ledger th,#ledger td{border-bottom:1px solid #d8c393;padding:3px 6px}
+body.thumb{background:#f1e2bc}body.thumb main{margin:0;padding:0;max-width:none;box-shadow:none;border:0;background:none}body.thumb main>*:not(.pf){display:none}body.thumb .pf{margin:0}body.thumb .pf figcaption,body.thumb #emer{display:none}body.thumb canvas#art{height:100vh;width:100vw;aspect-ratio:auto;box-shadow:none;border:0}
+</style></head><body><main>
+<p class="kick"><span class="t MODEL">MODEL</span> folio 01 of 14 · Newton · Mayhem · keeper ERIS</p>
+<h1>The Moon Test</h1>
+<p><b>Does the pull that drops an apple also hold the moon? An apple falls 4.9 m in its first second. Sixty times farther out, a pull that weakens as the square of distance should pull the moon down 3,600 times less: and the moon, measured, does fall about 1.4 mm each second.</b></p>
+<div class="eli5"><h2>Explain it like I'm five</h2>Drop an apple: in one second it falls about as far as a grown-up is tall, twice over. The moon is way up high and goes round and round the Earth. Why doesn&#x27;t it fly away? Newton guessed it&#x27;s the same pull that drops the apple, just much weaker that far away, because it&#x27;s sixty Earths away. If the pull gets weaker by &#x27;sixty times sixty&#x27;, then in one second the moon should fall towards us by about the thickness of a coin, while it zooms sideways. That falling-while-zooming is going round! The page does the sums, and they match.<br><br><b>And the little dots crawling on the emblem?</b> They're a colony of tiny creatures. Each one can only sniff a little way ahead, left and right, and walks toward the strongest smell, leaving its own smell behind. Nobody is the boss. Together they find the spots of gold leaf and build roads between them. That's <i>emergence</i>: the crowd does something no single creature planned.</div>
+<figure><canvas id="sim" aria-label="The Moon Test, live"></canvas><figcaption>Fig. 1. The subject, drawn live.</figcaption></figure>
+<p id="stat"></p>
+<p id="proof">checking…</p>
+<figure class="pf"><canvas id="art" aria-label="an alchemical emblem drawn on this load, with the colony foraging on its gold leaf"></canvas><figcaption>The emblem: an original alchemical figure drawn on this load (a circle, square, triangle and inner circle at a random tilt, sun rays, the seven metal signs in random order, a spectrum band for the prism, raised gold leaf at random places, on foxed vellum; never the same twice) and a colony of 600 agents foraging on the gold.</figcaption></figure>
+<p id="emer"></p>
+<h3>The longer label</h3><p>Newton compared the centripetal acceleration of the moon, a = 4π²r/T² with r = 384,400 km (60.3 Earth radii) and T = 27.32 days, to surface gravity g = 9.807 m/s² scaled by (R⊕/r)²: 2.723 mm/s² against 2.694 mm/s², agreement to 1.1% (the residual is mostly the Earth–moon barycentre and the moon&#x27;s own mass, which this simple test ignores). His own first attempt in the 1660s was spoiled by a poor value for the Earth&#x27;s radius. In the moon&#x27;s first second of fall it drops 1.36 mm, against an apple&#x27;s 4.9 m. A pull falling as 1/r instead predicts 60 times too much and is caught. The drawing shows the moon falling around the Earth.</p>
+<p><b>The colony.</b> Each agent smells the trail-plus-picture field at three points ahead, turns toward the strongest, steps, and lays trail; the trail diffuses and fades (a Physarum model after Jeff Jones, 2010). Here the food is the gold leaf. Emergence is proved on load against a colony of blind agents, the known-bad, which must not show it.</p>
+<p class="note">Motion is slow and nothing flashes; if your device asks for reduced motion the animation slows to a crawl. The emblem is an original design in the manner of alchemical manuscripts, not a copy of any page; the metal signs are the common old symbols for gold, silver, copper, iron, tin, lead and mercury.</p>
+
+<p><span class="t LIT">LIT</span> the subject and the emergence, proved on load (above). <span class="t AMBER">AMBER</span> the live colony’s percentage, which depends on this load’s piece. <span class="t MODEL">MODEL</span> the emblem and its manuscript style are ornament.</p>
+<p><small>seal <code>735685e4a747b2ce9f1abbccfb8f31452258830b9fb716e5bc3a5d6188e17e75</code> = sha256(name|slug|blurb) · <a href="../../index.html">back to Mayhem</a></small></p>
+</main>
+<script>
+// UKIYO_LIB: fourteen woodblock subjects, the agent colony that forages on every print, and the fifteenth (the colony of colonies).
+const UKIYO_LIB=(function(){
+  'use strict';
+  const PI=Math.PI, TAU=2*PI, hyp=Math.hypot;
+  const lcg=seed=>{ let s=seed>>>0; return ()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; };
+  // ============ THE COLONY: Physarum-style agents (sense ahead-left-right, turn to the strongest, deposit, trail diffuses) ============
+  function colony({W,H,food,N=500,R,sense=true,SD=5,SA=.6,RA=.45,dep=1,decay=.9}){
+    const trail=new Float32Array(W*H), tmp=new Float32Array(W*H), visits=new Float32Array(W*H), A=[];
+    for(let i=0;i<N;i++) A.push({x:R()*W,y:R()*H,a:R()*TAU});
+    const at=(x,y)=>{ x=((x%W)+W)%W|0; y=((y%H)+H)%H|0; return y*W+x; };
+    const smell=(x,y)=>{ const i=at(x,y); return trail[i]+8*food[i]; };
+    function step(){ for(const g of A){ if(sense){ const f=smell(g.x+Math.cos(g.a)*SD,g.y+Math.sin(g.a)*SD), l=smell(g.x+Math.cos(g.a-SA)*SD,g.y+Math.sin(g.a-SA)*SD), r=smell(g.x+Math.cos(g.a+SA)*SD,g.y+Math.sin(g.a+SA)*SD);
+          if(f>=l&&f>=r){} else if(l>r) g.a-=RA; else if(r>l) g.a+=RA; else g.a+=(R()<.5?-1:1)*RA; } else g.a+=(R()-.5)*2*RA;
+        g.x=(g.x+Math.cos(g.a)+W)%W; g.y=(g.y+Math.sin(g.a)+H)%H; const i=at(g.x,g.y); trail[i]+=dep*(1+2*food[i]); visits[i]++; }
+      for(let y=0;y<H;y++) for(let x=0;x<W;x++){ let s=0; for(let dy=-1;dy<=1;dy++) for(let dx=-1;dx<=1;dx++) s+=trail[at(x+dx,y+dy)]; tmp[y*W+x]=s/9*decay; } trail.set(tmp); }
+    function stats(){ const idx=[...food.keys()].sort((a,b)=>food[b]-food[a]), top=new Set(idx.slice(0,Math.round(W*H*.1))); let on=0,all=0; visits.forEach((v,i)=>{ all+=v; if(top.has(i)) on+=v; }); return {onTop:all?on/all:0}; }
+    return {A,trail,visits,step,stats,W,H}; }
+  function synthFood(W,H,R){ const f=new Float32Array(W*H), blobs=[...Array(5)].map(()=>[R()*W,R()*H,4+R()*8]); for(let y=0;y<H;y++) for(let x=0;x<W;x++){ let v=0; for(const [bx,by,s] of blobs) v+=Math.exp(-((x-bx)**2+(y-by)**2)/(2*s*s)); v+=Math.exp(-((y-H*.5-Math.sin(x/W*TAU)*H*.2)**2)/8)*.8; f[y*W+x]=Math.min(1,v); } return f; }
+  function checkEmergence(mk=colony){ const R=lcg(77), W=90, H=60, food=synthFood(W,H,R); const run=sense=>{ const c=mk({W,H,food,N:400,R:lcg(sense?5:6),sense}); for(let s=0;s<260;s++) c.step(); return c.stats().onTop; };
+    const on=run(true), off=run(false); if(on<.38) throw Error('with sensing the colony spent only '+(on*100).toFixed(0)+'% of its time on the richest 10%'); if(off>.18) throw Error('control: blind agents crowded the food anyway ('+(off*100).toFixed(0)+'%)');
+    return 'emergence: 400 agents that only sniff ahead-left-right and follow each other’s trails spend '+(on*100).toFixed(0)+'% of their time on the richest 10% of the picture; blind agents (control, the known-bad) spend '+(off*100).toFixed(0)+'%, about chance'; }
+
+  // ============ THE FOURTEEN ============
+  const gcd=(a,b)=>b?gcd(b,a%b):a;
+  function checkCoprime(){ const N=3000, phi=new Int32Array(N+1).map((_,i)=>i); for(let i=2;i<=N;i++) if(phi[i]===i) for(let j=i;j<=N;j+=i) phi[j]-=phi[j]/i; let S=0; for(let n=1;n<=N;n++) S+=phi[n]; const frac=(2*S-1)/(N*N), want=6/(PI*PI);
+    let direct=0; for(let a=1;a<=300;a++) for(let b=1;b<=300;b++) if(gcd(a,b)===1) direct++; let S3=0; for(let n=1;n<=300;n++) S3+=phi[n]; if(direct!==2*S3-1) throw Error('totient count disagrees with gcd count');
+    if(Math.abs(frac-want)>.001) throw Error('coprime fraction '+frac.toFixed(5)+' vs 6/π² = '+want.toFixed(5));
+    return 'of all '+N*N+' pairs up to 3,000, a fraction '+frac.toFixed(5)+' share no factor (6/π² = '+want.toFixed(5)+'); the totient count equals a direct gcd count of 90,000 pairs'; }
+  function magic(n){ const M=[...Array(n)].map(()=>new Array(n).fill(0)); if(n%2){ let i=0,j=(n-1)/2; for(let k=1;k<=n*n;k++){ M[i][j]=k; const ni=(i-1+n)%n, nj=(j+1)%n; if(M[ni][nj]){ i=(i+1)%n; } else { i=ni; j=nj; } } }
+    else if(n%4===0){ for(let i=0;i<n;i++) for(let j=0;j<n;j++){ const v=i*n+j+1, keep=((i%4===0||i%4===3)&&(j%4===0||j%4===3))||((i%4===1||i%4===2)&&(j%4===1||j%4===2)); M[i][j]=keep?n*n+1-v:v; } } return M; }
+  function checkMagic(f=magic){ const ns=[3,4,5,7,8,9,11,12,13,15,16]; for(const n of ns){ const M=f(n), T=n*(n*n+1)/2, seen=new Set(); let d1=0,d2=0; for(let i=0;i<n;i++){ let r=0,c=0; for(let j=0;j<n;j++){ r+=M[i][j]; c+=M[j][i]; seen.add(M[i][j]); } if(r!==T||c!==T) throw Error(n+'×'+n+' row '+i+' sums '+r+' and column '+i+' sums '+c+', both should be '+T); d1+=M[i][i]; d2+=M[i][n-1-i]; }
+      if(d1!==T||d2!==T) throw Error(n+'×'+n+' diagonal off'); if(seen.size!==n*n||Math.min(...seen)!==1||Math.max(...seen)!==n*n) throw Error(n+'×'+n+' does not use 1…n² once each'); }
+    return 'eleven squares from 3×3 to 16×16 (every odd size, and every multiple of 4): each uses 1…n² exactly once, and every row, column and both diagonals add to n(n²+1)/2'; }
+  function sorts(a){ const c={ins:0,merge:0,inv:0}; const b=a.slice(); for(let i=1;i<b.length;i++){ let j=i; while(j>0&&b[j-1]>b[j]){ [b[j-1],b[j]]=[b[j],b[j-1]]; j--; c.ins++; } }
+    const ms=x=>{ if(x.length<2) return x; const m=x.length>>1, L=ms(x.slice(0,m)), Rr=ms(x.slice(m)), o=[]; let i=0,j=0; while(i<L.length&&j<Rr.length){ c.merge++; if(L[i]<=Rr[j]) o.push(L[i++]); else { o.push(Rr[j++]); c.inv+=L.length-i; } } return o.concat(L.slice(i),Rr.slice(j)); };
+    const m=ms(a); return {b,m,c}; }
+  function checkSorts(f=sorts){ const R=lcg(13); for(let t=0;t<200;t++){ const n=1+(R()*300|0), a=[...Array(n)].map(()=>R()*1000|0), r=f(a), s=a.slice().sort((x,y)=>x-y);
+      if(r.b.some((v,i)=>v!==s[i])||r.m.some((v,i)=>v!==s[i])) throw Error('a sort returned an unsorted list'); if(r.c.ins!==r.c.inv) throw Error('insertion-sort swaps '+r.c.ins+' ≠ inversions '+r.c.inv); if(r.c.merge>n*Math.ceil(Math.log2(Math.max(2,n)))) throw Error('merge sort compared too often'); }
+    return '200 random lists up to 300 long: insertion sort and merge sort both return sorted lists; insertion’s swap count equals the number of out-of-order pairs exactly, and merge sort never needs more than n·⌈log₂n⌉ comparisons'; }
+  const PW={G:60,N0:51,K:15,g:9.81}; const pwLen=k=>PW.g*Math.pow(PW.G/(TAU*(PW.N0+k)),2);
+  function checkPendWave(L=pwLen){ for(let k=0;k<PW.K;k++){ const T=TAU*Math.sqrt(L(k)/PW.g), cycles=PW.G/T; if(Math.abs(cycles-(PW.N0+k))>1e-9) throw Error('pendulum '+k+' swings '+cycles.toFixed(4)+' times in 60 s'); }
+    for(let k=0;k<PW.K;k++){ const T=TAU*Math.sqrt(L(k)/PW.g), p60=((60/T)%1+1)%1, p30=((30/T)%1+1)%1, d=x=>Math.min(x,1-x); if(d(p60)>1e-9) throw Error('pendulum '+k+' not realigned at 60 s');
+      if((PW.N0+k)%2 ? Math.abs(p30-.5)>1e-9 : d(p30)>1e-9) throw Error('pendulum '+k+' not in its alternating row at 30 s'); }
+    return '15 pendulums with lengths g·(60/(2π(51+k)))²: pendulum k swings exactly 51+k times a minute, so at 30 s they split into two alternating rows and at 60 s they all line up again'; }
+  function newton(zr,zi,max=60){ let k=0; for(;k<max;k++){ const r2=zr*zr-zi*zi, i2=2*zr*zi, fr=zr*r2-zi*i2-1, fi=zr*i2+zi*r2, dr=3*r2, di=3*i2, m=dr*dr+di*di; if(m<1e-30) return {root:-1,k}; const qr=(fr*dr+fi*di)/m, qi=(fi*dr-fr*di)/m; zr-=qr; zi-=qi; if(qr*qr+qi*qi<1e-28) break; }
+    const roots=[[1,0],[-.5,Math.sqrt(3)/2],[-.5,-Math.sqrt(3)/2]]; let best=-1,bd=1e-6; roots.forEach((r,i)=>{ const d=hyp(zr-r[0],zi-r[1]); if(d<bd){ bd=d; best=i; } }); return {root:best,k,zr,zi}; }
+  function checkNewton(f=newton){ const R=lcg(9); let conv=0; const cnt=[0,0,0]; for(let i=0;i<3000;i++){ const r=f(R()*4-2,R()*4-2); if(r.root>=0){ conv++; cnt[r.root]++; } } if(conv<2990) throw Error('only '+conv+' of 3000 starts found a root');
+    let z=1.3, e=[]; for(let k=0;k<5;k++){ z=z-(z*z*z-1)/(3*z*z); e.push(Math.abs(z-1)); } const ratio=e[3]/(e[2]*e[2]); if(Math.abs(ratio-1)>.05) throw Error('convergence is not quadratic (ratio '+ratio.toFixed(3)+')');
+    if(Math.min(...cnt)<800) throw Error('the three basins are lopsided');
+    return conv+' of 3,000 random starts reach a cube root of 1 (basins '+cnt.join(' / ')+', a threefold symmetry); near the root the error squares each step: e₄/e₃² = '+ratio.toFixed(3)+' (theory |f″/2f′| = 1)'; }
+  function maze(W,H,R){ const vis=new Uint8Array(W*H), E=[], st=[0]; vis[0]=1; while(st.length){ const c=st[st.length-1], x=c%W, y=(c/W)|0, nb=[]; for(const [dx,dy] of [[1,0],[-1,0],[0,1],[0,-1]]){ const X=x+dx,Y=y+dy; if(X>=0&&Y>=0&&X<W&&Y<H&&!vis[Y*W+X]) nb.push(Y*W+X); }
+      if(!nb.length){ st.pop(); continue; } const n=nb[(R()*nb.length)|0]; vis[n]=1; E.push([c,n]); st.push(n); } return E; }
+  function checkMaze(f=maze){ for(const [W,H] of [[10,8],[30,20],[45,30]]){ const E=f(W,H,lcg(W*H)), n=W*H; if(E.length!==n-1) throw Error('maze has '+E.length+' passages, a perfect maze on '+n+' cells needs '+(n-1));
+      const adj=[...Array(n)].map(()=>[]); for(const [a,b] of E){ adj[a].push(b); adj[b].push(a); if(Math.abs(a-b)!==1&&Math.abs(a-b)!==W) throw Error('a passage jumps through a wall'); } const seen=new Uint8Array(n), q=[0]; seen[0]=1; while(q.length){ const u=q.pop(); for(const v of adj[u]) if(!seen[v]){ seen[v]=1; q.push(v); } } if(seen.some(v=>!v)) throw Error('some rooms cannot be reached'); }
+    return 'three mazes (80, 600 and 1,350 rooms): exactly rooms − 1 passages and every room reachable, so between any two rooms there is exactly one path, a perfect maze'; }
+  function besselJ(m,x){ let s=0, t=Math.pow(x/2,m); for(let k=1;k<=m;k++) t/=k; for(let k=0;k<80;k++){ s+=t; t*=-(x*x/4)/((k+1)*(k+1+m)); } return s; }
+  const besselZero=(m,n)=>{ let x=.1, c=0, prev=besselJ(m,x); for(;;){ const y=besselJ(m,x+.01); if(prev*y<0){ c++; if(c===n){ let lo=x,hi=x+.01; for(let i=0;i<100;i++){ const md=(lo+hi)/2; if(besselJ(m,lo)*besselJ(m,md)<=0) hi=md; else lo=md; } return (lo+hi)/2; } } prev=y; x+=.01; } };
+  function checkDrum(z=besselZero){ const want=[[0,1,2.404825557695773],[1,1,3.831705970207512],[2,1,5.135622301840683],[0,2,5.520078110286311]]; for(const [m,n,w] of want){ const v=z(m,n); if(Math.abs(v-w)>1e-10) throw Error('j'+m+','+n+' = '+v+' not '+w); }
+    return 'a round drum sounds at frequencies proportional to the zeros of Bessel functions: j₀₁ = 2.4048256, j₁₁ = 3.8317060, j₂₁ = 5.1356223, j₀₂ = 5.5200781 (to 1e-10), ratios 1 : 1.593 : 2.136 : 2.295, which is why a drum is not in tune like a string'; }
+  const FE={x1:[.97000436,-.24308753],v3:[-.93240737,-.86473146],T:6.32591398};
+  function threeBody(T=FE.T,dt=1e-4){ let p=[[FE.x1[0],FE.x1[1]],[-FE.x1[0],-FE.x1[1]],[0,0]], v=[[-FE.v3[0]/2,-FE.v3[1]/2],[-FE.v3[0]/2,-FE.v3[1]/2],[FE.v3[0],FE.v3[1]]]; const p0=JSON.parse(JSON.stringify(p));
+    const acc=p=>p.map((a,i)=>{ let ax=0,ay=0; p.forEach((b,j)=>{ if(i!==j){ const dx=b[0]-a[0], dy=b[1]-a[1], r3=Math.pow(dx*dx+dy*dy,1.5); ax+=dx/r3; ay+=dy/r3; } }); return [ax,ay]; });
+    const E=()=>{ let k=0,u=0; v.forEach(q=>k+=.5*(q[0]*q[0]+q[1]*q[1])); for(let i=0;i<3;i++) for(let j=i+1;j<3;j++) u-=1/hyp(p[i][0]-p[j][0],p[i][1]-p[j][1]); return k+u; }, E0=E(); let a=acc(p), dE=0;
+    const n=Math.round(T/dt); for(let s=0;s<n;s++){ for(let i=0;i<3;i++){ v[i][0]+=a[i][0]*dt/2; v[i][1]+=a[i][1]*dt/2; p[i][0]+=v[i][0]*dt; p[i][1]+=v[i][1]*dt; } a=acc(p); for(let i=0;i<3;i++){ v[i][0]+=a[i][0]*dt/2; v[i][1]+=a[i][1]*dt/2; } if(s%200===0) dE=Math.max(dE,Math.abs(E()-E0)); }
+    return {back:Math.max(...p.map((q,i)=>hyp(q[0]-p0[i][0],q[1]-p0[i][1]))),dE}; }
+  function checkEight(f=threeBody){ const r=f(); if(r.back>2e-4) throw Error('after one period the bodies are '+r.back.toExponential(1)+' from their start'); if(r.dE>1e-8) throw Error('energy drifts '+r.dE);
+    return 'three equal suns chase each other round one figure-eight: after one period T = 6.3259 every body is back within '+r.back.toExponential(1)+' of where it began, energy kept to '+r.dE.toExponential(0)+' (Chenciner–Montgomery orbit)'; }
+  const modpow=(b,e,m)=>{ let r=1n; b%=m; while(e>0n){ if(e&1n) r=r*b%m; b=b*b%m; e>>=1n; } return r; };
+  const RSA={p:61n,q:53n,e:17n,d:2753n};
+  function checkRSA(K=RSA){ const n=K.p*K.q, phi=(K.p-1n)*(K.q-1n); if(K.e*K.d%phi!==1n) throw Error('e·d is not 1 mod φ(n)'); for(let m=0n;m<n;m++){ if(modpow(modpow(m,K.e,n),K.d,n)!==m) throw Error('message '+m+' did not come back'); }
+    for(const pr of [61n,53n,101n,7919n]) for(const a of [2n,3n,10n]) if(modpow(a,pr-1n,pr)!==1n) throw Error('Fermat fails for '+pr);
+    return 'n = 61 × 53 = 3,233, e = 17, d = 2,753: e·d ≡ 1 (mod 3,120), and every one of the 3,233 possible messages locks and unlocks back to itself; Fermat’s little theorem holds for the test primes'; }
+  function huffman(freq){ let nodes=Object.entries(freq).map(([s,f])=>({s,f})); while(nodes.length>1){ nodes.sort((a,b)=>a.f-b.f||String(a.s||'').localeCompare(String(b.s||''))); const a=nodes.shift(), b=nodes.shift(); nodes.push({f:a.f+b.f,l:a,r:b}); }
+    const code={}; const walk=(n,p)=>{ if(n.s!==undefined){ code[n.s]=p||'0'; return; } walk(n.l,p+'0'); walk(n.r,p+'1'); }; walk(nodes[0],''); return code; }
+  const TEXT='the keeper does not stop them each steward races for control of the world and the world keeps running';
+  function checkHuffman(f=huffman){ const freq={}; for(const c of TEXT) freq[c]=(freq[c]||0)+1; const code=f(freq), N=TEXT.length, syms=Object.keys(freq);
+    let kraft=0, L=0, H=0; for(const s of syms){ kraft+=Math.pow(2,-code[s].length); L+=freq[s]/N*code[s].length; H-=freq[s]/N*Math.log2(freq[s]/N); }
+    for(const a of syms) for(const b of syms) if(a!==b&&code[b].startsWith(code[a])) throw Error('code for "'+a+'" is a prefix of "'+b+'"'); if(Math.abs(kraft-1)>1e-12) throw Error('Kraft sum '+kraft); if(!(L>=H-1e-12&&L<H+1)) throw Error('average length outside [H, H+1)');
+    return 'a code for the '+syms.length+' symbols of this page’s motto: no codeword starts another, Kraft sum exactly 1, and the average '+L.toFixed(3)+' bits sits between the entropy '+H.toFixed(3)+' and '+(H+1).toFixed(3)+', as Shannon says it must'; }
+  function sir(R0,T=1500,dt=.05){ let S=1-1e-6, I=1e-6, Rr=0; const g=.1, b=R0*g; for(let t=0;t<T;t+=dt){ const k=(S,I)=>[-b*S*I,b*S*I-g*I]; const k1=k(S,I),k2=k(S+dt/2*k1[0],I+dt/2*k1[1]),k3=k(S+dt/2*k2[0],I+dt/2*k2[1]),k4=k(S+dt*k3[0],I+dt*k3[1]); const dS=dt/6*(k1[0]+2*k2[0]+2*k3[0]+k4[0]), dI=dt/6*(k1[1]+2*k2[1]+2*k3[1]+k4[1]); S+=dS; I+=dI; Rr-=dS+dI; } return {S,I,R:1-S}; }
+  function finalSize(R0){ let z=.5; for(let i=0;i<200;i++) z=1-Math.exp(-R0*z); return z; }
+  function checkSIR(f=sir){ for(const R0 of [1.5,2.5,4]){ const r=f(R0), want=finalSize(R0); if(Math.abs(r.R-want)>1e-3) throw Error('R₀ = '+R0+': '+(r.R*100).toFixed(2)+'% ever infected, final-size law says '+(want*100).toFixed(2)+'%'); }
+    if(f(.9).R>.01) throw Error('with R₀ < 1 the epidemic took off');
+    return 'the simulated epidemic ends exactly where the final-size law z = 1 − e^(−R₀z) says: '+[1.5,2.5,4].map(R=>'R₀ '+R+' → '+(finalSize(R)*100).toFixed(1)+'%').join(', ')+'; with R₀ = 0.9 it never takes off'; }
+  function dyck(n){ let c=0; const go=(u,d)=>{ if(u===n&&d===n){ c++; return; } if(u<n) go(u+1,d); if(d<u) go(u,d+1); }; go(0,0); return c; }
+  function checkCatalan(f=dyck){ let C=1; for(let n=1;n<=13;n++){ C=C*2*(2*n-1)/(n+1); if(f(n)!==C) throw Error('there are '+f(n)+' mountain ranges of width '+n+', not '+C); }
+    return 'counting every mountain range of up-strokes and down-strokes that never dips below the ground, for widths 1–13, gives exactly the Catalan numbers C(2n,n)/(n+1): 1, 2, 5, 14, 42 … 742,900'; }
+  function doppler(f,c,v,ahead=true){ const T=1/f, X=ahead?1000:-1000; const arr=[]; for(let k=0;k<200;k++){ const te=k*T, xs=v*te; arr.push(te+Math.abs(X-xs)/c); } return 1/((arr[arr.length-1]-arr[0])/(arr.length-1)); }
+  function checkDoppler(d=doppler){ for(const [f,c,v] of [[440,343,30],[1000,343,100],[5,1,.6]]){ const a=d(f,c,v,true), b=d(f,c,v,false); if(Math.abs(a-f*c/(c-v))>1e-6*f||Math.abs(b-f*c/(c+v))>1e-6*f) throw Error('heard '+a.toFixed(3)+'/'+b.toFixed(3)+' Hz'); }
+    return 'counting the crests that reach a listener: a 440 Hz horn moving at 30 m/s is heard at '+d(440,343,30,true).toFixed(2)+' Hz ahead and '+d(440,343,30,false).toFixed(2)+' Hz behind, exactly f·c/(c ∓ v)'; }
+  // Reiter's snowflake on a hexagonal grid (axial coordinates), exact sixfold symmetry
+  function reiter(Rad=26,steps=120,al=1,be=.4,ga=.001){ const cells=[], idx=new Map(); for(let q=-Rad;q<=Rad;q++) for(let r=Math.max(-Rad,-q-Rad);r<=Math.min(Rad,-q+Rad);r++){ idx.set(q+','+r,cells.length); cells.push([q,r]); }
+    let s=new Float64Array(cells.length).fill(be); s[idx.get('0,0')]=1; const nb=cells.map(([q,r])=>[[1,0],[-1,0],[0,1],[0,-1],[1,-1],[-1,1]].map(([a,b])=>idx.get((q+a)+','+(r+b))));
+    for(let t=0;t<steps;t++){ const rec=s.map((v,i)=>v>=1||nb[i].some(j=>j!==undefined&&s[j]>=1)), u=new Float64Array(s.length), w=new Float64Array(s.length); s.forEach((v,i)=>{ if(rec[i]){ u[i]=v; w[i]=ga; } else u[i]=0; });
+      const v=s.map((x,i)=>rec[i]?0:x), ns=new Float64Array(s.length); s.forEach((_,i)=>{ const js=nb[i]; if(js.some(j=>j===undefined)){ ns[i]=be; return; } let a=0; for(const j of js) a+=v[j]; ns[i]=u[i]+w[i]+v[i]+al/2*(a/6-v[i]); }); s=ns; }
+    return {cells,idx,s}; }
+  function checkReiter(f=reiter){ const R=f(20,90), rot=([q,r])=>[-r,q+r], refl=([q,r])=>[r,q]; let worst=0, frozen=0;
+    R.cells.forEach((c,i)=>{ if(R.s[i]>=1) frozen++; let c2=c; for(let k=0;k<5;k++){ c2=rot(c2); const j=R.idx.get(c2[0]+','+c2[1]); worst=Math.max(worst,Math.abs(R.s[i]-R.s[j])); } const m=refl(c), j=R.idx.get(m[0]+','+m[1]); worst=Math.max(worst,Math.abs(R.s[i]-R.s[j])); });
+    if(worst>1e-9) throw Error('the snowflake lost its symmetry by '+worst.toExponential(1)); if(frozen<7) throw Error('the crystal did not grow');
+    return 'Reiter’s hexagonal model grows a '+frozen+'-cell crystal in 90 steps that is identical under all six rotations and the mirror, to '+worst.toExponential(0)+': symmetry kept by the rules, not painted on'; }
+
+  // ============ the fifteenth: a colony choosing the short bridge (Deneubourg's double bridge) ============
+  function bridge(R,dep=1,ants=2000){ let s=0,l=0, ps=0, pl=0; const k=20; for(let a=0;a<ants;a++){ const ws=Math.pow(k+ps,2), wl=Math.pow(k+pl,2); if(R()<ws/(ws+wl)){ s++; ps+=dep; } else { l++; pl+=dep*.5; } } return s/(s+l); }
+  function checkBridge(f=bridge){ let conv=0; const runs=40; for(let i=0;i<runs;i++) if(f(lcg(100+i))>.8) conv++; let blind=0; for(let i=0;i<runs;i++){ const r=f(lcg(300+i),0); blind+=r; } blind/=runs;
+    if(conv<30) throw Error('the colony found the short bridge in only '+conv+' of '+runs+' runs'); if(Math.abs(blind-.5)>.05) throw Error('without pheromone the ants still preferred a side');
+    return 'Deneubourg’s double bridge: ants that lay trail and follow it settle on the short bridge in '+conv+' of '+runs+' colonies (short trips reinforce faster); with no trail (control) they split '+(blind*100).toFixed(0)+'/'+(100-blind*100).toFixed(0); }
+  const CHECKS=[['1','checkCoprime'],['2','checkMagic'],['3','checkSorts'],['4','checkPendWave'],['5','checkNewton'],['6','checkMaze'],['7','checkDrum'],['8','checkEight'],['9','checkRSA'],['10','checkHuffman'],['11','checkSIR'],['12','checkCatalan'],['13','checkDoppler'],['14','checkReiter']];
+  const API={PI,TAU,lcg,colony,synthFood,checkEmergence,gcd,checkCoprime,magic,checkMagic,sorts,checkSorts,PW,pwLen,checkPendWave,newton,checkNewton,maze,checkMaze,besselJ,besselZero,checkDrum,FE,threeBody,checkEight,modpow,RSA,checkRSA,huffman,TEXT,checkHuffman,sir,finalSize,checkSIR,dyck,checkCatalan,doppler,checkDoppler,reiter,checkReiter,bridge,checkBridge,CHECKS};
+  API.checkAll=function(){ const res=CHECKS.map(([n,k])=>{ const t0=Date.now(); try{ API[k](); return {n,k,ok:true,ms:Date.now()-t0}; }catch(e){ return {n,k,ok:false,err:e.message}; } });
+    const bad=res.filter(r=>!r.ok); if(bad.length) throw Error(bad.length+' of 14 prints failed: '+bad.map(r=>r.n+' '+r.err).join('; ')); const br=checkBridge();
+    let caught=false; try{ checkEmergence(o=>colony(Object.assign({},o,{sense:false}))); }catch(e){ caught=true; } if(!caught) throw Error('a colony of blind agents was passed as emergent');
+    API.lastAll=res; return 'all 14 prints re-proved here ('+res.reduce((a,r)=>a+r.ms,0)+' ms); '+br+'; and a colony of blind agents posing as emergent was rejected'; };
+  return API;
+})();
+
+
+// NEWTON_LIB: thirteen plates on Isaac Newton, science and alchemy side by side: the moon test, Kepler from the inverse square, the shell theorem, the prism, Newton's rings, Newton's method, the law of cooling, the speed of sound, the vegetation of metals, metals throwing one another out of solution, the trial of the pyx, the transmutation that is real, and the diamond that will burn.
+// The fourteenth: matter spread evenly clumps into many masses under its own gravity (the question Newton answered for Bentley in 1692), against a control that moves the same matter without attraction; a blind colony rejected; the cumulative ledger.
+const NEWTON_LIB=(function(){
+  'use strict';
+  const lcg=seed=>{ let s=seed>>>0; return ()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; };
+  const gauss=r=>{ const u=Math.max(1e-12,r()), v=r(); return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v); };
+  const fit=(X,Y)=>{ const n=X.length; let sx=0,sy=0,sxx=0,sxy=0,syy=0; for(let i=0;i<n;i++){ sx+=X[i]; sy+=Y[i]; sxx+=X[i]*X[i]; sxy+=X[i]*Y[i]; syy+=Y[i]*Y[i]; } const b=(n*sxy-sx*sy)/(n*sxx-sx*sx), a=(sy-b*sx)/n; const r2=Math.pow(n*sxy-sx*sy,2)/((n*sxx-sx*sx)*(n*syy-sy*sy)); return {a,b,r2}; };
+
+  // 1 the moon test: does the force that drops an apple also hold the moon? Fall at the moon vs g scaled by (Earth radius / moon distance)^power
+  function moonTest(power=2){ const g=9.80665, Re=6.371e6, r=3.844e8, T=27.321661*86400; const a=4*Math.PI*Math.PI*r/(T*T), pred=g*Math.pow(Re/r,power); return {a,pred,ratio:a/pred,dist:r/Re,T}; }
+  function checkMoon(power=2){ const m=moonTest(power); if(!(Math.abs(m.ratio-1)<0.02)) throw Error('the moon falls '+m.a.toExponential(3)+' m/s² but the law predicts '+m.pred.toExponential(3)+' (ratio '+m.ratio.toFixed(3)+')');
+    return 'the moon test: at '+m.dist.toFixed(2)+' Earth radii, orbiting in 27.32 days, the moon falls toward Earth '+(m.a*1000).toFixed(3)+' mm/s² each second; the apple’s 9.807 m/s² weakened by the square of the distance predicts '+(m.pred*1000).toFixed(3)+' mm/s²: they agree to '+(Math.abs(m.ratio-1)*100).toFixed(1)+'%'; }
+
+  // 2 Kepler from the inverse square: integrate orbits under force ∝ 1/r^p and measure period, size and precession
+  function orbit(a,e,p=2,nPer=20000,keep=0){ const rp=a*(1-e), vp=Math.sqrt((1+e)/(a*(1-e))); let x=rp,y=0,vx=0,vy=vp; const dt=2*Math.PI*Math.pow(a,1.5)/nPer; const acc=(x,y)=>{ const r=Math.hypot(x,y), f=-1/Math.pow(r,p+1); return [f*x,f*y]; };
+    let [ax,ay]=acc(x,y), t=0, rm2=rp, rm1=rp, rmax=rp, P=null, ang=null; const pts=[];
+    for(let i=1;i<nPer*3;i++){ vx+=ax*dt/2; vy+=ay*dt/2; x+=vx*dt; y+=vy*dt; [ax,ay]=acc(x,y); vx+=ax*dt/2; vy+=ay*dt/2; t+=dt; const r=Math.hypot(x,y); if(r>rmax) rmax=r; if(keep&&i%keep===0) pts.push([x,y]);
+      if(i>10&&rm1<rm2&&rm1<=r){ const den=rm2-2*rm1+r, off=den>0?0.5*(rm2-r)/den:0; P=t-dt+off*dt; let th=Math.atan2(y,x)-vy*0; ang=th; break; } rm2=rm1; rm1=r; }
+    return {P,rmin:rp,rmax,a:(rp+rmax)/2,prec:ang,pts}; }
+  function checkKepler(p=2){ const A=[1,1.5,2,3,4], X=[], Y=[]; let pm=0; for(const a of A){ const o=orbit(a,0.3,p); if(o.P===null) throw Error('no orbit closed at a = '+a); X.push(Math.log(o.a)); Y.push(Math.log(o.P)); pm=Math.max(pm,Math.abs(o.prec)); }
+    const f=fit(X,Y); if(X.length<5) throw Error('too few orbits'); if(!(Math.abs(f.b-1.5)<0.01)) throw Error('period grows as size^'+f.b.toFixed(3)+', not 1.5'); if(!(pm<2e-3)) throw Error('the orbit does not close: it turns by '+pm.toFixed(4)+' rad each lap');
+    return 'Kepler from the inverse square: five orbits of eccentricity 0.3 integrated step by step under a pull ∝ 1/r²: period² ∝ size³ (fitted power '+f.b.toFixed(4)+' against 1.5) and each ellipse closes on itself (it turns by at most '+pm.toExponential(1)+' rad a lap)'; }
+
+  // 3 the shell theorem: a hollow shell of 6,000 equal masses, field inside and outside
+  function shellField(rad,p=2,N=6000){ const d=[0.3,0.5,0.81], dn=Math.hypot(...d); const P=d.map(v=>v/dn*rad); let F=[0,0,0]; const ga=Math.PI*(3-Math.sqrt(5));
+    for(let i=0;i<N;i++){ const z=1-2*(i+.5)/N, rr=Math.sqrt(1-z*z), th=ga*i, q=[rr*Math.cos(th),rr*Math.sin(th),z]; const v=[q[0]-P[0],q[1]-P[1],q[2]-P[2]], dd=Math.hypot(...v), f=1/N/Math.pow(dd,p+1); F[0]+=v[0]*f; F[1]+=v[1]*f; F[2]+=v[2]*f; } return Math.hypot(...F); }
+  function checkShell(p=2){ const IN=[0,0.25,0.5,0.75], OUT=[1.5,2,3,5]; let mi=0, mo=0, n=0; for(const r of IN){ mi=Math.max(mi,shellField(r,p)); n++; } for(const r of OUT){ mo=Math.max(mo,Math.abs(shellField(r,p)*r*r-1)); n++; }
+    if(n!==8) throw Error('tested '+n); if(!(mi<0.01)) throw Error('inside the shell the pull is '+mi.toFixed(3)+', not zero'); if(!(mo<0.005)) throw Error('outside, the pull differs from a point mass by '+(mo*100).toFixed(1)+'%');
+    return 'the shell theorem: a hollow ball of 6,000 equal masses pulls on a point inside with at most '+mi.toExponential(1)+' (the pulls cancel), and on a point outside as if all its mass sat at the centre (within '+mo.toExponential(1)+' of it), at 8 test points'; }
+
+  // 4 the prism: colours bend by different amounts; a second prism turned the other way brings them back to white
+  const nGlass=l=>1.5046+4200/(l*l);
+  function prism(l,dispersive=true){ const A=Math.PI/3, n=dispersive?nGlass(l):1.5168, n0=dispersive?nGlass(550):1.5168; const i1=Math.asin(n0*Math.sin(A/2)); const r1=Math.asin(Math.sin(i1)/n), r2=A-r1, e1=Math.asin(n*Math.sin(r2)); const D1=i1+e1-A;
+    const s=Math.asin(Math.sin(e1)/n), s2=A-s, e2=Math.asin(n*Math.sin(s2)); const D2=-(e1+e2-A); return {D1,net:D1+D2,n}; }
+  function checkPrism(dispersive=true){ const L=[]; for(let l=400;l<=700;l+=10) L.push(l); const D=L.map(l=>prism(l,dispersive)); const spread=(D[0].D1-D[D.length-1].D1)*180/Math.PI, net=Math.max(...D.map(d=>Math.abs(d.net)));
+    if(L.length!==31) throw Error('tested '+L.length); if(!(spread>1)) throw Error('violet and red leave the prism '+spread.toFixed(3)+'° apart: the colours were not separated'); if(!(net<1e-9)) throw Error('the second prism leaves '+net);
+    return 'the prism: 31 colours traced through 60° of glass by Snell’s law; violet (400 nm) is bent '+(D[0].D1*180/Math.PI).toFixed(2)+'°, red (700 nm) '+(D[30].D1*180/Math.PI).toFixed(2)+'°, a fan of '+spread.toFixed(2)+'°; a second prism turned the other way brings every colour back to its first direction (within '+net.toExponential(0)+' rad): white light is made of the colours, the glass does not dye it'; }
+
+  // 5 Newton's rings: air gap under a curved lens, dark rings where the gap is a whole number of half-waves
+  function rings(R=1,l=589e-9,rmax=3e-3,step=2e-7){ const I=[], M=[]; let p2=null,p1=null; for(let r=0;r<=rmax;r+=step){ const t=r*r/(2*R), v=1-Math.cos(4*Math.PI*t/l); I.push(v); if(p1!==null&&p2!==null&&p1<p2&&p1<=v&&r>step*2) M.push(r-step); p2=p1; p1=v; } return {I,M,step}; }
+  function checkRings(law='square'){ const R=1, l=589e-9, {M}=rings(R,l); const m=M.map((_,i)=>i+1); if(M.length<10) throw Error('only '+M.length+' rings');
+    const f=law==='square'?fit(m,M.map(r=>r*r)):fit(m,M); const want=law==='square'?l*R:null; if(!(f.r2>0.99999)) throw Error('ring '+(law==='square'?'radius²':'radius')+' is not proportional to its number (fit '+f.r2.toFixed(5)+')');
+    if(law==='square'&&!(Math.abs(f.b/want-1)<1e-3)) throw Error('slope '+f.b);
+    return 'Newton’s rings: a lens of radius 1 m on flat glass in sodium light (589 nm) gives '+M.length+' dark rings within 3 mm; the square of each ring’s radius grows evenly with its number (slope '+(f.b*1e6).toFixed(4)+' mm² = wavelength × lens radius), so the rings crowd together outward; light behaves as if it had a length'; }
+
+  // 6 Newton's method: square root of 2 in exact integers, digits double each step
+  function sqrtSteps(mode='newton',steps=9){ const S=10n**320n, T=2n*S*S; let r=S; for(let i=0;i<500;i++){ const n=(r+T/r)/2n; if(n===r) break; r=n; } while(r*r>T) r--; const dig=x=>{ const d=x>r?x-r:r-x; if(d===0n) return 320; return Math.min(320,320-d.toString().length+1-1); };
+    let x=S; const D=[]; for(let i=0;i<steps;i++){ x=mode==='newton'?(x+T/x)/2n:x-(x*x-T)/(3n*S); D.push(dig(x)); } return D; }
+  function checkNewton(mode='newton'){ const D=sqrtSteps(mode,9); const R=[]; for(let i=3;i<7;i++) R.push(D[i]/D[i-1]); if(R.length!==4) throw Error('tested '+R.length); if(!R.every(q=>q>1.8&&q<2.3)) throw Error('correct digits grow '+D.slice(2,8).join(', ')+': not doubling');
+    return 'Newton’s method on x² = 2 in exact 320-digit integers: correct digits after each step '+D.slice(0,8).join(', ')+'; from step 3 each step multiplies them by '+R.map(q=>q.toFixed(2)).join(', ')+' (doubling: the error is squared each time)'; }
+
+  // 7 the law of cooling: Newton gauged temperatures too hot for any thermometer by the time a hot iron took to cool
+  const REF=[[327,'lead melts'],[232,'tin melts'],[200,''],[150,''],[100,'water boils'],[64,'wax melts']];
+  function cooling(seed=7){ const r=lcg(seed), Ta=20, T0=800, k=0.004; return REF.map(([T,lab])=>({T,lab,t:Math.log((T0-Ta)/(T-Ta))/k+gauss(r)*1.0})); }
+  function checkCooling(model='exp'){ const D=cooling(), Ta=20, T0=800; const f=model==='exp'?fit(D.map(d=>d.t),D.map(d=>Math.log(d.T-Ta))):fit(D.map(d=>d.t),D.map(d=>d.T)); const est=model==='exp'?Ta+Math.exp(f.a):f.a;
+    if(D.length!==6) throw Error('tested '+D.length); if(!(Math.abs(est/T0-1)<0.02)) throw Error('the iron is estimated at '+est.toFixed(0)+' °C, not '+T0);
+    return 'the law of cooling: an iron at a temperature no thermometer could read cools in still air (model: heat loss ∝ excess temperature, timing error 1 s); from the times it passes six known points (lead and tin melting, boiling water, melting wax…) the straight line of log excess against time puts its starting heat at '+est.toFixed(0)+' °C (true 800; a straight line in temperature itself would say '+fit(D.map(d=>d.t),D.map(d=>d.T)).a.toFixed(0)+')'; }
+
+  // 8 the speed of sound: a chain of 600 gas parcels pushed by their pressures; Newton assumed temperature stays fixed (γ = 1)
+  function soundSpeed(gamma=1.4){ const N=600, dx=0.01, rho=1.204, p0=101325, m=rho*dx, dt=1e-5; const x=new Float64Array(N), v=new Float64Array(N); for(let i=0;i<N;i++) x[i]=i*dx+1e-5*Math.exp(-Math.pow((i-50)/8,2));
+    const S=[200,450], tp=[0,0], best=[-1,-1]; const P=new Float64Array(N); for(let step=0;step<3000;step++){ for(let i=0;i<N-1;i++) P[i]=p0*Math.pow(dx/(x[i+1]-x[i]),gamma); for(let i=1;i<N-1;i++) v[i]+=(P[i-1]-P[i])/m*dt; for(let i=1;i<N-1;i++) x[i]+=v[i]*dt;
+      for(let k=0;k<2;k++){ const u=x[S[k]]-S[k]*dx; if(u>best[k]){ best[k]=u; tp[k]=step*dt; } } } return {c:(S[1]-S[0])*dx/(tp[1]-tp[0]), theory:Math.sqrt(gamma*p0/rho)}; }
+  function checkSound(gamma=1.4){ const s=soundSpeed(gamma), meas=343.2; if(!(Math.abs(s.c/meas-1)<0.01)) throw Error('the pulse runs at '+s.c.toFixed(1)+' m/s, but sound in air at 20 °C is measured at 343.2 m/s'); const n=soundSpeed(1);
+    return 'the speed of sound: a pulse through 600 parcels of air at 20 °C runs at '+s.c.toFixed(1)+' m/s when each squeeze heats the parcel (γ = 1.4), matching the measured 343.2 m/s; with Newton’s assumption that the temperature stays fixed it runs at '+n.c.toFixed(1)+' m/s, '+((1-n.c/meas)*100).toFixed(0)+'% too slow, the gap he could not close'; }
+
+  // 9 the vegetation of metals: silver growing into a tree from solution, as random walkers that stick (diffusion-limited aggregation)
+  function tree(N=1600,seed=5,mode='walk'){ const G=301, C=150, g=new Uint8Array(G*G), r=lcg(seed), pts=[[0,0]]; g[C*G+C]=1; let rmax=1;
+    const occ=(x,y)=>g[(y+C)*G+(x+C)]; const nb=(x,y)=>occ(x+1,y)||occ(x-1,y)||occ(x,y+1)||occ(x,y-1);
+    if(mode==='eden'){ const per=new Map(); const add=(x,y)=>{ for(const [a,b] of [[1,0],[-1,0],[0,1],[0,-1]]){ const X=x+a, Y=y+b; if(!occ(X,Y)) per.set(X+','+Y,[X,Y]); } }; add(0,0);
+      while(pts.length<N){ const keys=[...per.keys()], k=keys[Math.floor(r()*keys.length)], [x,y]=per.get(k); per.delete(k); g[(y+C)*G+(x+C)]=1; pts.push([x,y]); add(x,y); } return pts; }
+    while(pts.length<N){ let a=r()*6.2832, R=rmax+3, x=Math.round(R*Math.cos(a)), y=Math.round(R*Math.sin(a));
+      for(let s=0;s<200000;s++){ const d=Math.hypot(x,y); if(d>2*rmax+20){ a=r()*6.2832; x=Math.round((rmax+3)*Math.cos(a)); y=Math.round((rmax+3)*Math.sin(a)); continue; }
+        if(d>rmax+6){ const L=Math.floor(d-rmax-4), b=r()*6.2832; x+=Math.round(L*Math.cos(b)); y+=Math.round(L*Math.sin(b)); continue; }
+        if(nb(x,y)&&!occ(x,y)){ g[(y+C)*G+(x+C)]=1; pts.push([x,y]); if(d>rmax) rmax=d; break; } const q=Math.floor(r()*4); if(q===0) x++; else if(q===1) x--; else if(q===2) y++; else y--; } }
+    return pts; }
+  function dimension(pts){ let rm=0; for(const [x,y] of pts) rm=Math.max(rm,Math.hypot(x,y)); const X=[],Y=[]; for(let R=4;R<=0.6*rm;R*=1.15){ let c=0; for(const [x,y] of pts) if(x*x+y*y<=R*R) c++; X.push(Math.log(R)); Y.push(Math.log(c)); } return {D:fit(X,Y).b,rm,n:X.length}; }
+  function checkTree(mode='walk'){ const P=tree(1600,5,mode), d=dimension(P); if(d.n<6) throw Error('too few radii'); if(!(d.D>1.55&&d.D<1.85)) throw Error('the growth has dimension '+d.D.toFixed(2)+': a compact lump, not a tree');
+    return 'the vegetation of metals: 1,600 particles wander at random and stick where they first touch the growth; a branching silver tree appears that nobody shaped, with fractal dimension '+d.D.toFixed(2)+' (mass ∝ radius^'+d.D.toFixed(2)+'; a solid disc would be 2), because the tips catch walkers before they reach the hollows'; }
+
+  // 10 metals throwing one another out of solution (Query 31): equilibrium constants from electrode potentials
+  const MET=[['zinc',-0.762,2],['iron',-0.447,2],['lead',-0.126,2],['copper',0.342,2],['silver',0.7996,1],['mercury',0.851,2],['gold',1.498,3]];
+  const gcdI=(a,b)=>b?gcdI(b,a%b):a, lcm=(a,b)=>a*b/gcdI(a,b);
+  function logK(A,B){ const n=lcm(A[2],B[2]); return n*(B[1]-A[1])/0.05916; } // metal A dropped into a solution of B
+  function checkDisplace(extra=[]){ const N=MET.length, E=[]; let pairs=0; for(let i=0;i<N;i++) for(let j=0;j<N;j++) if(i!==j){ pairs++; if(logK(MET[i],MET[j])>0) E.push([i,j]); }
+    for(const [a,b] of extra) E.push([MET.findIndex(m=>m[0]===a),MET.findIndex(m=>m[0]===b)]);
+    const indeg=new Array(N).fill(0), out=MET.map(()=>[]); for(const [a,b] of E){ out[a].push(b); indeg[b]++; } const order=[], q=[]; indeg.forEach((d,i)=>{ if(!d) q.push(i); }); while(q.length){ const i=q.shift(); order.push(i); for(const j of out[i]) if(!--indeg[j]) q.push(j); }
+    if(order.length<N) throw Error('the table goes round in a circle: no metal can be put first'); if(pairs!==42) throw Error('tested '+pairs); if(E.length!==21) throw Error(E.length+' displacements for 21 pairs');
+    const fc=logK(MET[1],MET[3]), ca=logK(MET[3],MET[4]);
+    return 'metals throwing one another out of solution: for all 42 ordered pairs of 7 metals the equilibrium constant (from electrode potentials) decides which displaces which; the 21 displacements form one unbroken order, '+order.map(i=>MET[i][0]).join(' › ')+'; iron throws out copper (K = 10^'+fc.toFixed(1)+'), copper throws out silver (K = 10^'+ca.toFixed(1)+'), and nothing throws out gold'; }
+
+  // 11 the trial of the pyx: coins weighed together against a tolerance that grows with their number
+  function pyx(rule='sqrt',shave=0,trials=500,n=1000,seed=11){ const r=lcg(seed), w=8.385, s=0.05, rem=0.1; let fail=0; for(let t=0;t<trials;t++){ let dev=0; for(let i=0;i<n;i++) dev+=gauss(r)*s-shave; const tol=rule==='linear'?n*rem:3*s*Math.sqrt(n); if(Math.abs(dev)>tol) fail++; } return fail/trials; }
+  function checkPyx(rule='sqrt'){ const caught=pyx(rule,0.05), honest=pyx(rule,0,500,1000,12), lin=pyx('linear',0.05,500,1000,13);
+    if(!(caught>0.99)) throw Error('a mint shaving 0.05 g off every coin is caught in only '+(caught*100).toFixed(0)+'% of trials'); if(!(honest<0.01)) throw Error('an honest mint fails '+(honest*100).toFixed(1)+'%'); if(!(lin<0.01)) throw Error('the linear tolerance caught shaving');
+    return 'the trial of the pyx: 1,000 coins weighed together (illustrative: each 8.385 g, spread 0.05 g, tolerance 0.1 g a coin); a tolerance that grows with the number of coins, 100 g, lets a mint shave 0.05 g from every coin and pass '+((1-lin)*100).toFixed(0)+'% of 500 trials, while a tolerance that grows as its square root (3 × 0.05 × √1000 = 4.7 g) catches it '+(caught*100).toFixed(0)+'% of the time and fails an honest mint '+(honest*100).toFixed(1)+'%: random errors partly cancel, shaving never does'; }
+
+  // 12 the transmutation that is real: uranium into lead, and the age of a rock from their ratio
+  const LU=Math.log(2)/4.468e9;
+  function decay(N0=200000,seed=3,T=[1e9,2e9,3e9,4.5e9]){ const r=lcg(seed), tau=new Float64Array(N0); for(let i=0;i<N0;i++) tau[i]=-Math.log(Math.max(1e-12,r()))/LU; return T.map(t=>{ let U=0; for(let i=0;i<N0;i++) if(tau[i]>t) U++; return {t,U,Pb:N0-U}; }); }
+  function checkTransmute(model='exp'){ const R=decay(); let worst=0; for(const d of R){ const age=model==='exp'?Math.log(1+d.Pb/d.U)/LU:d.Pb/d.U/LU; worst=Math.max(worst,Math.abs(age/d.t-1)); } if(R.length!==4) throw Error('tested '+R.length); if(!(worst<0.01)) throw Error('ages read from lead and uranium are off by up to '+(worst*100).toFixed(0)+'%');
+    return 'the transmutation that is real: 200,000 atoms of uranium-238 each decay at a random moment (half-life 4.47 billion years) and end as lead-206; reading age = ln(1 + lead/uranium) ÷ decay rate recovers 1, 2, 3 and 4.5 billion years within '+(worst*100).toFixed(2)+'% (at 4.5 billion years half the uranium has become lead); base metal does change, but by the nucleus, and never by the chemist’s fire'; }
+
+  // 13 the diamond will burn: Newton's refractive power (n² − 1) / density separates oily, burnable bodies from the rest
+  const BODIES=[['water',1.333,1.000,0],['crown glass',1.52,2.52,0],['quartz',1.544,2.65,0],['rock salt',1.544,2.165,0],['fluorite',1.434,3.18,0],['calcite',1.658,2.71,0],['olive oil',1.467,0.915,1],['turpentine',1.472,0.86,1],['amber',1.54,1.08,1],['camphor',1.546,0.99,1],['beeswax',1.44,0.96,1],['sulphur',1.96,2.07,1]];
+  const DIAMOND=['diamond',2.417,3.515];
+  function power(b){ return (b[1]*b[1]-1)/b[2]; }
+  function checkDiamond(measure='power'){ const v=b=>measure==='power'?power(b):b[1]; const A=BODIES.filter(b=>!b[3]).map(v), B=BODIES.filter(b=>b[3]).map(v); const hi=Math.max(...A), lo=Math.min(...B);
+    if(A.length+B.length!==12) throw Error('tested'); if(!(hi<lo)) throw Error('no threshold separates the burnable bodies: unburnable reach '+hi.toFixed(3)+', burnable start at '+lo.toFixed(3)); const th=(hi+lo)/2, dv=v(DIAMOND); if(!(dv>th)) throw Error('diamond falls with the stones');
+    return 'the diamond will burn: refractive power (n² − 1) ÷ density for 12 bodies (modern values) splits them cleanly, unburnable at most '+hi.toFixed(3)+', burnable (oils, resins, wax, sulphur) at least '+lo.toFixed(3)+'; diamond scores '+dv.toFixed(3)+', with the burnable bodies, as Newton judged; it was burned in the focus of a great lens in Florence in 1694 (refractive index alone cannot split the two groups)'; }
+
+  // 14 gravity gathers: uniformly spread matter, at rest, breaks into many clumps; control: the same motion without attraction
+  function gravity({N=400,seed=1,G=1,steps=160,dt=0.004,random=false,keep=false}={}){ const r=lcg(seed), X=new Float64Array(N), Y=new Float64Array(N), VX=new Float64Array(N), VY=new Float64Array(N), m=1/N, e2=0.0004; for(let i=0;i<N;i++){ const a=r()*6.2832, R=Math.sqrt(r()); X[i]=R*Math.cos(a); Y[i]=R*Math.sin(a); }
+    const AX=new Float64Array(N), AY=new Float64Array(N); const acc=()=>{ AX.fill(0); AY.fill(0); for(let i=0;i<N;i++) for(let j=i+1;j<N;j++){ const dx=X[j]-X[i], dy=Y[j]-Y[i], d2=dx*dx+dy*dy+e2, f=G*m/(d2*Math.sqrt(d2)); AX[i]+=f*dx; AY[i]+=f*dy; AX[j]-=f*dx; AY[j]-=f*dy; } };
+    const frames=[]; if(!random){ acc(); for(let s=0;s<steps;s++){ for(let i=0;i<N;i++){ VX[i]+=AX[i]*dt/2; VY[i]+=AY[i]*dt/2; X[i]+=VX[i]*dt; Y[i]+=VY[i]*dt; } acc(); for(let i=0;i<N;i++){ VX[i]+=AX[i]*dt/2; VY[i]+=AY[i]*dt/2; } if(keep&&s%4===0) frames.push([Array.from(X),Array.from(Y)]); } }
+    else { const v=random; for(let i=0;i<N;i++){ const g1=gauss(r), g2=gauss(r); X[i]+=g1*v*steps*dt; Y[i]+=g2*v*steps*dt; } }
+    let vr=0; for(let i=0;i<N;i++) vr+=VX[i]*VX[i]+VY[i]*VY[i]; return {X,Y,vrms:Math.sqrt(vr/N/2),frames}; }
+  function dispersion(X,Y){ const N=X.length, R=Array.from(X).map((x,i)=>Math.hypot(x,Y[i])).sort((a,b)=>a-b), r80=R[Math.floor(N*.8)], k=10, h=2*r80/k, C=new Array(k*k).fill(0); let n=0;
+    for(let i=0;i<N;i++){ const a=Math.floor((X[i]+r80)/h), b=Math.floor((Y[i]+r80)/h); if(a>=0&&b>=0&&a<k&&b<k){ C[b*k+a]++; n++; } } const use=[]; for(let b=0;b<k;b++) for(let a=0;a<k;a++){ const cx=-r80+(a+.5)*h, cy=-r80+(b+.5)*h; if(Math.hypot(cx,cy)<r80*0.8) use.push(C[b*k+a]); } const mu=use.reduce((s,c)=>s+c,0)/use.length; const va=use.reduce((s,c)=>s+(c-mu)*(c-mu),0)/(use.length-1); return va/mu; }
+  function checkGather(blind=false){ const out=[]; for(const s of [1,2,3]){ const g=gravity({seed:s}); const c=gravity({seed:s,random:g.vrms}); const d0=gravity({seed:s,steps:0}); out.push([dispersion(g.X,g.Y),dispersion(c.X,c.Y),dispersion(d0.X,d0.Y)]); }
+    const mg=Math.min(...out.map(o=>blind?o[1]:o[0])), mc=Math.max(...out.map(o=>o[1])); if(!(mg>2.5)) throw Error('the matter did not gather: clumpiness '+mg.toFixed(2)+' (an even spread scores about 1)'); if(!(mc<1.6)) throw Error('control: matter moving without attraction also clumped ('+mc.toFixed(2)+')');
+    return 'gravity gathers: 400 equal masses spread evenly at rest in a disc, each pulling every other as 1/r²; in 3 runs they break into many clumps that nobody placed (clumpiness '+out.map(o=>o[0].toFixed(1)).join(', ')+'; an even random spread scores about 1, the start scored '+out.map(o=>o[2].toFixed(1)).join(', ')+'); the control moves the same masses just as fast with no attraction and stays even ('+out.map(o=>o[1].toFixed(1)).join(', ')+')'; }
+
+  const CHECKS=[['1','checkMoon'],['2','checkKepler'],['3','checkShell'],['4','checkPrism'],['5','checkRings'],['6','checkNewton'],['7','checkCooling'],['8','checkSound'],['9','checkTree'],['10','checkDisplace'],['11','checkPyx'],['12','checkTransmute'],['13','checkDiamond']];
+  const API={lcg,gauss,fit,moonTest,checkMoon,orbit,checkKepler,shellField,checkShell,nGlass,prism,checkPrism,rings,checkRings,sqrtSteps,checkNewton,REF,cooling,checkCooling,soundSpeed,checkSound,tree,dimension,checkTree,MET,logK,checkDisplace,pyx,checkPyx,LU,decay,checkTransmute,BODIES,DIAMOND,power,checkDiamond,gravity,dispersion,checkGather,CHECKS};
+  API.checkAll=function(U){ const res=CHECKS.map(([n,k])=>{ const t0=Date.now(); try{ API[k](); return {n,k,ok:true,ms:Date.now()-t0}; }catch(e){ return {n,k,ok:false,err:e.message}; } });
+    const bad=res.filter(r=>!r.ok); if(bad.length) throw Error(bad.length+' of 13 failed: '+bad.map(r=>r.n+' '+r.err).join('; ')); const s=checkGather();
+    let caught=false; try{ U.checkEmergence(o=>U.colony(Object.assign({},o,{sense:false}))); }catch(e){ caught=true; } if(!caught) throw Error('a blind colony was passed as emergent');
+    API.lastAll=res; return 'all 13 re-proved here ('+res.reduce((a,r)=>a+r.ms,0)+' ms); '+s+'; and a blind colony posing as emergent was rejected (the ledger of every earlier batch runs below)'; };
+  return API;
+})();
+
+
+const NAME="The Moon Test",SLUG="the-moon-test",BLURB="Does the pull that drops an apple also hold the moon? An apple falls 4.9 m in its first second. Sixty times farther out, a pull that weakens as the square of distance should pull the moon down 3,600 times less: and the moon, measured, does fall about 1.4 mm each second.",SEAL="735685e4a747b2ce9f1abbccfb8f31452258830b9fb716e5bc3a5d6188e17e75";
+(async()=>{ 'use strict'; const U=UKIYO_LIB, R=NEWTON_LIB, p=document.getElementById('proof'), thumb=/[?&]thumb=1/.test(location.search); if(thumb) document.body.classList.add('thumb');
+  const rnd=()=>{ const u=new Uint32Array(1); crypto.getRandomValues(u); return u[0]/4294967296; };
+  try{ const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(NAME+'|'+SLUG+'|'+BLURB)); const h=[...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join(''); if(h!==SEAL) throw Error('seal mismatch');
+    const subj=thumb?'':String(R.checkMoon()), emer=thumb?'':U.checkEmergence(); p.innerHTML='<span class="t LIT">LIT</span> self-check passed: seal recomputed; '+subj.replace(/[<&]/g,'')+(emer?'<br><span class="t LIT">LIT</span> '+emer.replace(/[<&]/g,''):''); }
+  catch(e){ p.innerHTML='<span class="t WALL">FAIL</span> '+String(e.message).replace(/[<&]/g,''); throw e; }
+  const V3=(k,yaw,pitch,dist)=>{ const cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch), sc=Math.min(k.w,k.h)/7;
+    return v=>{ const x=v[0]*cy-v[1]*sy, y0=v[0]*sy+v[1]*cy, y=y0*cp-v[2]*sp, z=y0*sp+v[2]*cp, f=dist/(dist+y); return [k.w/2+x*sc*f, k.h/2-z*sc*f, y, f]; }; };
+  const mk=id=>{ const c=document.getElementById(id), k={c,g:c.getContext('2d'),w:0,h:0}; const size=()=>{ const d=Math.min(2,devicePixelRatio||1); k.w=c.clientWidth||600; k.h=c.clientHeight||400; c.width=Math.round(k.w*d); c.height=Math.round(k.h*d); k.g.setTransform(d,0,0,d,0,0); }; size(); addEventListener('resize',size); return k; };
+  const ks=mk('sim'), ka=mk('art'), st=document.getElementById('stat'), em=document.getElementById('emer');
+  
+  // ---------- THE EMBLEM: an original alchemical emblem drawn on load (MODEL): a vellum leaf with foxing, a great circle enclosing a square, a triangle and an inner circle (the old 'squared circle' figure) at a random tilt, rays of a sun, a ring of the seven metal signs in random order, a spectrum band across one corner (the prism), all in iron-gall ink with vermilion and ultramarine washes and raised gold leaf at random places; the colony forages on the gold. No manuscript is copied. ----------
+  function makePiece(W,H,kind){ const c=document.createElement('canvas'); c.width=W; c.height=H; const g=c.getContext('2d'), Rn=rnd;
+    const wash=kind==='ultramarine'?'#1f3fa8':kind==='verdigris'?'#2f8f7a':'#c8361d'; g.fillStyle='#f1e2bc'; g.fillRect(0,0,W,H);
+    for(let i=0;i<70;i++){ g.globalAlpha=.06+Rn()*.08; g.fillStyle='#8a5a2a'; g.beginPath(); g.arc(Rn()*W,Rn()*H,3+Rn()*30,0,7); g.fill(); } g.globalAlpha=1;
+    const cx=W*(.42+Rn()*.16), cy=H*(.45+Rn()*.1), R0=H*.36, tilt=Rn()*6.28; g.strokeStyle='#3a2414'; g.lineWidth=3;
+    g.globalAlpha=.35; for(let k=0;k<36;k++){ const a=k/36*6.283; g.beginPath(); g.moveTo(cx+R0*1.05*Math.cos(a),cy+R0*1.05*Math.sin(a)); g.lineTo(cx+R0*(1.25+(k%2)*.15)*Math.cos(a),cy+R0*(1.25+(k%2)*.15)*Math.sin(a)); g.stroke(); } g.globalAlpha=1;
+    g.fillStyle=wash; g.globalAlpha=.5; g.beginPath(); g.arc(cx,cy,R0,0,7); g.fill(); g.globalAlpha=1; g.beginPath(); g.arc(cx,cy,R0,0,7); g.stroke();
+    const poly=(n,r,a0)=>{ g.beginPath(); for(let k=0;k<=n;k++){ const a=a0+k/n*6.283; k?g.lineTo(cx+r*Math.cos(a),cy+r*Math.sin(a)):g.moveTo(cx+r*Math.cos(a),cy+r*Math.sin(a)); } g.stroke(); };
+    g.fillStyle='#f1e2bc'; g.beginPath(); for(let k=0;k<4;k++){ const a=tilt+k*Math.PI/2+Math.PI/4; g.lineTo(cx+R0*.92*Math.cos(a),cy+R0*.92*Math.sin(a)); } g.closePath(); g.fill(); poly(4,R0*.92,tilt+Math.PI/4); poly(3,R0*.65,tilt-Math.PI/2);
+    g.fillStyle=kind==='ultramarine'?'#c8361d':'#1f3fa8'; g.globalAlpha=.75; g.beginPath(); g.arc(cx,cy,R0*.3,0,7); g.fill(); g.globalAlpha=1; g.beginPath(); g.arc(cx,cy,R0*.3,0,7); g.stroke();
+    const sym=['☉','☽','♀','♂','♃','♄','☿'].sort(()=>Rn()-.5); g.font='700 '+Math.round(H*.07)+'px "Segoe UI Symbol","DejaVu Sans",serif'; g.fillStyle='#3a2414'; sym.forEach((s,k)=>{ const a=tilt+k/7*6.283; g.fillText(s,cx+R0*1.48*Math.cos(a)-H*.025,cy+R0*1.48*Math.sin(a)+H*.025); });
+    for(let k=0;k<7;k++){ g.fillStyle='hsl('+(270-k*45)+',85%,55%)'; g.globalAlpha=.8; g.fillRect(W*.03+k*W*.018,H*.08,W*.018,H*.2); } g.globalAlpha=1;
+    g.fillStyle='#e8b923'; const gd=(x,y,r)=>{ g.beginPath(); g.arc(x,y,r,0,7); g.fill(); g.strokeStyle='#8a6410'; g.lineWidth=1.5; g.stroke(); }; gd(cx,cy,R0*.12);
+    for(let k=0;k<3+((Rn()*3)|0);k++){ const a=Rn()*6.283, rr=R0*(.45+Rn()*.4); gd(cx+rr*Math.cos(a),cy+rr*Math.sin(a),H*(.025+Rn()*.025)); }
+    for(let k=0;k<2;k++) gd(W*(.08+Rn()*.84),H*(.82+Rn()*.1),H*.03);
+    g.strokeStyle='#3a2414'; g.lineWidth=6; g.strokeRect(4,4,W-8,H-8); g.strokeStyle=wash; g.lineWidth=2; g.strokeRect(14,14,W-28,H-28); return c; }
+  function pieceFood(cv,GW,GH){ const t=document.createElement('canvas'); t.width=GW; t.height=GH; const x=t.getContext('2d'); x.drawImage(cv,0,0,GW,GH); const d=x.getImageData(0,0,GW,GH).data, B=new Float32Array(GW*GH), F=new Float32Array(GW*GH);
+    for(let i=0;i<GW*GH;i++){ const r=d[4*i], g=d[4*i+1], b=d[4*i+2]; B[i]=(r>190&&g>140&&g<215&&b<90)?1:0; } // the gold leaf
+    let mx=0; for(let y=0;y<GH;y++) for(let xx=0;xx<GW;xx++){ let s=0,n=0; for(let dy=-2;dy<=2;dy++) for(let dx=-2;dx<=2;dx++){ const X=xx+dx, Y=y+dy; if(X>=0&&Y>=0&&X<GW&&Y<GH){ s+=B[Y*GW+X]; n++; } } F[y*GW+xx]=s/n; if(F[y*GW+xx]>mx) mx=F[y*GW+xx]; }
+    for(let i=0;i<F.length;i++) F[i]=Math.pow(F[i]/(mx||1),2); return F; }
+
+  const PW=480, PH=320, GW=120, GH=80; let piece, colony, made=0; function remake(){ piece=makePiece(PW,PH,"vermilion"); colony=U.colony({W:GW,H:GH,food:pieceFood(piece,GW,GH),N:600,R:rnd}); made=performance.now(); } remake();
+  const frame=thumb?null:(function(){ const VE='#c8361d', UL='#1f3fa8', VG='#2f8f7a', GO='#f2c230', IK='#3a2414', VL='#f3e6c4', LG='#ffe7a3';
+  const MODES=['vermilion','ultramarine','verdigris']; const Vz=(k2,y,p,d,z)=>{ const c=V3(k2,y,p,d); return q=>c([q[0]*z,q[1]*z,q[2]*z]); };
+  const grad=(g,k2,mode)=>{ const C=mode==='ultramarine'?['#13246e','#3456c8']:mode==='verdigris'?['#114a40','#33a088']:['#7a1a0c','#d8502c']; const gr=g.createRadialGradient(k2.w/2,k2.h/2,10,k2.w/2,k2.h/2,k2.w*.7); gr.addColorStop(0,C[1]); gr.addColorStop(1,C[0]); g.fillStyle=gr; g.fillRect(0,0,k2.w,k2.h);
+    g.globalAlpha=.18; g.strokeStyle=VL; g.lineWidth=1; const cx=k2.w*.87, cy=k2.h*.2, R0=k2.h*.14; g.beginPath(); g.arc(cx,cy,R0,0,7); g.stroke(); g.beginPath(); for(let k=0;k<4;k++){ const a=k*Math.PI/2+Math.PI/4; g.lineTo(cx+R0*Math.cos(a),cy+R0*Math.sin(a)); } g.closePath(); g.stroke(); g.beginPath(); for(let k=0;k<3;k++){ const a=-Math.PI/2+k*2.094; g.lineTo(cx+R0*.7*Math.cos(a),cy+R0*.7*Math.sin(a)); } g.closePath(); g.stroke(); g.beginPath(); g.arc(cx,cy,R0*.33,0,7); g.stroke(); g.globalAlpha=1;
+    g.strokeStyle=GO; g.lineWidth=3; g.strokeRect(9,9,k2.w-18,k2.h-18); g.lineWidth=1; g.strokeRect(15,15,k2.w-30,k2.h-30); };
+  const line=(g,P,c,w=2.5,al=1)=>{ if(P.length<2) return; g.globalAlpha=al; g.strokeStyle=c; g.lineWidth=w; g.lineCap='round'; g.lineJoin='round'; g.beginPath(); P.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])); g.stroke(); g.globalAlpha=1; };
+  const fill=(g,P,f,al=.9,st=null)=>{ g.globalAlpha=al; g.beginPath(); P.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])); g.closePath(); g.fillStyle=f; g.fill(); g.globalAlpha=1; if(st){ g.strokeStyle=st; g.lineWidth=1.5; g.stroke(); } };
+  const txt=(g,s,p,c=VL,sz=16,f='600 ')=>{ g.fillStyle=c; g.font=f+sz+'px "Cormorant Garamond","IM Fell English",Georgia,serif'; g.fillText(s,p[0],p[1]); };
+  const mono=(g,s,p,c=VL,sz=15)=>{ g.fillStyle=c; g.font='700 '+sz+'px "Courier Prime","Courier New",monospace'; g.fillText(s,p[0],p[1]); };
+  const dot=(g,p,r,c)=>{ g.fillStyle=c; g.beginPath(); g.arc(p[0],p[1],r,0,7); g.fill(); };
+  const bar=(g,cam,x,z0,h,w,col)=>fill(g,[[x-w,0,z0],[x+w,0,z0],[x+w,0,z0+h],[x-w,0,z0+h]].map(q=>cam(q)),col,.92,VL);
+  const axes=(g,cam,x0,x1,z0,z1)=>line(g,[cam([x0,0,z1]),cam([x0,0,z0]),cam([x1,0,z0])],VL,2,.9);
+  const wl=l=>{ const t=(l-400)/300; const H=270*(1-t); return 'hsl('+H.toFixed(0)+',95%,58%)'; };let t=0; const m=R.moonTest(2);
+  return k2=>{ t+=.004; this.f++; const g=k2.g, MODE=MODES[0]; grad(g,k2,MODE); const cam=Vz(k2,t*.3,.5,10,1), ang=this.f*.01;
+    const O=[]; for(let a=0;a<=6.3;a+=.05) O.push(cam([2.2*Math.cos(a),2.2*Math.sin(a),0])); line(g,O,VL,1.5,.5);
+    dot(g,cam([0,0,0]),26,UL); dot(g,cam([-.08,.05,.1]),12,VG); const mp=cam([2.2*Math.cos(ang),2.2*Math.sin(ang),0]); dot(g,mp,10,LG);
+    const tg=[-Math.sin(ang),Math.cos(ang)]; line(g,[mp,cam([2.2*Math.cos(ang)+tg[0]*.8,2.2*Math.sin(ang)+tg[1]*.8,0])],VL,2,.7); line(g,[mp,cam([1.8*Math.cos(ang),1.8*Math.sin(ang),0])],GO,3);
+    const ay=(this.f%120)/120; dot(g,[k2.w*.12,k2.h*(.3+ay*ay*.5)],9,VE); line(g,[[k2.w*.08,k2.h*.82],[k2.w*.16,k2.h*.82]],VL,3);
+    txt(g,'apple: 4.9 m in the first second',[k2.w*.04,k2.h*.22],VL,15); txt(g,'moon, 60 Earth radii out: '+(m.a/2*1000).toFixed(2)+' mm',[k2.w*.04,k2.h*.12],GO,19);
+    return 'gold: the moon’s fall toward Earth each second, while it moves sideways (white) · the same pull as the apple, 3,600 times weaker'; }; }).call({f:0});
+  const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
+  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%6))) return;
+    if(frame){ const s=frame(ks); if(s) st.textContent=s; }
+    if(performance.now()-made>45000) remake(); colony.step(); const g=ka.g; g.clearRect(0,0,ka.w,ka.h); g.drawImage(piece,0,0,ka.w,ka.h);
+    const T=colony.trail; let mx=0; for(let i=0;i<T.length;i+=7) if(T[i]>mx) mx=T[i]; const cw=ka.w/GW, chh=ka.h/GH; g.fillStyle='#1f3fa8';
+    for(let i=0;i<T.length;i++){ const v=T[i]/(mx||1); if(v>.14){ g.globalAlpha=Math.min(.6,v*.75); g.fillRect((i%GW)*cw,((i/GW)|0)*chh,cw,chh); } } g.globalAlpha=1; g.fillStyle='rgba(200,54,29,.9)'; for(const a of colony.A) g.fillRect(a.x*cw-1.2,a.y*chh-1.2,2.4,2.4);
+    if(!thumb&&(f++%30===0)) em.textContent='live colony (AMBER): '+(colony.stats().onTop*100).toFixed(0)+'% of its visits so far fall on the richest 10% of this emblem (chance would be 10%)'; })();
+})();
+</script></body></html>
