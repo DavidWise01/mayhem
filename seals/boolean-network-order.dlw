@@ -1,0 +1,1 @@
+{"slug": "boolean-network-order", "seal": "db5d2ce42ca244e232c9ed6948f3da85639a145a240253773251ce47fbf8e96d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

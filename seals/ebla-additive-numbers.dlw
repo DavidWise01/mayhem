@@ -1,0 +1,1 @@
+{"slug": "ebla-additive-numbers", "seal": "404b5f8723dbeeb039106fd0e076099a96df3abcd8c60b1d185042923731f2d8", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

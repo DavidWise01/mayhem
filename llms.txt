@@ -2809,3 +2809,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-05 · Half-steps III, 1395-315 BCE (papyrus, stone, clay, bone, palm leaf, pottery)
 - 13 canvases: Amenhotep son of Hapu (sledge friction, model), Abu Simbel (solar alignment), Pylos (Linear B measures), Ramesses VI (star clocks), King Wen (hexagram symmetry; legend), Byblos (alphabet; Greek numerals), Yajnavalkya (altar scaling), Hesiod (Pleiades precession), Nabu-zuqup-kenu (MUL.APIN day ratio), Eupalinos (tunnel), Hippasus (sqrt 2), Theodorus (spiral), Menaechmus (doubling the cube). Page 14: Nagel-Schreckenberg traffic; cumulative ledger 726/681/0.
+
+## 2026-12-05 · Half-steps IV, 2565-1485 BCE, the thin end (stone, clay, papyrus, coffin wood, leather)
+- 13 canvases: Sneferu (Bent Pyramid), Stonehenge builders (midsummer azimuth), Ebla scribes (additive numerals), Weni (barge displacement, model), Pepi II (cattle-count years), Harappan weights (binary, model), Asyut star clocks (decans), Hekanakht (hekat fractions), Susa (pi 3 1/8), Plimpton 322 (triples), Ammisaduqa (Venus 5:8), Leather Roll (unit fractions), Thutmose III (shadow clock). Page 14: random Boolean networks; cumulative ledger 740/696/0.

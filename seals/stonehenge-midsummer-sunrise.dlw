@@ -1,0 +1,1 @@
+{"slug": "stonehenge-midsummer-sunrise", "seal": "84cb3b46319605c2d72735051bed1912ab9b52fbd626351ec9a14689c38b3458", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
