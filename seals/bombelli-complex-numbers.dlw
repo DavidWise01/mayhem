@@ -1,0 +1,1 @@
+{"slug": "bombelli-complex-numbers", "seal": "ca00ef545c87041ee4ab693941f808b3a6e6b74b339254bb0f119faa037b0fc8", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

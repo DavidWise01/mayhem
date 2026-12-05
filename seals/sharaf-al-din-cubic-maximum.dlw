@@ -1,0 +1,1 @@
+{"slug": "sharaf-al-din-cubic-maximum", "seal": "4974086a43d05cb6565636b43d1a7b5153a3bd2eaaeed26dd1fa2bd72d15826a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

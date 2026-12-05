@@ -2800,3 +2800,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-05 · Slots IV, 810-1890 (glazed tile, palm leaf, vellum, print)
 - 13 canvases, one per 90-year slot: al-Khwarizmi (completing the square), Thabit ibn Qurra (amicable numbers), Abu'l-Wafa (sin 1/2 degree), Omar Khayyam (Jalali calendar), Bhaskara II (chakravala, N = 61), al-Tusi (Tusi couple), Oresme (harmonic series), al-Kashi (pi to 16 decimals), Tartaglia (cubic), Napier (logarithms), Jacob Bernoulli (law of large numbers), Gauss (reciprocity, 17-gon), Poincare (chaos, Henon-Heiles). Page 14: site percolation; cumulative ledger 684/636/0.
+
+## 2026-12-05 · Half-steps 945-1935 and 1980 (tile, bamboo, palm leaf, vellum, print, computer paper)
+- 13 canvases: al-Uqlidisi (decimal fractions), al-Biruni (Earth radius from a dip), al-Khazini (hydrostatic balance), Sharaf al-Din al-Tusi (cubic maximum), Zhu Shijie (triangle; root extraction), Madhava (pi series with correction), Chuquet (mediants), Bombelli (complex numbers), Huygens (dice wager), Euler (totient theorem), Hamilton (quaternions), Fisher (lady tasting tea), Appel and Haken (four colours). Page 14: Greenberg-Hastings spiral waves; cumulative ledger 698/651/0.
