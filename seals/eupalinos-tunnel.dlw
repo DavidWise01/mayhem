@@ -1,0 +1,1 @@
+{"slug": "eupalinos-tunnel", "seal": "0e3e138b5bd2839ac9eab3d5209a5253195f5921b6abda6f3ebd77f86ac387c3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

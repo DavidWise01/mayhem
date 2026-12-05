@@ -1,0 +1,1 @@
+{"slug": "abu-simbel-sun-days", "seal": "bdf7189e692729a61528eacdd972881626f80fc21cb3844a8b74de00f5c7d56a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

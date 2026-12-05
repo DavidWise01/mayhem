@@ -1,0 +1,1 @@
+{"slug": "amenhotep-son-of-hapu-sledge", "seal": "2dd45af2b9726f7f005777fe18f88fd143849f44dbbb41110b28fb28667ed9ea", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
