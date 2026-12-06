@@ -2829,3 +2829,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-06 · Cellular Warfare: three to move (agar dish, felt war table)
 - 13 canvases: the dot-and-bar notation (..||...| = 8 marks, weight 11), the 28 neon stacks, Fibonacci stack counts, the 3-to-move rule, take-a-dot-or-bar, the Lanchester square law, three roles at a third each, the diamond of reach, supply-line percolation, the glider, two-colour Life, conservation under split and merge, the blind walker.
 - 14: a war where an army that senses beats an army that wanders 40 of 40 (control 23 of 40), a blind colony rejected, and the cumulative ledger.
+
+## 2026-12-06 · Cellular Warfare II: chemical interactions, H to Ne (flask, litmus)
+- 13 canvases: hydrogen burning, helium closed, lithium in water, VSEPR shapes, boron neutron capture, carbon skeletons (18 octanes), the nitrogen triple bond, the octet, H2 + F2, valence as distance to closure, TNT balanced, Hess, Arrhenius.
+- 14: atoms bonding by valence finish 76% of themselves in molecules (blind bonding 0%), a blind colony rejected, and the cumulative ledger.

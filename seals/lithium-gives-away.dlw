@@ -1,0 +1,1 @@
+{"slug": "lithium-gives-away", "seal": "96d359e14785ebf72fcafc6333195be9f8d2f61687ebbf24cbcf9131070d94a0", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

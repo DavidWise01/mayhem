@@ -1,0 +1,1 @@
+{"slug": "beryllium-shapes", "seal": "89cf0e059c278179b19d724a75159d9945dd9ecaaedb0d0a2296c41187071aed", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

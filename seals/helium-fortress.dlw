@@ -1,0 +1,1 @@
+{"slug": "helium-fortress", "seal": "ec54ec083b9a1c7c7909a784a991a866fc9d11f4c7ceaf5fc34535cf30efd795", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
