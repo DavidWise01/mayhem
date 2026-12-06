@@ -2812,3 +2812,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-05 · Half-steps IV, 2565-1485 BCE, the thin end (stone, clay, papyrus, coffin wood, leather)
 - 13 canvases: Sneferu (Bent Pyramid), Stonehenge builders (midsummer azimuth), Ebla scribes (additive numerals), Weni (barge displacement, model), Pepi II (cattle-count years), Harappan weights (binary, model), Asyut star clocks (decans), Hekanakht (hekat fractions), Susa (pi 3 1/8), Plimpton 322 (triples), Ammisaduqa (Venus 5:8), Leather Roll (unit fractions), Thutmose III (shadow clock). Page 14: random Boolean networks; cumulative ledger 740/696/0.
+
+## 2026-12-05 · hub speed and repair pass
+- The hub loads in about 1.5 s (was about 9 s): in 52 hub blocks one line moved so preview frames become slots before the section joins the page. index-frozen-v0.html stays untouched.
+- Repair pass: 436 pages whose self-check failed on slow devices now replay by time; 13 quicksilver pages report honestly (AMBER) that their originals were altered after sealing.

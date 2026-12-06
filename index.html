@@ -717,10 +717,10 @@ i.fslot{display:block}
   const grid=box.querySelector('.grid5');
   for(const s of S){ const a=document.createElement('a'); a.className='b'; a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live preview'; a.querySelector('small').textContent=s.theme; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('gardens')||document.getElementById('qcd-wing')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   // the same frame budget as the gardens block: previews attach only near the screen
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.b').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='110px'; ph.style.background='#efe4cf'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('gardens')||document.getElementById('qcd-wing')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_BONE={count:S.length};
 })();
 </script>
@@ -765,9 +765,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.pl');
   for(const s of P){ const a=document.createElement('a'); a.className='p'+(s.n==='XIV'?' xiv':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT</span> <b></b><br><i></i></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live preview'; a.querySelector('small').textContent='PLATE '+s.n; a.querySelector('b').textContent=s.name; a.querySelector('i').textContent=s.latin; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('bonewing')||document.getElementById('gardens')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.p').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='96px'; ph.style.background='#efe4c8'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('bonewing')||document.getElementById('gardens')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_HERBARIUM={count:P.length};
 })();
 </script>
@@ -802,9 +802,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.sh');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' ga':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live preview'; a.querySelector('small').textContent='SHEET '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('herbarium')||document.getElementById('bonewing')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='90px'; ph.style.background='#1d4f8f'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('herbarium')||document.getElementById('bonewing')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_OFFICE={count:S.length};
 })();
 </script>
@@ -916,9 +916,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.pp');
   for(const s of S){ const a=document.createElement('a'); a.className='c'+(s.n==='14'?' book':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live preview'; a.querySelector('small').textContent='PANEL '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('office')||document.getElementById('herbarium')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.c').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='92px'; ph.style.background='#fffdf5'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('office')||document.getElementById('herbarium')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_COMICS={count:S.length};
 })();
 </script>
@@ -959,9 +959,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.pr');
   for(const s of S){ const a=document.createElement('a'); a.className='u'+(s.n==='15'?' col':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live print'; a.querySelector('small').textContent='PRINT '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('comics')||document.getElementById('office')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.u').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#f2e6cf'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('comics')||document.getElementById('office')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_PRINTROOM={count:S.length};
 })();
 </script>
@@ -999,9 +999,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.og');
   for(const s of S){ const a=document.createElement('a'); a.className='o'+(s.n==='15'?' gal':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live piece'; a.querySelector('small').textContent='PIECE '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('printroom')||document.getElementById('comics')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.o').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#fafafa'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('printroom')||document.getElementById('comics')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_OPGALLERY={count:S.length};
 })();
 </script>
@@ -1074,9 +1074,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.nv');
   for(const s of S){ const a=document.createElement('a'); a.className='n'+(s.n==='XV'?' ants':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live panel'; a.querySelector('small').textContent='PANEL '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('opgallery')||document.getElementById('printroom')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.n').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='104px'; ph.style.background='#efe4c6'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('opgallery')||document.getElementById('printroom')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_NOUVEAU={count:S.length};
 })();
 </script>
@@ -1121,9 +1121,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.ph');
   for(const s of S){ const a=document.createElement('a'); a.className='p'+(s.n==='0E'?' term':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live screen'; a.querySelector('small').textContent='SCREEN 0x'+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('nouveau')||document.getElementById('opgallery')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.p').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#04260f'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('nouveau')||document.getElementById('opgallery')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_PHOSPHOR={count:S.length};
 })();
 </script>
@@ -1166,9 +1166,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.dg');
   for(const s of S){ const a=document.createElement('a'); a.className='d'+(s.n==='O'?' lob':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live panel'; a.querySelector('small').textContent='PANEL '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('phosphor')||document.getElementById('nouveau')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.d').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#0f5b4f'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('phosphor')||document.getElementById('nouveau')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_DECO={count:S.length};
 })();
 </script>
@@ -1212,9 +1212,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.bg');
   for(const s of S){ const a=document.createElement('a'); a.className='b'+(s.n==='15'?' ng':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live plate'; a.querySelector('small').textContent=s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('deco')||document.getElementById('phosphor')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.b').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#f3efe4'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('deco')||document.getElementById('phosphor')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_BAUHAUS={count:S.length};
 })();
 </script>
@@ -1255,9 +1255,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.gg');
   for(const s of S){ const a=document.createElement('a'); a.className='l'+(s.n==='ο'?' fl':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live window'; a.querySelector('small').textContent=s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('bauhaus')||document.getElementById('deco')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.l').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='104px'; ph.style.background='#2a2830'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('bauhaus')||document.getElementById('deco')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_GLASS={count:S.length};
 })();
 </script>
@@ -1300,9 +1300,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.fg');
   for(const s of S){ const a=document.createElement('a'); a.className='f'+(s.n==='8r'?' bs':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live folio'; a.querySelector('small').textContent='fol. '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('glass')||document.getElementById('bauhaus')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.f').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='104px'; ph.style.background='#f4e6c4'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('glass')||document.getElementById('bauhaus')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_FOLIO={count:S.length};
 })();
 </script>
@@ -1345,9 +1345,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.bpg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='15'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live sheet'; a.querySelector('small').textContent='SHEET '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('folio')||document.getElementById('glass')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#1d4e89'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('folio')||document.getElementById('glass')||document.getElementById('atlas'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_BLUEPRINT={count:S.length};
 })();
 </script>
@@ -1386,9 +1386,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live print'; a.querySelector('small').textContent='PRINT '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('blueprint')||document.getElementById('folio')||document.getElementById('glass'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#f6f1e7'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('blueprint')||document.getElementById('folio')||document.getElementById('glass'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_HILBERT={count:S.length};
 })();
 </script>
@@ -1426,9 +1426,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='PAGE '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('riso')||document.getElementById('blueprint')||document.getElementById('folio'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#f6f1e7'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('riso')||document.getElementById('blueprint')||document.getElementById('folio'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_RAMANUJAN={count:S.length};
 })();
 </script>
@@ -1464,9 +1464,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='LEVEL '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('memphis')||document.getElementById('riso')||document.getElementById('blueprint'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#f6f1e7'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('memphis')||document.getElementById('riso')||document.getElementById('blueprint'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_MANDEL={count:S.length};
 })();
 </script>
@@ -1502,9 +1502,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SIGN '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('pixel')||document.getElementById('memphis')||document.getElementById('riso'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#f6f1e7'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('pixel')||document.getElementById('memphis')||document.getElementById('riso'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_JULIA={count:S.length};
 })();
 </script>
@@ -1542,9 +1542,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='TRACK '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('neon')||document.getElementById('pixel')||document.getElementById('memphis'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#f6f1e7'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('neon')||document.getElementById('pixel')||document.getElementById('memphis'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_JOSEPHSON={count:S.length};
 })();
 </script>
@@ -1579,9 +1579,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='CLOTH '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('vapor')||document.getElementById('neon')||document.getElementById('pixel'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#f6f1e7'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('vapor')||document.getElementById('neon')||document.getElementById('pixel'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_EUCLID={count:S.length};
 })();
 </script>
@@ -1619,9 +1619,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='CANVAS '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('batik')||document.getElementById('vapor')||document.getElementById('neon'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#f6f1e7'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('batik')||document.getElementById('vapor')||document.getElementById('neon'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_EINSTEIN={count:S.length};
 })();
 </script>
@@ -1658,9 +1658,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SHEET '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('dots')||document.getElementById('batik')||document.getElementById('vapor'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#f6f1e7'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('dots')||document.getElementById('batik')||document.getElementById('vapor'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_SETUN={count:S.length};
 })();
 </script>
@@ -1695,9 +1695,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='TABLET '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('press')||document.getElementById('dots')||document.getElementById('batik'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#2b2f36'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('press')||document.getElementById('dots')||document.getElementById('batik'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_SEXA={count:S.length};
 })();
 </script>
@@ -1732,9 +1732,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='CARD '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('chrome60')||document.getElementById('press')||document.getElementById('dots'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#0b4f52'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('chrome60')||document.getElementById('press')||document.getElementById('dots'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_ADA={count:S.length};
 })();
 </script>
@@ -1769,9 +1769,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SHEET '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('loom10')||document.getElementById('chrome60')||document.getElementById('press'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#e3241b'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('loom10')||document.getElementById('chrome60')||document.getElementById('press'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_TURING={count:S.length};
 })();
 </script>
@@ -1806,9 +1806,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='BOARD '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('swiss')||document.getElementById('loom10')||document.getElementById('chrome60'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#0b7a3b'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('swiss')||document.getElementById('loom10')||document.getElementById('chrome60'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_SHANNON={count:S.length};
 })();
 </script>
@@ -1843,9 +1843,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='WINDOW '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('pcb')||document.getElementById('swiss')||document.getElementById('loom10'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#14246e'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('pcb')||document.getElementById('swiss')||document.getElementById('loom10'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_NOETHER={count:S.length};
 })();
 </script>
@@ -1880,9 +1880,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='PANEL '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('rose')||document.getElementById('pcb')||document.getElementById('swiss'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#c4502a'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('rose')||document.getElementById('pcb')||document.getElementById('swiss'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_ARCHIMEDES={count:S.length};
 })();
 </script>
@@ -1917,9 +1917,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='PLATE '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('tessera')||document.getElementById('rose')||document.getElementById('pcb'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#1d3f9a'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('tessera')||document.getElementById('rose')||document.getElementById('pcb'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_KEPLER={count:S.length};
 })();
 </script>
@@ -1954,9 +1954,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='PANEL '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('starplates')||document.getElementById('tessera')||document.getElementById('rose'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#11866e'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('starplates')||document.getElementById('tessera')||document.getElementById('rose'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_CURIE={count:S.length};
 })();
 </script>
@@ -1991,9 +1991,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='STITCH '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('radiumdeco')||document.getElementById('starplates')||document.getElementById('tessera'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#d42a2a'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('radiumdeco')||document.getElementById('starplates')||document.getElementById('tessera'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_MENDEL={count:S.length};
 })();
 </script>
@@ -2028,9 +2028,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='PLATE '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('embroidery')||document.getElementById('radiumdeco')||document.getElementById('starplates'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#c8506a'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('embroidery')||document.getElementById('radiumdeco')||document.getElementById('starplates'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_DIATOMS={count:S.length};
 })();
 </script>
@@ -2064,9 +2064,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SHEET '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('slideplate')||document.getElementById('embroidery')||document.getElementById('radiumdeco'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#d7261e'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('slideplate')||document.getElementById('embroidery')||document.getElementById('radiumdeco'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_TORUS={count:S.length};
 })();
 </script>
@@ -2100,9 +2100,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SHEET '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('ringshells')||document.getElementById('slideplate')||document.getElementById('embroidery'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#ff7a1a'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('ringshells')||document.getElementById('slideplate')||document.getElementById('embroidery'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_BRACES={count:S.length};
 })();
 </script>
@@ -2136,9 +2136,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SHEET '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('janebraces')||document.getElementById('ringshells')||document.getElementById('slideplate'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#c8322b'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('janebraces')||document.getElementById('ringshells')||document.getElementById('slideplate'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_BOXES={count:S.length};
 })();
 </script>
@@ -2172,9 +2172,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SHEET '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('tophboxes')||document.getElementById('janebraces')||document.getElementById('ringshells'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#a3262a'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('tophboxes')||document.getElementById('janebraces')||document.getElementById('ringshells'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_TOROIDS={count:S.length};
 })();
 </script>
@@ -2208,9 +2208,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SHEET '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('patriciarings')||document.getElementById('tophboxes')||document.getElementById('janebraces'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#c2476b'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('patriciarings')||document.getElementById('tophboxes')||document.getElementById('janebraces'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_NAVIER={count:S.length};
 })();
 </script>
@@ -2244,9 +2244,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SHEET '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('nestedflow')||document.getElementById('patriciarings')||document.getElementById('tophboxes'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#ff6fa8'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('nestedflow')||document.getElementById('patriciarings')||document.getElementById('tophboxes'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_RIEMANN={count:S.length};
 })();
 </script>
@@ -2280,9 +2280,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SHEET '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('dotzeta')||document.getElementById('nestedflow')||document.getElementById('patriciarings'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#b2232f'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('dotzeta')||document.getElementById('nestedflow')||document.getElementById('patriciarings'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_BABBAGE={count:S.length};
 })();
 </script>
@@ -2316,9 +2316,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SHEET '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('babbageplate')||document.getElementById('dotzeta')||document.getElementById('nestedflow'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#c8361d'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('babbageplate')||document.getElementById('dotzeta')||document.getElementById('nestedflow'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_NEWTON={count:S.length};
 })();
 </script>
@@ -2351,9 +2351,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SHEET '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('newtonfolio')||document.getElementById('babbageplate')||document.getElementById('dotzeta'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#d2401e'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('newtonfolio')||document.getElementById('babbageplate')||document.getElementById('dotzeta'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_DANTE={count:S.length};
 })();
 </script>
@@ -2386,9 +2386,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SHEET '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('infernoleaf')||document.getElementById('newtonfolio')||document.getElementById('babbageplate'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#c4572e'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('infernoleaf')||document.getElementById('newtonfolio')||document.getElementById('babbageplate'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_PLANCK={count:S.length};
 })();
 </script>
@@ -2421,9 +2421,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SHEET '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('plancktone')||document.getElementById('infernoleaf')||document.getElementById('newtonfolio'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#d7261e'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('plancktone')||document.getElementById('infernoleaf')||document.getElementById('newtonfolio'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_CASIMIR={count:S.length};
 })();
 </script>
@@ -2456,9 +2456,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SHEET '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('casimirgap')||document.getElementById('plancktone')||document.getElementById('infernoleaf'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#6b2a1a'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('casimirgap')||document.getElementById('plancktone')||document.getElementById('infernoleaf'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_KELVIN={count:S.length};
 })();
 </script>
@@ -2492,9 +2492,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SHEET '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('kelvindial')||document.getElementById('casimirgap')||document.getElementById('plancktone'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#1b2f8a'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('kelvindial')||document.getElementById('casimirgap')||document.getElementById('plancktone'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_TOGETHER={count:S.length};
 })();
 </script>
@@ -2529,9 +2529,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SLOT '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('togethernest')||document.getElementById('kelvindial')||document.getElementById('casimirgap'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#1f3fa0'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('togethernest')||document.getElementById('kelvindial')||document.getElementById('casimirgap'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_ANCIENTS={count:S.length};
 })();
 </script>
@@ -2566,9 +2566,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SLOT '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('ancientslots')||document.getElementById('togethernest')||document.getElementById('kelvindial'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#1f3fa0'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('ancientslots')||document.getElementById('togethernest')||document.getElementById('kelvindial'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_ANCIENTSB={count:S.length};
 })();
 </script>
@@ -2603,9 +2603,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SLOT '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('ancientslots2')||document.getElementById('ancientslots')||document.getElementById('togethernest'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#1f3fa0'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('ancientslots2')||document.getElementById('ancientslots')||document.getElementById('togethernest'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_ANCIENTSC={count:S.length};
 })();
 </script>
@@ -2640,9 +2640,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SLOT '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('ancientslots3')||document.getElementById('ancientslots2')||document.getElementById('ancientslots'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#1f3fa0'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('ancientslots3')||document.getElementById('ancientslots2')||document.getElementById('ancientslots'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_ANCIENTSD={count:S.length};
 })();
 </script>
@@ -2676,9 +2676,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SLOT '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('ancientslots4')||document.getElementById('ancientslots3')||document.getElementById('ancientslots2'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#1f3fa0'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('ancientslots4')||document.getElementById('ancientslots3')||document.getElementById('ancientslots2'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_HALFSTEPS={count:S.length};
 })();
 </script>
@@ -2712,9 +2712,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SLOT '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('halfsteps5')||document.getElementById('ancientslots4')||document.getElementById('ancientslots3'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#1f3fa0'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('halfsteps5')||document.getElementById('ancientslots4')||document.getElementById('ancientslots3'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_HALFSTEPSB={count:S.length};
 })();
 </script>
@@ -2748,9 +2748,9 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SLOT '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('halfsteps6')||document.getElementById('halfsteps5')||document.getElementById('ancientslots4'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#1f3fa0'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('halfsteps6')||document.getElementById('halfsteps5')||document.getElementById('ancientslots4'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_HALFSTEPSC={count:S.length};
 })();
 </script>
@@ -2784,10 +2784,19 @@ i.fslot{display:block}
   const grid=box.querySelector('.rg');
   for(const s of S){ const a=document.createElement('a'); a.className='s'+(s.n==='14'?' vt':''); a.href=s.path; a.innerHTML='<iframe loading="lazy" tabindex="-1"></iframe><div><small></small><span class="t">LIT ×2</span> <b></b></div>';
     const f=a.querySelector('iframe'); f.dataset.src=s.path+'?thumb=1'; f.title=s.name+' live page'; a.querySelector('small').textContent='SLOT '+s.n; a.querySelector('b').textContent=s.name; a.title=s.blurb; grid.append(a); }
-  const anchor=document.getElementById('halfsteps7')||document.getElementById('halfsteps6')||document.getElementById('halfsteps5'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=e.target, f=a._f, ph=a._ph; if(e.isIntersecting){ if(!f.isConnected){ ph.replaceWith(f); f.src=f.dataset.src; } } else if(f.isConnected){ f.replaceWith(ph); } }),{rootMargin:'300px'});
   grid.querySelectorAll('a.s').forEach(a=>{ const f=a.querySelector('iframe'), ph=document.createElement('i'); ph.className='fslot'; ph.style.height='100px'; ph.style.background='#1f3fa0'; a._f=f; a._ph=ph; f.replaceWith(ph); io.observe(a); });
+  const anchor=document.getElementById('halfsteps7')||document.getElementById('halfsteps6')||document.getElementById('halfsteps5'); if(!anchor) return; anchor.parentElement.insertBefore(box,anchor.nextSibling);
   window.ERIS_HALFSTEPSD={count:S.length};
 })();
 </script>
+<!-- ===================================================================================================
+     v0+60 · 2026-12-05 · HUB SPEED (frozen blocks edited, with the owner's permission: "ok to fix and edit frozen blocks").
+     Cause, measured by CPU profile: 52 hub blocks each built 13-15 preview iframes, inserted the section, and only then swapped the
+     iframes for slots, so Chrome created and destroyed ~730 blank frames on load (~100 ms per block in insertBefore).
+     Edit: in each of those 52 blocks, ONE line moved: the insertBefore now runs after the swap. No other character changed.
+     The gardens block (two-stage frame budget) was left as it was. Load 8.3-9.5 s -> 1.4-1.5 s (headless Chrome, same machine).
+     Scroll check: all 54 preview sections still attach live previews near the screen, before and after; no errors.
+     index-frozen-v0.html is NOT touched: it is the byte-for-byte record of v0 and stays slow on purpose.
+     =================================================================================================== -->
 </body></html>
