@@ -1,0 +1,1 @@
+{"slug": "next-magic-dead", "seal": "edd4c560c42258aa65bbc59b198631e6d69ddda2704ca9488071072171d4fd24", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

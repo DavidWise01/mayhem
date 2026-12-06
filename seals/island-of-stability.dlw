@@ -1,0 +1,1 @@
+{"slug": "island-of-stability", "seal": "a243ff6d5f4d5367ef14090db0de8bc1ba2c7e06212739eed990862f109a3678", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

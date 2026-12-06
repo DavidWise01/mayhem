@@ -1,0 +1,1 @@
+{"slug": "triple-alpha", "seal": "9b88fda940c01af347ec91d38638d1360f143b3524de94b32e8da2520e52be2c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

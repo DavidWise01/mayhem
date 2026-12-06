@@ -1,0 +1,1 @@
+{"slug": "hydrogen-to-helium", "seal": "77f544cb33a76e3c2712f587c5ea98cb9f4d943b7f4e99aec4bdd18697cf903f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
