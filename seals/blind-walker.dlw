@@ -1,0 +1,1 @@
+{"slug": "blind-walker", "seal": "e312a4e01bb5a74fe9486d1388ef8b3964a00fd7ddcbbfe9ab2d3ead14aace1a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

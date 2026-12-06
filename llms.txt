@@ -2825,3 +2825,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-05 · Eternals II: the noble gases and the element before each (discharge glow, mineral crystal)
 - 13 canvases: helium lift, neon breakdown, argon dating, the krypton metre, the xenon ion engine, radon equilibrium (not eternal), oganesson shell closure (not eternal), hydrogen 21 cm, fluorine electronegativity, chlorine isotopes, bromine vapour, iodine-131, astatine rarity. Page 14: argon condensing (Lennard-Jones); cumulative ledger 782/741/0.
+
+## 2026-12-06 · Cellular Warfare: three to move (agar dish, felt war table)
+- 13 canvases: the dot-and-bar notation (..||...| = 8 marks, weight 11), the 28 neon stacks, Fibonacci stack counts, the 3-to-move rule, take-a-dot-or-bar, the Lanchester square law, three roles at a third each, the diamond of reach, supply-line percolation, the glider, two-colour Life, conservation under split and merge, the blind walker.
+- 14: a war where an army that senses beats an army that wanders 40 of 40 (control 23 of 40), a blind colony rejected, and the cumulative ledger.

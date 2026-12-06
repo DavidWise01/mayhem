@@ -1,0 +1,1 @@
+{"slug": "immigration-two-armies", "seal": "c73be7c1346448a132982c562f852093d9fd81855a00bbb95986bd846ccf1d06", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

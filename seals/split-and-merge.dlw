@@ -1,0 +1,1 @@
+{"slug": "split-and-merge", "seal": "1af3cfcd42d6ca6dc100cc90da59091123ed05262ca2ce7dfc6e983a1bcc319f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
