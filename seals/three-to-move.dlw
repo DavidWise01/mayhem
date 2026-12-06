@@ -1,0 +1,1 @@
+{"slug": "three-to-move", "seal": "02aadcafb6368c1761165991f719bfb1dc93392543511c922c2b2a2f4655901c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

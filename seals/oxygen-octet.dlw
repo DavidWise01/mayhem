@@ -1,0 +1,1 @@
+{"slug": "oxygen-octet", "seal": "0371e0e1278411696f0365a1d23d65ab3734ed628cff1ba100abf2e454ac850b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

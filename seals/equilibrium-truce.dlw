@@ -1,0 +1,1 @@
+{"slug": "equilibrium-truce", "seal": "fa7ceda05133e005235656023dd5044795285d1b6af32053c5548fc2d9832380", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "zipfs-law", "seal": "7b068ec39930eac15653fd2118e28268393fd3fdfbd16720d8a77b717d04190f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

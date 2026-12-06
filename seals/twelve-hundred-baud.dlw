@@ -1,0 +1,1 @@
+{"slug": "twelve-hundred-baud", "seal": "e70f93f04240ce49cf3066800e0d18fd9ce2935b9a53a59ffafa097f9f29b784", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

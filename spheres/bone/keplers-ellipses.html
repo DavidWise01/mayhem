@@ -30,6 +30,7 @@ body.thumb{background:#efe4cf}body.thumb main{margin:0;padding:0;max-width:none;
 <p><span class="t LIT">LIT</span> Kepler&#x27;s equation, the third law and equal areas proved on load. <span class="t MODEL">MODEL</span> colours, glow, camera, the 3D projection (ornament). Bone ground, neon lines: orange is the infrared end, purple the ultraviolet end, as in the QCD wing.</p>
 <p><small>seal <code>e965325e46c03881c9e86bfeaf639b77b644d2bfb072618ecf7e5eb0c625b15d</code> = sha256(name|slug|blurb) · <a href="../../index.html">back to Mayhem</a></small></p>
 </main>
+<script src="../_shared/stage.js"></script>
 <script>
 // BONE_LIB: the mathematics behind the ten bone-wing spheres. Pure functions; each page proves its check on load.
 const BONE_LIB=(function(){
@@ -147,6 +148,6 @@ const NAME="Kepler's Ellipses",SLUG="keplers-ellipses",BLURB="Three planets on t
       const q=cam(pos(M0)); glow(g,neon(p.s),18); g.fillStyle=neon(p.s,1,45); g.beginPath(); g.arc(q[0],q[1],6,0,7); g.fill(); g.shadowBlur=0; msg.push('a='+p.a+' year '+T.toFixed(1)); }
     return msg.join(' · ')+' (year = 2π·a^1.5)'; }; }).call({});
   const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
-  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%4))) return; const s=frame(k); if(s&&!thumb) st.textContent=s; })();
+  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%4))) return; const s=(window.STAGE&&!thumb&&k.c?STAGE.frame(k,frame):frame(k)); if(s&&!thumb) st.textContent=s; })();
 })();
 </script></body></html>

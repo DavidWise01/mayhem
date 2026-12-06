@@ -1,0 +1,1 @@
+{"slug": "halt-and-catch-fire-opcode", "seal": "5a3b56e94988240a76c45c630047eb2ef81f998d1f1ad5f5e9e7f8805612081f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

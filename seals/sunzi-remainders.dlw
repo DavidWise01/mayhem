@@ -1,0 +1,1 @@
+{"slug": "sunzi-remainders", "seal": "bf58028601f04cae48499349e59ce7968e4c0023e659565e4f3cac6be80ae6ba", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

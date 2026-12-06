@@ -1,0 +1,1 @@
+{"slug": "the-law-of-cooling", "seal": "06c27568a63e6a4e5d8258fe13d936f7a92de0edd8126a360279e7b0ab98fb39", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

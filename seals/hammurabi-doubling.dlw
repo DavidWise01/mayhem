@@ -1,0 +1,1 @@
+{"slug": "hammurabi-doubling", "seal": "9fa4283b94566d308d695e129efab37dbd034aff55209db1db07bd5e5576e874", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

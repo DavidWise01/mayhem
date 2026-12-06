@@ -1,0 +1,1 @@
+{"slug": "the-division-of-labour", "seal": "7c0c936eb86664f942b56b99f6fa61b26a9477e4ed85078cb9dd49b0f3ec6ec3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "al-kindi-frequency-analysis", "seal": "232b111e1fe407ee094042e2be25da9c9b19048afbcccc58df53e6fc13abd384", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "thermite", "seal": "46e04bfbd9bd21f9bcbc0b900b2fe61d28df090efef9548113250ce281ef2ac6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

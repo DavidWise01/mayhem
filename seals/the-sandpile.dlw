@@ -1,0 +1,1 @@
+{"slug": "the-sandpile", "seal": "3e75fb5e9372a337024bca76fdc8387b4a63d544bd035c513216e04a4d079e1f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

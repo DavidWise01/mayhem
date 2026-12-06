@@ -1,0 +1,1 @@
+{"slug": "hopfield-memory", "seal": "034c55b8fe826f2eb513195d7c2c6b1e84fcae0ebedc6241ce613a1518cd514b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "fluorine-electronegativity", "seal": "df04bb7e8b16fd7d35b2bc77e6ce7fba27a59931eb4b426bf237337c1d6d6d74", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "mercurys-perihelion", "seal": "9d4e80e1b755035fa7adb1bd8de8cafcba1532c4f666af011aea2f3b5c876efc", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

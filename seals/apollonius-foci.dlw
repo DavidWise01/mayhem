@@ -1,0 +1,1 @@
+{"slug": "apollonius-foci", "seal": "62fd690b4468714fc099ec0c01a259ebfce8be8196983f6e30ef101751865b09", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

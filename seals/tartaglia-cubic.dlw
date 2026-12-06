@@ -1,0 +1,1 @@
+{"slug": "tartaglia-cubic", "seal": "6406c7bc4b1a9ee79a6661bfe2ec72fa1e9b47e26077015caf27d28e3ab2b7fc", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

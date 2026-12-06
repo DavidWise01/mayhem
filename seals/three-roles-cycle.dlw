@@ -1,0 +1,1 @@
+{"slug": "three-roles-cycle", "seal": "8e6f74164bdb8dbba72678b4b8ff3eed9b6c8ef00a45ac6888cc388244946e9c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "appel-haken-four-colours", "seal": "0e88f188504e90450530b8969bae149f2646b4523f5f8b24c290996ffcd0f2a1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

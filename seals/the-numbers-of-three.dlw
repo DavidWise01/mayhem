@@ -1,0 +1,1 @@
+{"slug": "the-numbers-of-three", "seal": "50e90bd5c9ac5e9b7f14ae8565b8760620fed81fdabbf3d9f6352c9e53de4c3c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

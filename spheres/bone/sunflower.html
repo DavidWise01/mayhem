@@ -30,6 +30,7 @@ body.thumb{background:#efe4cf}body.thumb main{margin:0;padding:0;max-width:none;
 <p><span class="t LIT">LIT</span> the golden angle and the Fibonacci neighbour gaps proved on load. <span class="t MODEL">MODEL</span> colours, glow, camera, the 3D projection (ornament). Bone ground, neon lines: orange is the infrared end, purple the ultraviolet end, as in the QCD wing.</p>
 <p><small>seal <code>1494e4cb64cc85b698badf46206aa4447f188675097b8120bd330684f3f7adce</code> = sha256(name|slug|blurb) · <a href="../../index.html">back to Mayhem</a></small></p>
 </main>
+<script src="../_shared/stage.js"></script>
 <script>
 // BONE_LIB: the mathematics behind the ten bone-wing spheres. Pure functions; each page proves its check on load.
 const BONE_LIB=(function(){
@@ -144,6 +145,6 @@ const NAME="The Sunflower's Count",SLUG="sunflower",BLURB="Each new seed turns 1
     for(const [q,i] of P){ const s=(i%34)/33, r=3.2; g.fillStyle=neon(s,.9); g.beginPath(); g.arc(q[0],q[1],r,0,7); g.fill(); }
     return n+' seeds · each turned 137.508° from the last'; }; }).call({});
   const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
-  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%4))) return; const s=frame(k); if(s&&!thumb) st.textContent=s; })();
+  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%4))) return; const s=(window.STAGE&&!thumb&&k.c?STAGE.frame(k,frame):frame(k)); if(s&&!thumb) st.textContent=s; })();
 })();
 </script></body></html>

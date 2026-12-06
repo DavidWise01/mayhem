@@ -1,0 +1,1 @@
+{"slug": "the-sphere-and-the-plate", "seal": "3570731004594ec43ec3a3eb7b3ccc3990dc350a1766488ac0e66702889f9dc8", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

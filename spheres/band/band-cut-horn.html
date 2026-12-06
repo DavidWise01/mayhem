@@ -23,6 +23,7 @@ html,body{margin:0;background:#e8f7ff;color:#163044;font-family:Georgia, serif}#
 <p><a href="../../index.html">Mayhem</a></p>
 </div>
 </main>
+<script src="../_shared/fauna.js"></script>
 <script>
 const SLUG="band-cut-horn",NAME="The Cut Horn",BLURB="At The Cut Horn, Yarn the water bear carries the horn with the diatom. Click the horn and it lights. A touch does not keep a note. A step away from the lamp is not kept. A step is kept only when the gap shrinks. ELECTROLYTE holds AMOEBA, AMOEBA holds DIATOM and BACTERIA, DIATOM holds WATER BEAR and CHLOROPHYLL, and WATER BEAR holds MITOCHONDRION. Band: The Cut Horn. Style: stencil.",SEAL="bc5ad37309d01e6e5114903ebe1c667af1a55367f7e66d29013b8c638c8132a0",SET=49;
 const KIND="cliff",LANDNAME="the cut horn",VARIANT=49,N=24,WATER=0,MARK="note";
@@ -913,7 +914,12 @@ function draw(){
   const bear=project({x:posX, y:by, z:posZ});
   if(bear){
     bearPx=Math.max(8, 0.2/bear.depth*canvas.height);
-    ctx.fillStyle='rgba(40,28,22,.28)';
+    if(window.FAUNA){
+      ctx.fillStyle='rgba(40,28,22,.28)'; ctx.beginPath(); ctx.ellipse(bear.x, bear.y+bearPx*1.0, bearPx*1.5, bearPx*0.36, 0, 0, Math.PI*2); ctx.fill();
+      FAUNA.bear2D(ctx, project, {c:{x:posX,y:by,z:posZ}, h:heading(), size:0.5, fill:(STYLE==='stencil'?'#f7f4ee':(STYLE==='gouache'?'#c9a27e':'#e7b89a')), ink:INK, style:((STYLE==='mosaic'||STYLE==='poster')?'poster':'fill')});
+      ctx.fillStyle=INK; ctx.font='600 '+Math.max(14, canvas.height*0.028)+'px Georgia, serif'; ctx.fillText(SPEC.bear, bear.x+bearPx*1.6+6, bear.y);
+    }else{
+        ctx.fillStyle='rgba(40,28,22,.28)';
     ctx.beginPath();
     ctx.ellipse(bear.x, bear.y+bearPx*0.9, bearPx*1.3, bearPx*0.45, 0, 0, Math.PI*2);
     ctx.fill();
@@ -931,6 +937,7 @@ function draw(){
     ctx.fillStyle=INK;
     ctx.font='600 '+Math.max(14, canvas.height*0.028)+'px Georgia, serif';
     ctx.fillText(SPEC.bear, bear.x+bearPx+6, bear.y);
+    }
   }
   if(draws===0){
     if(quadCount<8) throw Error('land');

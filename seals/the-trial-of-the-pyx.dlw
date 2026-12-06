@@ -1,0 +1,1 @@
+{"slug": "the-trial-of-the-pyx", "seal": "282dc2cdb57b69ed5fd44d15a8ab47bdc34e4f2101ad3d3b633f108d66e7c115", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

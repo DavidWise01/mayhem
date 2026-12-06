@@ -1,0 +1,1 @@
+{"slug": "the-diamond-will-burn", "seal": "7afd441ce9694586a8d0e0e2497301f9f3ab867716b69633838926679fe0fb73", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "bromine-red-vapour", "seal": "a21adfc53ed685b3b5014e69ef98d8c15b16015eabf2a698a277861383024649", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

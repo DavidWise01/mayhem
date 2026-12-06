@@ -37,6 +37,7 @@ body.thumb #v3{height:100vh;min-height:0;border-radius:0}
 <p><a href="../../index.html">Mayhem</a></p>
 </div>
 </main>
+<script src="../_shared/fauna.js"></script>
 <script>
 const SLUG="reed-mouth",NAME="The Reed Mouth",BLURB="TOROID and BOX osmose 33 measures of reed at The Reed Mouth. DIATOM and WATER BEAR cross together. A selfish step is dropped. A step is kept only when the shared gap shrinks.",SEAL="9f30154e3e2a96f22528bf67a4f36c0b1c86f2d3e1b3c7376a804bc815c4c6c9",DOSE=33;
 if(/[?&]thumb=1/.test(location.search)) document.body.classList.add('thumb');
@@ -195,35 +196,9 @@ cube.position.set(1.35, 0.72, -0.1);
 scene.add(cube);
 const skin=new THREE.MeshStandardMaterial({color:'#e7b08a', roughness:0.55, metalness:0.02});
 const glass=new THREE.MeshPhysicalMaterial({color:'#d7f36a', roughness:0.12, metalness:0.0, transmission:0.55, thickness:0.25, transparent:true, opacity:0.92});
-const bear=new THREE.Group();
-const body=new THREE.Mesh(new THREE.SphereGeometry(0.34, 28, 18), skin);
-body.scale.set(1.5, 0.74, 0.9);
-bear.add(body);
-const head=new THREE.Mesh(new THREE.SphereGeometry(0.16, 18, 12), skin);
-head.position.set(0.46, 0.05, 0);
-bear.add(head);
-const snout=new THREE.Mesh(new THREE.SphereGeometry(0.07, 12, 8), skin);
-snout.position.set(0.58, 0.02, 0);
-snout.userData.role='nose';
-bear.add(snout);
-for(let i=0;i<8;i++){
-  const side=i<4?-1:1, along=i%4;
-  const leg=new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.045, 0.22, 8), skin);
-  leg.position.set(-0.18+along*0.16, -0.16, side*0.18);
-  leg.rotation.z=side*-0.55;
-  leg.userData.role='leg';
-  bear.add(leg);
-}
+const {bear, body, head, snout}=FAUNA.bear3(THREE, skin, skin, 1.7);
 const diatom=new THREE.Group();
-const disc=new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.22, 0.045, 28), glass);
-diatom.add(disc);
-for(let i=0;i<12;i++){
-  const rib=new THREE.Mesh(new THREE.BoxGeometry(0.2, 0.018, 0.016), glass);
-  rib.position.y=0.03;
-  rib.rotation.y=i*Math.PI/12;
-  rib.userData.role='rib';
-  diatom.add(rib);
-}
+const disc=FAUNA.diatomShell(THREE, glass, diatom, 0.355, 0.45);
 const hub=new THREE.Mesh(new THREE.SphereGeometry(0.045, 12, 8), glass);
 hub.position.y=0.04;
 diatom.add(hub);

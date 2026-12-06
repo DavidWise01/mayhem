@@ -1,0 +1,1 @@
+{"slug": "thutmose-iii-shadow-clock", "seal": "7815517cda40b8346039023beee2b0171f7582242c2a4f0e9bae96d3ea47b3ac", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

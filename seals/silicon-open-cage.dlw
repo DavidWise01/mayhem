@@ -1,0 +1,1 @@
+{"slug": "silicon-open-cage", "seal": "c261c0bae671769ad06028d424389a2478c8dc8d3594973c9f6207426bc67e3d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "where-the-mirror-cracks", "seal": "cfafaa14afb357bc074cc02910052f66b47e33bc167ddd9677b24e2b5478dc5f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

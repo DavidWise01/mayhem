@@ -1,0 +1,1 @@
+{"slug": "varahamihira-perfumes", "seal": "6b9029582c2f05c5562f7cb0d36336368dc072c6f942dfc3ad4c817201d2f5f1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

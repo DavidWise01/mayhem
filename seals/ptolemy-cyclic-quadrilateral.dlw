@@ -1,0 +1,1 @@
+{"slug": "ptolemy-cyclic-quadrilateral", "seal": "f1f76a12fe1c4460ea8b1df518118d806b9080b1d8ab2400cd9108786f8b7d0a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

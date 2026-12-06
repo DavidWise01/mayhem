@@ -1,0 +1,1 @@
+{"slug": "argon-condenses", "seal": "d9a61700aaa2abb6f85659774ec33612745d810ecfa9f467ab1dd7ca51eee780", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

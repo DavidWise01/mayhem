@@ -1,0 +1,1 @@
+{"slug": "krypton-metre", "seal": "a6f6f6fc29c801874472865ed6e2ad7257fcd84a5eb0eba718d96d3fc3ea9ff8", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

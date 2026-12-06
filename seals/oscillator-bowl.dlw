@@ -1,0 +1,1 @@
+{"slug": "oscillator-bowl", "seal": "e33d2339d0923e08fa5c58e0c41402898467c56722b6d0f7978b8212135b68f1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

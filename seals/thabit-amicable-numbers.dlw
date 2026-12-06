@@ -1,0 +1,1 @@
+{"slug": "thabit-amicable-numbers", "seal": "2d8ee2075d0ed11ef160c2f900e8ea7fd69248bff4e76866f504e64b4e0c44ee", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "the-prism", "seal": "48b4adf3e65340e9a9620f03a44d44bd7256f69bb435a40f6a3ed9bc2e35643c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "sneferu-bent-pyramid", "seal": "70b32925f3acf06320e7768075aabeb43ffa0d4b561dbb98a8af7b6146f0f76c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

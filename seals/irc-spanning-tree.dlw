@@ -1,0 +1,1 @@
+{"slug": "irc-spanning-tree", "seal": "6a31420511d987d2f5cbc6f68018bb620f2004f4ace08a188551d7ac23ab1052", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

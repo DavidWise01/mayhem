@@ -1,0 +1,1 @@
+{"slug": "the-speed-of-sound", "seal": "0d3a4418a4bd33d8a5a822f5db52e399ed076538a716be3d43a01fc646763fb6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "oganesson-shells", "seal": "2881c1670adb4fce34ec40c792481dc1654db71b5c38de81d929c9b1e84f7087", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

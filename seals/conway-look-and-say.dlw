@@ -1,0 +1,1 @@
+{"slug": "conway-look-and-say", "seal": "30a0bba264ed2b3593bd5a6b6d1b8e8ce435373401ed77cf50027569e7b572e6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

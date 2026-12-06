@@ -1,0 +1,1 @@
+{"slug": "nitrogen-triple-bond", "seal": "764a9a09f60c00c8c86c33dd5f49366df3305a1f8a9a41f44c864ff7b9fe42ea", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

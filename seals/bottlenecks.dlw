@@ -1,0 +1,1 @@
+{"slug": "bottlenecks", "seal": "acee2e50769981c91a5ab073300b2a68716c11c114b181e81a86a0f11d567793", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

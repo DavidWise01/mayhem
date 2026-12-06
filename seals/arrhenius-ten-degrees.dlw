@@ -1,0 +1,1 @@
+{"slug": "arrhenius-ten-degrees", "seal": "079ed4bc6dc1dfceca1613a33c4855ee50feb5600dc9927ddb56db11d5c47ce7", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

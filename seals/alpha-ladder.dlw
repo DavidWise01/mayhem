@@ -1,0 +1,1 @@
+{"slug": "alpha-ladder", "seal": "c8a1e7b078179ef8299ac9898d664aaa50c174e3b32b00ad102bccd3bbb66f75", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

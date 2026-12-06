@@ -1,0 +1,1 @@
+{"slug": "quanta-in-a-box", "seal": "bc3dee29388fe8b68b9d2fb40d9afa1c7c560dc925825f00ac86af35e184866b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

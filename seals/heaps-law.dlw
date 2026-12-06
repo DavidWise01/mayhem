@@ -1,0 +1,1 @@
+{"slug": "heaps-law", "seal": "f7b342b8c7b5e43801f530f6e9a92323f12b7fe8a82b1f1636acefe1dcfea637", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

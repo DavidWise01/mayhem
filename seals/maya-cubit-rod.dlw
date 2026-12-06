@@ -1,0 +1,1 @@
+{"slug": "maya-cubit-rod", "seal": "fb3f9c66e9a5d6ea4d23970263f46e0cf03d40aa719bb3155fc121f0ab36e91a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

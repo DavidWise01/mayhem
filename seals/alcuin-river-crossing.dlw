@@ -1,0 +1,1 @@
+{"slug": "alcuin-river-crossing", "seal": "768421ca921eb40c409e469e256f801506b01580d7a47eddad34fecd38313741", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "hess-two-roads", "seal": "e505f8b7b36d80fa21fa98ecca6470aa4494e0d1e2342ab06671bcfbfdbead31", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

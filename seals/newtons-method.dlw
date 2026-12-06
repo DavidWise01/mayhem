@@ -1,0 +1,1 @@
+{"slug": "newtons-method", "seal": "2e16f0d63f9e81a64d576ae9a156b9fb8c5cf81b88f0877cec9c0d43813ccd90", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "all-of-them-together", "seal": "a10b7644f76235541f936a68166e66b50b028e4695cf30739d801f879ba3450c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

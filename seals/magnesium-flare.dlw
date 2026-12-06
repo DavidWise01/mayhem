@@ -1,0 +1,1 @@
+{"slug": "magnesium-flare", "seal": "6d832e65d4468e0821c91f732242782afbe3d7ff25b8c9c2510079b638c4b0e3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -36,6 +36,7 @@ body.thumb{background:#4a1340}body.thumb main{margin:0;padding:0;max-width:none;
 <p><span class="t LIT">LIT</span> the subject and the emergence, proved on load (above). <span class="t AMBER">AMBER</span> the live colony’s percentage, which depends on this load’s piece. <span class="t MODEL">MODEL</span> the sign and the neon style are ornament.</p>
 <p><small>seal <code>19ec6ac0367b121025ca4b7f9d7113606bbe017009f336c323a7036af01261a6</code> = sha256(name|slug|blurb) · <a href="../../index.html">back to Mayhem</a></small></p>
 </main>
+<script src="../_shared/stage.js"></script>
 <script>
 // UKIYO_LIB: fourteen woodblock subjects, the agent colony that forages on every print, and the fifteenth (the colony of colonies).
 const UKIYO_LIB=(function(){
@@ -281,7 +282,7 @@ const NAME="The Basilica",SLUG="julia-basilica",BLURB="At c = \u22121 the Julia 
     return 'c = −1 · pink: the basilica, traced by running the map backwards 9,000 times · green light: the swing 0 ↦ −1 ↦ 0 that every inside point joins'; }; }).call({f:0});
   const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
   (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%6))) return;
-    if(frame){ const s=frame(ks); if(s) st.textContent=s; }
+    if(frame){ const s=(window.STAGE?STAGE.frame(ks,frame):frame(ks)); if(s) st.textContent=s; }
     if(performance.now()-made>45000) remake(); colony.step(); const g=ka.g; g.clearRect(0,0,ka.w,ka.h); g.drawImage(piece,0,0,ka.w,ka.h);
     const T=colony.trail; let mx=0; for(let i=0;i<T.length;i+=7) if(T[i]>mx) mx=T[i]; const cw=ka.w/GW, chh=ka.h/GH; g.fillStyle='#21f3ff';
     for(let i=0;i<T.length;i++){ const v=T[i]/(mx||1); if(v>.14){ g.globalAlpha=Math.min(.6,v*.75); g.fillRect((i%GW)*cw,((i/GW)|0)*chh,cw,chh); } } g.globalAlpha=1; g.fillStyle='rgba(255,246,251,.45)'; for(const a of colony.A) g.fillRect(a.x*cw-1.2,a.y*chh-1.2,2.4,2.4);

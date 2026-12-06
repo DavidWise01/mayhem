@@ -1,0 +1,1 @@
+{"slug": "slow-walk", "seal": "5b8183288be000cfe123b8a531654c68e3a5b6ca5b8cb6a40bdb78f9e848c04f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

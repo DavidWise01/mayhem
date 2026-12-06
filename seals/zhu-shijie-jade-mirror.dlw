@@ -1,0 +1,1 @@
+{"slug": "zhu-shijie-jade-mirror", "seal": "7b99e59b86a342572a5359b3e10ce4bbcb0ec46c6fd5aa0fa816979d6836fa2d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

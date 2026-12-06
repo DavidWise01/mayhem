@@ -1,0 +1,1 @@
+{"slug": "through-the-centre", "seal": "bd39cce67a1075e6bc5f17f77714979689b999e575540817494502babfa36036", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "the-zero-point-energy", "seal": "6034b5fab2e8ab8d504e517f91e9984657e498dd59a27d3909677862d18f431a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

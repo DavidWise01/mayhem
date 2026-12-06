@@ -1,0 +1,1 @@
+{"slug": "spreadsheet-recalculation-order", "seal": "0f23d486944a2abc8094155494fc4ec9a2049496ac862f25e9ecdd3e32fbc8f3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

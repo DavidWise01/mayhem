@@ -1,0 +1,1 @@
+{"slug": "wu-ding-sixty-days", "seal": "73c55e0c886de40cb799e713c1e79a0a762265988e8885dc4769874336bcb378", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

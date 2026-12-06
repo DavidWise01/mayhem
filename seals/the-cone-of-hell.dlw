@@ -1,0 +1,1 @@
+{"slug": "the-cone-of-hell", "seal": "1f5a6e28f8e567cbeaed8943a0a556128929d21058189df959ccdf604bf9a7e2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

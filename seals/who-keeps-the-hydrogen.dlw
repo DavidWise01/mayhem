@@ -1,0 +1,1 @@
+{"slug": "who-keeps-the-hydrogen", "seal": "cf74759bb86bbd63989a0b2e0d0bc75f8002738fcc3fd0b4476e926bf8cfd62a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

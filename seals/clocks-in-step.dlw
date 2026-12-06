@@ -1,0 +1,1 @@
+{"slug": "clocks-in-step", "seal": "0733a75ee04c24a1c8bd4fdc08710600fa060e84dc998f363eb6d19ac82718f8", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

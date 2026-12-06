@@ -1,0 +1,1 @@
+{"slug": "ramesses-vi-star-clocks", "seal": "a6754acd4805376fc4a368a9e1a70d6b1ce2226d4f9b2c26a1e36007a653be69", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

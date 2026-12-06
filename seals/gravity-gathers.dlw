@@ -1,0 +1,1 @@
+{"slug": "gravity-gathers", "seal": "2b85ef6714ee427a619ba6a7435c50d1b935a37b54e0b5810ebbca464192935a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

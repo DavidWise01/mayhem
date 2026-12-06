@@ -1,0 +1,1 @@
+{"slug": "imhotep-steps", "seal": "18da59497ee8ce9042bfdd78f33055828486fbc3eb88e397b71f65ee7e208318", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

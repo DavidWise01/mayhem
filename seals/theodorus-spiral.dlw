@@ -1,0 +1,1 @@
+{"slug": "theodorus-spiral", "seal": "8e0dfbc3f65d9290ebd1b31c7a73f8668fe837afd01e68aa09e238f60d7e65bb", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

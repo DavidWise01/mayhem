@@ -1,0 +1,1 @@
+{"slug": "the-correspondence-principle", "seal": "0b1839eda52258692feb0409275c0cd8a91c1c993f138791af8af7ace5ca6fc7", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

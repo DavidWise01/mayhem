@@ -1,0 +1,1 @@
+{"slug": "the-starlings", "seal": "443b6c159b7994cf01077d5cb7fced4e815df4a0792510ede39d944c04272205", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
