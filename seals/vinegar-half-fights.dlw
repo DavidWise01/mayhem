@@ -1,0 +1,1 @@
+{"slug": "vinegar-half-fights", "seal": "22ccf67b54650f054e525f72b9b9991af805d2dff7519f5053a33eb0217d3610", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

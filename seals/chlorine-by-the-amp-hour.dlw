@@ -1,0 +1,1 @@
+{"slug": "chlorine-by-the-amp-hour", "seal": "e7b2ec7eb9c781513d0bf7be8b33fb1a38fac71ffe879f8f82661d4b3bb35f30", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

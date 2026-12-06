@@ -2833,3 +2833,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-06 · Cellular Warfare II: chemical interactions, H to Ne (flask, litmus)
 - 13 canvases: hydrogen burning, helium closed, lithium in water, VSEPR shapes, boron neutron capture, carbon skeletons (18 octanes), the nitrogen triple bond, the octet, H2 + F2, valence as distance to closure, TNT balanced, Hess, Arrhenius.
 - 14: atoms bonding by valence finish 76% of themselves in molecules (blind bonding 0%), a blind colony rejected, and the cumulative ledger.
+
+## 2026-12-06 · Cellular Warfare III: the third shell, Na to Ar (sulfur, verdigris)
+- 13 canvases: the salt lattice, the magnesium flare, thermite, the silicon cage, ATP turnover, the 12-volt battery, chlorine by the amp-hour, the repeating valences, Gibbs and ice, vinegar pH, Nernst, Graham, the H2 + I2 truce.
+- 14: fluorine and chlorine fight over hydrogen; the stronger bond keeps 96% (controls 49%, 49%), a blind colony rejected, and the cumulative ledger.

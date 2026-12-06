@@ -1,0 +1,1 @@
+{"slug": "third-shell", "seal": "da5a2fcae24681feb47f63444d5c717448c1eda2130ba6c9a8dea681413244c3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

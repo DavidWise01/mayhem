@@ -1,0 +1,1 @@
+{"slug": "graham-escape", "seal": "1ec3309777e22e7b0d0adb18b2ab86a2f8f53394983a6c519b0f64729b0ad38e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

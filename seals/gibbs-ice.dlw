@@ -1,0 +1,1 @@
+{"slug": "gibbs-ice", "seal": "fbcf1fc10a94c0b1f4ac7fc341f6953428d20aa14932a875013c5a98fe384c20", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

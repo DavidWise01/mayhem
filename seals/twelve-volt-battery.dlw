@@ -1,0 +1,1 @@
+{"slug": "twelve-volt-battery", "seal": "5588088e7892ac8b47a84c9b3d27e4826be0f5039c3f272499ca3618ecedb5fb", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
