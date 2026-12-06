@@ -27,6 +27,7 @@ html,body{margin:0;background:#f7f4ef;color:#3e3a36;font-family:Palatino Linotyp
 <p><a href="../../index.html">Mayhem</a></p>
 </div>
 </main>
+<script src="../_shared/fauna.js"></script>
 <script>
 
 function half(form, u){
@@ -912,6 +913,8 @@ function draw(){
   const bearS=project(bear);
   if(!bearS) throw Error('bear');
   const bearR=Math.max(2, 0.05/bearS.depth*canvas.height*1.37);
+  if(window.FAUNA){ FAUNA.bear2D(ctx, project, {c:bear, h:(typeof heading==='function'?heading():{x:1,z:0}), size:0.15, fill:'#f0c0a0', ink:INK}); }
+  else{
   ctx.beginPath();
   ctx.fillStyle='#f0c0a0';
   ctx.globalAlpha=1;
@@ -920,6 +923,7 @@ function draw(){
   ctx.strokeStyle=INK;
   ctx.lineWidth=1.5;
   ctx.stroke();
+  }
   const mito=project(place(0.04, window.center(FORM, 0)*0.2, ground+0.24));
   if(mito){
     ctx.beginPath();

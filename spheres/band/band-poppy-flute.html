@@ -23,6 +23,7 @@ html,body{margin:0;background:#f7f3ea;color:#1c3a32;font-family:Georgia, serif}#
 <p><a href="../../index.html">Mayhem</a></p>
 </div>
 </main>
+<script src="../_shared/fauna.js"></script>
 <script>
 const SLUG="band-poppy-flute",NAME="The Poppy Flute",BLURB="At The Poppy Flute, Glen the water bear carries the flute with the diatom. Click the flute and it lights. A touch does not keep a note. A step away from the lamp is not kept. A step is kept only when the gap shrinks. ELECTROLYTE holds AMOEBA, AMOEBA holds DIATOM and BACTERIA, DIATOM holds WATER BEAR and CHLOROPHYLL, and WATER BEAR holds MITOCHONDRION. Band: The Poppy Flute. Style: gouache.",SEAL="66de00a5a2f680857ac3cbb7cfcbc052ee3943711ea751f8b23768be3c52843a",SET=33;
 const KIND="plain",LANDNAME="the poppy flute",VARIANT=33,N=24,WATER=0,MARK="note";
@@ -913,7 +914,12 @@ function draw(){
   const bear=project({x:posX, y:by, z:posZ});
   if(bear){
     bearPx=Math.max(8, 0.2/bear.depth*canvas.height);
-    ctx.fillStyle='rgba(40,28,22,.28)';
+    if(window.FAUNA){
+      ctx.fillStyle='rgba(40,28,22,.28)'; ctx.beginPath(); ctx.ellipse(bear.x, bear.y+bearPx*1.0, bearPx*1.5, bearPx*0.36, 0, 0, Math.PI*2); ctx.fill();
+      FAUNA.bear2D(ctx, project, {c:{x:posX,y:by,z:posZ}, h:heading(), size:0.5, fill:(STYLE==='stencil'?'#f7f4ee':(STYLE==='gouache'?'#c9a27e':'#e7b89a')), ink:INK, style:((STYLE==='mosaic'||STYLE==='poster')?'poster':'fill')});
+      ctx.fillStyle=INK; ctx.font='600 '+Math.max(14, canvas.height*0.028)+'px Georgia, serif'; ctx.fillText(SPEC.bear, bear.x+bearPx*1.6+6, bear.y);
+    }else{
+        ctx.fillStyle='rgba(40,28,22,.28)';
     ctx.beginPath();
     ctx.ellipse(bear.x, bear.y+bearPx*0.9, bearPx*1.3, bearPx*0.45, 0, 0, Math.PI*2);
     ctx.fill();
@@ -931,6 +937,7 @@ function draw(){
     ctx.fillStyle=INK;
     ctx.font='600 '+Math.max(14, canvas.height*0.028)+'px Georgia, serif';
     ctx.fillText(SPEC.bear, bear.x+bearPx+6, bear.y);
+    }
   }
   if(draws===0){
     if(quadCount<8) throw Error('land');

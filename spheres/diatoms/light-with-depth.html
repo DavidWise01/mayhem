@@ -36,6 +36,7 @@ body.thumb{background:#167a7a}body.thumb main{margin:0;padding:0;max-width:none;
 <p><span class="t LIT">LIT</span> the subject and the emergence, proved on load (above). <span class="t AMBER">AMBER</span> the live colony’s percentage, which depends on this load’s piece. <span class="t MODEL">MODEL</span> the slide and the plate style are ornament.</p>
 <p><small>seal <code>8ba0b05507f943f212774a5c86c92057a4a79bfe539ef67352c8d46f920f2847</code> = sha256(name|slug|blurb) · <a href="../../index.html">back to Mayhem</a></small></p>
 </main>
+<script src="../_shared/fauna.js"></script>
 <script>
 // UKIYO_LIB: fourteen woodblock subjects, the agent colony that forages on every print, and the fifteenth (the colony of colonies).
 const UKIYO_LIB=(function(){
@@ -246,10 +247,10 @@ const NAME="Light with Depth",SLUG="light-with-depth",BLURB="Each photon travels
     const glass='rgba(248,242,224,.92)', aqua='rgba(160,232,222,.9)', sep='#3b2a1e', cx=W/2, cy=H/2;
     const centricAt=(x,y,r,n)=>{ g.fillStyle=aqua; g.beginPath(); g.arc(x,y,r,0,7); g.fill(); g.strokeStyle=sep; g.lineWidth=Math.max(1,r*.04); g.stroke(); for(let k=0;k<n;k++){ const a=k/n*6.283; g.lineWidth=Math.max(.6,r*.02); g.beginPath(); g.moveTo(x+r*.18*Math.cos(a),y+r*.18*Math.sin(a)); g.lineTo(x+r*.96*Math.cos(a),y+r*.96*Math.sin(a)); g.stroke(); } for(let ring=.3;ring<.95;ring+=.11){ const m=Math.round(n*ring*1.8); for(let k=0;k<m;k++){ const a=(k+.5)/m*6.283; g.fillStyle=sep; g.beginPath(); g.arc(x+r*ring*Math.cos(a),y+r*ring*Math.sin(a),Math.max(.8,r*.022),0,7); g.fill(); } } g.fillStyle=glass; g.beginPath(); g.arc(x,y,r*.16,0,7); g.fill(); };
     const pennAt=(x,y,L,Wd,ang)=>{ g.save(); g.translate(x,y); g.rotate(ang); g.fillStyle=glass; g.beginPath(); for(let t=0;t<=6.3;t+=.1){ const px=L/2*Math.cos(t), py=Wd/2*Math.sin(t)*(1-.25*Math.cos(t)**2); t?g.lineTo(px,py):g.moveTo(px,py); } g.closePath(); g.fill(); g.strokeStyle=sep; g.lineWidth=1.4; g.stroke(); g.beginPath(); g.moveTo(-L*.42,0); g.lineTo(L*.42,0); g.lineWidth=1.6; g.stroke(); const st=12+((Rn()*10)|0); g.lineWidth=.8; for(let k=-st;k<=st;k++){ const px=k*L*.42/st; g.beginPath(); g.moveTo(px,Wd*.08); g.lineTo(px,Wd*.4*Math.sqrt(Math.max(0,1-(px/(L/2))**2))); g.moveTo(px,-Wd*.08); g.lineTo(px,-Wd*.4*Math.sqrt(Math.max(0,1-(px/(L/2))**2))); g.stroke(); } g.restore(); };
-    const n=6+((Rn()*6)|0), R0=H*(.2+Rn()*.06), L=H*(.16+Rn()*.08); centricAt(cx,cy,R0*.85,16+((Rn()*20)|0));
-    for(let k=0;k<n;k++){ const a=k/n*6.283+Rn()*0; pennAt(cx+(R0+L*.62)*Math.cos(a),cy+(R0+L*.62)*Math.sin(a),L,L*(.22+Rn()*.06),a); }
-    for(let k=0;k<n;k++){ const a=(k+.5)/n*6.283; centricAt(cx+(R0+L*.5)*Math.cos(a),cy+(R0+L*.5)*Math.sin(a),H*.035,10); }
-    for(let k=0;k<2*n;k++){ const a=k/(2*n)*6.283, rr=R0+L*1.35; centricAt(cx+rr*Math.cos(a),cy+rr*Math.sin(a),H*.022,8); }
+    const n=6+((Rn()*6)|0), R0=H*(.2+Rn()*.06), L=H*(.16+Rn()*.08); c.L=[]; c.kind=kind; { const nc0=16+((Rn()*20)|0); centricAt(cx,cy,R0*.85,nc0); c.L.push(['c',cx,cy,R0*.85,nc0]); }
+    for(let k=0;k<n;k++){ const a=k/n*6.283+Rn()*0; const X=cx+(R0+L*.62)*Math.cos(a), Y=cy+(R0+L*.62)*Math.sin(a), Wd=L*(.22+Rn()*.06); pennAt(X,Y,L,Wd,a); c.L.push(['p',X,Y,L,Wd,a]); }
+    for(let k=0;k<n;k++){ const a=(k+.5)/n*6.283; centricAt(cx+(R0+L*.5)*Math.cos(a),cy+(R0+L*.5)*Math.sin(a),H*.035,10); c.L.push(['c',cx+(R0+L*.5)*Math.cos(a),cy+(R0+L*.5)*Math.sin(a),H*.035,10]); }
+    for(let k=0;k<2*n;k++){ const a=k/(2*n)*6.283, rr=R0+L*1.35; centricAt(cx+rr*Math.cos(a),cy+rr*Math.sin(a),H*.022,8); c.L.push(['c',cx+rr*Math.cos(a),cy+rr*Math.sin(a),H*.022,8]); }
     g.strokeStyle='rgba(59,42,30,.6)'; g.lineWidth=3; g.strokeRect(8,8,W-16,H-16); return c; }
   function pieceFood(cv,GW,GH){ const t=document.createElement('canvas'); t.width=GW; t.height=GH; const x=t.getContext('2d'); x.drawImage(cv,0,0,GW,GH); const d=x.getImageData(0,0,GW,GH).data, B=new Float32Array(GW*GH), F=new Float32Array(GW*GH);
     for(let i=0;i<GW*GH;i++){ const r=d[4*i], g=d[4*i+1], b=d[4*i+2]; B[i]=(g>200&&b>190)?1:0; } // the glass
@@ -277,9 +278,9 @@ const NAME="Light with Depth",SLUG="light-with-depth",BLURB="Each photon travels
   const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
   (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%6))) return;
     if(frame){ const s=frame(ks); if(s) st.textContent=s; }
-    if(performance.now()-made>45000) remake(); colony.step(); const g=ka.g; g.clearRect(0,0,ka.w,ka.h); g.drawImage(piece,0,0,ka.w,ka.h);
+    if(performance.now()-made>45000) remake(); colony.step(); const g=ka.g; if(window.FAUNA&&piece.L){ FAUNA.slideFrame(g,ka,piece,colony,GW,GH,PW,PH); } else { g.clearRect(0,0,ka.w,ka.h); g.drawImage(piece,0,0,ka.w,ka.h);
     const T=colony.trail; let mx=0; for(let i=0;i<T.length;i+=7) if(T[i]>mx) mx=T[i]; const cw=ka.w/GW, chh=ka.h/GH; g.fillStyle='#3b2a1e';
-    for(let i=0;i<T.length;i++){ const v=T[i]/(mx||1); if(v>.14){ g.globalAlpha=Math.min(.6,v*.75); g.fillRect((i%GW)*cw,((i/GW)|0)*chh,cw,chh); } } g.globalAlpha=1; g.fillStyle='rgba(200,80,106,.85)'; for(const a of colony.A) g.fillRect(a.x*cw-1.2,a.y*chh-1.2,2.4,2.4);
+    for(let i=0;i<T.length;i++){ const v=T[i]/(mx||1); if(v>.14){ g.globalAlpha=Math.min(.6,v*.75); g.fillRect((i%GW)*cw,((i/GW)|0)*chh,cw,chh); } } g.globalAlpha=1; g.fillStyle='rgba(200,80,106,.85)'; for(const a of colony.A) g.fillRect(a.x*cw-1.2,a.y*chh-1.2,2.4,2.4); }
     if(!thumb&&(f++%30===0)) em.textContent='live colony (AMBER): '+(colony.stats().onTop*100).toFixed(0)+'% of its visits so far fall on the richest 10% of this slide (chance would be 10%)'; })();
 })();
 </script></body></html>

@@ -23,6 +23,7 @@ html,body{margin:0;background:#f6ece4;color:#3a261c;font-family:Georgia, serif}#
 <p><a href="../../index.html">Mayhem</a></p>
 </div>
 </main>
+<script src="../_shared/fauna.js"></script>
 <script>
 const SLUG="switch-copper-notch",NAME="The Copper Notch",BLURB="At The Copper Notch, lamps go dark in the order ABC. A lamp that goes dark alone is dropped. A switch is kept only when the shared gap shrinks. ELECTROLYTE holds AMOEBA, AMOEBA holds DIATOM and BACTERIA, DIATOM holds WATER BEAR and CHLOROPHYLL, and WATER BEAR holds MITOCHONDRION. Switch: The Copper Notch, order ABC.",SEAL="f347f661395441f973d5d9eb3af13e32b50a5a8336d94b2b7df63af5908d5663",SET=13;
 const KIND="canyon",LANDNAME="the copper notch",VARIANT=13,N=24,WATER=0,MARK="tree";
@@ -432,35 +433,8 @@ const belly=new THREE.MeshStandardMaterial({color:"#f0c0a0",roughness:0.4,metaln
 const hide=new THREE.MeshStandardMaterial({color:"#f0c0a0",roughness:0.42,metalness:0.02});
 const mitoMat=new THREE.MeshStandardMaterial({color:'#ff7a3a',emissive:'#ff5a1f',emissiveIntensity:1.35,roughness:0.25});
 const diatom=new THREE.Group();
-const shell=new THREE.Mesh(new THREE.SphereGeometry(0.58, 24, 16), glass);
-shell.scale.set(1.16, 0.78, 0.92);
-diatom.add(shell);
-for(let i=0;i<12;i++){
-  const rib=new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.018, 0.016), glass);
-  rib.position.y=0.02;
-  rib.rotation.y=i*Math.PI/12;
-  rib.userData.role='rib';
-  diatom.add(rib);
-}
-const bear=new THREE.Group();
-const body=new THREE.Mesh(new THREE.SphereGeometry(0.2, 20, 14), belly);
-body.scale.set(1.35, 0.7, 0.82);
-bear.add(body);
-const head=new THREE.Mesh(new THREE.SphereGeometry(0.09, 16, 12), hide);
-head.position.set(0.26, 0.04, 0);
-bear.add(head);
-const snout=new THREE.Mesh(new THREE.SphereGeometry(0.042, 12, 8), hide);
-snout.position.set(0.4, 0.02, 0);
-snout.userData.role='nose';
-bear.add(snout);
-for(let i=0;i<8;i++){
-  const side=i<4?-1:1, along=i%4;
-  const leg=new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.028, 0.14, 6), hide);
-  leg.position.set(-0.1+along*0.09, -0.12, side*0.11);
-  leg.rotation.z=side*-0.45;
-  leg.userData.role='leg';
-  bear.add(leg);
-}
+const shell=FAUNA.diatomShell(THREE, glass, diatom, 1, 1);
+const {bear, body, head, snout}=FAUNA.bear3(THREE, belly, hide, 1);
 const mito=new THREE.Group();
 const bean=new THREE.Mesh(new THREE.SphereGeometry(0.065, 16, 12), mitoMat);
 bean.scale.set(1.5, 0.7, 0.85);

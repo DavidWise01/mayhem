@@ -23,6 +23,7 @@ html,body{margin:0;background:#3b1d4a;color:#f4efe6;font-family:Georgia, serif}#
 <p><a href="../../index.html">Mayhem</a></p>
 </div>
 </main>
+<script src="../_shared/fauna.js"></script>
 <script>
 const SLUG="noir-neon-phone",NAME="The Neon Phone",BLURB="At The Neon Phone, Mae the water bear carries the phone through the neon night with the diatom. Click the phone and it lights. A touch does not keep a note. A step away from the lamp is not kept. A step is kept only when the gap shrinks. ELECTROLYTE holds AMOEBA, AMOEBA holds DIATOM and BACTERIA, DIATOM holds WATER BEAR and CHLOROPHYLL, and WATER BEAR holds MITOCHONDRION. Noir: The Neon Phone. Style: neon.",SEAL="26707ac34760df6f48e980e208ceaab786bca874599b918f2f8e70a271e7e9bd",SET=13;
 const KIND="pass",LANDNAME="the neon phone",VARIANT=13,N=24,WATER=0,MARK="note";
@@ -798,7 +799,12 @@ function draw(){
   const bear=project({x:posX, y:by, z:posZ});
   if(bear){
     bearPx=Math.max(8, 0.2/bear.depth*canvas.height);
-    ctx.fillStyle='rgba(8,10,14,.55)';
+    if(window.FAUNA){
+      ctx.fillStyle='rgba(8,10,14,.45)'; ctx.beginPath(); ctx.ellipse(bear.x, bear.y+bearPx*1.0, bearPx*1.5, bearPx*0.36, 0, 0, Math.PI*2); ctx.fill();
+      FAUNA.bear2D(ctx, project, {c:{x:posX,y:by,z:posZ}, h:heading(), size:0.5, fill:'#f4efe6', ink:INK, style:'fill'});
+      ctx.fillStyle=INK; ctx.font='600 '+Math.max(14, canvas.height*0.028)+'px Georgia, serif'; ctx.fillText(SPEC.bear, bear.x+bearPx*1.6+6, bear.y);
+    }else{
+        ctx.fillStyle='rgba(8,10,14,.55)';
     ctx.beginPath();
     ctx.ellipse(bear.x, bear.y+bearPx*1.05, bearPx*1.35, bearPx*0.32, 0, 0, Math.PI*2);
     ctx.fill();
@@ -815,6 +821,7 @@ function draw(){
     ctx.fillStyle=INK;
     ctx.font='600 '+Math.max(14, canvas.height*0.028)+'px Georgia, serif';
     ctx.fillText(SPEC.bear, bear.x+bearPx+6, bear.y);
+    }
   }
   if(draws===0){
     if(quadCount<8) throw Error('land');

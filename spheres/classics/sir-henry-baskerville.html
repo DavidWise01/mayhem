@@ -44,6 +44,7 @@ body.thumb #v3{height:100vh;min-height:0;border-radius:0;border:0;box-shadow:non
 <p><a href="../../index.html">Mayhem</a></p>
 </div>
 </main>
+<script src="../_shared/fauna.js"></script>
 <script>
 const SLUG="sir-henry-baskerville",NAME="Sir Henry Baskerville",BLURB="At Sir Henry Baskerville, DIATOM holds WATER BEAR and WATER BEAR holds MITOCHONDRION. They are homeostatic, cooperative, and evolutionary. A selfish step is dropped. A step away from the set point is dropped. A worse mutant is dropped. A step is kept only when the shared gap shrinks. Classic: The Hound of the Baskervilles by Arthur Conan Doyle, Project Gutenberg ebook 2852, set point 68.",SEAL="e7bcb881d5a6ef3aa03ae1604e93575e37cbb86324d791f2a185c8b9e0623ec1",SET=68;
 const KIND="ridge",LANDNAME="the baskerville moor",VARIANT=68,N=40,WATER=0,MARK="stone";
@@ -390,35 +391,8 @@ const belly=new THREE.MeshPhysicalMaterial({color:"#f0c0a0", roughness:0.4, meta
 const hide=new THREE.MeshStandardMaterial({color:"#f0c0a0", roughness:0.5});
 const mitoMat=new THREE.MeshStandardMaterial({color:'#ff7a3a', emissive:'#ff5a1f', emissiveIntensity:1.35, roughness:0.25});
 const diatom=new THREE.Group();
-const shell=new THREE.Mesh(new THREE.SphereGeometry(0.58, 32, 22), glass);
-shell.scale.set(1.16, 0.78, 0.92);
-diatom.add(shell);
-for(let i=0;i<12;i++){
-  const rib=new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.018, 0.016), glass);
-  rib.position.y=0.02;
-  rib.rotation.y=i*Math.PI/12;
-  rib.userData.role='rib';
-  diatom.add(rib);
-}
-const bear=new THREE.Group();
-const body=new THREE.Mesh(new THREE.SphereGeometry(0.2, 24, 16), belly);
-body.scale.set(1.35, 0.7, 0.82);
-bear.add(body);
-const head=new THREE.Mesh(new THREE.SphereGeometry(0.09, 16, 12), hide);
-head.position.set(0.26, 0.04, 0);
-bear.add(head);
-const snout=new THREE.Mesh(new THREE.SphereGeometry(0.042, 12, 8), hide);
-snout.position.set(0.4, 0.02, 0);
-snout.userData.role='nose';
-bear.add(snout);
-for(let i=0;i<8;i++){
-  const side=i<4?-1:1, along=i%4;
-  const leg=new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.028, 0.14, 6), hide);
-  leg.position.set(-0.1+along*0.09, -0.12, side*0.11);
-  leg.rotation.z=side*-0.45;
-  leg.userData.role='leg';
-  bear.add(leg);
-}
+const shell=FAUNA.diatomShell(THREE, glass, diatom, 1, 1);
+const {bear, body, head, snout}=FAUNA.bear3(THREE, belly, hide, 1);
 const mito=new THREE.Group();
 const bean=new THREE.Mesh(new THREE.SphereGeometry(0.065, 14, 10), mitoMat);
 bean.scale.set(1.5, 0.7, 0.85);
