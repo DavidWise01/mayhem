@@ -1,0 +1,1 @@
+{"slug": "floppy-geometry", "seal": "f7aad9f2da7b073275fd2ee09e9ad3ac8e828f67a8eecca1fb7d42b6eb85e2dd", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

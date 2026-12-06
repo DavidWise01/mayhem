@@ -1,0 +1,1 @@
+{"slug": "clean-room-bios-checksum", "seal": "d70a33574ae4c3caa4db1a576ee34501cc637c7d9393a18ff7f50ac5017f522b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

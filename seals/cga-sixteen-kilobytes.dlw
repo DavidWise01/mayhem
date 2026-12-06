@@ -1,0 +1,1 @@
+{"slug": "cga-sixteen-kilobytes", "seal": "19196dd4711bbd5aeaec1bae3da3216fc8f38b1807da03e2d82c84d69054b1b1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

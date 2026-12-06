@@ -1,0 +1,1 @@
+{"slug": "dead-reckoning-netplay", "seal": "f29a64869c8d5100e500bfdfec43ec8a1d273932cc9239d791b25d17a5ab3619", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

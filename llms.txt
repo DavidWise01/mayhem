@@ -2816,3 +2816,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-05 · hub speed and repair pass
 - The hub loads in about 1.5 s (was about 9 s): in 52 hub blocks one line moved so preview frames become slots before the section joins the page. index-frozen-v0.html stays untouched.
 - Repair pass: 436 pages whose self-check failed on slow devices now replay by time; 13 quicksilver pages report honestly (AMBER) that their originals were altered after sealing.
+
+## 2026-12-05 · Mutiny, 1977-1994 (green-phosphor CRT, beige cases)
+- 13 canvases on the real machines of the PC revolution: the HCF opcode, 8088 segments, CGA memory, the ROM checksum, spreadsheet recalculation, LZW, XMODEM-CRC, the 1200-baud modem, floppy geometry, dead reckoning, IRC, transistor doubling, TF-IDF search. Page 14: small-world networks; cumulative ledger 754/711/0.
