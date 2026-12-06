@@ -30,6 +30,7 @@ body.thumb{background:#efe4cf}body.thumb main{margin:0;padding:0;max-width:none;
 <p><span class="t LIT">LIT</span> exact reconstruction and Parseval proved on load. <span class="t MODEL">MODEL</span> colours, glow, camera, the 3D tilt of the picture plane (ornament). Bone ground, neon lines: orange is the infrared end, purple the ultraviolet end, as in the QCD wing.</p>
 <p><small>seal <code>2f171c68f75d2363b17e8787dd4d73c9a58ed8ae4aa757206545e0c7600c189b</code> = sha256(name|slug|blurb) · <a href="../../index.html">back to Mayhem</a></small></p>
 </main>
+<script src="../_shared/stage.js"></script>
 <script>
 // BONE_LIB: the mathematics behind the ten bone-wing spheres. Pure functions; each page proves its check on load.
 const BONE_LIB=(function(){
@@ -144,6 +145,6 @@ const NAME="Fourier's Heart",SLUG="fourier-heart",BLURB="A chain of spinning cir
     trail.push([x,y]); if(trail.length>540) trail.shift(); glow(g,'#ff6a00',12); g.strokeStyle='#ff6a00'; g.lineWidth=3; g.beginPath(); trail.forEach((p,i)=>i?g.lineTo(ox+p[0]*sc,oy+p[1]*sc):g.moveTo(ox+p[0]*sc,oy+p[1]*sc)); g.stroke(); g.shadowBlur=0;
     g.fillStyle='#fff7e8'; g.beginPath(); g.arc(ox+x*sc,oy+y*sc,4,0,7); g.fill(); return lim+' of 128 circles drawn · loop '+(t/B.TAU).toFixed(2); }; }).call({});
   const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
-  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%4))) return; const s=frame(k); if(s&&!thumb) st.textContent=s; })();
+  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%4))) return; const s=(window.STAGE&&!thumb&&k.c?STAGE.frame(k,frame):frame(k)); if(s&&!thumb) st.textContent=s; })();
 })();
 </script></body></html>

@@ -30,6 +30,7 @@ body.thumb{background:#efe4cf}body.thumb main{margin:0;padding:0;max-width:none;
 <p><span class="t LIT">LIT</span> fibers on S³, the Hopf map, and linking number 1 proved on load. <span class="t MODEL">MODEL</span> colours, glow, camera, the 3D projection (ornament). Bone ground, neon lines: orange is the infrared end, purple the ultraviolet end, as in the QCD wing.</p>
 <p><small>seal <code>98b212414f0b16d74863e3d200495c57d9f77dcb1fcce2e220a28ccde4ca02d6</code> = sha256(name|slug|blurb) · <a href="../../index.html">back to Mayhem</a></small></p>
 </main>
+<script src="../_shared/stage.js"></script>
 <script>
 // BONE_LIB: the mathematics behind the ten bone-wing spheres. Pure functions; each page proves its check on load.
 const BONE_LIB=(function(){
@@ -144,6 +145,6 @@ const NAME="The Hopf Fibration",SLUG="hopf-rings",BLURB="Every point of a sphere
     lines.sort((a,b)=>b[0]-a[0]); for(const [d,a,b,s] of lines){ const near=Math.max(0,Math.min(1,(3-d)/6)); g.strokeStyle=neon(s,.35+.6*near); g.lineWidth=.8+2.2*near; g.beginPath(); g.moveTo(a[0],a[1]); g.lineTo(b[0],b[1]); g.stroke(); }
     return F.length+' fibers from 5 latitudes · any two link exactly once'; }; }).call({});
   const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
-  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%4))) return; const s=frame(k); if(s&&!thumb) st.textContent=s; })();
+  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%4))) return; const s=(window.STAGE&&!thumb&&k.c?STAGE.frame(k,frame):frame(k)); if(s&&!thumb) st.textContent=s; })();
 })();
 </script></body></html>

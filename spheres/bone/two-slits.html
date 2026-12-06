@@ -30,6 +30,7 @@ body.thumb{background:#efe4cf}body.thumb main{margin:0;padding:0;max-width:none;
 <p><span class="t LIT">LIT</span> Huygens sum = two-slit formula, and fringe spacing λL/d, proved on load. <span class="t MODEL">MODEL</span> colours, glow, camera, the 3D projection (ornament). Bone ground, neon lines: orange is the infrared end, purple the ultraviolet end, as in the QCD wing.</p>
 <p><small>seal <code>a40bdef52233a0aabb2d320ce342d335a3d321cdacf08802d9ab4398d1bc915b</code> = sha256(name|slug|blurb) · <a href="../../index.html">back to Mayhem</a></small></p>
 </main>
+<script src="../_shared/stage.js"></script>
 <script>
 // BONE_LIB: the mathematics behind the ten bone-wing spheres. Pure functions; each page proves its check on load.
 const BONE_LIB=(function(){
@@ -145,6 +146,6 @@ const NAME="The Two Slits",SLUG="two-slits",BLURB="Light through two narrow slit
     g.fillStyle='#3a2a1a'; for(const y of [-.7,.7]){ const p=cam([-3,y,0]); g.beginPath(); g.arc(p[0],p[1],5,0,7); g.fill(); }
     return 'two slits (dark dots) · ripples crossing · glowing curve: brightness on the screen'; }; }).call({});
   const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
-  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%4))) return; const s=frame(k); if(s&&!thumb) st.textContent=s; })();
+  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%4))) return; const s=(window.STAGE&&!thumb&&k.c?STAGE.frame(k,frame):frame(k)); if(s&&!thumb) st.textContent=s; })();
 })();
 </script></body></html>

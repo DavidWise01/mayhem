@@ -30,6 +30,7 @@ body.thumb{background:#efe4cf}body.thumb main{margin:0;padding:0;max-width:none;
 <p><span class="t LIT">LIT</span> box-counting dimension 2, with a 3-dimensional control, measured on load. <span class="t MODEL">MODEL</span> colours, glow, camera, the 3D projection (ornament). Bone ground, neon lines: orange is the infrared end, purple the ultraviolet end, as in the QCD wing.</p>
 <p><small>seal <code>865788fa328552cf54e0cd9cba0df7ccdb1360706d4e8da647f74c092149db4a</code> = sha256(name|slug|blurb) · <a href="../../index.html">back to Mayhem</a></small></p>
 </main>
+<script src="../_shared/stage.js"></script>
 <script>
 // BONE_LIB: the mathematics behind the ten bone-wing spheres. Pure functions; each page proves its check on load.
 const BONE_LIB=(function(){
@@ -144,6 +145,6 @@ const NAME="The Sierpinski Tetrahedron",SLUG="sierpinski-tetrahedron",BLURB="Jum
     for(const q of P){ const r=cam([q[0]*2.3,q[1]*2.3,q[2]*2.3]); g.fillStyle=neon(q[3]/3,.75); g.fillRect(r[0],r[1],1.6,1.6); }
     return P.length+' dots · each halfway to a random corner'; }; }).call({});
   const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
-  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%4))) return; const s=frame(k); if(s&&!thumb) st.textContent=s; })();
+  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%4))) return; const s=(window.STAGE&&!thumb&&k.c?STAGE.frame(k,frame):frame(k)); if(s&&!thumb) st.textContent=s; })();
 })();
 </script></body></html>
