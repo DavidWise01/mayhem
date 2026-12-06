@@ -1,0 +1,1 @@
+{"slug": "light-from-coils-and-capacitors", "seal": "a3174de40dd6e23e1181c075afa24067e05f2e4b4ca83458721c559810c83dfa", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

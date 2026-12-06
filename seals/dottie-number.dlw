@@ -1,0 +1,1 @@
+{"slug": "dottie-number", "seal": "4a3213c91940235933ce5f1d03a0eaac400f4f55025b389fcde5d6dcdb8a6153", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

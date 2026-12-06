@@ -2819,3 +2819,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-05 · Mutiny, 1977-1994 (green-phosphor CRT, beige cases)
 - 13 canvases on the real machines of the PC revolution: the HCF opcode, 8088 segments, CGA memory, the ROM checksum, spreadsheet recalculation, LZW, XMODEM-CRC, the 1200-baud modem, floppy geometry, dead reckoning, IRC, transistor doubling, TF-IDF search. Page 14: small-world networks; cumulative ledger 754/711/0.
+
+## 2026-12-05 · Eternals: thirteen things that never change (lapis and gold, marble)
+- 13 canvases: pi by the AGM, Euler identity, e from random draws, the Dottie number, the Gaussian integral, Khinchin constant, Conway constant, Kaprekar 6174, the fine-structure constant, c from mu0 and eps0, the Rydberg constant, the spacetime interval, a reversible automaton. Page 14: Hopfield memory; cumulative ledger 768/726/0.

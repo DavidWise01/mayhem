@@ -1,0 +1,1 @@
+{"slug": "pi-by-the-agm", "seal": "cba69f9a3e025bf7b990f571e52fa674abc6b88efd42e653a8b0ffd13afae9f4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

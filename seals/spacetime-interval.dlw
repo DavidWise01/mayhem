@@ -1,0 +1,1 @@
+{"slug": "spacetime-interval", "seal": "c09216a280ace6c484bc19a110d94efe22157ae4fec7b898f25f14c281758fc8", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
