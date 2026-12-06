@@ -2822,3 +2822,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## 2026-12-05 · Eternals: thirteen things that never change (lapis and gold, marble)
 - 13 canvases: pi by the AGM, Euler identity, e from random draws, the Dottie number, the Gaussian integral, Khinchin constant, Conway constant, Kaprekar 6174, the fine-structure constant, c from mu0 and eps0, the Rydberg constant, the spacetime interval, a reversible automaton. Page 14: Hopfield memory; cumulative ledger 768/726/0.
+
+## 2026-12-05 · Eternals II: the noble gases and the element before each (discharge glow, mineral crystal)
+- 13 canvases: helium lift, neon breakdown, argon dating, the krypton metre, the xenon ion engine, radon equilibrium (not eternal), oganesson shell closure (not eternal), hydrogen 21 cm, fluorine electronegativity, chlorine isotopes, bromine vapour, iodine-131, astatine rarity. Page 14: argon condensing (Lennard-Jones); cumulative ledger 782/741/0.

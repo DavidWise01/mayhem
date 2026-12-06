@@ -1,0 +1,1 @@
+{"slug": "neon-paschen-glow", "seal": "537582f1bee3ec81c830ba67a049e5abf6a79d1a169b435104b9916e09abc546", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
