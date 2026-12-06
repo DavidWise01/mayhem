@@ -1,0 +1,1 @@
+{"slug": "thorium-staircase", "seal": "8eb96ee4b3489c29ce66b8d1c67fb07a1686a83ff860ff0571910cc977abfc2b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

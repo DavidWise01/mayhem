@@ -1,0 +1,1 @@
+{"slug": "drop-splits", "seal": "65dd5af01499a736ea2d2f6caf545c521eec7daa6385bceb73c3b04527475ba5", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

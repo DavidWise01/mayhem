@@ -1,0 +1,1 @@
+{"slug": "chain-weighed", "seal": "90c66f1d0faf5347ccecf00fa0fb532c76627e70b240f4a617dc663e773934ff", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

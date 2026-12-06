@@ -2837,3 +2837,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-06 · Cellular Warfare III: the third shell, Na to Ar (sulfur, verdigris)
 - 13 canvases: the salt lattice, the magnesium flare, thermite, the silicon cage, ATP turnover, the 12-volt battery, chlorine by the amp-hour, the repeating valences, Gibbs and ice, vinegar pH, Nernst, Graham, the H2 + I2 truce.
 - 14: fluorine and chlorine fight over hydrogen; the stronger bond keeps 96% (controls 49%, 49%), a blind colony rejected, and the cumulative ledger.
+
+## 2026-12-06 · Cellular Warfare IV: doubly magic, lead-208 (uranium glass, Cherenkov blue)
+- 13 canvases: the chain to lead, the oscillator bowl, spin-orbit magic numbers, the doubly magic family, odd-nucleon spins, the liquid drop for Pb-208, the valley of stability, the iron peak, constant density (27 = 3^3), the thorium staircase, the chain weighed (42.65 MeV), two kinds of magic, fissility.
+- 14: heavy nuclei taking the most energetic decay fall to lead or bismuth 75% (random 18%, no shells 7%), a blind colony rejected, and the cumulative ledger.
