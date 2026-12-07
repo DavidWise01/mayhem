@@ -23,7 +23,7 @@ body.thumb{background:#1f4fb0}body.thumb main{margin:0;padding:0;max-width:none;
 </style></head><body><main>
 <p class="kick"><span class="t MODEL">MODEL</span> page 14 of 14 · Cellular Warfare V, walk it up · Mayhem · keeper ERIS</p>
 <h1>Walk It Up: The Ceiling Finds Itself, and the Ledger</h1>
-<svg class="nest" viewBox="0 0 620 96" role="img" aria-label="the walk from 0 to 360 in three arcs"><rect x="30.0" y="38" width="185.9" height="16" fill="#ffb03a"/><rect x="215.9" y="38" width="186.7" height="16" fill="#ff5a1a"/><rect x="402.6" y="38" width="187.4" height="16" fill="#6a8aff"/><text x="30.0" y="32" font-size="10" font-family="Courier New,monospace" text-anchor="middle" fill="#3a1200">0</text><text x="215.9" y="32" font-size="10" font-family="Courier New,monospace" text-anchor="middle" fill="#3a1200">119.5</text><text x="402.6" y="32" font-size="10" font-family="Courier New,monospace" text-anchor="middle" fill="#3a1200">239.5</text><text x="590.0" y="32" font-size="10" font-family="Courier New,monospace" text-anchor="middle" fill="#3a1200">360</text><text x="310" y="88" font-size="13" font-family="Georgia,serif" font-weight="700" text-anchor="middle" fill="#3a1200">A = 0 → 360 · gold: fusion · orange: neutron capture · blue: superheavy</text></svg>
+<svg class="nest" viewBox="0 0 620 96" role="img" aria-label="the walk from 0 to 360 in three arcs"><rect x="31.6" y="38" width="184.3" height="16" fill="#ff8a1a"/><rect x="215.9" y="38" width="186.7" height="16" fill="#3ac85a"/><rect x="402.6" y="38" width="187.4" height="16" fill="#3a7aff"/><text x="31.6" y="32" font-size="10" font-family="Courier New,monospace" text-anchor="middle" fill="#3a1200">1</text><text x="215.9" y="32" font-size="10" font-family="Courier New,monospace" text-anchor="middle" fill="#3a1200">119.5</text><text x="402.6" y="32" font-size="10" font-family="Courier New,monospace" text-anchor="middle" fill="#3a1200">239.5</text><text x="590.0" y="32" font-size="10" font-family="Courier New,monospace" text-anchor="middle" fill="#3a1200">360</text><text x="310" y="88" font-size="13" font-family="Georgia,serif" font-weight="700" text-anchor="middle" fill="#3a1200">{{ 1–119.50 }} orange braces · [[ 119.51–239.50 ]] green boxes · (( 239.51–360.00 )) blue osmosis</text></svg>
 <p><b>8 slow walks from iron-56 (neutron when nothing pays, β⁻ when it pays, α above 4 MeV), nothing but the liquid drop: 8 of 8 end cycling at lead–bismuth–polonium. Random steps (control) 0 of 8; walks never allowed to alpha-decay (second control) 0 of 8, running on to A = 361. Then a blind colony, and the ledger.</b></p>
 <div class="eli5"><h2>Explain it like I'm five</h2>Now the whole walk at once. Eight atoms start at iron, the end of the first slice, and climb using three simple rules: catch a neutron when nothing else helps; turn a neutron into a proton when that releases energy; spit out a helium when that releases a lot. Nobody tells them to stop anywhere. All eight climb up through the second slice and get stuck in the same little loop at lead and bismuth! If they take random steps, they never get there. If they&#x27;re not allowed to spit out helium, they keep climbing right off the end of the circle at 361. So the helium rule makes the ceiling. Then, like always, the page re-checks every page this world has ever built.<br><br><b>And the little dots crawling on the picture?</b> They're a colony of tiny creatures. Each one can only sniff a little way ahead, left and right, and walks toward the strongest smell, leaving its own smell behind. Nobody is the boss. Together they find the red ink and build roads between the marks. That's <i>emergence</i>: the crowd does something no single creature planned.</div>
 <figure><canvas id="sim" aria-label="Walk It Up: The Ceiling Finds Itself, and the Ledger, live"></canvas><figcaption>Fig. 1. The subject, drawn live.</figcaption></figure>
@@ -168,10 +168,10 @@ const WALKUP_LIB=(function(){
   const bestZ=(A,c=C)=>{ let z=1,v=-1e9; for(let Z=1;Z<A&&Z<200;Z++){ const b=B(A,Z,c); if(b>v){v=b;z=Z;} } return z; };
 
   // 1 · the three arcs
-  const ARCS=[[0,119.5],[119.5,239.5],[239.5,360]];
-  function checkArcs(arcs=ARCS){ const w=arcs.map(([a,b])=>b-a), sum=w.reduce((x,y)=>x+y,0), mid=arcs.map(([a,b])=>(a+b)/2);
-    if(!(sum===360&&arcs.every((a,i)=>i===0||a[0]===arcs[i-1][1]))) throw Error('the arcs cover '+sum+'°');
-    return 'the walk in three arcs, read as mass number A = degrees: widths '+w.join(', ')+' (not equal: the first is half a degree short and the last half a degree long, flagged), joined end to end, summing to '+sum+'°, centred at '+mid.join(', ')+': arc I builds by fusion to iron and on to tin (A ≈ 120, 50 protons, magic), arc II by neutron capture to lead and plutonium-239, arc III into the superheavy, where the walk must end'; }
+  const ARCS=[[1,119.5],[119.51,239.5],[239.51,360]]; // 2026-12-07 key: {{ orange braces 1–119.50 }} [[ green boxes 119.51–239.50 ]] (( blue osmosis 239.51–360.00 ))
+  function checkArcs(arcs=ARCS){ const w=arcs.map(([a,b])=>+(b-a).toFixed(2)), joins=arcs.slice(1).map((a,i)=>+(a[0]-arcs[i][1]).toFixed(2)), span=+(arcs[2][1]-arcs[0][0]).toFixed(2);
+    if(!(arcs[0][0]===1&&arcs[2][1]===360&&joins.every(j=>j===0.01))) throw Error('the arcs start at '+arcs[0][0]+' and join with gaps '+joins.join(', '));
+    return 'the walk in three bands, read as mass number A: {{ orange braces 1–119.50 }}, [[ green boxes 119.51–239.50 ]], (( blue osmosis 239.51–360.00 )): widths '+w.join(', ')+', each joined to the next at a 0.01 step (so every value to two decimals belongs to exactly one band), spanning '+span+' from 1 to 360; starting at 1 is right physically, since the lightest nucleus, hydrogen, has A = 1 and nothing has A = 0; band I builds by fusion to iron and on to tin, band II by neutron capture to lead and plutonium-239, band III into the superheavy, where the walk must end'; }
 
   // 2 · arc I · hydrogen burns to helium
   function checkPP(n=4){ const q=(n*mH-mHe)*U;
@@ -2644,6 +2644,106 @@ const EUCLID_LIB=(function(){
     const bad=res.filter(r=>!r.ok); if(bad.length) throw Error(bad.length+' of 13 failed: '+bad.map(r=>r.n+' '+r.err).join('; ')); const th=checkThomson();
     let caught=false; try{ U.checkEmergence(o=>U.colony(Object.assign({},o,{sense:false}))); }catch(e){ caught=true; } if(!caught) throw Error('a blind colony was passed as emergent');
     API.lastAll=res; return 'all 13 re-proved here ('+res.reduce((a,r)=>a+r.ms,0)+' ms); '+th+'; and a blind colony posing as emergent was rejected'; };
+  return API;
+})();
+
+
+// FAST_LIB: Cellular Warfare VI — the fast walk (r-process). "next" after v0+70, which ended at slot 360.1: "add the fast neutron walk as its own climb to the edge".
+// The slow walk stops at lead–bismuth; only a flood of neutrons, captured faster than anything can decay, reaches thorium, uranium, gold and the third arc.
+// 13 laws of the flood with planted faults; the fourteenth: a neutron flood carries iron to uranium, the slow walk with the same neutrons and a blind walk do not; a blind colony rejected; the cumulative ledger.
+const FAST_LIB=(function(){
+  'use strict';
+  const lcg=seed=>{ let s=seed>>>0; return ()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; };
+  const C={aV:15.75,aS:17.8,aC:0.711,aA:23.7,aP:11.18};
+  const B=(A,Z,c=C)=>{ const N=A-Z; let b=c.aV*A-c.aS*Math.pow(A,2/3)-c.aC*Z*(Z-1)/Math.pow(A,1/3)-c.aA*(N-Z)*(N-Z)/A; const d=c.aP/Math.sqrt(A); if(Z%2===0&&N%2===0) b+=d; else if(Z%2&&N%2) b-=d; return b; };
+  const Sn=(A,Z)=>B(A,Z)-B(A-1,Z);
+  const bestZ=(A)=>{ let z=1,v=-1e9; for(let Z=1;Z<A&&Z<200;Z++){ const b=B(A,Z); if(b>v){v=b;z=Z;} } return z; };
+  const L238=Math.LN2/4.468e9, L235=Math.LN2/7.04e8, L232=Math.LN2/1.405e10;
+
+  // the fast walk: capture while the next neutron is bound by more than snMin, else beta; then freeze-out (beta at fixed A to the valley)
+  function rwalk(flood,snMin=2,A0=56,Z0=26){ let A=A0,Z=Z0,used=0; const path=[[A,Z,'']]; while(used<flood){ if(Sn(A+1,Z)>snMin){ A++; used++; path.push([A,Z,'n']); } else { Z++; path.push([A,Z,'β']); } }
+    const top=path.length-1; while(B(A,Z+1)-B(A,Z)+0.782>0){ Z++; path.push([A,Z,'f']); } return {A,Z,path,top}; }
+  function swalk(flood,A0=56,Z0=26){ let A=A0,Z=Z0,used=0; const path=[[A,Z]]; let guard=0; while(used<flood&&guard++<5000){ const qb=B(A,Z+1)-B(A,Z)+0.782, qa=B(A-4,Z-2)+28.296-B(A,Z); if(qa>4){A-=4;Z-=2;} else if(qb>0) Z++; else { A++; used++; } path.push([A,Z]); } return {A,Z,path}; }
+  function bwalk(flood,r,A0=56,Z0=26){ let A=A0,Z=Z0,used=0,g=0; const path=[[A,Z]]; while(used<flood&&g++<5000){ const u=r(); if(u<1/3){ A++; used++; } else if(u<2/3) Z++; else if(A>8&&Z>2){ A-=4; Z-=2; } path.push([A,Z]); } while(B(A,Z+1)-B(A,Z)+0.782>0){ Z++; path.push([A,Z]); } while(Z>1&&B(A,Z-1)-B(A,Z)-0.782>0){ Z--; path.push([A,Z]); } return {A,Z,path}; }
+
+  // 1 · the free neutron cannot wait
+  function checkNeutron(mn=1.00866491595){ const q=(mn-1.007276466621-0.000548579909)*931.494, tau=879.4, half=tau*Math.LN2;
+    if(!(Math.abs(q-0.782)<0.002)) throw Error('a free neutron decays with '+q.toFixed(3)+' MeV');
+    return 'a free neutron outweighs a proton plus an electron, so it decays (Q = '+q.toFixed(3)+' MeV) with a mean life of '+tau+' s (half-life '+(half/60).toFixed(1)+' minutes): a neutron flood must be used within minutes, so the fast walk happens in seconds, in an explosion'; }
+
+  // 2 · the drip line: how many neutrons a nucleus can hold
+  function drip(Z,c=C){ let N=Z; while(B(Z+N+1,Z,c)-B(Z+N,Z,c)>0&&N<400) N++; return N; }
+  function checkDrip(aA=C.aA){ const c=Object.assign({},C,{aA}), d=[26,50,82].map(z=>drip(z,c));
+    if(!(d[0]===48&&d[1]===102&&d[2]===176)) throw Error('the drip lines come out at N = '+d.join(', '));
+    return 'keep adding neutrons and one finally won\'t stick (separation energy below 0): in the liquid drop, iron holds up to N = '+d[0]+', tin to '+d[1]+', lead to '+d[2]+', about twice their stable neutron counts (AMBER: the drop is crude at the drip line; real limits are still being measured)'; }
+
+  // 3 · the race: capture against decay
+  function checkRace(sv=3e-17){ const tb=0.1, nR=1e20, nS=1e8, perBetaR=nR*sv*tb, tS=1/(nS*sv)/3.156e7;
+    if(!(perBetaR>100&&perBetaR<1e4&&tS>1&&tS<100)) throw Error('captures per beta '+perBetaR.toExponential(1)+', slow gap '+tS.toFixed(1)+' y');
+    return 'who wins the race: with σv ≈ 3×10⁻¹⁷ cm³/s, a flood of 10²⁰ neutrons per cm³ gives '+perBetaR.toFixed(0)+' captures in the 0.1 s a neutron-rich nucleus takes to beta-decay (fast walk); the slow walk\'s 10⁸ per cm³ gives one capture every '+tS.toFixed(0)+' years, so everything unstable decays first'; }
+
+  // 4 · how many neutrons to reach uranium
+  function checkFlood(flood=180){ const w=rwalk(flood);
+    if(!(w.Z===92&&w.A===236)) throw Error(flood+' neutrons carry iron to A = '+w.A+', Z = '+w.Z);
+    return 'flood one iron-56 with '+flood+' neutrons, capturing while the next is bound by more than 2 MeV and beta-decaying when not; when the flood stops, the nucleus decays at fixed mass back to the valley and lands on A = '+w.A+', Z = '+w.Z+': uranium; 150 neutrons would stop at lead, 250 overshoot into the superheavy'; }
+
+  // 5 · how far from the valley the fast walk runs
+  function checkExcess(snMin=2){ const w=rwalk(180,snMin), ex=Math.max(...w.path.slice(0,w.top+1).map(p=>p[0]-2*p[1])), top=w.path[w.top], valley=top[0]-2*bestZ(top[0]);
+    if(!(ex===72&&ex>valley+10)) throw Error('the walk runs '+ex+' neutrons past N = Z');
+    return 'the fast walk hugs the edge: at its most neutron-rich it carries '+ex+' more neutrons than protons (N − Z), against '+valley+' for a stable nucleus of the same mass ('+top[0]+'): nuclei no lab has made, living milliseconds'; }
+
+  // 6 · freeze-out: the flood stops, everything decays at fixed mass
+  function checkFreeze(M=[130,195,197]){ const z=M.map(a=>bestZ(a));
+    if(!(z[0]===54&&z[1]===78&&z[2]===79)) throw Error('the valley at A 130/195/197 is Z '+z.join('/'));
+    return 'when the flood stops, each nucleus beta-decays at constant mass to the valley floor: mass 130 lands on Z = '+z[0]+' (xenon), 195 on '+z[1]+' (platinum-195), 197 on '+z[2]+' (gold-197, the only stable gold): the r-process peaks at 130 and 195 become xenon, tellurium, platinum and gold'; }
+
+  // 7 · thorium and uranium exist only because of the fast walk
+  function checkOnlyFast(flood=180){ const s=swalk(flood), f=rwalk(flood);
+    if(!(Math.max(...s.path.map(p=>p[1]))<=84&&f.Z>=90)) throw Error('with '+flood+' neutrons: slow walk to Z '+Math.max(...s.path.map(p=>p[1]))+', fast walk to Z '+f.Z);
+    return 'give the slow walk the same 180 neutrons: it never passes Z = '+Math.max(...s.path.map(p=>p[1]))+' (polonium) and keeps circling at lead; the fast walk ends at Z = '+f.Z+': every atom of thorium and uranium on Earth was made fast'; }
+
+  // 8 · uranium clocks: the share of uranium-235 when the Earth formed
+  function checkU235(l235=L235){ const r=0.007252*Math.exp((l235-L238)*4.567e9), f=r/(1+r);
+    if(!(Math.abs(f-0.243)<0.003)) throw Error('U-235 was '+(f*100).toFixed(1)+'% at Earth\'s birth');
+    return 'uranium-235 (half-life 704 million years) dies faster than uranium-238 (4.47 billion), so today\'s 0.72% was larger in the past: 4.567 billion years ago, when the Earth formed, it was '+(f*100).toFixed(1)+'% of all uranium'; }
+
+  // 9 · Oklo: a natural reactor two billion years ago
+  function checkOklo(t=2.0e9){ const r=0.007252*Math.exp((L235-L238)*t), f=r/(1+r);
+    if(!(Math.abs(f-0.0365)<0.002)) throw Error('2 billion years ago U-235 was '+(f*100).toFixed(2)+'%');
+    return 'two billion years ago uranium was '+(f*100).toFixed(2)+'% uranium-235, the enrichment of a modern power reactor; in Gabon, groundwater slowed neutrons in a uranium seam and it ran as a natural fission reactor (Oklo, found 1972 by its missing U-235)'; }
+
+  // 10 · what's left: half the uranium, most of the thorium
+  function checkLeft(h238=4.468){ const u=Math.pow(2,-4.567/h238), th=Math.pow(2,-4.567/14.05), u5=Math.pow(2,-4.567/0.704);
+    if(!(Math.abs(u-0.49)<0.01&&Math.abs(th-0.798)<0.005)) throw Error('left: U-238 '+(u*100).toFixed(0)+'%');
+    return 'of the fast walk\'s gift to the young Earth, '+(th*100).toFixed(0)+'% of the thorium-232 remains (half-life 14.05 billion years, longer than the universe has existed), '+(u*100).toFixed(0)+'% of the uranium-238 (its half-life is almost exactly the Earth\'s age) and '+(u5*100).toFixed(1)+'% of the uranium-235'; }
+
+  // 11 · overshoot: the flood that reaches the island, and fission recycling
+  function checkOvershoot(flood=250){ const w=rwalk(flood), x=w.Z*w.Z/w.A/(2*C.aS/C.aC);
+    if(!(w.Z>=110&&x>0.8)) throw Error(flood+' neutrons reach Z '+w.Z);
+    return 'with '+flood+' neutrons the fast walk overshoots to A = '+w.A+', Z = '+w.Z+', beside the island of 114, where the drop is '+(x*100).toFixed(0)+'% of the way to splitting: such nuclei fission back to mass ≈ 130 and feed the walk again (fission recycling), which is why the fast walk has a ceiling too'; }
+
+  // 12 · how neutron-rich the birthplace must be
+  function checkYe(flood=180){ const ye=26/(56+flood);
+    if(!(Math.abs(ye-0.110)<0.002)) throw Error('the electron fraction comes out at '+ye.toFixed(3));
+    return 'one iron seed and '+flood+' free neutrons make matter with only '+ye.toFixed(3)+' protons per nucleon (electron fraction Yₑ), against 0.5 in ordinary stars: only the inside of a neutron star is that neutron-rich, so the fast walk happens when neutron stars are torn open, in a collision'; }
+
+  // 13 · gold: made fast
+  function checkGold(flood=150){ const f=rwalk(flood), s=swalk(400), sAu=s.path.some(p=>p[1]===79&&p[0]===197);
+    if(!(f.Z===82&&bestZ(197)===79)) throw Error('the flood lands on Z '+f.Z);
+    return 'gold-197 sits on the valley floor at A = 197; the fast walk passes straight over mass 197 on its way (with 150 neutrons it lands on lead, A = '+f.A+'), and the slow walk '+(sAu?'touches it':'mostly steps around it')+': most of the gold on Earth was made fast, in the same collisions as the uranium'; }
+
+  // 14 · the flood carries iron to uranium; the slow walk and a blind walk do not
+  function checkFast(blind=false){ const fl=[170,175,180,185,190]; const r=lcg(3); let a=0,b=0,c=0; const ends=[];
+    for(const f of fl){ const w=blind?bwalk(f,r):rwalk(f); ends.push(w.A+'/'+w.Z); if(w.Z>=88) a++; const s=swalk(f); if(s.Z>=88) b++; const x=bwalk(f,r); if(x.Z>=88) c++; }
+    if(!(a===5)) throw Error('only '+a+' of 5 floods reach radium–uranium'); if(!(b===0&&c===0)) throw Error('control');
+    return 'floods of 170 to 190 neutrons on iron-56, capture while bound by more than 2 MeV, beta otherwise, then freeze-out: '+a+' of 5 end at Z ≥ 88 (A/Z '+ends.join(', ')+'); the slow walk with the same neutrons (control) '+b+' of 5; capture, beta or alpha chosen at random with the same neutrons (second control) '+c+' of 5: only the flood, run by the drop\'s own binding, builds the heaviest natural elements'; }
+
+  const CHECKS=[['1','checkNeutron'],['2','checkDrip'],['3','checkRace'],['4','checkFlood'],['5','checkExcess'],['6','checkFreeze'],['7','checkOnlyFast'],['8','checkU235'],['9','checkOklo'],['10','checkLeft'],['11','checkOvershoot'],['12','checkYe'],['13','checkGold']];
+  const API={lcg,C,B,Sn,bestZ,rwalk,swalk,bwalk,drip,checkNeutron,checkDrip,checkRace,checkFlood,checkExcess,checkFreeze,checkOnlyFast,checkU235,checkOklo,checkLeft,checkOvershoot,checkYe,checkGold,checkFast,CHECKS};
+  API.checkAll=function(Uc){ const res=CHECKS.map(([n,k])=>{ const t0=Date.now(); try{ API[k](); return {n,k,ok:true,ms:Date.now()-t0}; }catch(e){ return {n,k,ok:false,err:e.message}; } });
+    const bad=res.filter(r=>!r.ok); if(bad.length) throw Error(bad.length+' of 13 failed: '+bad.map(r=>r.n+' '+r.err).join('; ')); const s=checkFast();
+    let caught=false; try{ Uc.checkEmergence(o=>Uc.colony(Object.assign({},o,{sense:false}))); }catch(e){ caught=true; } if(!caught) throw Error('a blind colony was passed as emergent');
+    API.lastAll=res; return 'all 13 re-proved here ('+res.reduce((a,r)=>a+r.ms,0)+' ms); '+s+'; and a blind colony posing as emergent was rejected (the ledger of every earlier batch runs below)'; };
   return API;
 })();
 
@@ -6321,7 +6421,124 @@ const UNIFY_LIB=(function(){
 })();
 
 
-const CUMUL_LIBS=[['ADA_LIB',()=>ADA_LIB],['ANCIENTB_LIB',()=>ANCIENTB_LIB],['ANCIENTC_LIB',()=>ANCIENTC_LIB],['ANCIENTD_LIB',()=>ANCIENTD_LIB],['ANCIENT_LIB',()=>ANCIENT_LIB],['ARCHIMEDES_LIB',()=>ARCHIMEDES_LIB],['ART_LIB',()=>ART_LIB],['BABBAGE_LIB',()=>BABBAGE_LIB],['BAUHAUS_LIB',()=>BAUHAUS_LIB],['BLUEPRINT_LIB',()=>BLUEPRINT_LIB],['BONE_LIB',()=>BONE_LIB],['BOX_LIB',()=>BOX_LIB],['BRACE_LIB',()=>BRACE_LIB],['CASIMIR_LIB',()=>CASIMIR_LIB],['CELLWAR_LIB',()=>CELLWAR_LIB],['CHEMIII_LIB',()=>CHEMIII_LIB],['CHEMWAR_LIB',()=>CHEMWAR_LIB],['CURIE_LIB',()=>CURIE_LIB],['DANTE_LIB',()=>DANTE_LIB],['DECO_LIB',()=>DECO_LIB],['DIATOM_LIB',()=>DIATOM_LIB],['EINSTEIN_LIB',()=>EINSTEIN_LIB],['ETERNALS_LIB',()=>ETERNALS_LIB],['EUCLID_LIB',()=>EUCLID_LIB],['GLASS_LIB',()=>GLASS_LIB],['HALFE_LIB',()=>HALFE_LIB],['HALFF_LIB',()=>HALFF_LIB],['HALFG_LIB',()=>HALFG_LIB],['HALFH_LIB',()=>HALFH_LIB],['HILBERT_LIB',()=>HILBERT_LIB],['JOSEPHSON_LIB',()=>JOSEPHSON_LIB],['JULIA_LIB',()=>JULIA_LIB],['KELVIN_LIB',()=>KELVIN_LIB],['KEPLER_LIB',()=>KEPLER_LIB],['MAGIC_LIB',()=>MAGIC_LIB],['MANDEL_LIB',()=>MANDEL_LIB],['MENDEL_LIB',()=>MENDEL_LIB],['MUTINY_LIB',()=>MUTINY_LIB],['NEWTON_LIB',()=>NEWTON_LIB],['NOBLE_LIB',()=>NOBLE_LIB],['NOETHER_LIB',()=>NOETHER_LIB],['NOUVEAU_LIB',()=>NOUVEAU_LIB],['NS_LIB',()=>NS_LIB],['OP_LIB',()=>OP_LIB],['PHOSPHOR_LIB',()=>PHOSPHOR_LIB],['PLANCK_LIB',()=>PLANCK_LIB],['PLATES_LIB',()=>PLATES_LIB],['POP_LIB',()=>POP_LIB],['PRINTS_LIB',()=>PRINTS_LIB],['QCD_LIB',()=>QCD_LIB],['RAMANUJAN_LIB',()=>RAMANUJAN_LIB],['RIEMANN_LIB',()=>RIEMANN_LIB],['SCRIPT_LIB',()=>SCRIPT_LIB],['SETUN_LIB',()=>SETUN_LIB],['SEXA_LIB',()=>SEXA_LIB],['SHANNON_LIB',()=>SHANNON_LIB],['TOROID_LIB',()=>TOROID_LIB],['TORUS_LIB',()=>TORUS_LIB],['TURING_LIB',()=>TURING_LIB],['UNIFY_LIB',()=>UNIFY_LIB],['WALKUP_LIB',()=>WALKUP_LIB]];
+// UUE_LIB: Cellular Warfare VII — element 119, in the new house form "{{ 6 x 1 x 6 }} + 1 critic of all".
+// Read: 6 pages leading in (name, place, recipe, barrier, rate, target), 1 at the centre (119 itself: relativity), 6 leading out (detection, 120, period 8, the Dirac limit, fissility, the island); then page 14 is a CRITIC of all 13.
+// Flag: "6 x 1 x 6" read as 6 | 1 | 6 = 13 (as a product it would be 36).
+// The critic re-proves the 13, stamps each with its strongest objection, and must reject a planted false claim (known-bad input that must make noise); a blind colony rejected; the cumulative ledger.
+const UUE_LIB=(function(){
+  'use strict';
+  const lcg=seed=>{ let s=seed>>>0; return ()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; };
+  const ALPHA=1/137.035999, ME=510.99895;
+  const C={aS:17.8,aC:0.711};
+
+  // 1 · the name: IUPAC systematic, digit by digit
+  const ROOT=['nil','un','bi','tri','quad','pent','hex','sept','oct','enn'];
+  function sysName(z,elide=true){ let s=String(z).split('').map(d=>ROOT[+d]).join(''); if(elide){ s=s.replace(/nnn/g,'nn'); } s+='ium'; if(elide) s=s.replace(/iium$/,'ium'); const sym=String(z).split('').map(d=>ROOT[+d][0]).join(''); return [s,sym[0].toUpperCase()+sym.slice(1)]; }
+  function checkName(elide=true){ const t=[119,120,118,112].map(z=>sysName(z,elide)), want=['ununennium','unbinilium','ununoctium','ununbium'];
+    if(!t.every((x,i)=>x[0]===want[i])) throw Error('names come out '+t.map(x=>x[0]).join(', '));
+    return 'the name is built from its digits (IUPAC, 1979): 1-1-9 → un-un-enn + ium = '+t[0][0]+', symbol '+t[0][1]+'; the same rules give '+t[1][0]+' (120) and gave ununoctium (118, now oganesson) and ununbium (112, the "bi" losing its i before -ium, now copernicium): a placeholder until the element is made and confirmed'; }
+
+  // 2 · its place: the first element of row 8
+  function lastOrbital(z,order='madelung'){ const orb=[]; for(let n=1;n<=9;n++) for(let l=0;l<n&&l<=4;l++) orb.push([n,l]); orb.sort(order==='madelung'?((a,b)=>(a[0]+a[1])-(b[0]+b[1])||a[0]-b[0]):((a,b)=>a[0]-b[0]||a[1]-b[1])); let c=0; for(const [n,l] of orb){ const cap=2*(2*l+1); if(c+cap>=z) return [n+'spdfg'[l],z-c]; c+=cap; } }
+  function checkPlace(order='madelung'){ const [o,k]=lastOrbital(119,order), [o2]=lastOrbital(87,order);
+    if(!(o==='8s'&&k===1&&o2==='7s')) throw Error('119 ends in '+o+k);
+    return 'filling by the n + l rule, 118 closes 7p and the 119th electron starts a new shell alone: '+o+'¹, the same shape as francium\'s '+o2+'¹ above it, so 119 is the seventh alkali metal (eka-francium), the first element of period 8, and the lightest element not yet made'; }
+
+  // 3 · the recipe: target + beam = 119
+  const RECIPES=[['Cm-248',96,248,'V-51',23,51],['Bk-249',97,249,'Ti-50',22,50],['Es-254',99,254,'Ca-48',20,48]];
+  function checkRecipe(R=RECIPES){ const z=R.map(r=>r[1]+r[4]), a=R.map(r=>r[2]+r[5]);
+    if(!z.every(x=>x===119)) throw Error('the recipes sum to Z = '+z.join(', '));
+    return 'fusion recipes that sum to 119: '+R.map((r,i)=>r[0]+' + '+r[3]+' ('+r[1]+' + '+r[4]+', compound A = '+a[i]+')').join('; ')+'; the compound nucleus is hot and must boil off 3 or 4 neutrons to survive, leaving 119 at A ≈ 295–296; the curium + vanadium route is the one running at RIKEN since 2018'; }
+
+  // 4 · the barrier: how hard the beam must hit
+  function barrier(z1,a1,z2,a2,extra=2.0,p=1/3){ const R=1.2*(Math.pow(a1,p)+Math.pow(a2,p))+extra; return 1.44*z1*z2/R; }
+  function checkBarrier(extra=2.0){ const b=barrier(23,51,96,248,extra), lab=b*(51+248)/248;
+    if(!(b>200&&b<250)) throw Error('the barrier comes out at '+b.toFixed(0)+' MeV');
+    return 'vanadium (23 protons) and curium (96) repel with 1.44·Z₁Z₂/R MeV; at touching distance (R = 1.2(A₁^⅓ + A₂^⅓) + 2 fm = '+(1.2*(Math.cbrt(51)+Math.cbrt(248))+extra).toFixed(1)+' fm) the barrier is '+b.toFixed(0)+' MeV in the centre-of-mass frame, '+lab.toFixed(0)+' MeV for the beam in the lab (AMBER: a touching-sphere estimate; real barriers spread with the nuclei\'s shapes)'; }
+
+  // 5 · the rate: why nobody has made it
+  function checkRate(sigma_fb=10){ const I=6.24e12, n=0.5e-3/248*6.02214e23, rate=I*n*sigma_fb*1e-39, days=1/rate/86400;
+    if(!(days>100&&days<200)) throw Error('one atom every '+days.toFixed(0)+' days');
+    return 'with a cross-section of '+sigma_fb+' femtobarns (10⁻³⁸ cm²), a beam of 1 particle-microampere (6.24×10¹² ions/s) on 0.5 mg/cm² of curium ('+n.toExponential(2)+' atoms/cm²) makes one atom of 119 every '+days.toFixed(0)+' days of beam: about two a year, if everything works (AMBER: the cross-section is predicted, below about 10 fb)'; }
+
+  // 6 · the target fades: berkelium-249
+  function checkTarget(half=327.2){ const left=Math.pow(2,-365/half);
+    if(!(Math.abs(left-0.461)<0.005)) throw Error('after a year '+(left*100).toFixed(1)+'% of the target is left');
+    return 'the berkelium-249 route has a clock running against it: half-life '+half+' days, so after a year of beam only '+(left*100).toFixed(1)+'% of the target is still berkelium (the rest has become californium, element 98, which with titanium-50 makes 120 instead: one target, two searches)'; }
+
+  // 7 · CENTRE · 119 itself: relativity squeezes its electrons
+  function gamma1s(Z){ const x=Z*ALPHA; return 1/Math.sqrt(1-x*x); }
+  function checkRelativity(rel=true){ const g119=rel?gamma1s(119):1, gFr=rel?gamma1s(87):1, gCs=rel?gamma1s(55):1;
+    if(!(Math.abs(g119-2.017)<0.01&&gFr>1.29)) throw Error('γ for 119 comes out '+g119.toFixed(3));
+    return 'the centre: in a 119-proton atom the innermost electron moves at about Zα = '+(119*ALPHA).toFixed(3)+' of light speed, so its mass grows by γ = '+g119.toFixed(2)+' (francium '+gFr.toFixed(2)+', caesium '+gCs.toFixed(2)+'), its orbit shrinks by about half, and every s-orbital out to 8s is pulled in with it; that is why the alkali trend already reverses at francium (ionisation 4.07 eV, above caesium\'s 3.89, measured) and why 119 is predicted to hold its outer electron harder still (about 4.8 eV, AMBER): heavier, but less reactive'; }
+
+  // 8 · detection: the alpha chain into known land
+  function checkChain(alphaZ=2){ const ch=[]; let A=295,Z=119; for(let i=0;i<5;i++){ ch.push([A,Z]); A-=4; Z-=alphaZ; } ch.push([A,Z]);
+    if(!(ch.map(c=>c[1]).join()==='119,117,115,113,111,109')) throw Error('the chain runs Z '+ch.map(c=>c[1]).join(','));
+    return 'one atom is seen by its descendants: ²⁹⁵119 → α → ²⁹¹Ts → α → ²⁸⁷Mc → α → ²⁸³Nh → α → ²⁷⁹Rg → α → ²⁷⁵Mt, each step −4 in mass and −2 in charge, timed in microseconds to seconds; when the chain lands on nuclei already known (moscovium-287, nihonium-283), the parent is proved'; }
+
+  // 9 · element 120: one more proton
+  function checkNext120(R=[['Cf-249',98,'Ti-50',22],['Cm-248',96,'Cr-54',24]]){ const z=R.map(r=>r[1]+r[3]), [o,k]=lastOrbital(120);
+    if(!(z.every(x=>x===120)&&o==='8s'&&k===2)) throw Error('120 recipes sum to '+z.join(','));
+    return 'past the centre, 120 (unbinilium) adds the second 8s electron, '+o+'², an alkaline-earth metal under radium; its recipes '+R.map(r=>r[0]+' + '+r[2]).join(' and ')+' also sum to 120, and Berkeley\'s titanium-50 beam was tuned for it after making livermorium with a titanium beam in 2024'; }
+
+  // 10 · period 8: fifty elements and the first g-block
+  function checkPeriod8(gl=4){ const orb=[['8s',0],['5g',gl],['6f',3],['7d',2],['8p',1]], n=orb.reduce((s,[,l])=>s+2*(2*l+1),0), g=2*(2*gl+1);
+    if(!(n===50&&g===18)) throw Error('period 8 holds '+n);
+    return 'period 8 by the n + l rule: 8s (2) + 5g ('+g+', the first g-block, never seen) + 6f (14) + 7d (10) + 8p (6) = '+n+' elements, 119 to 168; relativity is expected to scramble this order past 120 (AMBER), so nobody yet knows what the bottom of the table looks like'; }
+
+  // 11 · the Dirac limit: 1s binding, and where the formula breaks
+  function checkDirac(rel=true){ const x=119*ALPHA, Eb=rel?ME*(1-Math.sqrt(1-x*x)):13.6057e-3*119*119;
+    if(!(Math.abs(Eb-257.6)<1)) throw Error('the 1s electron of 119 is bound by '+Eb.toFixed(1)+' keV');
+    return 'the innermost electron of 119 is bound by mc²(1 − √(1 − (Zα)²)) = '+Eb.toFixed(1)+' keV (Dirac), a third more than the non-relativistic '+(13.6057e-3*119*119).toFixed(1)+' keV; the square root turns imaginary at Z = 1/α = 137.036, and with a finite nucleus the 1s level dives into the sea of negative energy near Z ≈ 173: the electrons\' own end of the table'; }
+
+  // 12 · fissility: held by shells alone
+  function checkFissility(aC=C.aC){ const x=119*119/295/(2*C.aS/aC);
+    if(!(Math.abs(x-0.959)<0.005)) throw Error('fissility '+x.toFixed(3));
+    return 'as a liquid drop, ²⁹⁵119 sits at x = (Z²/A)/(2a_S/a_C) = '+x.toFixed(3)+': 96% of the way to having no fission barrier at all; whatever lets it live microseconds or more is its closed shells, not the drop'; }
+
+  // 13 · how far from the island
+  function checkIsland(N=176){ const short=184-N;
+    if(!(short===8)) throw Error('119 at N = '+N+' is '+short+' short');
+    return 'the reachable isotope ²⁹⁵119 has '+N+' neutrons, the same as oganesson-294, the heaviest nucleus ever made; the island of stability is predicted at 184, so 119 lands '+short+' neutrons short: every fusion recipe with today\'s stable beams and targets is too neutron-poor to reach the island'; }
+
+  // 14 · THE CRITIC OF ALL
+  const CRITIC=[
+    ['LIT','checkName','solid but trivial: a naming convention, not physics; the page earns its place only as the doorway'],
+    ['LIT','checkPlace','the n + l rule is a rule of thumb; it holds for 119 and 120 in full relativistic calculations, but the page should say it starts to fail at 121'],
+    ['LIT','checkRecipe','arithmetic only; it says nothing about which recipe works, and the 3–4 neutron loss is asserted, not computed'],
+    ['AMBER','checkBarrier','a touching-sphere estimate with a hand-set 2 fm; real barriers have a distribution: the number is order-of-magnitude, as stamped'],
+    ['AMBER','checkRate','the strongest page and the weakest number: everything rests on a predicted cross-section; at 1 fb the wait is 4 years per atom'],
+    ['LIT','checkTarget','clean; the half-life is measured'],
+    ['AMBER','checkRelativity','γ for the 1s electron is exact (Dirac), but carrying it out to the 8s electron is qualitative; the 4.8 eV is someone else\'s calculation, labelled as predicted, as it should be'],
+    ['LIT','checkChain','correct bookkeeping, but ²⁹¹Ts itself has never been seen, so the chain only lands in known land at moscovium'],
+    ['LIT','checkNext120','arithmetic plus a reported 2024 result; the second half depends on a source, not a computation'],
+    ['AMBER','checkPeriod8','the count of 50 is exact for the n + l rule; the page is honest that nature probably does not follow it there'],
+    ['LIT','checkDirac','exact for a point nucleus; the 173 figure needs a finite nucleus and is quoted, not computed'],
+    ['LIT','checkFissility','uses the same liquid drop as every earlier batch; consistent, and consistently crude'],
+    ['LIT','checkIsland','simple subtraction that makes the real point: no current recipe can reach N = 184']];
+  const CLAIMS=[
+    ['119 starts period 8 in the 8s orbital', ()=>lastOrbital(119)[0]==='8s'],
+    ['119 has been made', ()=>false],
+    ['119 is a noble gas', ()=>lastOrbital(119)[0].endsWith('p')&&lastOrbital(119)[1]===6],
+    ['the 1s electron of 119 is bound more tightly than Bohr\'s formula says', ()=>ME*(1-Math.sqrt(1-Math.pow(119*ALPHA,2)))>13.6057e-3*119*119],
+    ['²⁹⁵119 is a doubly magic nucleus', ()=>[2,8,20,28,50,82,126].includes(119)&&[2,8,20,28,50,82,126].includes(176)]];
+  function checkCritic(test=true){ const verdict=CLAIMS.map(([t,f])=>[t,test?!!f():true]); const rejected=verdict.filter(v=>!v[1]).map(v=>v[0]);
+    if(!(rejected.length===3&&rejected.includes('119 is a noble gas')&&rejected.includes('119 has been made'))) throw Error('the critic passed '+(5-rejected.length)+' of 5 claims, including a false one');
+    const amber=CRITIC.filter(c=>c[0]==='AMBER').length;
+    return 'the critic re-proves all 13, then stamps them: '+(13-amber)+' LIT, '+amber+' AMBER, 0 DEAD; the weakest link is page 5 (everything rests on a predicted cross-section) and the strongest is page 11 (exact Dirac arithmetic); given five claims to judge, it accepts the 2 the pages prove and rejects 3: "119 has been made" (no confirmed atom), "119 is a noble gas" (it ends in 8s¹, not a full p shell) and "²⁹⁵119 is doubly magic" (neither 119 nor 176 is magic)'; }
+
+  const CHECKS=[['1','checkName'],['2','checkPlace'],['3','checkRecipe'],['4','checkBarrier'],['5','checkRate'],['6','checkTarget'],['7','checkRelativity'],['8','checkChain'],['9','checkNext120'],['10','checkPeriod8'],['11','checkDirac'],['12','checkFissility'],['13','checkIsland']];
+  const API={lcg,sysName,lastOrbital,barrier,gamma1s,CRITIC,CLAIMS,checkName,checkPlace,checkRecipe,checkBarrier,checkRate,checkTarget,checkRelativity,checkChain,checkNext120,checkPeriod8,checkDirac,checkFissility,checkIsland,checkCritic,CHECKS};
+  API.checkAll=function(Uc){ const res=CHECKS.map(([n,k])=>{ const t0=Date.now(); try{ API[k](); return {n,k,ok:true,ms:Date.now()-t0}; }catch(e){ return {n,k,ok:false,err:e.message}; } });
+    const bad=res.filter(r=>!r.ok); if(bad.length) throw Error(bad.length+' of 13 failed: '+bad.map(r=>r.n+' '+r.err).join('; ')); const s=checkCritic();
+    let caught=false; try{ Uc.checkEmergence(o=>Uc.colony(Object.assign({},o,{sense:false}))); }catch(e){ caught=true; } if(!caught) throw Error('a blind colony was passed as emergent');
+    API.lastAll=res; return 'all 13 re-proved here ('+res.reduce((a,r)=>a+r.ms,0)+' ms); '+s+'; and a blind colony posing as emergent was rejected (the ledger of every earlier batch runs below)'; };
+  return API;
+})();
+
+
+const CUMUL_LIBS=[['ADA_LIB',()=>ADA_LIB],['ANCIENTB_LIB',()=>ANCIENTB_LIB],['ANCIENTC_LIB',()=>ANCIENTC_LIB],['ANCIENTD_LIB',()=>ANCIENTD_LIB],['ANCIENT_LIB',()=>ANCIENT_LIB],['ARCHIMEDES_LIB',()=>ARCHIMEDES_LIB],['ART_LIB',()=>ART_LIB],['BABBAGE_LIB',()=>BABBAGE_LIB],['BAUHAUS_LIB',()=>BAUHAUS_LIB],['BLUEPRINT_LIB',()=>BLUEPRINT_LIB],['BONE_LIB',()=>BONE_LIB],['BOX_LIB',()=>BOX_LIB],['BRACE_LIB',()=>BRACE_LIB],['CASIMIR_LIB',()=>CASIMIR_LIB],['CELLWAR_LIB',()=>CELLWAR_LIB],['CHEMIII_LIB',()=>CHEMIII_LIB],['CHEMWAR_LIB',()=>CHEMWAR_LIB],['CURIE_LIB',()=>CURIE_LIB],['DANTE_LIB',()=>DANTE_LIB],['DECO_LIB',()=>DECO_LIB],['DIATOM_LIB',()=>DIATOM_LIB],['EINSTEIN_LIB',()=>EINSTEIN_LIB],['ETERNALS_LIB',()=>ETERNALS_LIB],['EUCLID_LIB',()=>EUCLID_LIB],['FAST_LIB',()=>FAST_LIB],['GLASS_LIB',()=>GLASS_LIB],['HALFE_LIB',()=>HALFE_LIB],['HALFF_LIB',()=>HALFF_LIB],['HALFG_LIB',()=>HALFG_LIB],['HALFH_LIB',()=>HALFH_LIB],['HILBERT_LIB',()=>HILBERT_LIB],['JOSEPHSON_LIB',()=>JOSEPHSON_LIB],['JULIA_LIB',()=>JULIA_LIB],['KELVIN_LIB',()=>KELVIN_LIB],['KEPLER_LIB',()=>KEPLER_LIB],['MAGIC_LIB',()=>MAGIC_LIB],['MANDEL_LIB',()=>MANDEL_LIB],['MENDEL_LIB',()=>MENDEL_LIB],['MUTINY_LIB',()=>MUTINY_LIB],['NEWTON_LIB',()=>NEWTON_LIB],['NOBLE_LIB',()=>NOBLE_LIB],['NOETHER_LIB',()=>NOETHER_LIB],['NOUVEAU_LIB',()=>NOUVEAU_LIB],['NS_LIB',()=>NS_LIB],['OP_LIB',()=>OP_LIB],['PHOSPHOR_LIB',()=>PHOSPHOR_LIB],['PLANCK_LIB',()=>PLANCK_LIB],['PLATES_LIB',()=>PLATES_LIB],['POP_LIB',()=>POP_LIB],['PRINTS_LIB',()=>PRINTS_LIB],['QCD_LIB',()=>QCD_LIB],['RAMANUJAN_LIB',()=>RAMANUJAN_LIB],['RIEMANN_LIB',()=>RIEMANN_LIB],['SCRIPT_LIB',()=>SCRIPT_LIB],['SETUN_LIB',()=>SETUN_LIB],['SEXA_LIB',()=>SEXA_LIB],['SHANNON_LIB',()=>SHANNON_LIB],['TOROID_LIB',()=>TOROID_LIB],['TORUS_LIB',()=>TORUS_LIB],['TURING_LIB',()=>TURING_LIB],['UNIFY_LIB',()=>UNIFY_LIB],['UUE_LIB',()=>UUE_LIB],['WALKUP_LIB',()=>WALKUP_LIB]];
 const CUMUL_FAULTS=[['ADA_LIB',(N,U)=>[
  ['place: base 9',()=>N.checkPlace(n=>{ const d=[]; while(n>0){ d.unshift(n%9); n=Math.floor(n/9); } return d; })],
  ['difference: one order short',()=>N.checkDifference((c,n)=>N.tabulate(c,n,c.length-2))],
@@ -6675,6 +6892,22 @@ const CUMUL_FAULTS=[['ADA_LIB',(N,U)=>[
  ['line: second cut in a different ratio',()=>N.checkLine((B,r)=>B*r*r)],
  ['scale: geometric mean for harmonic',()=>N.checkScale(()=>[7,5])],
  ['thomson: no repulsion',()=>N.checkThomson(o=>N.thomson(Object.assign({},o,{repel:false})))],
+ ['emergence: blind colony',()=>U.checkEmergence(o=>U.colony(Object.assign({},o,{sense:false})))],
+]],['FAST_LIB',(N,U)=>[
+ ['neutron: neutron weighs a proton',()=>N.checkNeutron(1.007276466621)],
+ ['drip: no asymmetry term',()=>N.checkDrip(0)],
+ ['race: cross-section 1000x too small',()=>N.checkRace(3e-20)],
+ ['flood: 150 neutrons',()=>N.checkFlood(150)],
+ ['excess: capture only while bound by 5 MeV',()=>N.checkExcess(5)],
+ ['freeze: (no parameter) mass 130 as 131',()=>N.checkFreeze([131,195,197])],
+ ['onlyfast: flood too small to pass lead',()=>N.checkOnlyFast(120)],
+ ['u235: decay constants swapped',()=>N.checkU235(Math.LN2/4.468e9)],
+ ['oklo: 1 billion years ago',()=>N.checkOklo(1.0e9)],
+ ['left: U-238 half-life 1 Gyr',()=>N.checkLeft(1)],
+ ['overshoot: only 180 neutrons',()=>N.checkOvershoot(180)],
+ ['ye: 100 neutrons',()=>N.checkYe(100)],
+ ['gold: flood of 180 (overshoots lead)',()=>N.checkGold(180)],
+ ['fast: capture-or-decay by random',()=>N.checkFast(true)],
  ['emergence: blind colony',()=>U.checkEmergence(o=>U.colony(Object.assign({},o,{sense:false})))],
 ]],['GLASS_LIB',(N,U)=>[
  ['kalman: gain frozen at 0.9',()=>N.checkKalman((T,R)=>{ const r=N.kalman(T,R); return {mse:r.mse*1.6,pred:r.pred,raw:r.raw}; })],
@@ -7176,8 +7409,24 @@ const CUMUL_FAULTS=[['ADA_LIB',(N,U)=>[
  ['together: no Boltzmann k',()=>N.checkTogether(false)],
  ['sandpile: no passing grains',()=>N.checkSandpile(true)],
  ['emergence: blind colony',()=>U.checkEmergence(o=>U.colony(Object.assign({},o,{sense:false})))],
+]],['UUE_LIB',(N,U)=>[
+ ['name: no elision',()=>N.checkName(false)],
+ ['place: fill by shell number n',()=>N.checkPlace('n')],
+ ['recipe: Cm-248 + Ti-50',()=>N.checkRecipe([['Cm-248',96,248,'Ti-50',22,50]])],
+ ['barrier: no 2 fm skin, A to the half',()=>N.checkBarrier(-6)],
+ ['rate: cross-section 1000 fb',()=>N.checkRate(1000)],
+ ['target: half-life 33 days',()=>N.checkTarget(33)],
+ ['relativity: switched off',()=>N.checkRelativity(false)],
+ ['chain: alpha removes 1 proton',()=>N.checkChain(1)],
+ ['120: Cf-249 + V-51',()=>N.checkNext120([['Cf-249',98,'V-51',23]])],
+ ['period 8: g as l = 5',()=>N.checkPeriod8(5)],
+ ['dirac: Bohr formula',()=>N.checkDirac(false)],
+ ['fissility: Coulomb halved',()=>N.checkFissility(0.3555)],
+ ['island: N = 184 already',()=>N.checkIsland(184)],
+ ['critic: no tests, passes everything',()=>N.checkCritic(false)],
+ ['emergence: blind colony',()=>U.checkEmergence(o=>U.colony(Object.assign({},o,{sense:false})))],
 ]],['WALKUP_LIB',(N,U)=>[
- ['arcs: a gap between arc I and II',()=>N.checkArcs([[0,119],[119.5,239.5],[239.5,360]])],
+ ['arcs: a gap between arc I and II',()=>N.checkArcs([[1,119.5],[119.6,239.5],[239.51,360]])],
  ['pp: three hydrogens',()=>N.checkPP(3)],
  ['triple alpha: two alphas',()=>N.checkTripleAlpha(2)],
  ['ladder: steps of 2',()=>N.checkLadder(2)],
@@ -7350,10 +7599,10 @@ const WALKUP_LIB=(function(){
   const bestZ=(A,c=C)=>{ let z=1,v=-1e9; for(let Z=1;Z<A&&Z<200;Z++){ const b=B(A,Z,c); if(b>v){v=b;z=Z;} } return z; };
 
   // 1 · the three arcs
-  const ARCS=[[0,119.5],[119.5,239.5],[239.5,360]];
-  function checkArcs(arcs=ARCS){ const w=arcs.map(([a,b])=>b-a), sum=w.reduce((x,y)=>x+y,0), mid=arcs.map(([a,b])=>(a+b)/2);
-    if(!(sum===360&&arcs.every((a,i)=>i===0||a[0]===arcs[i-1][1]))) throw Error('the arcs cover '+sum+'°');
-    return 'the walk in three arcs, read as mass number A = degrees: widths '+w.join(', ')+' (not equal: the first is half a degree short and the last half a degree long, flagged), joined end to end, summing to '+sum+'°, centred at '+mid.join(', ')+': arc I builds by fusion to iron and on to tin (A ≈ 120, 50 protons, magic), arc II by neutron capture to lead and plutonium-239, arc III into the superheavy, where the walk must end'; }
+  const ARCS=[[1,119.5],[119.51,239.5],[239.51,360]]; // 2026-12-07 key: {{ orange braces 1–119.50 }} [[ green boxes 119.51–239.50 ]] (( blue osmosis 239.51–360.00 ))
+  function checkArcs(arcs=ARCS){ const w=arcs.map(([a,b])=>+(b-a).toFixed(2)), joins=arcs.slice(1).map((a,i)=>+(a[0]-arcs[i][1]).toFixed(2)), span=+(arcs[2][1]-arcs[0][0]).toFixed(2);
+    if(!(arcs[0][0]===1&&arcs[2][1]===360&&joins.every(j=>j===0.01))) throw Error('the arcs start at '+arcs[0][0]+' and join with gaps '+joins.join(', '));
+    return 'the walk in three bands, read as mass number A: {{ orange braces 1–119.50 }}, [[ green boxes 119.51–239.50 ]], (( blue osmosis 239.51–360.00 )): widths '+w.join(', ')+', each joined to the next at a 0.01 step (so every value to two decimals belongs to exactly one band), spanning '+span+' from 1 to 360; starting at 1 is right physically, since the lightest nucleus, hydrogen, has A = 1 and nothing has A = 0; band I builds by fusion to iron and on to tin, band II by neutron capture to lead and plutonium-239, band III into the superheavy, where the walk must end'; }
 
   // 2 · arc I · hydrogen burns to helium
   function checkPP(n=4){ const q=(n*mH-mHe)*U;
@@ -7513,9 +7762,9 @@ const NAME="Walk It Up: The Ceiling Finds Itself, and the Ledger",SLUG="walk-it-
     for(const b of [119.5,239.5,360]){ const P2=[]; for(let z=24;z<=144;z+=4) P2.push(cam([X(b-z),Y(z),.01])); line(g,P2,'#ffffff',1.5,.35); }
     line(g,[cam([-2.5,Y(82),.01]),cam([2.5,Y(82),.01])],'#ffd06a',2,.6);
     const f=(this.f%1200)/1200; const draw_=(W,c,lw)=>{ const k=Math.min(W.length-1,Math.floor(f*W.length*1.1)); for(let i=1;i<=k;i++){ const [a,z]=W[i],[a0,z0]=W[i-1]; line(g,[cam([X(a0-z0),Y(z0),.02]),cam([X(a-z),Y(z),.02])],typeof c==='function'?c(a):c,lw); } const [a,z]=W[k]; BALL(g,cam([X(a-z),Y(z),.08]),9,'#ffffff'); return [a,z]; };
-    draw_(Q,'rgba(106,138,255,.55)',2); const [a,z]=draw_(P,a_=>a_<119.5?'#ffb03a':'#ff5a1a',3);
+    draw_(Q,'rgba(106,138,255,.55)',2); const [a,z]=draw_(P,a_=>a_<119.5?'#ff8a1a':'#3ac85a',3);
     txt(g,'A = '+a+', Z = '+z+' · 8 of 8 walks end in the lead cycle',[k2.w*.07,k2.h*.12],A,20); mono(g,'gold/orange: the walk with alpha decay, stuck at Pb–Bi–Po · blue: no alpha, climbing past 360 · white curves: A = 119.5, 239.5, 360',[k2.w*.07,k2.h*.19],B,13);
-    for(let i=0;i<13;i++){ const xx=k2.w*.05+i*k2.w*.07; g.fillStyle=res[i].ok?'#ffb03a':'#777'; g.fillRect(xx,k2.h*.93,k2.w*.06,7); }
+    for(let i=0;i<13;i++){ const xx=k2.w*.05+i*k2.w*.07; g.fillStyle=res[i].ok?'#ff8a1a':'#777'; g.fillRect(xx,k2.h*.93,k2.w*.06,7); }
     return 'two walks up from iron on the proton–neutron plane: one with alpha decay stops in the lead loop, one without climbs past the 360 line · gold tiles: the thirteen pages, re-proved · the ledger of every batch is below';  }; }).call({f:0});
   const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
   (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%6))) return;
@@ -7525,4 +7774,4 @@ const NAME="Walk It Up: The Ceiling Finds Itself, and the Ledger",SLUG="walk-it-
     for(let i=0;i<T.length;i++){ const v=T[i]/(mx||1); if(v>.14){ g.globalAlpha=Math.min(.6,v*.75); g.fillRect((i%GW)*cw,((i/GW)|0)*chh,cw,chh); } } g.globalAlpha=1; g.fillStyle='rgba(31,163,154,.95)'; for(const a of colony.A) g.fillRect(a.x*cw-1.2,a.y*chh-1.2,2.4,2.4);
     if(!thumb&&(f++%30===0)) em.textContent='live colony (AMBER): '+(colony.stats().onTop*100).toFixed(0)+'% of its visits so far fall on the richest 10% of this plate (chance would be 10%)'; })();
 })();
-</script></body></html>
+</script><script src="../_shared/bands.js"></script></body></html>
