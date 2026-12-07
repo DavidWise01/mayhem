@@ -1,0 +1,1 @@
+{"slug": "bits-on-the-horizon", "seal": "93e897ffd00936e0c6b62f1b1c776fd2840a763bc3bd1bd820a3222183dc7221", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

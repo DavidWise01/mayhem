@@ -1,0 +1,1 @@
+{"slug": "al-tusi-couple", "seal": "b8076de99c01b7e9c844fef2496f6f8d0dc70a3c660c182b8ca259f71bcd3167", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "shulgi-floating-point", "seal": "dd48f9b3c91d4904a95e8d4cee8c2ca3f8281ad92585834b95b2327bb3dad601", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

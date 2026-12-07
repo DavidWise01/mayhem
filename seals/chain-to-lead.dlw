@@ -1,0 +1,1 @@
+{"slug": "chain-to-lead", "seal": "cd9be74ed64762056814187b857ddd4ba5831bb6c2d5a7a10e6948e15684a8ec", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

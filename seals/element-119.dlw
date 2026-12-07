@@ -1,0 +1,1 @@
+{"slug": "element-119", "seal": "bdd174c82c167b823c3837b222774e191c0e2281ccbd7ad70e09938c4025a2fe", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

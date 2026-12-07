@@ -1,0 +1,1 @@
+{"slug": "the-quantum", "seal": "8e7d52b5d95e1e5589c7e9dd148e345b85d9c057016b841288eda3dba9727f0d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

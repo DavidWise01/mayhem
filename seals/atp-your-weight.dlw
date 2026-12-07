@@ -1,0 +1,1 @@
+{"slug": "atp-your-weight", "seal": "ed99cb288aa5eec20622601e0064af744a413fb24473f326347150606d0cb256", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "surface-gravity", "seal": "46075242748030abbf1a15b11fb4bce15efe74a793c5429f5b521eb8e2419055", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

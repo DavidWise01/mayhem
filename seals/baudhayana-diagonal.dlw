@@ -1,0 +1,1 @@
+{"slug": "baudhayana-diagonal", "seal": "8f6242f77b44438f913de7fadbf27d124fba9e305d129f3794ba0256044eafd0", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

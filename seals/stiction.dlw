@@ -1,0 +1,1 @@
+{"slug": "stiction", "seal": "f67add9a87039a13e3f4be79e43c876962f58d051ed69fe92a7fbfc0778b11ec", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

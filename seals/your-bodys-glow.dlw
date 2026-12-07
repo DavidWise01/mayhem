@@ -1,0 +1,1 @@
+{"slug": "your-bodys-glow", "seal": "c13b8d2a401b4ee8e1ea359570e2d20b67b49ceb3dd6c91fe98f31d7433e7868", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

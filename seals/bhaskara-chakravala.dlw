@@ -1,0 +1,1 @@
+{"slug": "bhaskara-chakravala", "seal": "7ceffc163dbcb159e0831603dc1bba409187c95c85fe7418c3a8c171740afb0f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

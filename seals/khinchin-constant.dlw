@@ -1,0 +1,1 @@
+{"slug": "khinchin-constant", "seal": "81a1bc13bf68fd8737e1ed87c393723a3b1714201c9644db53b9e291a96c7f50", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

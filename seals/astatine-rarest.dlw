@@ -1,0 +1,1 @@
+{"slug": "astatine-rarest", "seal": "e8dd86846b2a3d0ee93adcfdfb30a502e34c09befcc4697407ec5c85077ef6da", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

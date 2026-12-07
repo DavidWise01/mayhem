@@ -1,0 +1,1 @@
+{"slug": "the-engine-that-decides", "seal": "472535b8b9e9ad2fc58adf5ec5d98c2c01e0056342f94cc5e63f70f9d1f8ffe1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

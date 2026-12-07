@@ -1,0 +1,1 @@
+{"slug": "why-the-sky-is-blue", "seal": "c677a1b09225fe6055796b6f8843f67ca55a8ee953e23581decdcb0defa2d6e8", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

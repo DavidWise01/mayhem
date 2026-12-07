@@ -1,0 +1,1 @@
+{"slug": "last-second", "seal": "bd2372c6a272adc2b6d8209d85f025c59ffb7d5da89f09c033d3c03c0b102765", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

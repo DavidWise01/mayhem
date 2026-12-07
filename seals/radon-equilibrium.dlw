@@ -1,0 +1,1 @@
+{"slug": "radon-equilibrium", "seal": "46643a617500ef09e17d3501e4e6ee745587aa002fffdb09e7198fa7d4b6ac69", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

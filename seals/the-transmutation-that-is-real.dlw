@@ -1,0 +1,1 @@
+{"slug": "the-transmutation-that-is-real", "seal": "0e27a59386eedaf9729561b69c3ae352f068969b1bb6ea25fc7008b1184815fa", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

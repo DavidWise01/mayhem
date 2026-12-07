@@ -1,0 +1,1 @@
+{"slug": "the-einstein-rosen-bridge", "seal": "2c599026963af1da3b3b843e9be7beee6fdc140aaef79d42f60bb77dded23afa", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

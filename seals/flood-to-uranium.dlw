@@ -1,0 +1,1 @@
+{"slug": "flood-to-uranium", "seal": "01e99cbc5b72a648a4cb89c1a26cb4c3509fd1ea6b157bee22a2fd723900cc7e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

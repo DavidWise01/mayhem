@@ -1,0 +1,1 @@
+{"slug": "heron-formula", "seal": "7be857a9ecff650cd53340aedde86437c8f4bba9d0e14b0fc85516920a3e11ef", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

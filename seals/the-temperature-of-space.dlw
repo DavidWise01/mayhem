@@ -1,0 +1,1 @@
+{"slug": "the-temperature-of-space", "seal": "fc9f16af41b3e33bfbbaf16a7769a15d38830b9f2c00f1a3f65468bf9c6d2237", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "cmb-balance", "seal": "3753165f200723dcbe41f23138de3241b8ed4e1ad83796753eb7845ffd138403", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

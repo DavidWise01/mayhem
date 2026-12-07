@@ -1,0 +1,1 @@
+{"slug": "yajnavalkya-fire-altar", "seal": "b5aeea9d0427c3b1ce384a756417dd2ff8b0f20c9b479d1f8372bb8027f28df4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

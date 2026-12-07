@@ -1,0 +1,1 @@
+{"slug": "valley-of-stability", "seal": "3897424b72a208715cf60ef508e9ec43fbd5e703c0ddc98c9ea6596494580f33", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

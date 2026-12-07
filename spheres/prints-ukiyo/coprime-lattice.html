@@ -38,6 +38,7 @@ body.thumb{background:#f2e6cf}body.thumb main{margin:0;padding:0;max-width:none;
 <p><span class="t LIT">LIT</span> the subject and the emergence, proved on load (above). <span class="t AMBER">AMBER</span> the live colony’s percentage, which depends on this load’s random print. <span class="t MODEL">MODEL</span> the print, the woodblock style, the cartouche and the seal are ornament.</p>
 <p><small>seal <code>919fef2d6b56bcb586a60edd0613e9313722004940d98d3a9dafd0bad70eecdb</code> = sha256(name|slug|blurb) · <a href="../../index.html">back to Mayhem</a></small></p>
 </main>
+<script src="../_shared/stage.js"></script>
 <script>
 // UKIYO_LIB: fourteen woodblock subjects, the agent colony that forages on every print, and the fifteenth (the colony of colonies).
 const UKIYO_LIB=(function(){
@@ -197,7 +198,7 @@ const NAME="The Orchard of Coprimes",SLUG="coprime-lattice",BLURB="Stand at a co
     disc(g,o,6,VER); return 'visible trees up to '+N+': '+(()=>{ let c=0; for(let a=1;a<=N;a++) for(let b=1;b<=N;b++) if(U.gcd(a,b)===1) c++; return c; })()+' of '+N*N+' (6/π² ≈ 61%)'; }; }).call({f:0});
   const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
   (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%4))) return;
-    if(!thumb){ const s=frame(ks); if(s) st.textContent=s; }
+    if(!thumb){ const s=(window.STAGE?STAGE.frame(ks,frame):frame(ks)); if(s) st.textContent=s; }
     if(performance.now()-made>45000) remake(); colony.step(); const g=ka.g; g.clearRect(0,0,ka.w,ka.h); g.drawImage(print,0,0,ka.w,ka.h);
     const T=colony.trail; let mx=0; for(let i=0;i<T.length;i+=7) if(T[i]>mx) mx=T[i]; const cw=ka.w/GW, chh=ka.h/GH; g.fillStyle='#d2452f';
     for(let i=0;i<T.length;i++){ const v=T[i]/(mx||1); if(v>.12){ g.globalAlpha=Math.min(.55,v*.7); g.fillRect((i%GW)*cw,((i/GW)|0)*chh,cw,chh); } } g.globalAlpha=1; g.fillStyle='#1b1b1b'; for(const a of colony.A) g.fillRect(a.x*cw-1,a.y*chh-1,2,2);

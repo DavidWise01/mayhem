@@ -1,0 +1,1 @@
+{"slug": "moscow-frustum", "seal": "f5beef9a3c37428de8fafe0f0b8e155c1f6adfe7d96d3050690bca55060f3b65", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

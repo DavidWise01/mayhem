@@ -1,0 +1,1 @@
+{"slug": "e-from-random-draws", "seal": "21b04bb48859729920f5642a4b46d61d9e5f207fd5c81d8857b1c1d8d8f74882", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

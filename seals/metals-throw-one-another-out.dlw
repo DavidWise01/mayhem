@@ -1,0 +1,1 @@
+{"slug": "metals-throw-one-another-out", "seal": "944bfb4283dfd92a90f2a4d7fa174709e42b1e9668f769bf9f233fe49a856a8b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

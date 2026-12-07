@@ -1,0 +1,1 @@
+{"slug": "planck-black-hole", "seal": "877841536e87b11f5216630325b9abc963b46751263246e0b013cc2f4115bf1f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

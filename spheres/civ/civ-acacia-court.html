@@ -23,6 +23,7 @@ html,body{margin:0;background:#eef6fe;color:#272c31;font-family:Georgia, serif}#
 <p><a href="../../index.html">Mayhem</a></p>
 </div>
 </main>
+<script src="../_shared/fauna.js"></script>
 <script>
 const SLUG="civ-acacia-court",NAME="The Acacia Court",BLURB="At The Acacia Court, Mint the water bear builds a civ with the diatom. A step away from the hall is not kept. A step is kept only when the gap shrinks. ELECTROLYTE holds AMOEBA, AMOEBA holds DIATOM and BACTERIA, DIATOM holds WATER BEAR and CHLOROPHYLL, and WATER BEAR holds MITOCHONDRION. Civ: The Acacia Court. Style: Passe-partout.",SEAL="d9e970679adddf52fd2234e11ef2cc4bf5a6a7c738f41349a77e7525c4274494",SET=96;
 const KIND="mesa",LANDNAME="the acacia court",VARIANT=96,N=24,WATER=1,MARK="reed";
@@ -767,6 +768,14 @@ function draw(){
   sprites.sort(function(a,c){ return c.depth-a.depth; });
   for(let i=0;i<sprites.length;i++){
     const s=sprites[i];
+    if(window.FAUNA){
+      if(s.name==='head'||s.name==='snout') continue;
+      if(s.name==='electrolyte'){ FAUNA.droplet(ctx, s.x, s.y, s.r, s.color, INK, s.alpha); continue; }
+      if(s.name==='amoeba'){ FAUNA.amoeba(ctx, s.x, s.y, s.r, s.color, INK, s.alpha, performance.now()/1000); continue; }
+      if(s.name==='diatom'){ FAUNA.diatom2D(ctx, project, {c:{x:s.wx,y:s.wy,z:s.wz}, R:0.36, H:0.17, glass:s.color, ink:INK, alpha:0.55, half:'back'}); continue; }
+      if(s.name==='bear'){ FAUNA.bear2D(ctx, project, {c:{x:s.wx,y:s.wy,z:s.wz}, h:hv, size:0.44, fill:s.color, ink:INK});
+        const dz=sprites.find(q=>q.name==='diatom'); if(dz) FAUNA.diatom2D(ctx, project, {c:{x:dz.wx,y:dz.wy,z:dz.wz}, R:0.36, H:0.17, glass:dz.color, ink:INK, alpha:0.4, half:'front'}); continue; }
+    }
     if(s.leaf){
       const tip=project({x:s.wx, y:s.wy+0.18, z:s.wz});
       const lft=project({x:s.wx+right.x*0.1, y:s.wy-0.02, z:s.wz+right.z*0.1});

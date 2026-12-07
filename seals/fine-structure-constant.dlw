@@ -1,0 +1,1 @@
+{"slug": "fine-structure-constant", "seal": "e1db0e932df22a356b03e1641ff5acaa397d56da02615d695817c1815167b837", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

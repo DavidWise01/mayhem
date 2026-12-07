@@ -1,0 +1,1 @@
+{"slug": "madhava-pi-series", "seal": "53e59d8f50a80a3a000cccaf8b8519c4109c563653529696e537e613679e7346", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "stefan-boltzmann", "seal": "ea2b086d72ebd2180ab321e360884cc29d757792ac5dc88e324148f32b7609b9", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

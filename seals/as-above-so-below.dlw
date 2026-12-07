@@ -1,0 +1,1 @@
+{"slug": "as-above-so-below", "seal": "947caa01cc43fedf2931498bb62ef2b5f63777d7ea74ade6f529ec5e6adf5968", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

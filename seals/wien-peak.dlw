@@ -1,0 +1,1 @@
+{"slug": "wien-peak", "seal": "3aa589dad91ed2b0f9b1f0a6603654765ea5e7c5e20898568661d0f333da8b63", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

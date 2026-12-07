@@ -1,0 +1,1 @@
+{"slug": "impedance-of-space", "seal": "7ae81ea9794f525c1b4373f715903b5c367365206a0f8076b93d595e872fc18a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

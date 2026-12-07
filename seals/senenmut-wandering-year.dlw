@@ -1,0 +1,1 @@
+{"slug": "senenmut-wandering-year", "seal": "c2691a3536f0241bf8034169bc80089a5448f11825b60e8347e48b38c038db4d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

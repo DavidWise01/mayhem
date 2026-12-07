@@ -1,0 +1,1 @@
+{"slug": "twenty-seven-cube", "seal": "474ee63f1675d14c562cb4d686aca73460e20ef20629a3085c484027114a54c6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

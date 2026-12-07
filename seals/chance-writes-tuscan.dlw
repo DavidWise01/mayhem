@@ -1,0 +1,1 @@
+{"slug": "chance-writes-tuscan", "seal": "07b0aada038f73f6276dfe0a0b5d080e05513736608292f19aed431619f0e8a2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

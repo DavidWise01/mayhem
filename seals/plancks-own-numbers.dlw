@@ -1,0 +1,1 @@
+{"slug": "plancks-own-numbers", "seal": "a4e7f24663d9b046ee60d6b3ae0ce64d831a976709d285f7788015fcdfe4a11c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

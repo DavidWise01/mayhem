@@ -1,0 +1,1 @@
+{"slug": "photoelectric", "seal": "51feec83718b344bc087708e0fdfea5af79230319261e890f8c4fa4784986bba", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -36,6 +36,7 @@ body.thumb{background:#fff3e0}body.thumb main{margin:0;padding:0;max-width:none;
 <p><span class="t LIT">LIT</span> the subject and the emergence, proved on load (above). <span class="t AMBER">AMBER</span> the live colony’s percentage, which depends on this load’s piece. <span class="t MODEL">MODEL</span> the dot painting and its style are ornament.</p>
 <p><small>seal <code>d786ea6c887c8c568b2e49073b6ccc4f061c8198b1c76df597df17d0c36e4841</code> = sha256(name|slug|blurb) · <a href="../../index.html">back to Mayhem</a></small></p>
 </main>
+<script src="../_shared/stage.js"></script>
 <script>
 // UKIYO_LIB: fourteen woodblock subjects, the agent colony that forages on every print, and the fifteenth (the colony of colonies).
 const UKIYO_LIB=(function(){
@@ -292,7 +293,7 @@ const NAME="The Riemann\u2013Lebesgue Lemma",SLUG="the-riemann-lebesgue-lemma",B
     return 'eˣ · sin('+n+'x): the orange and blue areas cancel better as n grows · the total fades like 1/n'; }; }).call({f:0});
   const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
   (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%6))) return;
-    if(frame){ const s=frame(ks); if(s) st.textContent=s; }
+    if(frame){ const s=(window.STAGE?STAGE.frame(ks,frame):frame(ks)); if(s) st.textContent=s; }
     if(performance.now()-made>45000) remake(); colony.step(); const g=ka.g; g.clearRect(0,0,ka.w,ka.h); g.drawImage(piece,0,0,ka.w,ka.h);
     const T=colony.trail; let mx=0; for(let i=0;i<T.length;i+=7) if(T[i]>mx) mx=T[i]; const cw=ka.w/GW, chh=ka.h/GH; g.fillStyle='#1f1640';
     for(let i=0;i<T.length;i++){ const v=T[i]/(mx||1); if(v>.14){ g.globalAlpha=Math.min(.6,v*.75); g.fillRect((i%GW)*cw,((i/GW)|0)*chh,cw,chh); } } g.globalAlpha=1; g.fillStyle='rgba(255,111,168,.9)'; for(const a of colony.A) g.fillRect(a.x*cw-1.2,a.y*chh-1.2,2.4,2.4);

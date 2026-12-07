@@ -1,0 +1,1 @@
+{"slug": "the-lighthouse-codes", "seal": "f4e8a7b1e703f5ab3e449faf9e0dc821097ca8b7be327315ac7069d9d31da7ed", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

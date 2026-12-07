@@ -1,0 +1,1 @@
+{"slug": "skin-depth", "seal": "aa298b8a0cf1cf5df63d72f5b4e34111dab019ba6485b50505c0a4f7151e8543", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "fire-and-ice", "seal": "7f6269920aaa116d0cf4f034a611f921c799ec7c318aeeb554c7767fd41f41e0", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

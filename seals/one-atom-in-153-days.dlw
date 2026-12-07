@@ -1,0 +1,1 @@
+{"slug": "one-atom-in-153-days", "seal": "53d580d59d18de404064ab44a15a2f204892204ac39dc2228bff681623772a65", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

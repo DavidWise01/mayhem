@@ -1,0 +1,1 @@
+{"slug": "cmb-planck-curve", "seal": "5826d939cbe377fd49740fcfa2dd7a5891aac6b81e0d5d5013123e10c07d118a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

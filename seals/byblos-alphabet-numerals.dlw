@@ -1,0 +1,1 @@
+{"slug": "byblos-alphabet-numerals", "seal": "671e7bfa2198662a4a14c3c8632da7d5b5b52e1cd5e98c2490461cc90c8b017d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

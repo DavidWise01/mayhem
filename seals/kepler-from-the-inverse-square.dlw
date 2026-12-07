@@ -1,0 +1,1 @@
+{"slug": "kepler-from-the-inverse-square", "seal": "04a1de99530689db3a1ea34e9deaa3c052ae6f03a097722132297d6314fed67c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

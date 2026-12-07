@@ -1,0 +1,1 @@
+{"slug": "al-biruni-earth-radius", "seal": "8ebdb71c985236e4ae0ff887aa9fc86cd140db4a77e4e18ea21e05ec6544c1c2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

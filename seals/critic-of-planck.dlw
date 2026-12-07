@@ -1,0 +1,1 @@
+{"slug": "critic-of-planck", "seal": "d255c681cabf978726a6f3ea1f4ff4005e39ee9299fe3b3537b209ffbe7521a0", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

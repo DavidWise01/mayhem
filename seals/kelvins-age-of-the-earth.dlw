@@ -1,0 +1,1 @@
+{"slug": "kelvins-age-of-the-earth", "seal": "d4d59f425c567d38561416d9345e1ae2194adb7a3dedb3b4b8826944cc1b02a0", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

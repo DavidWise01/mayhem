@@ -1,0 +1,1 @@
+{"slug": "gudea-rule", "seal": "7d38b1f9c0ba7cc8158c2f121855acbdf616a08a178114f51c8e4cbf9ac8012e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

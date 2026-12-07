@@ -1,0 +1,1 @@
+{"slug": "hawking-against-the-sky", "seal": "484014f8067f1712be489bdff38df4f64b3ae331961e51d62ecaf019f1a169fb", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "nernst-supplies", "seal": "f3a6ec1d5d22daa233bd43d7dfdd221e826ff4eec1885d062ae7ce0c59281b0c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

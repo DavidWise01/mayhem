@@ -1,0 +1,1 @@
+{"slug": "reisner-doubling", "seal": "50346cea758051fbfdeb98b65ff55e6ac60b0eba274edff5335bad9a6dee0e59", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

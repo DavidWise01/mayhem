@@ -37,6 +37,7 @@ body.thumb{background:#1d3f9a}body.thumb::before{display:none}body.thumb main{ma
 <p><span class="t LIT">LIT</span> the subject and the emergence, proved on load (above). <span class="t AMBER">AMBER</span> the live colony’s percentage, which depends on this load’s piece. <span class="t MODEL">MODEL</span> the chart and the atlas style are ornament.</p>
 <p><small>seal <code>d62c683a755f6055c2631ccbddd065f5778833e828f103e3262f69474a5054f4</code> = sha256(name|slug|blurb) · <a href="../../index.html">back to Mayhem</a></small></p>
 </main>
+<script src="../_shared/stage.js"></script>
 <script>
 // UKIYO_LIB: fourteen woodblock subjects, the agent colony that forages on every print, and the fifteenth (the colony of colonies).
 const UKIYO_LIB=(function(){
@@ -276,7 +277,7 @@ const NAME="The Third Law",SLUG="the-third-law",BLURB="A planet's year squared e
     const s=R.PL[5]; return 'six planets at their true relative speeds (distances drawn on a squeezed scale) · year² = distance³: Saturn '+s[2]+'² = '+(s[2]**2).toFixed(1)+', '+s[1]+'³ = '+(s[1]**3).toFixed(1)+' · '+yr.toFixed(1)+' Earth years shown'; }; }).call({f:0});
   const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
   (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%6))) return;
-    if(frame){ const s=frame(ks); if(s) st.textContent=s; }
+    if(frame){ const s=(window.STAGE?STAGE.frame(ks,frame):frame(ks)); if(s) st.textContent=s; }
     if(performance.now()-made>45000) remake(); colony.step(); const g=ka.g; g.clearRect(0,0,ka.w,ka.h); g.drawImage(piece,0,0,ka.w,ka.h);
     const T=colony.trail; let mx=0; for(let i=0;i<T.length;i+=7) if(T[i]>mx) mx=T[i]; const cw=ka.w/GW, chh=ka.h/GH; g.fillStyle='#f3e7c8';
     for(let i=0;i<T.length;i++){ const v=T[i]/(mx||1); if(v>.14){ g.globalAlpha=Math.min(.6,v*.75); g.fillRect((i%GW)*cw,((i/GW)|0)*chh,cw,chh); } } g.globalAlpha=1; g.fillStyle='rgba(216,67,43,.8)'; for(const a of colony.A) g.fillRect(a.x*cw-1.2,a.y*chh-1.2,2.4,2.4);

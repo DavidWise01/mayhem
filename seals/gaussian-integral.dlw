@@ -1,0 +1,1 @@
+{"slug": "gaussian-integral", "seal": "cb75a7a5ca23ec7306188aea0752020244c2a61c72dd6a6b368dcc3d70454128", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "casting-out-elevens", "seal": "79819880b7350642441f3f142ee2649494e74f2dfaf92fbb47b81ad7a8a8ba30", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

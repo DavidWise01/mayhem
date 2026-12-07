@@ -1,0 +1,1 @@
+{"slug": "argon-potassium-clock", "seal": "7884a5d152c23d415bce5b373472783e7379fe7c0017941e796858bc08ad8e6a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "the-shadow", "seal": "fa10f7ea3dfc975e25fdcf52a1e25cb567a1ed6e7a8be4b481801feab272f6ba", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

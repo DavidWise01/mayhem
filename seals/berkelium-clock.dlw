@@ -1,0 +1,1 @@
+{"slug": "berkelium-clock", "seal": "4a9eb5876167c7e6119e7ef598bc69e702201a6b2298c6b4ea6732fb79647f2d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

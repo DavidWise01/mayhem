@@ -1,0 +1,1 @@
+{"slug": "sargon-regular-numbers", "seal": "c245591dae034562940b67227d59d0353261aa1eb9250da238d9e516e263222e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "pepi-ii-cattle-counts", "seal": "ecf7e810cce18e73cf530b737bbad8e8e92efda1273088e5a8e44a45e39013a1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

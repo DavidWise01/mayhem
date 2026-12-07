@@ -1,0 +1,1 @@
+{"slug": "hesiod-pleiades", "seal": "f1111dc2a68ad6c538de68b0a3773013f232d15f7fc1904e016ecb6a7b0b9f5d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

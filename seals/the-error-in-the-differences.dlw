@@ -1,0 +1,1 @@
+{"slug": "the-error-in-the-differences", "seal": "46fe6741ca7d3642656a1ac73d5bea822c9f55da8c98a097134227a6246a1c02", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

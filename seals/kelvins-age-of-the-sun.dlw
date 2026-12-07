@@ -1,0 +1,1 @@
+{"slug": "kelvins-age-of-the-sun", "seal": "843ca862068260f7ba3b44a6ccabdb4c2a65b5792ab0ae6238e9075802c2c452", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

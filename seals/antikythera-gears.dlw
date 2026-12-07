@@ -1,0 +1,1 @@
+{"slug": "antikythera-gears", "seal": "3671c7891380a89493f3d89bf7411948407ef0167ca08d7fc34f44e854670e81", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

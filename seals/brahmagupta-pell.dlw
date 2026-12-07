@@ -1,0 +1,1 @@
+{"slug": "brahmagupta-pell", "seal": "a6ff8f329957d02ee0600ef70838aa3d6507af6b07a43060392bf8c78d989eec", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

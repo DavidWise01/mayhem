@@ -1,0 +1,1 @@
+{"slug": "khayyam-jalali-calendar", "seal": "56a0ea4767183da89baac77824e72fa27e4cb4c510d65e71259b127bdb0fb6ca", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

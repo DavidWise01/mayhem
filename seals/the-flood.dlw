@@ -1,0 +1,1 @@
+{"slug": "the-flood", "seal": "7b1427f4590d6a321355281d16d15f78790e6f7748e841318b2fcb749893c5ee", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

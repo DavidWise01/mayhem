@@ -1,0 +1,1 @@
+{"slug": "segment-offset-addressing", "seal": "11411bb69e610e8a35ec29d0995e2f9623f079e27027b88968562961e8b778eb", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

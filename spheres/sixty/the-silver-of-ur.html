@@ -37,6 +37,7 @@ body.thumb{background:#2b2f36}body.thumb main{margin:0;padding:0;max-width:none;
 <div id="ledger-bar" style="height:14px;border:2px solid #2a1d4a;background:#fff;margin:8px 0"><div id="ledger-fill" style="height:100%;width:0;background:linear-gradient(90deg,#ff3b1f,#ffb000 35%,#dfe4ea 55%,#7b2cff)"></div></div>
 <p id="ledger-sum" style="font:600 14px ui-monospace,Menlo,monospace">waiting for the page to settle…</p>
 <table id="ledger" style="width:100%;border-collapse:collapse;font:13px ui-monospace,Menlo,monospace"><thead><tr><th style="text-align:left">library</th><th>+ claims re-proved</th><th>− faults caught</th><th>unresolved</th></tr></thead><tbody></tbody></table>
+<script src="../_shared/stage.js"></script>
 <script type="text/plain" id="cumul-src">// UKIYO_LIB: fourteen woodblock subjects, the agent colony that forages on every print, and the fifteenth (the colony of colonies).
 const UKIYO_LIB=(function(){
   'use strict';
@@ -3044,7 +3045,7 @@ const NAME="The Silver of Ur, and the Ledger",SLUG="the-silver-of-ur",BLURB="The
     return trades.toLocaleString('en')+' fair trades · traders sorted richest to poorest · '+(below*100).toFixed(0)+'% below the average (exponential law: 63%, violet curve) · gold tiles: the thirteen pages, re-proved · the ledger is below'; }; }).call({f:0});
   const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
   (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%6))) return;
-    if(frame){ const s=frame(ks); if(s) st.textContent=s; }
+    if(frame){ const s=(window.STAGE?STAGE.frame(ks,frame):frame(ks)); if(s) st.textContent=s; }
     if(performance.now()-made>45000) remake(); colony.step(); const g=ka.g; g.clearRect(0,0,ka.w,ka.h); g.drawImage(piece,0,0,ka.w,ka.h);
     const T=colony.trail; let mx=0; for(let i=0;i<T.length;i+=7) if(T[i]>mx) mx=T[i]; const cw=ka.w/GW, chh=ka.h/GH; g.fillStyle='#ffffff';
     for(let i=0;i<T.length;i++){ const v=T[i]/(mx||1); if(v>.14){ g.globalAlpha=Math.min(.6,v*.75); g.fillRect((i%GW)*cw,((i/GW)|0)*chh,cw,chh); } } g.globalAlpha=1; g.fillStyle='rgba(255,176,0,.7)'; for(const a of colony.A) g.fillRect(a.x*cw-1.2,a.y*chh-1.2,2.4,2.4);

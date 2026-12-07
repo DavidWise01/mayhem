@@ -1,0 +1,1 @@
+{"slug": "hawking-glow", "seal": "e8fd94bebf6aa847d6295db262ba94be55e76398cee3460e314da1d01a26b83c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "bede-easter-cycle", "seal": "46e98dbaafd928d2158c4eefbf712e76cdc9c4fb451f45c7aa3931f1efe888d4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

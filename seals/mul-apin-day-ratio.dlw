@@ -1,0 +1,1 @@
+{"slug": "mul-apin-day-ratio", "seal": "053d4aa3c13f209344d1444b22198df6afd934fa156ce57030137582aeda958b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

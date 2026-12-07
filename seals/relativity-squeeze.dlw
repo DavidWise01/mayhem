@@ -1,0 +1,1 @@
+{"slug": "relativity-squeeze", "seal": "2dc6b6a2eb7bb0177c930ca107040715931e6820e2fee45ecd3a6ee3b46c1b64", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

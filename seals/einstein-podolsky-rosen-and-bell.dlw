@@ -1,0 +1,1 @@
+{"slug": "einstein-podolsky-rosen-and-bell", "seal": "e913b13e95dececd09da30a86e237f73cb0a6b8fdd1ec6d8fee9beae5fc468c7", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

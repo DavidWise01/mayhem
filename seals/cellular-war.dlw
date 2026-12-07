@@ -1,0 +1,1 @@
+{"slug": "cellular-war", "seal": "e9d943843ca4b878a5a2b520e3a24233dcb04de7bb9dcd6a672b4d9d4a1297d3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

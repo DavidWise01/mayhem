@@ -1,0 +1,1 @@
+{"slug": "hippasus-irrational", "seal": "a4b7617be731bf5f2c88a82a1c38fe9f30de5f663a2c381aadc09ba62213e419", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

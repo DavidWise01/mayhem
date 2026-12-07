@@ -1,0 +1,1 @@
+{"slug": "the-assurance-tables", "seal": "db9f837d1eb0d5c45040ec3b73e645450308c6b3323ba5557b3e8b372464cf38", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

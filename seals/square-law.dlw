@@ -1,0 +1,1 @@
+{"slug": "square-law", "seal": "5365a34f5a8a41c28002c33236e741103f60bc24ea2f2bd31645a82d7f66e0b4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

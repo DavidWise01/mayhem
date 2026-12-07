@@ -1,0 +1,1 @@
+{"slug": "hawking-power", "seal": "589744b73a9c732d6909bc3fb883c16ba030fc283a49700e51f506c0f427de68", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

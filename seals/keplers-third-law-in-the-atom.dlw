@@ -1,0 +1,1 @@
+{"slug": "keplers-third-law-in-the-atom", "seal": "d4b880c817b5acbde26934f22d142e173be8d941af140f38622d791d4f10709e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

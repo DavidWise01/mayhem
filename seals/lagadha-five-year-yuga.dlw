@@ -1,0 +1,1 @@
+{"slug": "lagadha-five-year-yuga", "seal": "2a6a3f176bf9e43ca41ed9b2e99efd5531304afd9128e5884802470b13760eac", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

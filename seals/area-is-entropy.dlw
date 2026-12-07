@@ -1,0 +1,1 @@
+{"slug": "area-is-entropy", "seal": "f588791edca17f541386afae22538e373797f82604fb1ee8d0fa29eea5263ade", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

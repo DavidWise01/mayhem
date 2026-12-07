@@ -1,0 +1,1 @@
+{"slug": "fifty-elements", "seal": "8aadd871647c0ff87a96402fafcbdf50b40b514c53b36acae790fbbb0a910290", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

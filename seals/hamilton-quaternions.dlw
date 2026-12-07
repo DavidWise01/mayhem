@@ -1,0 +1,1 @@
+{"slug": "hamilton-quaternions", "seal": "8fa9012ab914381c88e24ddb2cf57606f5241fe4f2f125399d60fea546ab74d2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

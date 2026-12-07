@@ -1,0 +1,1 @@
+{"slug": "the-cosmic-background", "seal": "988e6300f05c8464b06e9b0aa03bcd7302ed4244c13bc716fb1de0bc5467b5c1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

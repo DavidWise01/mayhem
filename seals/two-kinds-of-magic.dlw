@@ -1,0 +1,1 @@
+{"slug": "two-kinds-of-magic", "seal": "6c59755cf21b96e7e643d58be22b65eb2bd5ae53a6c2ab3a15e81f786acf7007", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

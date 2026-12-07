@@ -1,0 +1,1 @@
+{"slug": "amenemhet-water-clock", "seal": "713c4e84c7600a5971e6e441b7cade76a11c57b0b1669f50931c5dd5673a2f46", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

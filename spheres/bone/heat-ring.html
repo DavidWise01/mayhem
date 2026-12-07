@@ -30,6 +30,7 @@ body.thumb{background:#efe4cf}body.thumb main{margin:0;padding:0;max-width:none;
 <p><span class="t LIT">LIT</span> mode decay e^(−k²t) and heat conservation proved on load. <span class="t MODEL">MODEL</span> colours, glow, camera, the 3D projection (ornament). Bone ground, neon lines: orange is the infrared end, purple the ultraviolet end, as in the QCD wing.</p>
 <p><small>seal <code>9e02dc43627f02e8273f42ba503bac9c0be7cb14e017c9d532f283811ab6fc03</code> = sha256(name|slug|blurb) · <a href="../../index.html">back to Mayhem</a></small></p>
 </main>
+<script src="../_shared/stage.js"></script>
 <script>
 // BONE_LIB: the mathematics behind the ten bone-wing spheres. Pure functions; each page proves its check on load.
 const BONE_LIB=(function(){
@@ -146,6 +147,6 @@ const NAME="The Heat Ring",SLUG="heat-ring",BLURB="Hot spots on a ring of metal 
       g.strokeStyle=neon(1-s,.18); g.beginPath(); g.moveTo(p0[0],p0[1]); g.lineTo(p[0],p[1]); g.stroke(); g.strokeStyle=neon(1-s,.95); g.lineWidth=3; g.beginPath(); g.moveTo(p[0],p[1]); g.lineTo(q[0],q[1]); g.stroke(); g.lineWidth=1; }
     return 'spread '+(mx-mn).toFixed(3)+' · total heat '+(sum*dx).toFixed(4)+' (constant)'; }; }).call({});
   const slow=matchMedia('(prefers-reduced-motion: reduce)').matches; let f=0;
-  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%4))) return; const s=frame(k); if(s&&!thumb) st.textContent=s; })();
+  (function L(){ requestAnimationFrame(L); if(document.hidden||(slow&&(++f%4))) return; const s=(window.STAGE&&!thumb&&k.c?STAGE.frame(k,frame):frame(k)); if(s&&!thumb) st.textContent=s; })();
 })();
 </script></body></html>
