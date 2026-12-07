@@ -1,0 +1,1 @@
+{"slug": "maxwells-demon", "seal": "6dc44d0891ef1dadf2f53055216b913e5bb72d334a8479d13ef93a7e2d71fafc", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

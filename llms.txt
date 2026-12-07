@@ -2865,3 +2865,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-07 · Cellular Warfare X: Hawking radiation, form 6 | 1 | 6 + critic (thermal glow, teal hub)
 - in: Hawking temperature, surface gravity, Unruh = Hawking at kappa, negative heat capacity, the CMB balance mass, a hole as hot as the Sun; centre: T*M = hbar c^3/(8 pi G k), the formula with all four constants; out: photon count, Page time, the trans-Planckian puzzle, the last second, sonic (dumb) holes, the 3.6 kHz hum of a solar hole.
 - 14: a critic of all 13 (8 LIT, 5 AMBER, 0 DEAD; three false claims rejected), a blind colony rejected, and the cumulative ledger 922/891/0.
+
+## 2026-12-07 · Cellular Warfare XI: James Clerk Maxwell, form 6 | 1 | 6 + critic (electric blue, copper)
+- in: Coulomb vs gravity, Ampere force between wires, Faraday induction, Gauss for E (computed), Gauss for B (computed, no monopoles), the displacement current; centre: c = 1/sqrt(eps0 mu0); out: impedance of free space, sunlight fields and radiation pressure, Rayleigh blue sky, skin depth, Maxwell-Boltzmann speeds and sound, Maxwell demon and Landauer.
+- 14: a critic of all 13 (11 LIT, 2 AMBER, 0 DEAD; three false claims rejected incl. n = sqrt(eps_r) for water), a blind colony rejected, and the cumulative ledger 936/906/0.

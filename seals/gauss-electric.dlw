@@ -1,0 +1,1 @@
+{"slug": "gauss-electric", "seal": "db47f04e357d053235ff9fa3ba3c0408ccb99c7e6e8bc47445cd6c90407bd6b5", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

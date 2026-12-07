@@ -1,0 +1,1 @@
+{"slug": "two-wires", "seal": "c74c6d3baa7f0a5a327cd73eb733d51ee1330de91aa2874fead0b2389b10b2ca", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

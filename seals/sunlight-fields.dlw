@@ -1,0 +1,1 @@
+{"slug": "sunlight-fields", "seal": "2a68a6f3144600af588d03c25c3e8ec1a21a3a0ca7493bc9002109bdcbce3e43", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

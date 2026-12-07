@@ -1,0 +1,1 @@
+{"slug": "no-lone-poles", "seal": "48cd37e1ffa80f01c6da37f57275fc99412addc555daf1189787d287e8f21029", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
