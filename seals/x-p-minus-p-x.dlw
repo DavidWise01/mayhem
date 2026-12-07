@@ -1,0 +1,1 @@
+{"slug": "x-p-minus-p-x", "seal": "3e4f379460344fd0615b0c551fb2117f9371c8aeebea9414b49bdd6e4a664ff3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

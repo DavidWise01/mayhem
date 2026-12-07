@@ -1,0 +1,1 @@
+{"slug": "the-half-floor", "seal": "09cc9fab5284d65f7bda8fb527313c1fe0dc58f0597b0e945d4497eb501c2608", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

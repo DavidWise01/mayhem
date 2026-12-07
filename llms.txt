@@ -2869,3 +2869,11 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-07 · Cellular Warfare XI: James Clerk Maxwell, form 6 | 1 | 6 + critic (electric blue, copper)
 - in: Coulomb vs gravity, Ampere force between wires, Faraday induction, Gauss for E (computed), Gauss for B (computed, no monopoles), the displacement current; centre: c = 1/sqrt(eps0 mu0); out: impedance of free space, sunlight fields and radiation pressure, Rayleigh blue sky, skin depth, Maxwell-Boltzmann speeds and sound, Maxwell demon and Landauer.
 - 14: a critic of all 13 (11 LIT, 2 AMBER, 0 DEAD; three false claims rejected incl. n = sqrt(eps_r) for water), a blind colony rejected, and the cumulative ledger 936/906/0.
+
+## 2026-12-07 · Cellular Warfare XII: Pauli exclusion, form 6 | 1 | 6 + critic (magenta Fermi sea)
+- in: antisymmetry, singlet and triplet, 2n^2 shells, noble gases from filling order, the Fermi sea of copper, the electronic heat capacity; centre: the 360-degree sign flip of spin 1/2 (spin-statistics); out: degeneracy pressure, the Chandrasekhar mass, neutron-star matter, helium-4 vs helium-3, quark colour from the Delta++, a world without Pauli.
+- 14: a critic of all 13 (10 LIT, 3 AMBER, 0 DEAD; three false claims rejected incl. exclusion as electric repulsion), a blind colony rejected, and the cumulative ledger 950/921/0.
+
+## 2026-12-07 · Cellular Warfare XIII: the uncertainty principle, form 6 | 1 | 6 + critic (gold smear)
+- in: the hbar/2 floor computed for four wave shapes, atom size from minimising, zero-point energy, electron diffraction, natural linewidth, no electrons in nuclei; centre: [x,p] = i hbar and why no finite matrix obeys it; out: Yukawa pion mass, the range of the W, the Casimir force, tunnelling, the standard quantum limit, a baseball.
+- 14: a critic of all 13 (11 LIT, 2 AMBER, 0 DEAD; three false claims rejected incl. uncertainty as mere measurement disturbance), a blind colony rejected, and the cumulative ledger 964/936/0.

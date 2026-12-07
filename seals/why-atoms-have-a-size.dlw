@@ -1,0 +1,1 @@
+{"slug": "why-atoms-have-a-size", "seal": "2fa6a176fc85bebf57343fc55f77022b724fe0a88976ac905e8aa756fa783ff2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
