@@ -1,0 +1,1 @@
+{"slug": "critic-of-the-glow", "seal": "a779654d13cc6ea66c7a8a6c9da9bb58dc846ce2fab847516a0211ac290bd36a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

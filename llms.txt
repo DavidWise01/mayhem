@@ -2861,3 +2861,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-07 · Cellular Warfare IX: Horizon, the black-hole page expanded, form 6 | 1 | 6 + critic (event-horizon violet, accretion gold)
 - in: Schwarzschild radius, escape speed c, quantum-size/horizon crossing, density falling as 1/M^2, evaporation time, entropy as area; centre: the Planck-mass black hole in Planck units (2, 1, 1/8pi, 5120pi, 4pi); out: 18 bits, glow wavelength = 15.9 radii for every mass, Hawking power, the measurement limit sqrt2 l_P, the primordial hole ending today, the Sgr A* shadow vs EHT.
 - 14: a critic of all 13 (9 LIT, 4 AMBER, 0 DEAD; the centre named weakest; three false claims rejected), a blind colony rejected, and the cumulative ledger 908/876/0.
+
+## 2026-12-07 · Cellular Warfare X: Hawking radiation, form 6 | 1 | 6 + critic (thermal glow, teal hub)
+- in: Hawking temperature, surface gravity, Unruh = Hawking at kappa, negative heat capacity, the CMB balance mass, a hole as hot as the Sun; centre: T*M = hbar c^3/(8 pi G k), the formula with all four constants; out: photon count, Page time, the trans-Planckian puzzle, the last second, sonic (dumb) holes, the 3.6 kHz hum of a solar hole.
+- 14: a critic of all 13 (8 LIT, 5 AMBER, 0 DEAD; three false claims rejected), a blind colony rejected, and the cumulative ledger 922/891/0.

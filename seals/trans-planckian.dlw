@@ -1,0 +1,1 @@
+{"slug": "trans-planckian", "seal": "382d2ff466b46859a9b8948207d255d0ed99022e1047259a427caedf203a1b5a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

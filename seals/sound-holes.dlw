@@ -1,0 +1,1 @@
+{"slug": "sound-holes", "seal": "ffd67b7c39a0557248ead03853d20adc1fafd3d9fa7026a96d151192362d9af3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "negative-heat", "seal": "fb1f183126d6671b88f95ad9d5784ff21de5f100ac302b2d17cfd8fc71dba39d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

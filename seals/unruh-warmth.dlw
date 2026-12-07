@@ -1,0 +1,1 @@
+{"slug": "unruh-warmth", "seal": "47537436249822b618bbf48e37b05973df62b8c0dfb2aafcb0d9c11e5e2ea399", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
