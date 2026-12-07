@@ -1,0 +1,1 @@
+{"slug": "shells-of-2n2", "seal": "eb265042beda8148e2c9f2a5f87559bb7c6378ce79ad0219c60ca3dc5e90b432", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

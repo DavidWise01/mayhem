@@ -1,0 +1,1 @@
+{"slug": "degeneracy-pressure", "seal": "451af35985f2a0a99b71b1d0e416a15d6ca95797050a64418381e60dce60a8f3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "fermi-sea", "seal": "8b0673cce2375c0b693ac4e5fb0fbee344c25b301649b5cf7cd39eb6c77c65e7", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

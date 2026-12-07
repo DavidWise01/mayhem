@@ -1,0 +1,1 @@
+{"slug": "two-in-one-place", "seal": "a298a46208cc10b296a7c9b0eef5a496745a1f26856921120c7edb4bf9eb450e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

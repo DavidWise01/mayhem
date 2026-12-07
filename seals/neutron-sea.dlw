@@ -1,0 +1,1 @@
+{"slug": "neutron-sea", "seal": "6b9b36c6eeed2eec1261e723bbe3f2637910d37f78d8ba3e3d90891f2c546579", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

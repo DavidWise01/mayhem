@@ -1,0 +1,1 @@
+{"slug": "up-and-down", "seal": "e99ccd379b46d5c3f46a999f253a1538dabaae72066ae4270669a76095b3d7ac", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

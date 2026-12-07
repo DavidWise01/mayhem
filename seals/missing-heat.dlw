@@ -1,0 +1,1 @@
+{"slug": "missing-heat", "seal": "8e9dfbcc963e0d16f335e16ec66e62af1ad8fba1ed0cb8d9cea029d2eb183cf1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

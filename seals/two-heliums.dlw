@@ -1,0 +1,1 @@
+{"slug": "two-heliums", "seal": "1ad917208656d4880dc02c14988a43976705d4723487b6ec78b3e5fecabcc604", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

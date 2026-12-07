@@ -1,0 +1,1 @@
+{"slug": "noble-gases", "seal": "0b8e6ad120db02fe2ab27653c42de445a59ccd6908db64fdaeceede6e1c4ae60", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
