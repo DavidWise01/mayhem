@@ -2857,3 +2857,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-07 · Cellular Warfare VIII: Planck foundations, form 6 | 1 | 6 + critic (black-body, quanta)
 - in: E = h nu, the Wien peak, Stefan-Boltzmann, the ultraviolet catastrophe, the photoelectric threshold, Bohr hydrogen; centre: the Planck units; out: proton vs Planck length, the Planck-mass black hole, the energy gap, Hawking temperature, the fine-structure constant, the CMB.
 - 14: a critic of all 13 (10 LIT, 3 AMBER, 0 DEAD; three false claims rejected incl. the smallest-length myth), a blind colony rejected, and the cumulative ledger.
+
+## 2026-12-07 · Cellular Warfare IX: Horizon, the black-hole page expanded, form 6 | 1 | 6 + critic (event-horizon violet, accretion gold)
+- in: Schwarzschild radius, escape speed c, quantum-size/horizon crossing, density falling as 1/M^2, evaporation time, entropy as area; centre: the Planck-mass black hole in Planck units (2, 1, 1/8pi, 5120pi, 4pi); out: 18 bits, glow wavelength = 15.9 radii for every mass, Hawking power, the measurement limit sqrt2 l_P, the primordial hole ending today, the Sgr A* shadow vs EHT.
+- 14: a critic of all 13 (9 LIT, 4 AMBER, 0 DEAD; the centre named weakest; three false claims rejected), a blind colony rejected, and the cumulative ledger 908/876/0.
