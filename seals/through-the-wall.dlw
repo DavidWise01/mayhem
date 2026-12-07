@@ -1,0 +1,1 @@
+{"slug": "through-the-wall", "seal": "0781c9e0a68e4a83df3eb358d3c30bb78dfb921d7bfcca2e398d277997c56be5", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

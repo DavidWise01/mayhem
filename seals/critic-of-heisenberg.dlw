@@ -1,0 +1,1 @@
+{"slug": "critic-of-heisenberg", "seal": "aaced95b54f1431aadf62c7099a3cb2d5bdcb5ecb08adaf468c110b663c4d600", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

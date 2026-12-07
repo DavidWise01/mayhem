@@ -1,0 +1,1 @@
+{"slug": "electrons-fan-out", "seal": "c71cf3bebcb4e78fe0f1f53b6f61d9fa3f9f7cc44975a3774e00a2007aeb73c1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

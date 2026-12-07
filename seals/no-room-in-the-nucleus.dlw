@@ -1,0 +1,1 @@
+{"slug": "no-room-in-the-nucleus", "seal": "c81310edd768b796eb29e9dfafb3a8662bb463d6b25803d28dacc4b4a6dfa110", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

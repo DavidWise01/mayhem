@@ -1,0 +1,1 @@
+{"slug": "yukawa-pion", "seal": "90b6d9d30b23841b9753425c6e758609821c4495c46ce8e748d08cbf5c774b45", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
