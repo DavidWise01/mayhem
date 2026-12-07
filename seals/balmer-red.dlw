@@ -1,0 +1,1 @@
+{"slug": "balmer-red", "seal": "0d34da40573517f51d4f870d2cd710d087755d64779b4c9ec4bff6749d524afd", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

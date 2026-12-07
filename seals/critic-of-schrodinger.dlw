@@ -1,0 +1,1 @@
+{"slug": "critic-of-schrodinger", "seal": "f650a38eddc8b7d6c58b409e6c5787b62aa92aad83d38be192eb2ba61b74f656", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
