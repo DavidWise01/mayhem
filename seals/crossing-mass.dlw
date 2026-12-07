@@ -1,0 +1,1 @@
+{"slug": "crossing-mass", "seal": "eb786f80d9e0b1fdc266d2c636102397c48c21c5b57ac9f0f018b3e746bdc476", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

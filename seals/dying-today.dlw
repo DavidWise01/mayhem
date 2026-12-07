@@ -1,0 +1,1 @@
+{"slug": "dying-today", "seal": "d9247b1a1f95766bd5eda5f835cef6057d93d564f488e69d6bade372032487b3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

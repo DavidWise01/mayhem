@@ -1,0 +1,1 @@
+{"slug": "thinner-than-water", "seal": "73e8b94a8ca203b1951db6dc1d4189fee97d1cb3792f137c8c5d6127d1092e95", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

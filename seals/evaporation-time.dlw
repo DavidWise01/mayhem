@@ -1,0 +1,1 @@
+{"slug": "evaporation-time", "seal": "d5dd994e8f89300f48f17f63b0b1f1f9d1a6d6844ece353c3b88d9489a77fe33", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

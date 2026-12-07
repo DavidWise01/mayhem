@@ -1,0 +1,1 @@
+{"slug": "the-radius", "seal": "2170c3b9adbfd5a763c6d31810dfe332ef1f355bfdcd3006dd1d3d11a5f223c4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

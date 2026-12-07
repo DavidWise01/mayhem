@@ -1,0 +1,1 @@
+{"slug": "look-closer", "seal": "1580b50934e55bdf38df566dbc63f9b831b59192164ea36175f0453890c05b5e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

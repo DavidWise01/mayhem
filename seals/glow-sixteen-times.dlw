@@ -1,0 +1,1 @@
+{"slug": "glow-sixteen-times", "seal": "6af4fdc9336708ce9c16f448dfda2082eecd9f2aced651ae44cf31db840a188b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
