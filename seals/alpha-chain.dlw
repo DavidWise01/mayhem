@@ -1,0 +1,1 @@
+{"slug": "alpha-chain", "seal": "755d5845a5cc784251f6b8cd8deb72662fc96acd06be4b6a95cf9b4129f3849f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

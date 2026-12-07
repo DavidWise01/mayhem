@@ -1,0 +1,1 @@
+{"slug": "critic-of-all", "seal": "e5df94d4cd4ed0e6f46e6823db15811ba5edb23d0f20227a4ca06b2931fbc2c2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

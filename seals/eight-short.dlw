@@ -1,0 +1,1 @@
+{"slug": "eight-short", "seal": "733e923da002474d3f232c8a3445efe4bfd6df21d7084e27881c6e59280104ca", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

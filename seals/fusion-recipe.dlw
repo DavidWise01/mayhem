@@ -1,0 +1,1 @@
+{"slug": "fusion-recipe", "seal": "3ca9dc2bc7776a2021019b7d5acdbeb97e008752748c90136b2beff8185ba52e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

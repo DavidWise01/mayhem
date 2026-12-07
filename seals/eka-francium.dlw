@@ -1,0 +1,1 @@
+{"slug": "eka-francium", "seal": "e3f9a903ce201740760d43054f2fe9fcd4d9118f09ea89a166e84ff5f7c5189f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

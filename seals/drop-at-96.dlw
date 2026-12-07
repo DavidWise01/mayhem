@@ -1,0 +1,1 @@
+{"slug": "drop-at-96", "seal": "16f6af08e51c5b3692ceb4ee55493c6d3080f1390c2272a61f5ebd88869525e2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
