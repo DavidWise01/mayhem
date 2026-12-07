@@ -2845,3 +2845,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-06 · Cellular Warfare V: walk it up, A 0 to 360 in three arcs (solar, forge, Cherenkov)
 - 13 canvases: the three arcs, hydrogen to helium, triple alpha, the alpha ladder to Ni-56, the iron wall, the slow walk to lead, the s-process peaks, plutonium-239, fission, element 119 and the g-block, where the simple shell model dies (184), the island at 298, the edge at 360.
 - 14: slow walks from iron find the lead-bismuth ceiling by themselves (8/8; random 0/8; no alpha 0/8), a blind colony rejected, and the cumulative ledger.
+
+## 2026-12-07 · Cellular Warfare VI: the fast walk, r-process (kilonova, gold)
+- 13 canvases: the free neutron, the drip line, the capture race, iron + 180 neutrons = uranium, the neutron excess, freeze-out, thorium and uranium made fast, the uranium clock, Oklo, what is left, overshoot and fission recycling, neutron-star matter, gold.
+- 14: five floods carry iron to radium-plutonium (5/5; slow walk 0/5; random 0/5), a blind colony rejected, and the cumulative ledger.

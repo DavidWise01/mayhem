@@ -1,0 +1,1 @@
+{"slug": "what-is-left", "seal": "2cedc98d7e48325c33e53a18f486cbff0c045873e59a0f1f40a4f674644dcd9a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "freeze-out", "seal": "97863684561cc1c9e1ce046f0aca947c0118c2d4b7711ea2f827be7217d09d1f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "overshoot-recycling", "seal": "a8df188a2feb4bbafe18905943ad76a012c783964a5da9d62bd8cb7afed4a3bd", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

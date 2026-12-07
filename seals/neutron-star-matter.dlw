@@ -1,0 +1,1 @@
+{"slug": "neutron-star-matter", "seal": "8fdee4a3c20a6ab9d9ece95f607926d1fe8858983b2965b1b8d1e9b22c8b2aee", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "gold-made-fast", "seal": "d3313ad5289ae45d53d12d269a672de69c0ec6fc7541d5f8a6e4e201d3749095", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

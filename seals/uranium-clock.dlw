@@ -1,0 +1,1 @@
+{"slug": "uranium-clock", "seal": "dd39002066a38314cc17b6b9abd7a0efefa956b988efd4b5252e83c7f10ddb7e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

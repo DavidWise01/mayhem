@@ -1,0 +1,1 @@
+{"slug": "only-fast-makes-uranium", "seal": "7f83b19e3277a0a7e80d52e3e9af80b933c33480b66d7be2d3c70fd60512246c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
