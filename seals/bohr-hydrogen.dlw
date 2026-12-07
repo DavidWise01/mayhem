@@ -1,0 +1,1 @@
+{"slug": "bohr-hydrogen", "seal": "92cdb57a7dd1149110d5c2ce4b4c07bf07a6d11962ca82c3f0ae064120f13944", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

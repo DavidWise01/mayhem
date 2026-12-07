@@ -1,0 +1,1 @@
+{"slug": "planck-units", "seal": "df082fa2e3fcf3fcf2a7b1c0847829e555c2108040817c667ac1432927299521", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
