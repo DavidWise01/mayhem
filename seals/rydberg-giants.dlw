@@ -1,0 +1,1 @@
+{"slug": "rydberg-giants", "seal": "d5bff44b117dc3f1108741ed2b3fd7cbd9abe9823350a9a1c396280daf6c5819", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

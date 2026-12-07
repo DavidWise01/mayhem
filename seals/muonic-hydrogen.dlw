@@ -1,0 +1,1 @@
+{"slug": "muonic-hydrogen", "seal": "6136e8a9236640959e4e3f4db58fcd68cf542e41c975fb2df39d718c8cb8e984", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

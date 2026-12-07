@@ -1,0 +1,1 @@
+{"slug": "nothing-is-lost", "seal": "6a2698470b866d9f3955df758d419b1ccbb59224e4c17b18f59ccf64c7cd2f34", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

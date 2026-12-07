@@ -1,0 +1,1 @@
+{"slug": "helium-guess", "seal": "d3048ce2620deb1eea47f360ebb586b12ac670a70efa8e419a49bb391523bad6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

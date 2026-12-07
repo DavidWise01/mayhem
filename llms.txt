@@ -2877,3 +2877,8 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-07 · Cellular Warfare XIII: the uncertainty principle, form 6 | 1 | 6 + critic (gold smear)
 - in: the hbar/2 floor computed for four wave shapes, atom size from minimising, zero-point energy, electron diffraction, natural linewidth, no electrons in nuclei; centre: [x,p] = i hbar and why no finite matrix obeys it; out: Yukawa pion mass, the range of the W, the Casimir force, tunnelling, the standard quantum limit, a baseball.
 - 14: a critic of all 13 (11 LIT, 2 AMBER, 0 DEAD; three false claims rejected incl. uncertainty as mere measurement disturbance), a blind colony rejected, and the cumulative ledger 964/936/0.
+
+## 2026-12-07 · Cellular Warfare XIV: the Schrodinger equation, form 6 | 1 | 6 + critic (cyan orbitals in 3D)
+- in: particle in a box solved by shooting, unitary time evolution (Crank-Nicolson), the harmonic oscillator solved, the Balmer H-alpha line, hydrogen 1s solved from the Coulomb potential, radial nodes; centre: the hydrogen 1s cloud, peak at a0 and mean 1.5 a0; out: probability inside a0, quantum dots, muonic hydrogen, positronium, Rydberg atoms, the helium variational bound.
+- 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD; three false claims rejected incl. the electron on a circular track), a blind colony rejected, and the cumulative ledger 978/951/0.
+- the hub now opens with a shelf index: a jump list to every Cellular Warfare shelf.

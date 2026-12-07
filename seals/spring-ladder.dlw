@@ -1,0 +1,1 @@
+{"slug": "spring-ladder", "seal": "f96b51d009a1ce6db14bc9c46396b12453b27436df407378fc8dc6aca2634130", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

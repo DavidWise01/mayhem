@@ -1,0 +1,1 @@
+{"slug": "quantum-dots", "seal": "fdad5d493eda220c44b7d396e5da59b5d26d0773e2c3242ef414e138b785ca2f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
