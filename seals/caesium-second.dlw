@@ -1,0 +1,1 @@
+{"slug": "caesium-second", "seal": "9338460d2eeb91776d7c723b7a777e03e99d698496cd199e687f958e0cabe9bd", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "avogadro-mole", "seal": "3a6bdf6b14ddeee558e568207fbce218abe860677b37163146da20ca03364ef5", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "elementary-charge-ampere", "seal": "5f3c920ea0c036d0b3ecfa01cf499da4bf010f2cae73998994bc2700ec5c5fd1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
