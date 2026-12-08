@@ -1,0 +1,1 @@
+{"slug": "asymptotic-freedom", "seal": "c3bac984a6293e8c8638306a1362401d79e3a65c12b5c8e3c771db2737014ad8", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

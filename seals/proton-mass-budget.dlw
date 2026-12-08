@@ -1,0 +1,1 @@
+{"slug": "proton-mass-budget", "seal": "4f9bf24f52c70ab0fd48749076a9c645ccb1b6a9375f036681e79761a21afe0f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -2897,3 +2897,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 - in: the muon lifetime and G_F, the W mass predicted, the weak mixing angle, three neutrinos from the Z width, neutron decay, pion helicity suppression; centre: the Higgs vacuum value 246 GeV and masses as couplings; out: neutrino oscillation, neutrino mass bounds, the solar neutrino flux, the W width, why the weak force looks weak, a neutrino crossing the Earth.
 - 14: a critic of all 13 (11 LIT, 2 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1020/997/0. Built under two gates: numbers from code, and no reused slugs.
 - every earlier Cellular Warfare page now carries an automatic number trace.
+
+## 2026-12-08 · Cellular Warfare XVIII: the strong force, form 6 | 1 | 6 + critic (colour on gold strings)
+- in: eight gluons, the R ratio counting colours, asymptotic freedom, Lambda QCD, the colour string, the confinement energy scale; centre: the proton mass budget (quark masses under 1%); out: the light pion (GMOR), deuteron binding, quark-gluon plasma, the eightfold way, the Omega-minus prediction, the bare top quark.
+- 14: a critic of all 13 (10 LIT, 3 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1034/1012/0. Built under both gates.

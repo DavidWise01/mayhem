@@ -1,0 +1,1 @@
+{"slug": "r-ratio", "seal": "def9f08f7be1363a9b1e857265e8c4eeb4e87c7c91a924bc3e6a9add780d3ae8", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

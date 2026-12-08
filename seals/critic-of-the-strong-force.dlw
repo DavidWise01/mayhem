@@ -1,0 +1,1 @@
+{"slug": "critic-of-the-strong-force", "seal": "f360d899a60c4076832c5aac82e0fbab3ea879f9c62c8890b2a06aa31b11dcf2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

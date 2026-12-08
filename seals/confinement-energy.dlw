@@ -1,0 +1,1 @@
+{"slug": "confinement-energy", "seal": "3769c75c995a1320efe046a5e5125c0241a0ca229843372de471e43ed5a246e8", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "eightfold-way", "seal": "c450f1c811daba229f0b36aac7843088b2cd23a67f101b325ee16d19b74124ce", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

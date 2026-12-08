@@ -1,0 +1,1 @@
+{"slug": "colour-string", "seal": "6f4334aa97736222ace86ea13dbdf127ce9db3b14cac920bd3d76f79e6f96811", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
