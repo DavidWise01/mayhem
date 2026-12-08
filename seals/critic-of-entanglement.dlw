@@ -1,0 +1,1 @@
+{"slug": "critic-of-entanglement", "seal": "4bec9b6b506a422f8d73144c278c72b5e8db0a7fa31d589c1be2a72aa55dab38", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

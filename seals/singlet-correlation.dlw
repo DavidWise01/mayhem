@@ -1,0 +1,1 @@
+{"slug": "singlet-correlation", "seal": "a08e812da71af5923168e17574c8c7cc9b608076fd6e8fcadbe776395cad7648", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

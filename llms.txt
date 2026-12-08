@@ -2933,3 +2933,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-08 · Cellular Warfare XXVI: black holes and gravitational waves, form 6 | 1 | 6 + critic (a gold ring of light around a dark shadow)
 - in: the Schwarzschild horizon, the photon sphere and ISCO, tides, time dilation, the Hawking temperature, Bekenstein entropy; centre: GW150914 (three solar masses radiated, 5.363×10⁴⁷ J); out: the chirp, LIGO's arm, the M87* shadow, Sgr A* and S2, evaporation, the Page time (AMBER).
 - 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1146/1139/0.
+
+## 2026-12-08 · Cellular Warfare XXVII: quantum entanglement and Bell's theorem, form 6 | 1 | 6 + critic (teal and pink threads of an entangled pair)
+- in: the classical CHSH bound by enumeration, the singlet correlation, the four angles, the Tsirelson bound by search, photon polariser pairs, no-signalling; centre: the violation (2 against 2√2, visibility above 1/√2); out: Aspect 1982, Delft 2015, the light-time window, teleportation, the BB84 error threshold, the PR box (AMBER).
+- 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1160/1155/0, which now names its slowest items.

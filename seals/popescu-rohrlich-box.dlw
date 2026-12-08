@@ -1,0 +1,1 @@
+{"slug": "popescu-rohrlich-box", "seal": "4f396df4e1d090a6f4a51ff2006d5fdb5ee3ba3dcddd02fca5b980d02c56f76a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

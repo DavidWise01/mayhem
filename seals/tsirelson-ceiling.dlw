@@ -1,0 +1,1 @@
+{"slug": "tsirelson-ceiling", "seal": "7790215d136e2832bafffa389dea4c4cd4e98be91bfba066651c6a7ca58ccbaf", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
