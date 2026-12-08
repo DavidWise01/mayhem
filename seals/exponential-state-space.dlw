@@ -1,0 +1,1 @@
+{"slug": "exponential-state-space", "seal": "07a6b0406724020775d471dd70a88f90dbb0685949d0c9e7d47429b7333a9934", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

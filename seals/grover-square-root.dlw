@@ -1,0 +1,1 @@
+{"slug": "grover-square-root", "seal": "d1dc824ba4cc9e552dafa1f5e7f6b5ccf80dd4243b6885994c7fe55471712aeb", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

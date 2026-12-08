@@ -1,0 +1,1 @@
+{"slug": "threshold-theorem", "seal": "8c69e784047872e92972414482729859016526614e280c518448db3e321afa65", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

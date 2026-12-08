@@ -1,0 +1,1 @@
+{"slug": "qubit-bloch-sphere", "seal": "54f02ea91040ec366688ca8ece196a758c922f9e4ad38dafd88371d6ce6b86dd", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

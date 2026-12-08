@@ -1,0 +1,1 @@
+{"slug": "no-cloning-theorem", "seal": "6270f7957f8b2e976866f45d6479291746b4277eb7c39331759b0550ccf57a9e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
