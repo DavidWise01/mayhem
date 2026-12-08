@@ -1,0 +1,1 @@
+{"slug": "particle-horizon", "seal": "c2c9eb1c28248745294a8073f7f9360fcf38276d7055044ecb442257b45d7ec1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

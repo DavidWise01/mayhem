@@ -1,0 +1,1 @@
+{"slug": "stretched-light", "seal": "f9a956419dd0154c8fb70faa7e7f0a065a8e21bfb7d457d07bccde7e0c1233da", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

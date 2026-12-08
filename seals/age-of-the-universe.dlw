@@ -1,0 +1,1 @@
+{"slug": "age-of-the-universe", "seal": "917fb4f303f7300e6c3adfde9689b4c10404b3600aaf4675e786959e9b7e650b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

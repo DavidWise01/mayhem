@@ -1,0 +1,1 @@
+{"slug": "far-future-expansion", "seal": "6fec234ab8eb3512d7097ed25f25721ce7c59097d6cec041825dcf0aedabc652", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

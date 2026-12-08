@@ -1,0 +1,1 @@
+{"slug": "critic-of-the-expansion", "seal": "cc8b0937ef26946f6d8c48ee21fa323619b17be4f778aff91cc588ca5b2c370d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

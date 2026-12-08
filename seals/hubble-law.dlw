@@ -1,0 +1,1 @@
+{"slug": "hubble-law", "seal": "37c385a1625e3751756185711c3ff3677eb484c31b1519b1f92cfd9f34bb54ef", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

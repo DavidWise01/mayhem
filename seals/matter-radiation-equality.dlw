@@ -1,0 +1,1 @@
+{"slug": "matter-radiation-equality", "seal": "76f1142e67c5bc41c17633a51520106a749978eddc498fc2130a1247fdec874f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
