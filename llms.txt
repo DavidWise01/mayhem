@@ -2901,3 +2901,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-08 · Cellular Warfare XVIII: the strong force, form 6 | 1 | 6 + critic (colour on gold strings)
 - in: eight gluons, the R ratio counting colours, asymptotic freedom, Lambda QCD, the colour string, the confinement energy scale; centre: the proton mass budget (quark masses under 1%); out: the light pion (GMOR), deuteron binding, quark-gluon plasma, the eightfold way, the Omega-minus prediction, the bare top quark.
 - 14: a critic of all 13 (10 LIT, 3 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1034/1012/0. Built under both gates.
+
+## 2026-12-08 · Cellular Warfare XIX: the nucleus, form 6 | 1 | 6 + critic (nucleons on the curve of binding energy)
+- in: constant nuclear density, the five-term binding formula, the iron peak, the Coulomb wall, the valley of stability, the magic numbers; centre: the curve of binding energy (fission of U-236, 187.7 MeV); out: a kilogram of uranium, D-T fusion, the Sun's mass loss, carbon dating, the Oklo natural reactor, the fission limit.
+- 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1048/1027/0. Built under all three gates.

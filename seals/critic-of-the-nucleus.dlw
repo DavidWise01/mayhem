@@ -1,0 +1,1 @@
+{"slug": "critic-of-the-nucleus", "seal": "1f18e7afc72daf978f995444f4e5a603e82699517441ab5921713316a222c67c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

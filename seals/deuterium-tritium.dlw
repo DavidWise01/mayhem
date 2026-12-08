@@ -1,0 +1,1 @@
+{"slug": "deuterium-tritium", "seal": "cc404c6845bb16a33f6928ae9550cc8c4d5bd197605eeee4d6e79c5d0bdcf9f6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

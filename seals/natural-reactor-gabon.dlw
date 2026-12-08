@@ -1,0 +1,1 @@
+{"slug": "natural-reactor-gabon", "seal": "501818b6802c2e3f995fb851255e439c5860eca9eca3c8b9520b0fa47efa44eb", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

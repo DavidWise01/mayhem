@@ -1,0 +1,1 @@
+{"slug": "kilogram-of-uranium", "seal": "ab0b36e8d5a4bdcf72540e9938fc87c09dc627779f2476086e52e7c76853b256", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "sun-mass-loss", "seal": "8e13af352d218be2da44285b63c0b14e9cceac44b63d01f520cf98ecfb4fb476", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

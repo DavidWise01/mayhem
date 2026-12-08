@@ -1,0 +1,1 @@
+{"slug": "curve-of-binding", "seal": "35858f782c374c08be2ea6c9780c277ce6ad5e6456ed4115b6ce47571f733e35", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
