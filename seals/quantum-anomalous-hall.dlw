@@ -1,0 +1,1 @@
+{"slug": "quantum-anomalous-hall", "seal": "61c87a560fafcae8777369b35c11d09bcc53c1689b68e811283e1c7b711c5d75", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

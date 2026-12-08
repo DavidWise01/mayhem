@@ -1,0 +1,1 @@
+{"slug": "quantum-spin-hall", "seal": "07fb025be83f87407f7e5d385d99de484bf3315c23007b0514f42b014842bee1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

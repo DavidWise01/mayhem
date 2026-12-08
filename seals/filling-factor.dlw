@@ -1,0 +1,1 @@
+{"slug": "filling-factor", "seal": "0574d783a3013fbeebd3bd54fef2a3fe72af51a9dafd00ef181141c70b96d1ce", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "kibble-kilogram", "seal": "fe78d545d40277620ecb9c2ba93f9a781a46443437c5cd1c894bbdebd7663220", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

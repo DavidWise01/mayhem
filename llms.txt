@@ -2945,3 +2945,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-08 · Cellular Warfare XXIX: superconductivity, form 6 | 1 | 6 + critic (frost-white rings that push the field away)
 - in: Meissner expulsion and the London depth, the BCS gap, the 3.53 ratio, the isotope effect, flux quantisation at h/2e, the critical field; centre: the AC Josephson effect and the volt standard; out: SQUIDs, MRI magnets, magnetic levitation, the cuprates above liquid nitrogen, hydrides under pressure, room-temperature claims (AMBER).
 - 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, the cumulative ledger 1188/1187/0; every planted fault probed against measured data.
+
+## 2026-12-08 · Cellular Warfare XXX: the quantum Hall effect, form 6 | 1 | 6 + critic (gold stairs climbing in steps of h over e squared)
+- in: the classical Hall voltage, cyclotron orbits, Landau levels, the filling factor, the Chern number (computed), edge channels; centre: von Klitzing’s constant R_K = h/e² and the ohm; out: graphene at room temperature, fractional charge e/3, the quantum spin Hall effect, the quantum anomalous Hall effect, the Kibble balance and the kilogram, Majorana claims (AMBER).
+- 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, the cumulative ledger 1202/1203/0; every planted fault probed against measured data.
