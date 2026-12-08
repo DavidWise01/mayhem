@@ -1,0 +1,1 @@
+{"slug": "earth-heat-radiogenic", "seal": "11e459053306babba29d25e1aca0c270747ffd681d8b4ed2e95e423d06d40804", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

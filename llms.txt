@@ -2905,3 +2905,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-08 · Cellular Warfare XIX: the nucleus, form 6 | 1 | 6 + critic (nucleons on the curve of binding energy)
 - in: constant nuclear density, the five-term binding formula, the iron peak, the Coulomb wall, the valley of stability, the magic numbers; centre: the curve of binding energy (fission of U-236, 187.7 MeV); out: a kilogram of uranium, D-T fusion, the Sun's mass loss, carbon dating, the Oklo natural reactor, the fission limit.
 - 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1048/1027/0. Built under all three gates.
+
+## 2026-12-08 · Cellular Warfare XX: radioactivity, form 6 | 1 | 6 + critic (decay tracks down the uranium chain)
+- in: the decay law and the curie, alpha energy, alpha tunnelling (Geiger–Nuttall from the Gamow factor), the tritium beta endpoint, a cobalt-60 gamma, radium in pitchblende; centre: the uranium-238 chain to lead-206 (8 alphas, 6 betas, 51.70 MeV); out: zircon dating, the Earth's radiogenic heat, radon, the potassium in a body, a plutonium battery, the thorium-229 nuclear clock.
+- 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1062 re-proved, 1043 faults caught, 0 unresolved. Built under all three gates.

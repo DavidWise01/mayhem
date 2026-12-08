@@ -1,0 +1,1 @@
+{"slug": "alpha-from-uranium", "seal": "713f6d0e0a2820b0cbfb0d524401977f33d5752f2e41fb80bc738ee2fe9ca370", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "body-potassium", "seal": "a5dd54caee6580adb3f05727a4bdbaf8a90330e442af803721cdf857b86d7b4a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

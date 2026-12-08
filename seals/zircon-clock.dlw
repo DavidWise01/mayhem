@@ -1,0 +1,1 @@
+{"slug": "zircon-clock", "seal": "a9e156c1e8e1b50a837250ce1e0128184b60d929d4f79a7db7f60a8da8278ed4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
