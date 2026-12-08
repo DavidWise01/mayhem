@@ -1,0 +1,1 @@
+{"slug": "critic-of-the-stars", "seal": "89bcbf2e89ad5567ba28ab42d835537ab54c9dcbf8ce9e0265ecad65a65f5301", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

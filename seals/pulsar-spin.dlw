@@ -1,0 +1,1 @@
+{"slug": "pulsar-spin", "seal": "bf118f213e3ac890af4f33ba983b27590e7c44c284ece7786f0a171b3598520b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

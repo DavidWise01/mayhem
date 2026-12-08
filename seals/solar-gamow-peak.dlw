@@ -1,0 +1,1 @@
+{"slug": "solar-gamow-peak", "seal": "a604e3db2db573967c61a179cc609f93ded030280ddd7b221c17e3a674833d74", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

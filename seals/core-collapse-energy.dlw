@@ -1,0 +1,1 @@
+{"slug": "core-collapse-energy", "seal": "37dddc2d5ae2307f96dd92f27e6e5c9a6467c1dcd36ac7fcd5e6d60083ffd1cb", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

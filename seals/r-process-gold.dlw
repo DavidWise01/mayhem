@@ -1,0 +1,1 @@
+{"slug": "r-process-gold", "seal": "f903f798bfbb6f0720be21606b3b29a19a7425303fea7c37e26c7dd8f5b01ff9", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
