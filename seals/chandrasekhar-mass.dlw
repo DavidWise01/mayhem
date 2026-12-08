@@ -1,0 +1,1 @@
+{"slug": "chandrasekhar-mass", "seal": "5587427d8a31ceb691d3c0d65ac25c369b0735ab6ab179b0dd5d0f7380b94765", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

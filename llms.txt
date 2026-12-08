@@ -2917,3 +2917,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-08 · Cellular Warfare XXII: fusion energy, form 6 | 1 | 6 + critic (violet plasma rings climbing to the Lawson floor)
 - in: the Gamow peak, the D–T reactivity, the bremsstrahlung floor, the Larmor orbit, plasma beta, the neutron energy share; centre: the Lawson triple product (2.79×10²¹ keV·s/m³ at 13.5 keV); out: NIF ignition, ITER's burning plasma, tritium breeding, under a gram of fuel, the Sun's core against a reactor, proton–boron (AMBER).
 - 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1090/1075/0. Built under all three gates.
+
+## 2026-12-08 · Cellular Warfare XXIII: the stars, form 6 | 1 | 6 + critic (amber shells of a burning star, each paying less)
+- in: the solar Gamow peak, pp against CNO, the mass–lifetime law, the Eddington limit, the beryllium-8 gap, the Hoyle state; centre: the onion (hydrogen is 81.0% of a star's fusion energy); out: the Chandrasekhar mass, core collapse, neutron-star density, pulsar spin, SN 1987A's neutrinos, the r-process (AMBER). Pages in spheres/starlife.
+- 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1104/1091/0. Built under all four gates.

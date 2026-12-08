@@ -1,0 +1,1 @@
+{"slug": "mass-lifetime", "seal": "8e7bd0c5603712213756554abac55e88cdf5e7cccf22f673f5b5f2c5a6e50925", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

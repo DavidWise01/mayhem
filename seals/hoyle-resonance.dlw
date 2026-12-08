@@ -1,0 +1,1 @@
+{"slug": "hoyle-resonance", "seal": "ed275d82b9f382689c1244c83ea617a8c25e5c3449441aaf3db4c6b993b2b482", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

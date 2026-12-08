@@ -1,0 +1,1 @@
+{"slug": "stellar-onion", "seal": "1771ff29f8d73d69ab1dac2060a0440a1e7c80e10267c73a787efc12df80c29d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "beryllium-gap", "seal": "6afbfa679a025dd5c4cbb175f38b047f34767890af918710da7b2b1d057efd79", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
