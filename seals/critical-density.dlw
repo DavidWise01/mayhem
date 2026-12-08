@@ -1,0 +1,1 @@
+{"slug": "critical-density", "seal": "e15fe3389067198a5f72cc4730a468bfc4835a7f4cd09c91e5fd7401bd7b52b4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

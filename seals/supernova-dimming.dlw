@@ -1,0 +1,1 @@
+{"slug": "supernova-dimming", "seal": "9c23c08b08ac540391b200fd17f7b67c22bda1200b4e9a4e4d5b85020e094815", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

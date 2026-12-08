@@ -1,0 +1,1 @@
+{"slug": "deceleration-parameter", "seal": "bea660b407682744cae3d184ce1a5d983c9e3c3d49750ce66052f91d348408dd", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

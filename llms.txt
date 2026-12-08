@@ -2925,3 +2925,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-08 · Cellular Warfare XXIV: the first three minutes, form 6 | 1 | 6 + critic (ember-red glow of the first three minutes)
 - in: photons per baryon, the time–temperature clock, neutron freeze-out, the deuterium bottleneck, neutron decay while waiting, why it stops at helium; centre: the primordial helium fraction (Y = 0.2347 against 0.245 measured); out: recombination, the CMB peak today, the cosmic neutrino sea, atoms as 15.6% of matter, counting neutrino families, the lithium problem (AMBER).
 - 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1118/1107/0. Built under all four gates by one generator.
+
+## 2026-12-08 · Cellular Warfare XXV: the expanding universe, form 6 | 1 | 6 + critic (cyan threads of a stretching universe)
+- in: Hubble's law, the critical density, stretched light, matter–radiation equality, the deceleration parameter, the onset of acceleration; centre: the age of the universe (13.791 Gyr by integration); out: the particle horizon (46.1 Gly), the earliest galaxy, supernova dimming, the vacuum energy problem, the far future, the Hubble tension (AMBER).
+- 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1132/1123/0. Built by one generator under five gates.

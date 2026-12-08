@@ -1,0 +1,1 @@
+{"slug": "hubble-tension", "seal": "ba5591b7ad1c95e5c9290d0f2765b5d961eb071901cb796ae35f40244bb0aa8a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
