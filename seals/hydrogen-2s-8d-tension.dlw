@@ -1,0 +1,1 @@
+{"slug": "hydrogen-2s-8d-tension", "seal": "d64b7fa3843e45ef88a402c34e5f2f73efa0c8ec16032c97c36c00fa14977d7e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
