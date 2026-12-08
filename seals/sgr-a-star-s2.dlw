@@ -1,0 +1,1 @@
+{"slug": "sgr-a-star-s2", "seal": "c204a047cb165989f44d596c08d8e4c584a4094408b82df7c9b106a7b788df82", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "schwarzschild-horizon", "seal": "b291f378c7a162ddd92c785bab9297da495a6ce5e20332a1199e1f28184fa781", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

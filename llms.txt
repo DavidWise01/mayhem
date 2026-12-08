@@ -2929,3 +2929,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-08 · Cellular Warfare XXV: the expanding universe, form 6 | 1 | 6 + critic (cyan threads of a stretching universe)
 - in: Hubble's law, the critical density, stretched light, matter–radiation equality, the deceleration parameter, the onset of acceleration; centre: the age of the universe (13.791 Gyr by integration); out: the particle horizon (46.1 Gly), the earliest galaxy, supernova dimming, the vacuum energy problem, the far future, the Hubble tension (AMBER).
 - 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1132/1123/0. Built by one generator under five gates.
+
+## 2026-12-08 · Cellular Warfare XXVI: black holes and gravitational waves, form 6 | 1 | 6 + critic (a gold ring of light around a dark shadow)
+- in: the Schwarzschild horizon, the photon sphere and ISCO, tides, time dilation, the Hawking temperature, Bekenstein entropy; centre: GW150914 (three solar masses radiated, 5.363×10⁴⁷ J); out: the chirp, LIGO's arm, the M87* shadow, Sgr A* and S2, evaporation, the Page time (AMBER).
+- 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1146/1139/0.
