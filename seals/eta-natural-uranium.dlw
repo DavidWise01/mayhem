@@ -1,0 +1,1 @@
+{"slug": "eta-natural-uranium", "seal": "4301b3e44d3689131c213705959c673f3e4661cb505855753c4ce1d4b9806356", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

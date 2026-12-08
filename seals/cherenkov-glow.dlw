@@ -1,0 +1,1 @@
+{"slug": "cherenkov-glow", "seal": "cb8a91bd7a7b27908d65bee3edf3dac3133f96013096492a950692c8982afd37", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

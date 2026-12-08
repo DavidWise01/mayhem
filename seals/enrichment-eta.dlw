@@ -1,0 +1,1 @@
+{"slug": "enrichment-eta", "seal": "1dbf59431deb36846feae5681a407dc311640fc6bfe234ff6c7028848b5fd4e3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

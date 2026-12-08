@@ -1,0 +1,1 @@
+{"slug": "prompt-period", "seal": "2b3208955a1d202b1e7fa9c419a73abe11fad3ff84c3cc6307a476c39bf13cb1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

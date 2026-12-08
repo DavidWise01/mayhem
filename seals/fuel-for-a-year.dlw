@@ -1,0 +1,1 @@
+{"slug": "fuel-for-a-year", "seal": "d960e042133b7a93bb6457a01d320f7eeec4aa9a541e33334b0de9a6b1aba73c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

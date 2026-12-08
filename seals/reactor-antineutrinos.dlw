@@ -1,0 +1,1 @@
+{"slug": "reactor-antineutrinos", "seal": "96852a1fcec640021003f73de8f5d5fb5d53fc67bd451c6fae1d92f272f83173", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

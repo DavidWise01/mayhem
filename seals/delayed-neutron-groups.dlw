@@ -1,0 +1,1 @@
+{"slug": "delayed-neutron-groups", "seal": "9d23becfffc11e59238e3a3f76cfb5bf9dab12e586cb9a2414b17882ebef7018", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "xenon-pit", "seal": "4311d458ea6961086118648127e37f98a9d39372db1cee2d3fc763ee1857aeec", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
