@@ -1,0 +1,396 @@
+{
+ "stamp": "v0+83 · 2026-12-08",
+ "method": "retro_trace.js (automatic)",
+ "totals": {
+  "own": 51,
+  "shelf": 18,
+  "none": 13,
+  "typed": 22,
+  "mismatch": 0
+ },
+ "pages": {
+  "dot-and-bar": {
+   "n": "01",
+   "own": 0,
+   "items": []
+  },
+  "twenty-eight-neons": {
+   "n": "02",
+   "own": 3,
+   "items": [
+    {
+     "typed": "35",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 35,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "28",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "fibonacci-stacks": {
+   "n": "03",
+   "own": 4,
+   "items": [
+    {
+     "typed": "700",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "41",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 41,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "200",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "three-to-move": {
+   "n": "04",
+   "own": 0,
+   "items": []
+  },
+  "take-a-dot-or-a-bar": {
+   "n": "05",
+   "own": 0,
+   "items": [
+    {
+     "typed": "100",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 144,
+     "from": "check 3 (weak: only 1 figure)"
+    }
+   ]
+  },
+  "square-law": {
+   "n": "06",
+   "own": 4,
+   "items": [
+    {
+     "typed": "28",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 28,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "64",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "36",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "three-roles-cycle": {
+   "n": "07",
+   "own": 3,
+   "items": [
+    {
+     "typed": "20,000",
+     "where": "grown",
+     "bin": "none"
+    }
+   ]
+  },
+  "danger-diamond": {
+   "n": "08",
+   "own": 5,
+   "items": [
+    {
+     "typed": "49",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "supply-percolation": {
+   "n": "09",
+   "own": 8,
+   "items": [
+    {
+     "typed": "0.592746",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.407",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.45",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.75",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "22",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "50",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "50",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "40",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "70",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "40",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "50",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "59.27",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "glider-walks": {
+   "n": "10",
+   "own": 0,
+   "items": [
+    {
+     "typed": "24",
+     "where": "grown",
+     "bin": "none"
+    }
+   ]
+  },
+  "immigration-two-armies": {
+   "n": "11",
+   "own": 8,
+   "items": [
+    {
+     "typed": "35",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 35,
+     "from": "a planted fault on checkNeon (weak: only 2 figures)"
+    },
+    {
+     "typed": "30",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "30",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "60",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "split-and-merge": {
+   "n": "12",
+   "own": 6,
+   "items": [
+    {
+     "typed": "20",
+     "where": "eli5",
+     "bin": "shelf",
+     "computed": 15,
+     "from": "check 5 (weak: only 1 figure)"
+    },
+    {
+     "typed": "20",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 15,
+     "from": "check 5 (weak: only 1 figure)"
+    },
+    {
+     "typed": "5,000",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "blind-walker": {
+   "n": "13",
+   "own": 10,
+   "items": [
+    {
+     "typed": "60",
+     "where": "eli5",
+     "bin": "shelf",
+     "computed": 64,
+     "from": "check 6 (weak: only 1 figure)"
+    },
+    {
+     "typed": "491",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 491,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "60",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 64,
+     "from": "check 6 (weak: only 1 figure)"
+    },
+    {
+     "typed": "4,000",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "100",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "100",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "40",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "40",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "14",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "cellular-war": {
+   "n": "14",
+   "own": 0,
+   "items": [
+    {
+     "typed": "18",
+     "where": "blurb",
+     "bin": "none"
+    },
+    {
+     "typed": "70",
+     "where": "blurb",
+     "bin": "shelf",
+     "computed": 70,
+     "from": "check 9 (weak: only 1 figure)"
+    },
+    {
+     "typed": "300",
+     "where": "blurb",
+     "bin": "none"
+    },
+    {
+     "typed": "40",
+     "where": "blurb",
+     "bin": "shelf",
+     "computed": 36,
+     "from": "check 6 (weak: only 1 figure)"
+    },
+    {
+     "typed": "23",
+     "where": "blurb",
+     "bin": "shelf",
+     "computed": 23,
+     "from": "a planted fault on checkWar (weak: only 2 figures)"
+    },
+    {
+     "typed": "40",
+     "where": "eli5",
+     "bin": "shelf",
+     "computed": 36,
+     "from": "check 6 (weak: only 1 figure)"
+    },
+    {
+     "typed": "18",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "70",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 70,
+     "from": "check 9 (weak: only 1 figure)"
+    },
+    {
+     "typed": "300",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "40",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 36,
+     "from": "check 6 (weak: only 1 figure)"
+    },
+    {
+     "typed": "100",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 144,
+     "from": "check 3 (weak: only 1 figure)"
+    },
+    {
+     "typed": "139",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "23",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 23,
+     "from": "a planted fault on checkWar (weak: only 2 figures)"
+    }
+   ]
+  }
+ }
+}

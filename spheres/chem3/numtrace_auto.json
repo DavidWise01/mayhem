@@ -1,0 +1,562 @@
+{
+ "stamp": "v0+83 · 2026-12-08",
+ "method": "retro_trace.js (automatic)",
+ "totals": {
+  "own": 90,
+  "shelf": 25,
+  "none": 30,
+  "typed": 28,
+  "mismatch": 0
+ },
+ "pages": {
+  "salt-lattice": {
+   "n": "01",
+   "own": 9,
+   "items": [
+    {
+     "typed": "432",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 432,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "1.74756",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "2.814",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "787",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "801",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "magnesium-flare": {
+   "n": "02",
+   "own": 5,
+   "items": [
+    {
+     "typed": "24.305",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "810",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "49.5",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 49.5,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "601.6",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "thermite": {
+   "n": "03",
+   "own": 6,
+   "items": [
+    {
+     "typed": "2499.9",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 2499.9,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "1675.7",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "824.2",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "silicon-open-cage": {
+   "n": "04",
+   "own": 5,
+   "items": [
+    {
+     "typed": "0.3401",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.7405",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "300",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 273.2,
+     "from": "check ΔG (weak: only 1 figure)"
+    },
+    {
+     "typed": "16",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "74.05",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "1.12",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "atp-your-weight": {
+   "n": "05",
+   "own": 7,
+   "items": [
+    {
+     "typed": "50",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 50,
+     "from": "check K (weak: only 1 figure)"
+    },
+    {
+     "typed": "507.18",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "17",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 17,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "30.5",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "twelve-volt-battery": {
+   "n": "06",
+   "own": 9,
+   "items": [
+    {
+     "typed": "12.6",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "10.21",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 10.21,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "1.685",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "0.356",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "chlorine-by-the-amp-hour": {
+   "n": "07",
+   "own": 5,
+   "items": [
+    {
+     "typed": "96,485.33",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "70.906",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "2.646",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 2.646,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "3,600",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "third-shell": {
+   "n": "08",
+   "own": 3,
+   "items": [
+    {
+     "typed": "18",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "18",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "gibbs-ice": {
+   "n": "09",
+   "own": 9,
+   "items": [
+    {
+     "typed": "6,010",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "263",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "283",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "6.01",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "22.0",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "vinegar-half-fights": {
+   "n": "10",
+   "own": 11,
+   "items": [
+    {
+     "typed": "100",
+     "where": "eli5",
+     "bin": "shelf",
+     "computed": 137,
+     "from": "check 15 (weak: only 1 figure)"
+    },
+    {
+     "typed": "1.74×10⁻⁵",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "1.31×10⁻³",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "100",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 137,
+     "from": "check 15 (weak: only 1 figure)"
+    },
+    {
+     "typed": "4.76",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "0.1",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "0.1",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "1.00",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "nernst-supplies": {
+   "n": "11",
+   "own": 9,
+   "items": [
+    {
+     "typed": "298.15",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "1.041",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "1.218",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 1.218,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "0.001",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "1,000",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "1.10",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "100",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "0.01",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "graham-escape": {
+   "n": "12",
+   "own": 6,
+   "items": [
+    {
+     "typed": "16",
+     "where": "eli5",
+     "bin": "shelf",
+     "computed": 15.87,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "1.0043",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "15.87",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 15.87,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "2.016",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "32.00",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "equilibrium-truce": {
+   "n": "13",
+   "own": 6,
+   "items": [
+    {
+     "typed": "450",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.7795",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.2205",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "1.923",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 1.923,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "2,500",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 2500,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "50",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "who-keeps-the-hydrogen": {
+   "n": "14",
+   "own": 0,
+   "items": [
+    {
+     "typed": "24",
+     "where": "blurb",
+     "bin": "none"
+    },
+    {
+     "typed": "16",
+     "where": "blurb",
+     "bin": "shelf",
+     "computed": 16,
+     "from": "check 14 (weak: only 2 figures)"
+    },
+    {
+     "typed": "800",
+     "where": "blurb",
+     "bin": "shelf",
+     "computed": 755,
+     "from": "check 11 (weak: only 1 figure)"
+    },
+    {
+     "typed": "570",
+     "where": "blurb",
+     "bin": "none"
+    },
+    {
+     "typed": "432",
+     "where": "blurb",
+     "bin": "shelf",
+     "computed": 432,
+     "from": "a planted fault on checkSodium"
+    },
+    {
+     "typed": "96",
+     "where": "blurb",
+     "bin": "none"
+    },
+    {
+     "typed": "49",
+     "where": "blurb",
+     "bin": "shelf",
+     "computed": 49,
+     "from": "a planted fault on checkCompete (weak: only 2 figures)"
+    },
+    {
+     "typed": "570",
+     "where": "eli5",
+     "bin": "none"
+    },
+    {
+     "typed": "432",
+     "where": "eli5",
+     "bin": "shelf",
+     "computed": 432,
+     "from": "a planted fault on checkSodium"
+    },
+    {
+     "typed": "16",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 16,
+     "from": "check 14 (weak: only 2 figures)"
+    },
+    {
+     "typed": "570",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "432",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 432,
+     "from": "a planted fault on checkSodium"
+    },
+    {
+     "typed": "70",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 74.05,
+     "from": "check 14 (weak: only 1 figure)"
+    },
+    {
+     "typed": "81",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "800",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 755,
+     "from": "check 11 (weak: only 1 figure)"
+    },
+    {
+     "typed": "96",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "49",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 49,
+     "from": "a planted fault on checkCompete (weak: only 2 figures)"
+    },
+    {
+     "typed": "14.1",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "14.2",
+     "where": "grown",
+     "bin": "none"
+    }
+   ]
+  }
+ }
+}

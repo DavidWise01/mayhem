@@ -1,0 +1,432 @@
+{
+ "stamp": "v0+83 · 2026-12-08",
+ "method": "retro_trace.js (automatic)",
+ "totals": {
+  "own": 73,
+  "shelf": 16,
+  "none": 21,
+  "typed": 24,
+  "mismatch": 0
+ },
+ "pages": {
+  "hydrogen-shares-and-burns": {
+   "n": "01",
+   "own": 8,
+   "items": [
+    {
+     "typed": "980",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 980,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "436",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "498",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "463",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "483.6",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "helium-fortress": {
+   "n": "02",
+   "own": 11,
+   "items": [
+    {
+     "typed": "2.848",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "79.0",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "54.4",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 54.4,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "24.587",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "27",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "16",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "24.6",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "lithium-gives-away": {
+   "n": "03",
+   "own": 5,
+   "items": [
+    {
+     "typed": "6.941",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "22.414",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "3.229",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 3.229,
+     "from": "this page's own planted fault"
+    }
+   ]
+  },
+  "beryllium-shapes": {
+   "n": "04",
+   "own": 9,
+   "items": [
+    {
+     "typed": "90",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 90,
+     "from": "this page's own planted fault (weak: only 1 figure)"
+    },
+    {
+     "typed": "180",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "120",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "109.47",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "boron-neutron-shield": {
+   "n": "05",
+   "own": 7,
+   "items": [
+    {
+     "typed": "0.199",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "10.0129",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.801",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "11.0093",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "2.79",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "50",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 52.9,
+     "from": "check 13 (weak: only 1 figure)"
+    },
+    {
+     "typed": "10.511",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 10.511,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "19.9",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "80.1",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "3,840",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "carbon-skeletons": {
+   "n": "06",
+   "own": 3,
+   "items": [
+    {
+     "typed": "21",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 21,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "18",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "nitrogen-triple-bond": {
+   "n": "07",
+   "own": 5,
+   "items": [
+    {
+     "typed": "391",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "436",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 436,
+     "from": "check 1"
+    },
+    {
+     "typed": "92.2",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "418",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "620",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 620,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "92",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "oxygen-octet": {
+   "n": "08",
+   "own": 0,
+   "items": []
+  },
+  "fluorine-takes": {
+   "n": "09",
+   "own": 12,
+   "items": [
+    {
+     "typed": "436",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 436,
+     "from": "check 1"
+    },
+    {
+     "typed": "462",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 462,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "242",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "570",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "546.6",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "ten-at-war": {
+   "n": "10",
+   "own": 0,
+   "items": []
+  },
+  "tnt-balanced": {
+   "n": "11",
+   "own": 0,
+   "items": [
+    {
+     "typed": "14",
+     "where": "grown",
+     "bin": "none"
+    }
+   ]
+  },
+  "hess-two-roads": {
+   "n": "12",
+   "own": 7,
+   "items": [
+    {
+     "typed": "172.5",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 172.5,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "393.5",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "110.5",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "283.0",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "arrhenius-ten-degrees": {
+   "n": "13",
+   "own": 6,
+   "items": [
+    {
+     "typed": "308.15",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "298.15",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "1.00",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 1,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "52.9",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "25",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "35",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "molecules-assemble": {
+   "n": "14",
+   "own": 0,
+   "items": [
+    {
+     "typed": "44",
+     "where": "blurb",
+     "bin": "none"
+    },
+    {
+     "typed": "32",
+     "where": "blurb",
+     "bin": "none"
+    },
+    {
+     "typed": "16",
+     "where": "blurb",
+     "bin": "shelf",
+     "computed": 16,
+     "from": "check 2 (weak: only 2 figures)"
+    },
+    {
+     "typed": "76",
+     "where": "blurb",
+     "bin": "none"
+    },
+    {
+     "typed": "16",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 16,
+     "from": "check 2 (weak: only 2 figures)"
+    },
+    {
+     "typed": "50",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 52.9,
+     "from": "check 13 (weak: only 1 figure)"
+    },
+    {
+     "typed": "59",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "76",
+     "where": "grown",
+     "bin": "none"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"slug": "higgs-value", "seal": "8c39b20a82bfc263ffb58f2b4f8af4cd85527eb72a7de8fa41264ba767285e14", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "w-boson-mass", "seal": "84de3c09bae9a2c7df625f3f986c8cc9568d01d2365fdc91aedd78408016c6cf", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

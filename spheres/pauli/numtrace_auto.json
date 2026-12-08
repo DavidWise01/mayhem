@@ -1,0 +1,346 @@
+{
+ "stamp": "v0+83 · 2026-12-08",
+ "method": "retro_trace.js (automatic)",
+ "totals": {
+  "own": 64,
+  "shelf": 13,
+  "none": 19,
+  "typed": 13,
+  "mismatch": 0
+ },
+ "pages": {
+  "two-in-one-place": {
+   "n": "01",
+   "own": 1,
+   "items": [
+    {
+     "typed": "0.96",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "2.0",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 2,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "17",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "17",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "up-and-down": {
+   "n": "02",
+   "own": 0,
+   "items": []
+  },
+  "shells-of-2n2": {
+   "n": "03",
+   "own": 6,
+   "items": [
+    {
+     "typed": "16",
+     "where": "eli5",
+     "bin": "shelf",
+     "computed": 16,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "16",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 16,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    }
+   ]
+  },
+  "noble-gases": {
+   "n": "04",
+   "own": 15,
+   "items": []
+  },
+  "fermi-sea": {
+   "n": "05",
+   "own": 5,
+   "items": [
+    {
+     "typed": "80,000",
+     "where": "eli5",
+     "bin": "none"
+    },
+    {
+     "typed": "81,700",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.004",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.004,
+     "from": "this page's own planted fault (weak: only 1 figure)"
+    },
+    {
+     "typed": "8.49×10²⁸",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "missing-heat": {
+   "n": "06",
+   "own": 4,
+   "items": [
+    {
+     "typed": "100",
+     "where": "eli5",
+     "bin": "shelf",
+     "computed": 118,
+     "from": "check 4 (weak: only 1 figure)"
+    },
+    {
+     "typed": "81,700",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "1.4",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 1.43,
+     "from": "check 9 (weak: only 2 figures)"
+    },
+    {
+     "typed": "3000",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "300",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "turn-twice": {
+   "n": "07",
+   "own": 3,
+   "items": [
+    {
+     "typed": "360",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "720",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "degeneracy-pressure": {
+   "n": "08",
+   "own": 4,
+   "items": [
+    {
+     "typed": "3.83×10¹⁰",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "378,000",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "6.4×10¹⁰",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 63880000000,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "140",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "chandrasekhar-limit": {
+   "n": "09",
+   "own": 3,
+   "items": [
+    {
+     "typed": "19",
+     "where": "eli5",
+     "bin": "none"
+    },
+    {
+     "typed": "2.01824",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "1.02",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.0084",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "5.7",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 5.733,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    }
+   ]
+  },
+  "neutron-sea": {
+   "n": "10",
+   "own": 7,
+   "items": [
+    {
+     "typed": "8.3×10⁶",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.7",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.69,
+     "from": "check 1 (weak: only 1 figure)"
+    },
+    {
+     "typed": "107",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.16",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "20",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "two-heliums": {
+   "n": "11",
+   "own": 7,
+   "items": [
+    {
+     "typed": "1,000",
+     "where": "eli5",
+     "bin": "none"
+    },
+    {
+     "typed": "145",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "81.9",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "2.5",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "5.26",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 5.26,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "2.17",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "0.0025",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "three-colours": {
+   "n": "12",
+   "own": 0,
+   "items": [
+    {
+     "typed": "1232",
+     "where": "grown",
+     "bin": "none"
+    }
+   ]
+  },
+  "world-without-pauli": {
+   "n": "13",
+   "own": 7,
+   "items": [
+    {
+     "typed": "175",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "52.9",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 52.918,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "92",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "300",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "critic-of-pauli": {
+   "n": "14",
+   "own": 2,
+   "items": [
+    {
+     "typed": "360",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 360,
+     "from": "check 7 (weak: only 2 figures)"
+    },
+    {
+     "typed": "58",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 58.4,
+     "from": "check 10 (weak: only 2 figures)"
+    }
+   ]
+  }
+ }
+}

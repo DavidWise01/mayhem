@@ -1,0 +1,1 @@
+{"slug": "left-handed-force", "seal": "95a747ec3b0e1c5fd0b98b36373bd26d4ef410535122073ae77d81b12f2b7970", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

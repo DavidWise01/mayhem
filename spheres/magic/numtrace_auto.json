@@ -1,0 +1,777 @@
+{
+ "stamp": "v0+83 · 2026-12-08",
+ "method": "retro_trace.js (automatic)",
+ "totals": {
+  "own": 199,
+  "shelf": 30,
+  "none": 24,
+  "typed": 70,
+  "mismatch": 0
+ },
+ "pages": {
+  "chain-to-lead": {
+   "n": "01",
+   "own": 21,
+   "items": [
+    {
+     "typed": "28",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 28,
+     "from": "check 2 (weak: only 2 figures)"
+    },
+    {
+     "typed": "0.145",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "13",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "26",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "27",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "27",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "13",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "14",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "27",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "54",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "52",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "26",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "52",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "52",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "208",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "208",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "208",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "13",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "54",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "216",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "216",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "208",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "oscillator-bowl": {
+   "n": "02",
+   "own": 21,
+   "items": [
+    {
+     "typed": "20",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "28",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "50",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "82",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "126",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "spin-orbit-magic": {
+   "n": "03",
+   "own": 16,
+   "items": [
+    {
+     "typed": "40",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 40,
+     "from": "this page's own planted fault (weak: only 1 figure)"
+    },
+    {
+     "typed": "70",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 70,
+     "from": "this page's own planted fault (weak: only 1 figure)"
+    },
+    {
+     "typed": "112",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 112,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "0.0637",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "0.35",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "doubly-magic-chart": {
+   "n": "04",
+   "own": 22,
+   "items": [
+    {
+     "typed": "2.614",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "208",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "82",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "126",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "odd-one-decides": {
+   "n": "05",
+   "own": 14,
+   "items": [
+    {
+     "typed": "26",
+     "where": "eli5",
+     "bin": "shelf",
+     "computed": 26,
+     "from": "check 1 (weak: only 2 figures)"
+    },
+    {
+     "typed": "0.0637",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.0637,
+     "from": "check 3"
+    },
+    {
+     "typed": "0.35",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.35,
+     "from": "check 3 (weak: only 2 figures)"
+    },
+    {
+     "typed": "27",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "13",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "209",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "209",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "83",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "82",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "liquid-drop-lead": {
+   "n": "06",
+   "own": 15,
+   "items": [
+    {
+     "typed": "750",
+     "where": "eli5",
+     "bin": "none"
+    },
+    {
+     "typed": "11.18",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "3276.0",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "623.6",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "796.9",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "221.1",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.8",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "1636.43",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "2259.1",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 2259.1,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "15.75",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "17.8",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "0.711",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "23.7",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "208",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "1,636.4",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "valley-of-stability": {
+   "n": "07",
+   "own": 13,
+   "items": [
+    {
+     "typed": "12.65",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "82.32",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "240",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 238,
+     "from": "check 13 (weak: only 2 figures)"
+    },
+    {
+     "typed": "27",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "208",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "27",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "208",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "iron-peak": {
+   "n": "08",
+   "own": 8,
+   "items": [
+    {
+     "typed": "8.795",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "8.792",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "8.790",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "20",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 20,
+     "from": "this page's own planted fault (weak: only 1 figure)"
+    },
+    {
+     "typed": "56",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "62",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "twenty-seven-cube": {
+   "n": "09",
+   "own": 15,
+   "items": [
+    {
+     "typed": "2.3 × 10¹⁷",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "1.2",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "27",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "27",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "208",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "2 × 10¹⁷",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "thorium-staircase": {
+   "n": "10",
+   "own": 8,
+   "items": [
+    {
+     "typed": "16",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 16,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "232",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "208",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "24",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "224",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "220",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "216",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "216",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "chain-weighed": {
+   "n": "11",
+   "own": 11,
+   "items": [
+    {
+     "typed": "0.045784",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "3,771",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 3771.1,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "232",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "232.0380553",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "208",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "207.9766521",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "4.0026032",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "0.04578",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "931.494",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "two-kinds-of-magic": {
+   "n": "12",
+   "own": 25,
+   "items": [
+    {
+     "typed": "70",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 70,
+     "from": "check 2 (weak: only 1 figure)"
+    },
+    {
+     "typed": "112",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 112,
+     "from": "check 2"
+    },
+    {
+     "typed": "54",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "drop-splits": {
+   "n": "13",
+   "own": 10,
+   "items": [
+    {
+     "typed": "17.8",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 17.8,
+     "from": "check 6"
+    },
+    {
+     "typed": "0.711",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.711,
+     "from": "check 6"
+    },
+    {
+     "typed": "0.65",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.71",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.711,
+     "from": "check 6 (weak: only 2 figures)"
+    },
+    {
+     "typed": "47",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.08",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.08,
+     "from": "this page's own planted fault (weak: only 1 figure)"
+    },
+    {
+     "typed": "208",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "238",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "fall-to-lead": {
+   "n": "14",
+   "own": 0,
+   "items": [
+    {
+     "typed": "60",
+     "where": "blurb",
+     "bin": "shelf",
+     "computed": 56,
+     "from": "check 4 (weak: only 1 figure)"
+    },
+    {
+     "typed": "50",
+     "where": "blurb",
+     "bin": "shelf",
+     "computed": 54,
+     "from": "check 1 (weak: only 1 figure)"
+    },
+    {
+     "typed": "82",
+     "where": "blurb",
+     "bin": "shelf",
+     "computed": 82,
+     "from": "check 2 (weak: only 2 figures)"
+    },
+    {
+     "typed": "126",
+     "where": "blurb",
+     "bin": "shelf",
+     "computed": 126,
+     "from": "check 2"
+    },
+    {
+     "typed": "75",
+     "where": "blurb",
+     "bin": "none"
+    },
+    {
+     "typed": "18",
+     "where": "blurb",
+     "bin": "shelf",
+     "computed": 17.8,
+     "from": "check 6 (weak: only 2 figures)"
+    },
+    {
+     "typed": "82",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 82,
+     "from": "check 2 (weak: only 2 figures)"
+    },
+    {
+     "typed": "126",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 126,
+     "from": "check 2"
+    },
+    {
+     "typed": "50",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 54,
+     "from": "check 1 (weak: only 1 figure)"
+    },
+    {
+     "typed": "1.5",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 1.5,
+     "from": "a planted fault on checkSpins (weak: only 2 figures)"
+    },
+    {
+     "typed": "0.782",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "60",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 56,
+     "from": "check 4 (weak: only 1 figure)"
+    },
+    {
+     "typed": "212",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "241",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "75",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "83",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 83,
+     "from": "check 5 (weak: only 2 figures)"
+    },
+    {
+     "typed": "18",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 17.8,
+     "from": "check 6 (weak: only 2 figures)"
+    }
+   ]
+  }
+ }
+}

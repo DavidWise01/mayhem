@@ -1,0 +1,184 @@
+{
+ "stamp": "v0+83 · 2026-12-08",
+ "method": "retro_trace.js (automatic)",
+ "totals": {
+  "own": 52,
+  "shelf": 6,
+  "none": 4,
+  "typed": 6,
+  "mismatch": 0
+ },
+ "pages": {
+  "gamma-matrices": {
+   "n": "01",
+   "own": 2,
+   "items": []
+  },
+  "spin-from-matrices": {
+   "n": "02",
+   "own": 1,
+   "items": []
+  },
+  "g-equals-two": {
+   "n": "03",
+   "own": 5,
+   "items": [
+    {
+     "typed": "2.0023",
+     "where": "eli5",
+     "bin": "none"
+    },
+    {
+     "typed": "0.0023",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.0023228,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    }
+   ]
+  },
+  "fine-structure-split": {
+   "n": "04",
+   "own": 8,
+   "items": [
+    {
+     "typed": "1.06",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "32",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "zitterbewegung": {
+   "n": "05",
+   "own": 4,
+   "items": []
+  },
+  "pair-threshold": {
+   "n": "06",
+   "own": 2,
+   "items": [
+    {
+     "typed": "0.511",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.511,
+     "from": "this page's own planted fault"
+    }
+   ]
+  },
+  "two-spins-two-signs": {
+   "n": "07",
+   "own": 1,
+   "items": []
+  },
+  "anderson-track": {
+   "n": "08",
+   "own": 6,
+   "items": [
+    {
+     "typed": "140",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 140.1,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "1.5",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "annihilation-light": {
+   "n": "09",
+   "own": 7,
+   "items": [
+    {
+     "typed": "938,272",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 938270,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "0.125",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "142",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "antihydrogen-line": {
+   "n": "10",
+   "own": 2,
+   "items": [
+    {
+     "typed": "2,466,061,413,187",
+     "where": "grown",
+     "bin": "none"
+    }
+   ]
+  },
+  "dirac-monopole": {
+   "n": "11",
+   "own": 2,
+   "items": [
+    {
+     "typed": "68",
+     "where": "eli5",
+     "bin": "none"
+    },
+    {
+     "typed": "137",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 137.04,
+     "from": "this page's own planted fault"
+    }
+   ]
+  },
+  "missing-antimatter": {
+   "n": "12",
+   "own": 4,
+   "items": [
+    {
+     "typed": "6.1×10⁻¹⁰",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "graphene-dirac": {
+   "n": "13",
+   "own": 5,
+   "items": [
+    {
+     "typed": "3000",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 2997.9,
+     "from": "this page's own planted fault (weak: only 1 figure)"
+    },
+    {
+     "typed": "1.0×10⁶",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "critic-of-dirac": {
+   "n": "14",
+   "own": 3,
+   "items": []
+  }
+ }
+}

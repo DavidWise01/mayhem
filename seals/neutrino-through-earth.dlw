@@ -1,0 +1,1 @@
+{"slug": "neutrino-through-earth", "seal": "8aa8a977a215ca5e10f18d5f56b583e441018de10b5fb091265e9dd71cf5d495", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,723 @@
+{
+ "stamp": "v0+83 · 2026-12-08",
+ "method": "retro_trace.js (automatic)",
+ "totals": {
+  "own": 105,
+  "shelf": 43,
+  "none": 39,
+  "typed": 26,
+  "mismatch": 0
+ },
+ "pages": {
+  "free-neutron": {
+   "n": "01",
+   "own": 5,
+   "items": [
+    {
+     "typed": "609.6",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.511",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.511,
+     "from": "this page's own planted fault"
+    }
+   ]
+  },
+  "drip-line": {
+   "n": "02",
+   "own": 10,
+   "items": [
+    {
+     "typed": "26",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "82",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 82,
+     "from": "a planted fault on checkFlood (weak: only 2 figures)"
+    }
+   ]
+  },
+  "capture-race": {
+   "n": "03",
+   "own": 7,
+   "items": [
+    {
+     "typed": "3×10⁸",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "1,000",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.3",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.3,
+     "from": "this page's own planted fault (weak: only 1 figure)"
+    },
+    {
+     "typed": "3×10⁻¹⁷",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "0.1",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "flood-to-uranium": {
+   "n": "04",
+   "own": 13,
+   "items": [
+    {
+     "typed": "306",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 306,
+     "from": "check 11"
+    },
+    {
+     "typed": "114",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 114,
+     "from": "check 11"
+    },
+    {
+     "typed": "56",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "150",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "250",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "neutron-excess": {
+   "n": "05",
+   "own": 7,
+   "items": [
+    {
+     "typed": "53",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 53,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "20",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 24.3,
+     "from": "check 8 (weak: only 1 figure)"
+    }
+   ]
+  },
+  "freeze-out": {
+   "n": "06",
+   "own": 15,
+   "items": [
+    {
+     "typed": "131",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "55",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 55,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "130",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "195",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "195",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "197",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "197",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "130",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "195",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "only-fast-makes-uranium": {
+   "n": "07",
+   "own": 7,
+   "items": [
+    {
+     "typed": "120",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 120,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "72",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 72,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "180",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "uranium-clock": {
+   "n": "08",
+   "own": 0,
+   "items": [
+    {
+     "typed": "235",
+     "where": "blurb",
+     "bin": "shelf",
+     "computed": 235,
+     "from": "check 8"
+    },
+    {
+     "typed": "704",
+     "where": "blurb",
+     "bin": "shelf",
+     "computed": 704,
+     "from": "check 8"
+    },
+    {
+     "typed": "238",
+     "where": "blurb",
+     "bin": "shelf",
+     "computed": 238,
+     "from": "check 8"
+    },
+    {
+     "typed": "4.47",
+     "where": "blurb",
+     "bin": "shelf",
+     "computed": 4.47,
+     "from": "check 8"
+    },
+    {
+     "typed": "0.72",
+     "where": "blurb",
+     "bin": "shelf",
+     "computed": 0.72,
+     "from": "check 8 (weak: only 2 figures)"
+    },
+    {
+     "typed": "4.567",
+     "where": "blurb",
+     "bin": "shelf",
+     "computed": 4.567,
+     "from": "check 8"
+    },
+    {
+     "typed": "24.3",
+     "where": "blurb",
+     "bin": "shelf",
+     "computed": 24.3,
+     "from": "check 8"
+    },
+    {
+     "typed": "235",
+     "where": "eli5",
+     "bin": "shelf",
+     "computed": 235,
+     "from": "check 8"
+    },
+    {
+     "typed": "238",
+     "where": "eli5",
+     "bin": "shelf",
+     "computed": 238,
+     "from": "check 8"
+    },
+    {
+     "typed": "1,000",
+     "where": "eli5",
+     "bin": "none"
+    },
+    {
+     "typed": "0.007252",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "704",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 704,
+     "from": "check 8"
+    },
+    {
+     "typed": "4.468",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "4.567",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 4.567,
+     "from": "check 8"
+    },
+    {
+     "typed": "0.321",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "24.3",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 24.3,
+     "from": "check 8"
+    },
+    {
+     "typed": "235",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 235,
+     "from": "check 8"
+    },
+    {
+     "typed": "0.7",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.72,
+     "from": "check 8 (weak: only 1 figure)"
+    }
+   ]
+  },
+  "oklo-reactor": {
+   "n": "09",
+   "own": 4,
+   "items": [
+    {
+     "typed": "2.0",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 2,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "0.007252",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "2×10⁹",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.0381",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "16",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.717",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.720",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.72,
+     "from": "check 8"
+    },
+    {
+     "typed": "1.64",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 1.64,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "235",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "235",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "what-is-left": {
+   "n": "10",
+   "own": 12,
+   "items": [
+    {
+     "typed": "100",
+     "where": "eli5",
+     "bin": "shelf",
+     "computed": 102,
+     "from": "check 2 (weak: only 1 figure)"
+    },
+    {
+     "typed": "4.567",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 4.567,
+     "from": "check 8"
+    },
+    {
+     "typed": "0.798",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "4.468",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.492",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.704",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.011",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "4.55",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "232",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "14.05",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "238",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "235",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "overshoot-recycling": {
+   "n": "11",
+   "own": 12,
+   "items": [
+    {
+     "typed": "0.85",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "150",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 150,
+     "from": "check 4 (weak: only 2 figures)"
+    },
+    {
+     "typed": "180",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 180,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "114",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "130",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "neutron-star-matter": {
+   "n": "12",
+   "own": 7,
+   "items": [
+    {
+     "typed": "100",
+     "where": "eli5",
+     "bin": "shelf",
+     "computed": 102,
+     "from": "check 2 (weak: only 1 figure)"
+    },
+    {
+     "typed": "26",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "56",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 56,
+     "from": "check 4 (weak: only 2 figures)"
+    },
+    {
+     "typed": "0.05",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.2",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.167,
+     "from": "this page's own planted fault (weak: only 1 figure)"
+    },
+    {
+     "typed": "17",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "100",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 102,
+     "from": "check 2 (weak: only 1 figure)"
+    },
+    {
+     "typed": "0.167",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.167,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "0.5",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "gold-made-fast": {
+   "n": "13",
+   "own": 6,
+   "items": [
+    {
+     "typed": "79",
+     "where": "eli5",
+     "bin": "shelf",
+     "computed": 79,
+     "from": "check 6 (weak: only 2 figures)"
+    },
+    {
+     "typed": "79",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 79,
+     "from": "check 6 (weak: only 2 figures)"
+    },
+    {
+     "typed": "94",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "180",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 176,
+     "from": "check 2 (weak: only 2 figures)"
+    },
+    {
+     "typed": "197",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "197",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "197",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "150",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "the-flood": {
+   "n": "14",
+   "own": 0,
+   "items": [
+    {
+     "typed": "170",
+     "where": "blurb",
+     "bin": "none"
+    },
+    {
+     "typed": "190",
+     "where": "blurb",
+     "bin": "none"
+    },
+    {
+     "typed": "56",
+     "where": "blurb",
+     "bin": "shelf",
+     "computed": 56,
+     "from": "check 4 (weak: only 2 figures)"
+    },
+    {
+     "typed": "88",
+     "where": "blurb",
+     "bin": "none"
+    },
+    {
+     "typed": "170",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "175",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "180",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 176,
+     "from": "check 2 (weak: only 2 figures)"
+    },
+    {
+     "typed": "185",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "190",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "226",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "88",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "231",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "91",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "236",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 236,
+     "from": "check 4"
+    },
+    {
+     "typed": "92",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 92,
+     "from": "check 4 (weak: only 2 figures)"
+    },
+    {
+     "typed": "241",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "94",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "246",
+     "where": "grown",
+     "bin": "none"
+    }
+   ]
+  }
+ }
+}
