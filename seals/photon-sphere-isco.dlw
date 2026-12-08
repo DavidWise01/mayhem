@@ -1,0 +1,1 @@
+{"slug": "photon-sphere-isco", "seal": "d314c4f2df2b82b0297c8addd6c649464cc796eacb7f30c6a3701c432da34d23", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

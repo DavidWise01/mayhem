@@ -1,0 +1,1 @@
+{"slug": "black-hole-evaporation", "seal": "814910a5a00a200c6015b42f4228a3e4d87400c3954186de686a66a0fc5efb12", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

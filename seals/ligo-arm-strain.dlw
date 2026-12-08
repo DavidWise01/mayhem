@@ -1,0 +1,1 @@
+{"slug": "ligo-arm-strain", "seal": "a8ce9cf8bcc0a89f017fd1921964e1418b0547a6330370a96953cdfb861fa505", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

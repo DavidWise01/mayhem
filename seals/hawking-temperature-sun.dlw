@@ -1,0 +1,1 @@
+{"slug": "hawking-temperature-sun", "seal": "3be7a7595c367a774d3190a05af961341941cda93bb12b0a2af0823facde3ba2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

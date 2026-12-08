@@ -1,0 +1,1 @@
+{"slug": "spaghettification", "seal": "eb633d2b90defa21d1876c7aaafed9d72b408e2d74fc98db8d49bab78f8a4eff", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

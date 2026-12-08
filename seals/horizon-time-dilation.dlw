@@ -1,0 +1,1 @@
+{"slug": "horizon-time-dilation", "seal": "e7e93bb32899e1216e104381fefb8fd431146d870a31eb15a1592879b94b7038", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
