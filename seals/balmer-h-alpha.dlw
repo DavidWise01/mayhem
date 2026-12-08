@@ -1,0 +1,1 @@
+{"slug": "balmer-h-alpha", "seal": "5841df0944bfbe48907be268bbf60aab714350d53d9dedfff3bd4898bffd82ba", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -2963,3 +2963,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-08 · Cellular Warfare XXXIII: the electron’s magnetism, form 6 | 1 | 6 + critic (thirteen digits of one tiny magnet)
 - in: Dirac’s g = 2, Kusch and Foley’s anomaly, Schwinger’s α/2π, the QED series to fourth order, the one-electron Penning trap, g/2 to 0.13 ppt; centre: α from g − 2, caesium recoil and rubidium recoil; out: the Lamb shift, the muon g − 2 final result, the proton radius, atom-recoil interferometry, α from the Rydberg constant, the caesium–rubidium gap (AMBER).
 - 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, the cumulative ledger; every planted fault probed against measured data.
+
+## 2026-12-08 · Cellular Warfare XXXIV: hydrogen, form 6 | 1 | 6 + critic (one red line and fifteen digits)
+- in: Balmer’s lines, Bohr’s ladder, the reduced mass and deuterium, Dirac, the 1S Lamb shift, the two-photon 1S–2S line; centre: the Rydberg constant and the proton radius, one line and two unknowns; out: the proton-radius puzzle, its settling, antihydrogen 1S–2S, the 21 cm line, antihydrogen’s hyperfine splitting, the 2S–8D tension (AMBER).
+- 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, the cumulative ledger; every probe reads a declared measurement.

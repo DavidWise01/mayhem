@@ -1,0 +1,1 @@
+{"slug": "rydberg-and-proton-radius", "seal": "08a477bc60aae5042b003ddd4abc43c26de7a01f848b007f85b91d896d47dfe2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

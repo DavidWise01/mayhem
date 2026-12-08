@@ -1,0 +1,1 @@
+{"slug": "bohr-hydrogen-ladder", "seal": "00929dc39ecd3ae74adf776e6719de65c7877301c621051873755f9fd76916d8", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

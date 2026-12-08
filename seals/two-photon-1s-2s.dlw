@@ -1,0 +1,1 @@
+{"slug": "two-photon-1s-2s", "seal": "2732a41b6e92ebae983c6d2bb9762dac79224e4a64c644f1e5bb9ca434fbff07", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "dirac-hydrogen-levels", "seal": "5b1c4a0ee2b83454e8098ac82a05d9b96f2866bea722d46b8f0cc1769f417635", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

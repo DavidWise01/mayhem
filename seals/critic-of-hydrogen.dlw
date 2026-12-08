@@ -1,0 +1,1 @@
+{"slug": "critic-of-hydrogen", "seal": "5dfd8610cf4c724ae3b6e29e54ff592e759f3d5b08175a03b888959fc3c3e1b3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
