@@ -1,0 +1,1 @@
+{"slug": "photons-per-baryon", "seal": "ed96ad99d59a0d71ed0741b03abe6e18401f7904e2fc5ca82f92f9ac5e15d656", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

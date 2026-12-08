@@ -1,0 +1,1 @@
+{"slug": "neutron-freeze-out", "seal": "4bbe07b8eb14ad60a56ec9ebe6b2ab73e631ba2f907b2ad426a920389cfb61df", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
