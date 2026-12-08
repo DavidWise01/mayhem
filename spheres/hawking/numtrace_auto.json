@@ -1,0 +1,293 @@
+{
+ "stamp": "v0+83 · 2026-12-08",
+ "method": "retro_trace.js (automatic)",
+ "totals": {
+  "own": 59,
+  "shelf": 9,
+  "none": 15,
+  "typed": 12,
+  "mismatch": 0
+ },
+ "pages": {
+  "hawking-temperature": {
+   "n": "01",
+   "own": 3,
+   "items": [
+    {
+     "typed": "2.7255",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 2.7255,
+     "from": "check 5"
+    },
+    {
+     "typed": "4.4×10⁷",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "44",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "surface-gravity": {
+   "n": "02",
+   "own": 3,
+   "items": [
+    {
+     "typed": "1.55",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "unruh-warmth": {
+   "n": "03",
+   "own": 3,
+   "items": []
+  },
+  "negative-heat": {
+   "n": "04",
+   "own": 4,
+   "items": [
+    {
+     "typed": "0.1",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "cmb-balance": {
+   "n": "05",
+   "own": 6,
+   "items": [
+    {
+     "typed": "27.255",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "2.7255",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "sun-hot-hole": {
+   "n": "06",
+   "own": 7,
+   "items": [
+    {
+     "typed": "15360",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "7.9×10⁻⁷",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "5499",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "5772",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "t-times-m": {
+   "n": "07",
+   "own": 2,
+   "items": []
+  },
+  "photon-count": {
+   "n": "08",
+   "own": 4,
+   "items": [
+    {
+     "typed": "76",
+     "where": "eli5",
+     "bin": "none"
+    },
+    {
+     "typed": "2.701",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "3.89×10⁷⁶",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "77.02",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 77.021,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "2.70",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "2.70",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "2.7",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "page-time": {
+   "n": "09",
+   "own": 1,
+   "items": [
+    {
+     "typed": "0.6464",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.5",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.5,
+     "from": "this page's own planted fault (weak: only 1 figure)"
+    },
+    {
+     "typed": "0.646",
+     "where": "grown",
+     "bin": "none"
+    }
+   ]
+  },
+  "trans-planckian": {
+   "n": "10",
+   "own": 6,
+   "items": [
+    {
+     "typed": "0.75",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.754,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "19.7",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "88.1",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "last-second": {
+   "n": "11",
+   "own": 4,
+   "items": [
+    {
+     "typed": "5120",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "2.28×10⁵",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "4.9×10⁶",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "100",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "512",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "4.9×10⁵",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 491700,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "1.000",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 1,
+     "from": "check 2"
+    }
+   ]
+  },
+  "sound-holes": {
+   "n": "12",
+   "own": 4,
+   "items": [
+    {
+     "typed": "2.2",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 2.199,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "288",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "solar-hum": {
+   "n": "13",
+   "own": 10,
+   "items": [
+    {
+     "typed": "1285",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 1285.3,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "2.821",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "critic-of-the-glow": {
+   "n": "14",
+   "own": 2,
+   "items": [
+    {
+     "typed": "0.79",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.79,
+     "from": "check 6 (weak: only 2 figures)"
+    }
+   ]
+  }
+ }
+}

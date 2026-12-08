@@ -1,0 +1,373 @@
+{
+ "stamp": "v0+83 · 2026-12-08",
+ "method": "retro_trace.js (automatic)",
+ "totals": {
+  "own": 70,
+  "shelf": 14,
+  "none": 24,
+  "typed": 12,
+  "mismatch": 0
+ },
+ "pages": {
+  "coulomb-versus-gravity": {
+   "n": "01",
+   "own": 5,
+   "items": [
+    {
+     "typed": "43.72",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 43.72,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "42",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "two-wires": {
+   "n": "02",
+   "own": 2,
+   "items": []
+  },
+  "faraday-generator": {
+   "n": "03",
+   "own": 8,
+   "items": [
+    {
+     "typed": "0.01",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "29",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "25",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 25,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "100",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "50",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "0.5",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "gauss-electric": {
+   "n": "04",
+   "own": 2,
+   "items": [
+    {
+     "typed": "120",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.3",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.2",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.1",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "2×10⁻³",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.002,
+     "from": "a planted fault on checkAmpere (weak: only 1 figure)"
+    },
+    {
+     "typed": "2.0000",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 2,
+     "from": "this page's own planted fault"
+    }
+   ]
+  },
+  "no-lone-poles": {
+   "n": "05",
+   "own": 4,
+   "items": [
+    {
+     "typed": "0.3",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.1",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.2",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "120",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "12.566",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "displacement-current": {
+   "n": "06",
+   "own": 3,
+   "items": [
+    {
+     "typed": "62",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "2.2",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 2.2,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "65",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "light-from-a-bench": {
+   "n": "07",
+   "own": 2,
+   "items": [
+    {
+     "typed": "300,000",
+     "where": "eli5",
+     "bin": "none"
+    },
+    {
+     "typed": "8.8541878128×10⁻¹²",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "1.25663706212×10⁻⁶",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "3.1×10⁸",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "3.15×10⁸",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "300",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 300,
+     "from": "this page's own planted fault (weak: only 1 figure)"
+    }
+   ]
+  },
+  "impedance-of-space": {
+   "n": "08",
+   "own": 4,
+   "items": [
+    {
+     "typed": "50",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 50,
+     "from": "check 3 (weak: only 1 figure)"
+    },
+    {
+     "typed": "300",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 343.2,
+     "from": "check 12 (weak: only 1 figure)"
+    },
+    {
+     "typed": "73",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "106.27",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 106.27,
+     "from": "this page's own planted fault"
+    }
+   ]
+  },
+  "sunlight-fields": {
+   "n": "09",
+   "own": 9,
+   "items": [
+    {
+     "typed": "1361",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "why-the-sky-is-blue": {
+   "n": "10",
+   "own": 5,
+   "items": [
+    {
+     "typed": "5.855",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "2.42",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 2.42,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "450",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "700",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "skin-depth": {
+   "n": "11",
+   "own": 5,
+   "items": [
+    {
+     "typed": "60",
+     "where": "eli5",
+     "bin": "none"
+    },
+    {
+     "typed": "1.68×10⁻⁸",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "65",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 65,
+     "from": "check 6 (weak: only 2 figures)"
+    },
+    {
+     "typed": "86",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "11.59",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 11.59,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "50",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "molecule-speeds": {
+   "n": "12",
+   "own": 10,
+   "items": [
+    {
+     "typed": "293.15",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "1.4",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "28.965",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "390",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 390.3,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "20",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "maxwells-demon": {
+   "n": "13",
+   "own": 4,
+   "items": [
+    {
+     "typed": "9.54×10⁻²¹",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 9.537e-21,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "300",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "critic-of-maxwell": {
+   "n": "14",
+   "own": 7,
+   "items": []
+  }
+ }
+}

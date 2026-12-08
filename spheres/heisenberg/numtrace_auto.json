@@ -1,0 +1,364 @@
+{
+ "stamp": "v0+83 · 2026-12-08",
+ "method": "retro_trace.js (automatic)",
+ "totals": {
+  "own": 56,
+  "shelf": 12,
+  "none": 26,
+  "typed": 11,
+  "mismatch": 0
+ },
+ "pages": {
+  "the-half-floor": {
+   "n": "01",
+   "own": 5,
+   "items": [
+    {
+     "typed": "0.5679",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.547",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.5469,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "0.707",
+     "where": "grown",
+     "bin": "none"
+    }
+   ]
+  },
+  "why-atoms-have-a-size": {
+   "n": "02",
+   "own": 4,
+   "items": []
+  },
+  "never-still": {
+   "n": "03",
+   "own": 6,
+   "items": [
+    {
+     "typed": "4.48",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.546",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.5457,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "4401",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "25",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "electrons-fan-out": {
+   "n": "04",
+   "own": 4,
+   "items": [
+    {
+     "typed": "54",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.215",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.0055",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.0055,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    }
+   ]
+  },
+  "fuzzy-energy": {
+   "n": "05",
+   "own": 6,
+   "items": [
+    {
+     "typed": "121.6",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.1",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.1,
+     "from": "this page's own planted fault (weak: only 1 figure)"
+    },
+    {
+     "typed": "1.596",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "no-room-in-the-nucleus": {
+   "n": "06",
+   "own": 3,
+   "items": [
+    {
+     "typed": "197.3",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.0004",
+     "where": "grown",
+     "bin": "none"
+    }
+   ]
+  },
+  "x-p-minus-p-x": {
+   "n": "07",
+   "own": 0,
+   "items": []
+  },
+  "yukawa-pion": {
+   "n": "08",
+   "own": 5,
+   "items": [
+    {
+     "typed": "197.3",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "139.57",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.004",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "1.41",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "139.6",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "weak-range": {
+   "n": "09",
+   "own": 5,
+   "items": [
+    {
+     "typed": "85",
+     "where": "eli5",
+     "bin": "none"
+    },
+    {
+     "typed": "197.33",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "80,370",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "1.7",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "680",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "91.19",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "2.16×10⁻³",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.002164,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "1.4",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 1.41,
+     "from": "check 8 (weak: only 2 figures)"
+    },
+    {
+     "typed": "80.37",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "700",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "casimir-push": {
+   "n": "10",
+   "own": 4,
+   "items": [
+    {
+     "typed": "1.30×10⁻³",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "1.3×10⁵",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "240",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "through-the-wall": {
+   "n": "11",
+   "own": 2,
+   "items": [
+    {
+     "typed": "100,000",
+     "where": "eli5",
+     "bin": "none"
+    },
+    {
+     "typed": "5.12",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "8.5×10⁻¹⁵",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 8.47e-15,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    }
+   ]
+  },
+  "quantum-limit-mirror": {
+   "n": "12",
+   "own": 6,
+   "items": [
+    {
+     "typed": "1.2×10⁻¹⁹",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 1.156e-19,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "40",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "100",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "why-baseballs-look-classical": {
+   "n": "13",
+   "own": 4,
+   "items": [
+    {
+     "typed": "1.0546×10⁻³⁴",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.145 × 10⁻⁶",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.1",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.1,
+     "from": "a planted fault on checkWidth (weak: only 1 figure)"
+    },
+    {
+     "typed": "2.7×10¹⁷",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "20",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "58",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "3.6×10⁻³¹",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 3.636e-31,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "145",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "critic-of-heisenberg": {
+   "n": "14",
+   "own": 2,
+   "items": [
+    {
+     "typed": "0.5",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.5,
+     "from": "check 1 (weak: only 1 figure)"
+    },
+    {
+     "typed": "39.5",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 39.5,
+     "from": "check 6"
+    }
+   ]
+  }
+ }
+}

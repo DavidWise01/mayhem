@@ -2892,3 +2892,8 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 - in: the fine-structure constant, photon exchange giving Coulomb, Thomson scattering, the Compton shift, e+e- to mu+mu-, the classical electron radius; centre: the electron anomalous magnetic moment to five loops vs experiment (0.2 ppb); out: alpha from g-2 vs atom recoil, the 21 cm hyperfine line, positronium decay, running alpha, the Schwinger critical field, the gamma-ray horizon.
 - 14: a critic of all 13 (11 LIT, 2 AMBER, 0 DEAD; blurb generated from its own output), a blind colony rejected, and the cumulative ledger 1006/982/0.
 - the Schrodinger shelf gains a number trace on every page: each hand-typed number, its kind, and the value recomputed in code.
+
+## 2026-12-08 · Cellular Warfare XVII: the weak force and the Higgs, form 6 | 1 | 6 + critic (amber and violet)
+- in: the muon lifetime and G_F, the W mass predicted, the weak mixing angle, three neutrinos from the Z width, neutron decay, pion helicity suppression; centre: the Higgs vacuum value 246 GeV and masses as couplings; out: neutrino oscillation, neutrino mass bounds, the solar neutrino flux, the W width, why the weak force looks weak, a neutrino crossing the Earth.
+- 14: a critic of all 13 (11 LIT, 2 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1020/997/0. Built under two gates: numbers from code, and no reused slugs.
+- every earlier Cellular Warfare page now carries an automatic number trace.

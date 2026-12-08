@@ -1,0 +1,1 @@
+{"slug": "neutrino-oscillation", "seal": "24ef0d92a25a98f9132edd4a68f7fb9c39ab77071b7d530bbd26ebb9921a6f8b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

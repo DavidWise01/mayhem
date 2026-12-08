@@ -1,0 +1,404 @@
+{
+ "stamp": "v0+83 · 2026-12-08",
+ "method": "retro_trace.js (automatic)",
+ "totals": {
+  "own": 82,
+  "shelf": 12,
+  "none": 26,
+  "typed": 19,
+  "mismatch": 0
+ },
+ "pages": {
+  "the-quantum": {
+   "n": "01",
+   "own": 8,
+   "items": [
+    {
+     "typed": "3.578×10⁻¹⁹",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.355",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.355,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "6.62607015×10⁻³⁴",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "540",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "555",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "wien-peak": {
+   "n": "02",
+   "own": 6,
+   "items": [
+    {
+     "typed": "3,000",
+     "where": "eli5",
+     "bin": "none"
+    },
+    {
+     "typed": "9,000",
+     "where": "eli5",
+     "bin": "none"
+    },
+    {
+     "typed": "2.8971×10⁻³",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "2.8978",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "50",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 50,
+     "from": "this page's own planted fault (weak: only 1 figure)"
+    },
+    {
+     "typed": "3,000",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "9,000",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "5,772",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "stefan-boltzmann": {
+   "n": "03",
+   "own": 9,
+   "items": [
+    {
+     "typed": "2×10⁵",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "0.1",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "1,000",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 1000,
+     "from": "check 4 (weak: only 1 figure)"
+    },
+    {
+     "typed": "1.80×10⁻⁸",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 1.8049e-8,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "15",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "16",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "ultraviolet-catastrophe": {
+   "n": "04",
+   "own": 5,
+   "items": [
+    {
+     "typed": "100",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "photoelectric": {
+   "n": "05",
+   "own": 4,
+   "items": [
+    {
+     "typed": "4.1",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "4.4",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "413",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 413.3,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "4.3",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "4.3",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "bohr-hydrogen": {
+   "n": "06",
+   "own": 6,
+   "items": [
+    {
+     "typed": "537",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 537.13,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "13.598",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "0.06",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "planck-units": {
+   "n": "07",
+   "own": 8,
+   "items": [
+    {
+     "typed": "2.2×10⁻⁵",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "4.05×10⁻³⁵",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 4.0514e-35,
+     "from": "this page's own planted fault"
+    }
+   ]
+  },
+  "proton-and-planck": {
+   "n": "08",
+   "own": 5,
+   "items": [
+    {
+     "typed": "5.2×10¹⁹",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "4.4×10⁴",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "1.5×10⁶",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "3.9",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "22.7",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 22.72,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "0.8414",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "1.5",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "planck-black-hole": {
+   "n": "09",
+   "own": 0,
+   "items": []
+  },
+  "energy-gap": {
+   "n": "10",
+   "own": 7,
+   "items": [
+    {
+     "typed": "27",
+     "where": "eli5",
+     "bin": "none"
+    },
+    {
+     "typed": "1.9561×10⁹",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "55",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "11.95",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "13.6",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "hawking-glow": {
+   "n": "11",
+   "own": 5,
+   "items": [
+    {
+     "typed": "1.989×10³⁰",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "2.7255",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 2.7255,
+     "from": "check 13"
+    },
+    {
+     "typed": "0.021",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 0.02055,
+     "from": "this page's own planted fault (weak: only 2 figures)"
+    },
+    {
+     "typed": "2.7",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "fine-structure": {
+   "n": "12",
+   "own": 10,
+   "items": [
+    {
+     "typed": "8.5",
+     "where": "eli5",
+     "bin": "none"
+    },
+    {
+     "typed": "0.085424",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "7.2974×10⁻³",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "548",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 548.14,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "137",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "119",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "cmb-planck-curve": {
+   "n": "13",
+   "own": 7,
+   "items": [
+    {
+     "typed": "58.79",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "1.063",
+     "where": "grown",
+     "bin": "none"
+    },
+    {
+     "typed": "176",
+     "where": "grown",
+     "bin": "shelf",
+     "computed": 176.4,
+     "from": "this page's own planted fault"
+    },
+    {
+     "typed": "2.7255",
+     "where": "check text",
+     "bin": "typed-in-check"
+    },
+    {
+     "typed": "1.9",
+     "where": "check text",
+     "bin": "typed-in-check"
+    }
+   ]
+  },
+  "critic-of-planck": {
+   "n": "14",
+   "own": 2,
+   "items": []
+  }
+ }
+}

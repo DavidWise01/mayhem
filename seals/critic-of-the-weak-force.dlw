@@ -1,0 +1,1 @@
+{"slug": "critic-of-the-weak-force", "seal": "86a768320e7f0e683531bea2a61c343228e13e3a2490c49a0b30aa4aa081bf53", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

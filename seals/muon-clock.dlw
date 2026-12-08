@@ -1,0 +1,1 @@
+{"slug": "muon-clock", "seal": "47afd37bd39e6927ad93526cf1d46990ad4d2b3b01faf685007d0847276b40d5", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

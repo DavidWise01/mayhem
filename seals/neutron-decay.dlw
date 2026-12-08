@@ -1,0 +1,1 @@
+{"slug": "neutron-decay", "seal": "24966b69d1255c75115b839705ac3e2a7d3d98c95071664f4c89c3a0f4284c7e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
