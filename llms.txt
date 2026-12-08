@@ -2941,3 +2941,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-08 · Cellular Warfare XXVIII: quantum computing, form 6 | 1 | 6 + critic (cyan wires of a quantum circuit)
 - in: the qubit and Bloch sphere, Hadamard interference, the exponential state space, Deutsch–Jozsa, Grover search, no-cloning; centre: Shor’s algorithm factoring 15 (simulated: period 4, 3 × 5); out: the threshold theorem, coherence budgets, error pile-up, Grover against AES-128, 2^300 against the atoms, the 2019 supremacy claim (AMBER).
 - 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1174/1171/0, which names its slowest items.
+
+## 2026-12-08 · Cellular Warfare XXIX: superconductivity, form 6 | 1 | 6 + critic (frost-white rings that push the field away)
+- in: Meissner expulsion and the London depth, the BCS gap, the 3.53 ratio, the isotope effect, flux quantisation at h/2e, the critical field; centre: the AC Josephson effect and the volt standard; out: SQUIDs, MRI magnets, magnetic levitation, the cuprates above liquid nitrogen, hydrides under pressure, room-temperature claims (AMBER).
+- 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, the cumulative ledger 1188/1187/0; every planted fault probed against measured data.

@@ -1,0 +1,1 @@
+{"slug": "mri-superconducting-magnet", "seal": "7533e0365d3574f2051d641e4aee487b8e182d1364929f8c6c7cc3ffb13176af", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

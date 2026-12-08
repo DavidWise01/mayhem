@@ -1,0 +1,1 @@
+{"slug": "critic-of-superconductivity", "seal": "155af047fcf56e1c4a7f2724d02d08d3619e1b2ecfcdd59d0904b521ccf240fe", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

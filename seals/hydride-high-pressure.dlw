@@ -1,0 +1,1 @@
+{"slug": "hydride-high-pressure", "seal": "81f2a38c385e85a7f37a08c19544c84759130c60b3bb0ac50d19e23f0c7ace79", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

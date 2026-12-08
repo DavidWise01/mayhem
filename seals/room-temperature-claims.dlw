@@ -1,0 +1,1 @@
+{"slug": "room-temperature-claims", "seal": "44ce13466d1879775cd0d91faab5925e1c980ca6e6e668336b28c77514e249bb", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
