@@ -1,0 +1,1 @@
+{"slug": "dirac-g-equals-two", "seal": "4cf66eb0ee5af74a7eb3a8b66ad95a23fe2df5da418f6d187f46f5e1a3485345", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

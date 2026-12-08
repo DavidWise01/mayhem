@@ -1,0 +1,1 @@
+{"slug": "muon-g-minus-2-final", "seal": "6fd1ddc636ce8d59712d9ee30fb95054672df054820ee7cb5712c19c567d19fe", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

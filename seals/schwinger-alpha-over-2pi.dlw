@@ -1,0 +1,1 @@
+{"slug": "schwinger-alpha-over-2pi", "seal": "a661703ffb38c1a3461544db58ce3ee3b18cfd07cc76716f2643dcca196cf5e1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

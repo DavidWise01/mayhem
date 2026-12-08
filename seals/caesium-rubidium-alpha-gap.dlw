@@ -1,0 +1,1 @@
+{"slug": "caesium-rubidium-alpha-gap", "seal": "82e104b48e5cb8990fcf4145baca445061303c456d71e1c4e7e4ccdc3149fbe2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "proton-radius-muonic", "seal": "4b0b5d9a9411a7b3d28c65c290d2027d37b708476d5d9e17c04daa687256254d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "alpha-from-rydberg", "seal": "5ac15173f8eeb983dbd17d7b2c1626ca8afd72f30fc6ce0db82e98684429ee66", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

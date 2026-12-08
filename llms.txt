@@ -2959,3 +2959,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-08 · Cellular Warfare XXXII: are the constants constant, form 6 | 1 | 6 + critic (a fine-structure constant held still across two billion years)
 - in: Dirac’s large numbers, α in hydrogen, the Oklo natural reactor, atomic-clock limits on α drift, lunar laser ranging and G, primordial helium; centre: α as a pure number; out: α at recombination (Planck), the many-multiplet method, ESPRESSO, the Hoyle state, the thorium-229 nuclear transition, the quasar α dipole (AMBER).
 - 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, the cumulative ledger 1230/1235/0; every planted fault probed against measured data.
+
+## 2026-12-08 · Cellular Warfare XXXIII: the electron’s magnetism, form 6 | 1 | 6 + critic (thirteen digits of one tiny magnet)
+- in: Dirac’s g = 2, Kusch and Foley’s anomaly, Schwinger’s α/2π, the QED series to fourth order, the one-electron Penning trap, g/2 to 0.13 ppt; centre: α from g − 2, caesium recoil and rubidium recoil; out: the Lamb shift, the muon g − 2 final result, the proton radius, atom-recoil interferometry, α from the Rydberg constant, the caesium–rubidium gap (AMBER).
+- 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, the cumulative ledger; every planted fault probed against measured data.
