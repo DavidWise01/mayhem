@@ -1,0 +1,1 @@
+{"slug": "annihilation-light", "seal": "db8a7827a40eb37a7c6a126326af165d56600879f58532864216a7ab0a911950", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "fine-structure-split", "seal": "973a0a0363ee12bd7e1abe8f8d39facd9e4a100db8da6e61318c90126c9df9b0", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

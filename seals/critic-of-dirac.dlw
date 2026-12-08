@@ -1,0 +1,1 @@
+{"slug": "critic-of-dirac", "seal": "4561b123fd0309623ebbab83ee06d85f1c95bb8ee57bd025798715a2ad7ba114", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

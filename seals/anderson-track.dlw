@@ -1,0 +1,1 @@
+{"slug": "anderson-track", "seal": "5ff21b1cc6ba3e92bc8b09c0a447c05705571634d6e582c2a866b0872fb4cfe4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

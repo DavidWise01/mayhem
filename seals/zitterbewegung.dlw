@@ -1,0 +1,1 @@
+{"slug": "zitterbewegung", "seal": "6eb74ec3ff3d42d34e7feff1c284e1dfcd7855577b571552dcee88e93e76561b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
