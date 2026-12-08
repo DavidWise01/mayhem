@@ -1,0 +1,1 @@
+{"slug": "hydrogen-21cm", "seal": "1973b2ced10bbd6ba4eacba6dfae0e3970fa86e630a3967bf2bfcbb476cb2f67", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "muon-pair", "seal": "cb81c19e156366639ef6966462bd56d5549af39d6c3a798a4ad14ae0f44850ca", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

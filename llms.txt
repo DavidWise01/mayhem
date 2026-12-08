@@ -2887,3 +2887,8 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 - in: gamma matrices, Pauli matrices, g = 2 and the anomalous moment, hydrogen fine structure, Zitterbewegung, pair production; centre: the 4x4 Dirac Hamiltonian, H^2 = E^2 and tr H = 0, two spins and two signs; out: Anderson positron, 511 keV annihilation and PET, antihydrogen 1S-2S, the Dirac monopole, the baryon asymmetry, graphene.
 - 14: a critic of all 13 (10 LIT, 3 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 992/966/0. Every number on the shelf comes from code (numguard gate).
 - the Schrodinger centre page gains an orbital picker: 1s to 3d in 3D with node surfaces.
+
+## 2026-12-08 · Cellular Warfare XVI: quantum electrodynamics, form 6 | 1 | 6 + critic (Feynman diagrams in 3D)
+- in: the fine-structure constant, photon exchange giving Coulomb, Thomson scattering, the Compton shift, e+e- to mu+mu-, the classical electron radius; centre: the electron anomalous magnetic moment to five loops vs experiment (0.2 ppb); out: alpha from g-2 vs atom recoil, the 21 cm hyperfine line, positronium decay, running alpha, the Schwinger critical field, the gamma-ray horizon.
+- 14: a critic of all 13 (11 LIT, 2 AMBER, 0 DEAD; blurb generated from its own output), a blind colony rejected, and the cumulative ledger 1006/982/0.
+- the Schrodinger shelf gains a number trace on every page: each hand-typed number, its kind, and the value recomputed in code.

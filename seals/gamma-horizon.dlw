@@ -1,0 +1,1 @@
+{"slug": "gamma-horizon", "seal": "a51b7ecf40b33793a5a27a534bcb2e5348b1539c632710f63cdb92e6204bf3a4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

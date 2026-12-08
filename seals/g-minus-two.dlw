@@ -1,0 +1,1 @@
+{"slug": "g-minus-two", "seal": "3e97cd2b1713c04707972dea3988f76c95cdb6b760ffb1882e359aa2bf207728", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
