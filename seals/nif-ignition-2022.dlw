@@ -1,0 +1,1 @@
+{"slug": "nif-ignition-2022", "seal": "b9f1280faa30d1e20c33843279b0b7942ac3ec29d00f9b9332ec90df74166c23", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

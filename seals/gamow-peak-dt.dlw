@@ -1,0 +1,1 @@
+{"slug": "gamow-peak-dt", "seal": "8b61700d2641a9094b629c53eee7c4d6a32cf4299d62180ed3c6311c5e10ecda", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

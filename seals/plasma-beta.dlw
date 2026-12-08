@@ -1,0 +1,1 @@
+{"slug": "plasma-beta", "seal": "9aea9e3d2b1a3d26fa28653d1609cfbf821d0bff03ab836ccdee0fecabbeaaf6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

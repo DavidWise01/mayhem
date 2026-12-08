@@ -1,0 +1,1 @@
+{"slug": "tritium-breeding", "seal": "51cf88135e08585a3377afa085bd5fbea4aaf46506320d5b0f49beb3ff39af88", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

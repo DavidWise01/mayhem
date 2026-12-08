@@ -1,0 +1,1 @@
+{"slug": "under-a-gram", "seal": "2cd07c2f48d4bff0a965a31b102139ed7b979d4697eb699a9c1bbf525b9579f9", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

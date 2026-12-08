@@ -1,0 +1,1 @@
+{"slug": "critic-of-fusion", "seal": "ff222be34ea023f53d10e27346e612eb51d5ab98bbc5cff02d76bf9ab832e419", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
