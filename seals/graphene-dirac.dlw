@@ -1,0 +1,1 @@
+{"slug": "graphene-dirac", "seal": "c0968894f7162692d3e1b453a3e2938adf51d14802ab0211a7fa3c50563cb792", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

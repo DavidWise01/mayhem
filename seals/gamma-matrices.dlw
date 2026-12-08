@@ -1,0 +1,1 @@
+{"slug": "gamma-matrices", "seal": "52c60ca4830477fc385108030937a4ef85c1a09fb3b95cd5c5bb9e702715b3b5", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

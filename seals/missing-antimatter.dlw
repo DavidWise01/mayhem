@@ -1,0 +1,1 @@
+{"slug": "missing-antimatter", "seal": "e6514c97528aab2ef3d4f1c6860dc6d716a80eab4c534919f809d34712da53b9", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "antihydrogen-line", "seal": "3e7fd56d86b2dc6f6c0a3fe3e556935d5d74e03562067e8a8310deb46212f199", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

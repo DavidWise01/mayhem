@@ -2882,3 +2882,8 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 - in: particle in a box solved by shooting, unitary time evolution (Crank-Nicolson), the harmonic oscillator solved, the Balmer H-alpha line, hydrogen 1s solved from the Coulomb potential, radial nodes; centre: the hydrogen 1s cloud, peak at a0 and mean 1.5 a0; out: probability inside a0, quantum dots, muonic hydrogen, positronium, Rydberg atoms, the helium variational bound.
 - 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD; three false claims rejected incl. the electron on a circular track), a blind colony rejected, and the cumulative ledger 978/951/0.
 - the hub now opens with a shelf index: a jump list to every Cellular Warfare shelf.
+
+## 2026-12-08 · Cellular Warfare XV: the Dirac equation, form 6 | 1 | 6 + critic (antimatter red and blue)
+- in: gamma matrices, Pauli matrices, g = 2 and the anomalous moment, hydrogen fine structure, Zitterbewegung, pair production; centre: the 4x4 Dirac Hamiltonian, H^2 = E^2 and tr H = 0, two spins and two signs; out: Anderson positron, 511 keV annihilation and PET, antihydrogen 1S-2S, the Dirac monopole, the baryon asymmetry, graphene.
+- 14: a critic of all 13 (10 LIT, 3 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 992/966/0. Every number on the shelf comes from code (numguard gate).
+- the Schrodinger centre page gains an orbital picker: 1s to 3d in 3D with node surfaces.

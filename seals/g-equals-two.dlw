@@ -1,0 +1,1 @@
+{"slug": "g-equals-two", "seal": "7abbebb8dfee2285efaea80c653fe2010aba9ba656c8db13a5f1ceb02f179831", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

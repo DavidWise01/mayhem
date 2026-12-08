@@ -1,0 +1,1 @@
+{"slug": "spin-from-matrices", "seal": "e66ed9256a4845384d00cc98bfa8ccb2d8d5122529bc48fd77872ccbe6867286", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
