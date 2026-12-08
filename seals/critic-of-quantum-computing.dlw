@@ -1,0 +1,1 @@
+{"slug": "critic-of-quantum-computing", "seal": "8a5861e229a9821e6d08eaa3a8a3669c7b799a134f7d3283bec98ed0d0bab5e8", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

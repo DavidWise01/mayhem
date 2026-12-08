@@ -1,0 +1,1 @@
+{"slug": "shor-factors-fifteen", "seal": "884dabbc3397093ff62717eae864c07361e3a62db238153156404eea161c4fa3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

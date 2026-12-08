@@ -1,0 +1,1 @@
+{"slug": "grover-against-aes", "seal": "24fe4c1b4a6f511b2700518538e6b1b25eeac03d776ca1d5f16e6ccf9e1b5123", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

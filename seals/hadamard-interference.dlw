@@ -1,0 +1,1 @@
+{"slug": "hadamard-interference", "seal": "c00826d92688483f49f7cc4f335fdf5c48c7189913ec6d2d6fdc60b0a088d922", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

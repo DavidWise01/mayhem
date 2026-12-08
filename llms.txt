@@ -2937,3 +2937,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-08 · Cellular Warfare XXVII: quantum entanglement and Bell's theorem, form 6 | 1 | 6 + critic (teal and pink threads of an entangled pair)
 - in: the classical CHSH bound by enumeration, the singlet correlation, the four angles, the Tsirelson bound by search, photon polariser pairs, no-signalling; centre: the violation (2 against 2√2, visibility above 1/√2); out: Aspect 1982, Delft 2015, the light-time window, teleportation, the BB84 error threshold, the PR box (AMBER).
 - 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1160/1155/0, which now names its slowest items.
+
+## 2026-12-08 · Cellular Warfare XXVIII: quantum computing, form 6 | 1 | 6 + critic (cyan wires of a quantum circuit)
+- in: the qubit and Bloch sphere, Hadamard interference, the exponential state space, Deutsch–Jozsa, Grover search, no-cloning; centre: Shor’s algorithm factoring 15 (simulated: period 4, 3 × 5); out: the threshold theorem, coherence budgets, error pile-up, Grover against AES-128, 2^300 against the atoms, the 2019 supremacy claim (AMBER).
+- 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1174/1171/0, which names its slowest items.

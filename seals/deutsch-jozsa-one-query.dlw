@@ -1,0 +1,1 @@
+{"slug": "deutsch-jozsa-one-query", "seal": "30f6199af242bd146e286b641c4bf81e96456525a42d893c7d8d8f8548df3732", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

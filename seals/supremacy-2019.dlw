@@ -1,0 +1,1 @@
+{"slug": "supremacy-2019", "seal": "22b3b1e6caba1a4f232823be2d0f8254e5d8d87956dbc21ca94d39cee1a4964f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

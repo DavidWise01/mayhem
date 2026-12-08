@@ -1,0 +1,1 @@
+{"slug": "hilbert-space-atoms", "seal": "ef93d3d2bef9e4b21a3e00232c5bc6042c660ed5323f5aacf41b313eec6c3a37", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
