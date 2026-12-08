@@ -1,0 +1,1 @@
+{"slug": "qkd-error-threshold", "seal": "0297820364bc4befa23b5c5cd363a35c7794a3995650d693be9f4185c2949e9b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

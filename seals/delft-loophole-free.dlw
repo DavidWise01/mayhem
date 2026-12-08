@@ -1,0 +1,1 @@
+{"slug": "delft-loophole-free", "seal": "4ae0adeb9483539017f333484ab41447e79377d75d8db4be885f21f107ce7c0d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

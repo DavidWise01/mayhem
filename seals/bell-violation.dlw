@@ -1,0 +1,1 @@
+{"slug": "bell-violation", "seal": "07be396844d992637a42ad68e603a7c161d0dc97ace218240184f196468c1466", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

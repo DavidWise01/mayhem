@@ -1,0 +1,1 @@
+{"slug": "chsh-classical-bound", "seal": "7ff7ccffd251a0d4eaf188c1732edcd148dddc5292faed0fdcc6badb3f1ee98c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
