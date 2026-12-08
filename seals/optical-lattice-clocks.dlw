@@ -1,0 +1,1 @@
+{"slug": "optical-lattice-clocks", "seal": "7fe7d0d59e0bc2e5137ffbc277d96b5f253be8e3c558397bfd1e8933c33c16eb", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "le-grand-k", "seal": "9b559d2a6062ad95ed070b899de9adc09d12dd2ca6cac4815669391f5c89d681", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

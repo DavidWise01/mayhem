@@ -1,0 +1,1 @@
+{"slug": "planck-kilogram", "seal": "46c5d5e316ad490d5f56f3050232a18bffdbdd0fcd7e425063fa305600d45932", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
