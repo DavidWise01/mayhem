@@ -1,0 +1,1 @@
+{"slug": "radon-basement", "seal": "e485f1233ad08abf9d7efbd63fa81f6dabc561a505ecc809743d2f2f3f2ffc69", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

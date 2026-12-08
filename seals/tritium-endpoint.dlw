@@ -1,0 +1,1 @@
+{"slug": "tritium-endpoint", "seal": "56ddf4fa0fb6409ffecdac817d4aee668ad706b79ac8db67742803c8a516818e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

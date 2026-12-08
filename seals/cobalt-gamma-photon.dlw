@@ -1,0 +1,1 @@
+{"slug": "cobalt-gamma-photon", "seal": "565e0d009641b9d308af66539c48f7348dca6307e3c11659254a123717996d5b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

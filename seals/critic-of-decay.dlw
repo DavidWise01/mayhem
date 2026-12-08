@@ -1,0 +1,1 @@
+{"slug": "critic-of-decay", "seal": "a19a30470ca5d37d0b9abe3b65c9674d92917969098abde01b651ad0686a1d89", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

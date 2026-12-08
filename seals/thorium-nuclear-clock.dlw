@@ -1,0 +1,1 @@
+{"slug": "thorium-nuclear-clock", "seal": "246db9bcca4c2299ab1aed4b82be2b3789ff1145c6cfaf1ef5b40b375ee8fd97", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

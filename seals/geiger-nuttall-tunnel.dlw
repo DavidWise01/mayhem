@@ -1,0 +1,1 @@
+{"slug": "geiger-nuttall-tunnel", "seal": "548d3e4ebf7faebb080d3c73c7911dd7891487c8a7ed74db4794629dc9883571", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

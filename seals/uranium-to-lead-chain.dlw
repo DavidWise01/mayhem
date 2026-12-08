@@ -1,0 +1,1 @@
+{"slug": "uranium-to-lead-chain", "seal": "2bcf78e92426b2e650146734e1309f4af9a88b9c022963f6029f74f7c15e4d99", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

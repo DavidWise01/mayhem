@@ -1,0 +1,1 @@
+{"slug": "radium-in-pitchblende", "seal": "d6b79684bcc5c822128108489c021a103b765fdb7e61ca972db92e90258c9349", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
