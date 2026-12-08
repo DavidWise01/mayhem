@@ -1,0 +1,1 @@
+{"slug": "top-quark-bare", "seal": "2041956c0c52ecad85d88b952cd63b3a352341d3728d8f5ce743f01262479018", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

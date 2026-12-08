@@ -1,0 +1,1 @@
+{"slug": "quark-gluon-plasma", "seal": "a940ddb820320a4099672e4c674cd3b6c3bfc056351643ad10fa661256242fae", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

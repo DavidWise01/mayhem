@@ -1,0 +1,1 @@
+{"slug": "eight-gluons", "seal": "a82ad0f7be76a0b023b8f4f2e5150a7fe08ab7e96edfc01e443171e8b6561a4c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

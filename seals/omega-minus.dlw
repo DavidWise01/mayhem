@@ -1,0 +1,1 @@
+{"slug": "omega-minus", "seal": "215ec3fd46223c5243c670c3a490d75370bf54751a514d980be921c4b3ae2948", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

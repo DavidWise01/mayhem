@@ -1,0 +1,1 @@
+{"slug": "deuteron-binding", "seal": "10b602f1f8e00e58154b5db21f0aa9e8c1898abb74fb0e3f833d6ef254696394", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

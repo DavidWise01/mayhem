@@ -1,0 +1,1 @@
+{"slug": "nearly-massless-pion", "seal": "9082fc1d4329f7bb924ac892b9d59c578c959b83f7668837a4295c7090b44428", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
