@@ -1,0 +1,1 @@
+{"slug": "moderator-collisions", "seal": "9578740097c107683e44876cce79d2b9ae72523c563d859ac458d03fe91cdb55", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

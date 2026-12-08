@@ -1,0 +1,1 @@
+{"slug": "moderating-ratio", "seal": "1a1ca4207a7f0297359e453907f48dcf731f60f3c60619bd7603bdb4a24d66ed", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

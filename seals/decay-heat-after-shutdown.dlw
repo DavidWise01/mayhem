@@ -1,0 +1,1 @@
+{"slug": "decay-heat-after-shutdown", "seal": "482b2729370e7f8bf9bbf35017f91a146727af79302d41001195134dc2a59d1f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
