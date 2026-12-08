@@ -1,0 +1,1 @@
+{"slug": "qed-series-orders", "seal": "6dc583e42a066678e6aac967d4685539de8132b70f1e698027a439fa3e5dfeb2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

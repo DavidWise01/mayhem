@@ -1,0 +1,1 @@
+{"slug": "atom-recoil-interferometry", "seal": "cba576c9f8fe6353d9373d807669b0cab4b76060b9821c615d3a5f3001175bff", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

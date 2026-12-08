@@ -1,0 +1,1 @@
+{"slug": "kusch-foley-anomaly", "seal": "d203e0af5c55d7b7c803a6a7ee2a4db9f283ea27feedde66a2d98276cf2263bb", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

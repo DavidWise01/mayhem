@@ -1,0 +1,1 @@
+{"slug": "alpha-three-ways", "seal": "2282294c243a77ee5714fe19e0d465bd647399fc173a3895533a65b936a39d3f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

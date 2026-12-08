@@ -1,0 +1,1 @@
+{"slug": "lamb-shift-hydrogen", "seal": "f030c16be3a7982ae128b153145aee761ec805de0f84b51de5361d302394b3f8", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
