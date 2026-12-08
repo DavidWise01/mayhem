@@ -1,0 +1,1 @@
+{"slug": "thomson-scattering", "seal": "7a238af74176955e23f5ee2b32221067da266b047d54cc6bac334152f14d82fd", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

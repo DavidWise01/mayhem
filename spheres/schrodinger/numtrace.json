@@ -1,0 +1,285 @@
+{
+ "stamp": "v0+82 · 2026-12-08",
+ "gate": "numguard.js (per-page)",
+ "items": {
+  "10": [
+   {
+    "typed": "207",
+    "kind": "derived",
+    "what": "muon mass / electron mass",
+    "computed": 206.77,
+    "ok": true
+   },
+   {
+    "typed": "340",
+    "kind": "derived",
+    "what": "muonic radius / proton radius (0.8414 fm)",
+    "computed": 338.4,
+    "ok": true
+   },
+   {
+    "typed": "13.606",
+    "kind": "derived",
+    "what": "hydrogen binding, eV",
+    "computed": 13.60569,
+    "ok": true
+   },
+   {
+    "typed": "0.8418",
+    "kind": "measured input",
+    "what": "proton radius from muonic hydrogen, fm (2010)"
+   },
+   {
+    "typed": "0.8768",
+    "kind": "measured input",
+    "what": "proton radius accepted before 2010, fm"
+   },
+   {
+    "typed": "52.9",
+    "kind": "derived",
+    "what": "Bohr radius, pm",
+    "computed": 52.918,
+    "ok": true
+   },
+   {
+    "typed": "0.285",
+    "kind": "derived",
+    "what": "muonic Bohr radius, pm",
+    "computed": 0.28475,
+    "ok": true
+   }
+  ],
+  "11": [
+   {
+    "typed": "0.125",
+    "kind": "measured input",
+    "what": "para-positronium lifetime, ns"
+   },
+   {
+    "typed": "142",
+    "kind": "measured input",
+    "what": "ortho-positronium lifetime, ns"
+   },
+   {
+    "typed": "1.058",
+    "kind": "derived",
+    "what": "positronium size 2a₀, Å",
+    "computed": 1.05835,
+    "ok": true
+   }
+  ],
+  "12": [
+   {
+    "typed": "100",
+    "kind": "parameter",
+    "what": "the chosen level n"
+   },
+   {
+    "typed": "13.6",
+    "kind": "derived",
+    "what": "hydrogen binding, eV",
+    "computed": 13.606,
+    "ok": true
+   },
+   {
+    "typed": "1.4",
+    "kind": "derived",
+    "what": "binding at n = 100, meV",
+    "computed": 1.361,
+    "ok": true
+   },
+   {
+    "typed": "10,000",
+    "kind": "derived",
+    "what": "n² at n = 100",
+    "computed": 10000,
+    "ok": true
+   },
+   {
+    "typed": "50",
+    "kind": "parameter",
+    "what": "lower end of the Rydberg range used in practice"
+   },
+   {
+    "typed": "5.3",
+    "kind": "derived",
+    "what": "radius at n = 10, nm",
+    "computed": 5.292,
+    "ok": true
+   }
+  ],
+  "13": [
+   {
+    "typed": "27",
+    "kind": "derived",
+    "what": "Z_eff numerator: 2 − 5/16 = 27/16",
+    "computed": 27,
+    "ok": true
+   },
+   {
+    "typed": "16",
+    "kind": "formula coefficient",
+    "what": "denominator of 27/16"
+   },
+   {
+    "typed": "79.00",
+    "kind": "measured input",
+    "what": "helium ground-state energy, eV"
+   },
+   {
+    "typed": "1.9",
+    "kind": "derived",
+    "what": "per cent above the measured value",
+    "computed": 1.918,
+    "ok": true
+   }
+  ],
+  "14": [
+   {
+    "typed": "13",
+    "kind": "count",
+    "what": "pages re-proved"
+   },
+   {
+    "typed": "1.5",
+    "kind": "derived",
+    "what": "mean radius of the 1s cloud, a₀",
+    "computed": 1.5,
+    "ok": true
+   },
+   {
+    "typed": "32",
+    "kind": "derived",
+    "what": "per cent inside a₀",
+    "computed": 32.33,
+    "ok": true
+   }
+  ],
+  "02": [
+   {
+    "typed": "200",
+    "kind": "parameter",
+    "what": "time steps run"
+   },
+   {
+    "typed": "400",
+    "kind": "parameter",
+    "what": "grid points"
+   }
+  ],
+  "04": [
+   {
+    "typed": "13.6",
+    "kind": "derived",
+    "what": "hydrogen ground-state binding (eV) = Hartree/2",
+    "computed": 13.606,
+    "ok": true
+   }
+  ],
+  "05": [
+   {
+    "typed": "30",
+    "kind": "parameter",
+    "what": "outer radius of the shoot, in a₀"
+   },
+   {
+    "typed": "0.7",
+    "kind": "parameter",
+    "what": "energy bracket edge, Hartree"
+   },
+   {
+    "typed": "0.3",
+    "kind": "parameter",
+    "what": "energy bracket edge, Hartree"
+   },
+   {
+    "typed": "0.499990",
+    "kind": "derived",
+    "what": "the solver's 1s energy, in Hartree (sign dropped)",
+    "computed": 0.49998972,
+    "ok": true
+   },
+   {
+    "typed": "2×10⁻⁵",
+    "kind": "derived",
+    "what": "the solver's error as a fraction of 13.605693 eV (the page does not say \"relative\"; read as an absolute error in eV it would be 2.8e-4 eV and would not match)",
+    "computed": 0.00002055,
+    "ok": true
+   }
+  ],
+  "06": [
+   {
+    "typed": "27",
+    "kind": "formula coefficient",
+    "what": "of the 3s radial polynomial 27 − 18r + 2r²"
+   },
+   {
+    "typed": "18",
+    "kind": "formula coefficient",
+    "what": "of the 3s radial polynomial"
+   }
+  ],
+  "07": [
+   {
+    "typed": "52.92",
+    "kind": "derived",
+    "what": "Bohr radius a₀ in pm",
+    "computed": 52.9177,
+    "ok": true
+   },
+   {
+    "typed": "2,400",
+    "kind": "parameter",
+    "what": "points sampled for the cloud"
+   }
+  ],
+  "08": [
+   {
+    "typed": "5×10⁻¹⁵",
+    "kind": "derived",
+    "what": "chance the 1s electron is inside the proton, (4/3)(r_p/a₀)³",
+    "computed": 5.36e-15,
+    "ok": true
+   },
+   {
+    "typed": "21",
+    "kind": "name",
+    "what": "the 21 cm line"
+   },
+   {
+    "typed": "32.3",
+    "kind": "derived",
+    "what": "per cent of the 1s cloud inside a₀, 100(1 − 5e⁻²)",
+    "computed": 32.332,
+    "ok": true
+   }
+  ],
+  "09": [
+   {
+    "typed": "1.74",
+    "kind": "measured input",
+    "what": "CdSe band gap, eV"
+   },
+   {
+    "typed": "10.6",
+    "kind": "measured input",
+    "what": "CdSe dielectric constant"
+   },
+   {
+    "typed": "0.45",
+    "kind": "measured input",
+    "what": "CdSe hole effective mass"
+   },
+   {
+    "typed": "2.1",
+    "kind": "measured input",
+    "what": "observed emission of 4 nm dots, eV (low end)"
+   },
+   {
+    "typed": "2.2",
+    "kind": "measured input",
+    "what": "observed emission of 4 nm dots, eV (high end)"
+   }
+  ]
+ }
+}

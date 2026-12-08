@@ -1,0 +1,1 @@
+{"slug": "schwinger-field", "seal": "232ede824858af665d0a2b2467de3d5dba9e71d005059d5c60b6e690ab9e613d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

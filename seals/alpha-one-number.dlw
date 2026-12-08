@@ -1,0 +1,1 @@
+{"slug": "alpha-one-number", "seal": "62722ce01e34cc0bd86d4bc2b17c63ef23a7e87b2ff71190a2b6aa30f81249bf", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

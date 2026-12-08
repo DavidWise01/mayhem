@@ -1,0 +1,1 @@
+{"slug": "critic-of-qed", "seal": "45a43207eca952051fb6c4f15d1fea9c0856c5a8ad23d6945467d41a32ba15b3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

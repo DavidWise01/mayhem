@@ -1,0 +1,1 @@
+{"slug": "compton-kick", "seal": "72b569c4c78e4e34261af86e2637d2b4231a405b7a7b83cbd9a0ac625d24e3d6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

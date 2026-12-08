@@ -1,0 +1,1 @@
+{"slug": "alpha-two-ways", "seal": "c632b55081fc1ea7d3a81281f023a5261e9a4547db0894ffde1c97e1244003f4", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
