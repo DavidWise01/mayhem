@@ -1,0 +1,1 @@
+{"slug": "majorana-claims", "seal": "2560af6134f6f5c4853067e0b90b2171a26437a18760758c5e8962ba7a294433", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

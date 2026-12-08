@@ -1,0 +1,1 @@
+{"slug": "critic-of-quantum-hall", "seal": "f36a87590fa656693209021e6081a5abd3d7b38e538d0f27dfc72b827879a13e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

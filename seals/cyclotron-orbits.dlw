@@ -1,0 +1,1 @@
+{"slug": "cyclotron-orbits", "seal": "04a1bb7a40256086f64b61c317ba7dd93bce213b8e8b36c2125a279ecd267768", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

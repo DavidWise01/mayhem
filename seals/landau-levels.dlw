@@ -1,0 +1,1 @@
+{"slug": "landau-levels", "seal": "61cf511250940cd406fea57e900ae500e580dd7bfeaa598818f9f928944aacd7", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

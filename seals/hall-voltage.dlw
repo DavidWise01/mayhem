@@ -1,0 +1,1 @@
+{"slug": "hall-voltage", "seal": "49938868fecf982e0e7458bb83a9de8ff3b430ea9db377490327c7d2070d2c6d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "chern-number", "seal": "e047935f7f3469104347a875df3ac4f5e95e89e398599ee910ada5f47bdc9cc5", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
