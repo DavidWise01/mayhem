@@ -1,0 +1,1 @@
+{"slug": "primordial-helium", "seal": "46ab4a0779bc297e0e8c1265b7c1d8664e1bd5626fc3c2899d605c2f003e4ec7", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

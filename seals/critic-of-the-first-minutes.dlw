@@ -1,0 +1,1 @@
+{"slug": "critic-of-the-first-minutes", "seal": "1ff902412f5129311903d305f9894ada70a082d91ef5fe9b016893e226b07113", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

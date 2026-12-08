@@ -2921,3 +2921,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-08 · Cellular Warfare XXIII: the stars, form 6 | 1 | 6 + critic (amber shells of a burning star, each paying less)
 - in: the solar Gamow peak, pp against CNO, the mass–lifetime law, the Eddington limit, the beryllium-8 gap, the Hoyle state; centre: the onion (hydrogen is 81.0% of a star's fusion energy); out: the Chandrasekhar mass, core collapse, neutron-star density, pulsar spin, SN 1987A's neutrinos, the r-process (AMBER). Pages in spheres/starlife.
 - 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1104/1091/0. Built under all four gates.
+
+## 2026-12-08 · Cellular Warfare XXIV: the first three minutes, form 6 | 1 | 6 + critic (ember-red glow of the first three minutes)
+- in: photons per baryon, the time–temperature clock, neutron freeze-out, the deuterium bottleneck, neutron decay while waiting, why it stops at helium; centre: the primordial helium fraction (Y = 0.2347 against 0.245 measured); out: recombination, the CMB peak today, the cosmic neutrino sea, atoms as 15.6% of matter, counting neutrino families, the lithium problem (AMBER).
+- 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1118/1107/0. Built under all four gates by one generator.

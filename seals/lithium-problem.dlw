@@ -1,0 +1,1 @@
+{"slug": "lithium-problem", "seal": "6e173d04c698c27fa3331329901291af5b23238bded8d62fb797dc2b8f2f2b3f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

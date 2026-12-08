@@ -1,0 +1,1 @@
+{"slug": "why-it-stops-at-helium", "seal": "862d93789b8cb24a8e7edb77c783fc0ea68a8bc3b1a1827f6002d5a3e4c7a31e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

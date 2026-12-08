@@ -1,0 +1,1 @@
+{"slug": "cosmic-neutrino-sea", "seal": "b4e1b9870c74fb43ae565f4b9757f158d9ac96e2940a44d30c6ccbd182805afd", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
