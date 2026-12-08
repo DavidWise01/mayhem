@@ -1,0 +1,1 @@
+{"slug": "hoyle-state-carbon", "seal": "e931d65aaeabc09da669ed1ebea3d8e6ba53bdeaa41d9f74f1482ecdfa32d151", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "critic-of-the-constants", "seal": "f5830f6251c5491ecbe1c00af5b22572bc55c4b4edf5ba922307abc986153a1a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

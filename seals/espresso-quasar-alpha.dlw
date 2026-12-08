@@ -1,0 +1,1 @@
+{"slug": "espresso-quasar-alpha", "seal": "a3b69d027752579178843269f1fb70428d17cd2aa872d449eeff3e7fe63add13", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

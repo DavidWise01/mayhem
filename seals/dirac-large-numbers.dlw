@@ -1,0 +1,1 @@
+{"slug": "dirac-large-numbers", "seal": "aeb9a498768d06f92f5b145f7c9bcfc94a682f4a474d489b1d37412447e4d8a8", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

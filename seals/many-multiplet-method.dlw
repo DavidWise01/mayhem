@@ -1,0 +1,1 @@
+{"slug": "many-multiplet-method", "seal": "0cdfaa7e6c3fdf516d4c01a213e2c4128e30e6eeb7edfec9751a2a4f51e309da", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "atomic-clock-alpha-drift", "seal": "cb760cfa760a3b09a58aeb748e65635cb77d59b88b3a55f21c972af3dd1091f3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

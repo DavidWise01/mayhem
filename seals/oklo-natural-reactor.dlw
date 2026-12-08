@@ -1,0 +1,1 @@
+{"slug": "oklo-natural-reactor", "seal": "c0f2e20fc37a25c72ec92ea6cde8a2281d51bc84d70d52134c3d9d46e6b95019", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

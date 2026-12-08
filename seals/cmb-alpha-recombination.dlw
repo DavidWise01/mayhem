@@ -1,0 +1,1 @@
+{"slug": "cmb-alpha-recombination", "seal": "79489bde567d87e5f8d9f3a470312963c1575275a3df38151e104c834dd742e1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
