@@ -1,0 +1,1 @@
+{"slug": "binding-formula", "seal": "bf3b45fab58d60c0356d8f7626f41c67109c099a8ea67ab727cbc677c718f610", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

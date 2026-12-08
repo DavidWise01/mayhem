@@ -1,0 +1,1 @@
+{"slug": "coulomb-wall", "seal": "03b000fb81e465b2837d28d626f2cfa430df583c4f5b6381c6ca41cb82897f2b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

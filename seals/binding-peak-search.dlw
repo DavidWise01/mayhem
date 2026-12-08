@@ -1,0 +1,1 @@
+{"slug": "binding-peak-search", "seal": "4c6c96668ad4d26355998f530d2e177c6bbce17b60967cb8b439aa1b59245a87", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
