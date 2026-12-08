@@ -1,0 +1,1 @@
+{"slug": "dt-reactivity", "seal": "7ebbefe177de102ad0f65d7d8cac46a8b0fb057bbf8d76dfec72039d39677f71", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

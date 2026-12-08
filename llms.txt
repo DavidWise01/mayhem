@@ -2913,3 +2913,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-08 · Cellular Warfare XXI: the fission reactor, form 6 | 1 | 6 + critic (neutron chains held to the pace of the late ones)
 - in: eta for natural uranium, moderation by collisions, moderating ratios, enrichment, the prompt period, the six delayed-neutron groups; centre: the inhour equation (55.0 s against 0.100 s); out: a year of fuel against coal, decay heat after shutdown, the xenon pit, past one dollar (AMBER), Cherenkov light, reactor antineutrinos. Scope: control and safety only.
 - 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1076/1059/0. Built under all three gates.
+
+## 2026-12-08 · Cellular Warfare XXII: fusion energy, form 6 | 1 | 6 + critic (violet plasma rings climbing to the Lawson floor)
+- in: the Gamow peak, the D–T reactivity, the bremsstrahlung floor, the Larmor orbit, plasma beta, the neutron energy share; centre: the Lawson triple product (2.79×10²¹ keV·s/m³ at 13.5 keV); out: NIF ignition, ITER's burning plasma, tritium breeding, under a gram of fuel, the Sun's core against a reactor, proton–boron (AMBER).
+- 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, and the cumulative ledger 1090/1075/0. Built under all three gates.

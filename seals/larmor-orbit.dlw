@@ -1,0 +1,1 @@
+{"slug": "larmor-orbit", "seal": "2dcfd3870c569a5af2e9cd10e39549850e048f21a546a6894207a35f016742f0", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
