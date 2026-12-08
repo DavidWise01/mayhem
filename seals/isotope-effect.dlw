@@ -1,0 +1,1 @@
+{"slug": "isotope-effect", "seal": "5c42b11ca07f76b2b6ccd20ffe444dabd4b5e44468216e1e8e4ca675ea483389", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

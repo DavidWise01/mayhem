@@ -1,0 +1,1 @@
+{"slug": "cuprate-liquid-nitrogen", "seal": "ae603f6cbc76dd0415beb6f8f479b579009bcca7c52d4cd0f77b77c29875ce14", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

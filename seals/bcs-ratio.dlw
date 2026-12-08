@@ -1,0 +1,1 @@
+{"slug": "bcs-ratio", "seal": "90ccdb91d43f15e99a6f5c5773c6061a54a1149f65b7175f56b49a352c1b2444", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
