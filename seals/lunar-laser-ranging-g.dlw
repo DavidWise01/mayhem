@@ -1,0 +1,1 @@
+{"slug": "lunar-laser-ranging-g", "seal": "39b1e96d37e0c730b5af13dc1e9ef81d6a2b67e7a8388282c2c751a9f1424934", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
