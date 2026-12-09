@@ -1,0 +1,1 @@
+{"slug": "lz-xenon-silence", "seal": "b7122bacf99c973ba5a61bf01812be38d4ecacbde8867fcdc04d0813299c8519", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

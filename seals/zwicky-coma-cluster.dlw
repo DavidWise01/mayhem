@@ -1,0 +1,1 @@
+{"slug": "zwicky-coma-cluster", "seal": "33f16809d42f28ada3a6a9ee6b78ee0c7187abe2fe33f581032a51b69046b6f0", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

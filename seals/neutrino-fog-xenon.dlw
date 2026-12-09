@@ -1,0 +1,1 @@
+{"slug": "neutrino-fog-xenon", "seal": "1df600890d273e2ce623f5cb9c3e1d801151359b3a25a4b2af73d5d6f01f360c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

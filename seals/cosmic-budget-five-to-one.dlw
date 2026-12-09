@@ -1,0 +1,1 @@
+{"slug": "cosmic-budget-five-to-one", "seal": "a69d9704c4614bd0894698517d3e9767e8ea1926dbb40e5dc12012ceebbf65a2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
