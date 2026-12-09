@@ -1,0 +1,1 @@
+{"slug": "red-sprites-1989", "seal": "da2dbea3a72b56d5f1c0264bee915c11ae9a5f7856434f4f25e4dab0234e4d48", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

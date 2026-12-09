@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A baseball in one particle.</title>
+<style>
+body{margin:0;background:#d9d2c0;display:flex;justify-content:center;padding:30px 12px;font-family:Georgia,"Times New Roman",serif;color:#1a1a1a}
+.ad{max-width:760px;background:#f4eedd;padding:40px 46px 30px;box-shadow:0 0 0 1px #1a1a1a,0 18px 50px rgba(0,0,0,.35)}
+.kicker{font:700 12px/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#6a2a1a;text-align:center}
+h1{font:900 64px/0.95 "Bodoni 72",Didot,Georgia,serif;margin:14px 0 6px;text-align:center;letter-spacing:-.02em}
+h1 em{font-style:italic;color:#6a2a1a}
+canvas{display:block;width:100%;height:330px;margin:20px 0;background:#0c0404}
+.cols{columns:2;column-gap:30px;font-size:15px;line-height:1.6;text-align:justify}
+.cols p{margin:0 0 12px}
+.cols p:first-child::first-letter{float:left;font:900 54px/0.8 "Bodoni 72",Didot,Georgia,serif;padding:6px 6px 0 0;color:#6a2a1a}
+.eli5{border:2px solid #1a1a1a;padding:12px 16px;margin:18px 0;background:#fffaf0;font-size:16px;line-height:1.55}
+.eli5 b{font:700 12px "Helvetica Neue",Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#6a2a1a;display:block;margin-bottom:4px}
+.foot{display:flex;justify-content:space-between;align-items:end;border-top:2px solid #1a1a1a;margin-top:18px;padding-top:12px;font:700 11px "Helvetica Neue",Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.stamp{border:3px solid #2a7a3a;color:#2a7a3a;padding:4px 10px;transform:rotate(-4deg)}
+.stamp.a{border-color:#b07a1a;color:#b07a1a;margin-left:8px}
+.orn{font:italic 11px Georgia,serif;color:#777;text-align:center;margin-top:10px}
+</style></head><body><div class="ad">
+<div class="kicker">Cellular Warfare · Shelf Thirty-Nine</div>
+<h1>It hits the sky every second.<br><em>Nobody knows who threw it.</em></h1>
+<canvas id="c"></canvas>
+<div class="cols">
+<p>In 1912 an Austrian physicist went up in a hydrogen balloon with an electroscope in his lap. Past five kilometres the needle climbed. Whatever was charging the air was not coming from the ground. It was falling from space.</p>
+<p>Some of what falls should never arrive. Muons born fifteen kilometres up live two millionths of a second. They reach your kitchen anyway, because at that speed their clocks run twenty times slow. Einstein, delivered daily.</p>
+<p>The centrepiece is a net the size of a county: sixteen hundred tanks of water on the Argentine plain. It caught enough of the giants to say where they come from. Not here. From other galaxies.</p>
+<p>And because we are honest men, page thirteen is stamped AMBER. In 1991 one particle arrived carrying the energy of a pitched baseball. In 2021 another came out of an empty patch of sky. We have built nothing that comes within two hundred times of either. We cannot yet say what did.</p>
+</div>
+<div class="eli5"><b>Like you’re five</b>Tiny particles from space hit the top of the air all the time. When a big one hits, it breaks the air apart into a huge shower of smaller particles, billions of them, raining down over a whole town. One particle once carried as much energy as a thrown baseball! Scientists built a giant net of water tanks to catch the showers, and found the biggest ones come from other galaxies. What throws them so hard, nobody knows yet. This advert is for fourteen pages about the particles from the sky.</div>
+<div class="foot"><span>Mayhem · Keeper Eris · 1328 re-proved · 1347 faults · 0 unresolved</span><span><span class="stamp">12 LIT</span><span class="stamp a">1 AMBER</span></span></div>
+<div class="orn">ornament: where each shower lands and how it branches are seeded at runtime</div>
+</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d');let W,H;function rs(){W=c.width=c.clientWidth*devicePixelRatio;H=c.height=c.clientHeight*devicePixelRatio;}rs();addEventListener('resize',rs);
+const R=Math.random; let S=[];
+function shower(){ const x=W*(.2+.6*R()), segs=[]; let p=[[x,H*.08,Math.PI/2+(R()-.5)*.4]]; for(let l=0;l<7;l++){ const n=[]; for(const [a,b,t] of p) for(const s of [-1,1]){ const t1=t+s*(.1+.2*R())/(1+l*.3), L=H*.12/(1+l*.4); const a1=a+Math.cos(t1)*L, b1=b+Math.sin(t1)*L; segs.push([a,b,a1,b1,l]); n.push([a1,b1,t1]); } p=n; } return {segs,t:0}; }
+function f(){ const d=devicePixelRatio; g.fillStyle='rgba(12,4,4,.25)'; g.fillRect(0,0,W,H); if(!S.length||S[S.length-1].t>1.4) S.push(shower()); if(S.length>3) S.shift();
+ for(const s of S){ s.t+=.01; const lv=s.t*7; for(const [a,b,a1,b1,l] of s.segs) if(l<lv){ g.strokeStyle=l%2?'#ff7a5a':'#ffd27a'; g.lineWidth=Math.max(1,4/(1+l))*d; g.beginPath(); g.moveTo(a,b); g.lineTo(a1,b1); g.stroke(); } }
+ g.fillStyle='#ece2c8'; g.fillRect(0,H*.86,W,3*d);
+ g.fillStyle='#f4eedd'; g.font=(15*d)+'px Georgia'; g.textAlign='center'; g.fillText('3.2×10²⁰ eV = 51.3 joules, in one particle',W*.5,H*.95);
+ requestAnimationFrame(f);} f();
+</script></body></html>

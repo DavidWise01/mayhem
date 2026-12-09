@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Helium: Light Enough to Leave",
+  "slug": "helium-lift-and-leak",
+  "path": "spheres/noble/helium-lift-and-leak.html",
+  "blurb": "Z = 2 · a cubic metre of air weighs 1.204 kg and of helium 0.166 kg, so each cubic metre lifts 1.038 kg and a 30 cm balloon 15 g. Stable and inert, but not eternal in our air: at the top of the atmosphere its fast atoms escape Earth.",
+  "seal": "809397580a2c9654cd4652f83331d9276d84f29fb92e4f3c071f006cf480301c",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Neon: When a Tube Lights",
+  "slug": "neon-paschen-glow",
+  "path": "spheres/noble/neon-paschen-glow.html",
+  "blurb": "Z = 10 · a gas tube lights when each electron avalanche can free a new electron at the far end. Paschen's law with neon-like constants bottoms out at 314 V where pressure × gap = 3.14 Torr·cm, exactly where the formula says; the red light is the 640.2 nm line, 1.937 eV photons.",
+  "seal": "537582f1bee3ec81c830ba67a049e5abf6a79d1a169b435104b9916e09abc546",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Argon: The Clock Inside Rocks",
+  "slug": "argon-potassium-clock",
+  "path": "spheres/noble/argon-potassium-clock.html",
+  "blurb": "Z = 18 · potassium-40 decays (half-life 1.25 billion years) 10.5% of the time into argon-40, which stays trapped in the rock. A rock formed 1.000 billion years ago now holds 0.0776 argon-40 per potassium-40, and the potassium-argon formula gives back 1.000000 billion years.",
+  "seal": "7884a5d152c23d415bce5b373472783e7379fe7c0017941e796858bc08ad8e6a",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Krypton: When a Colour Was the Metre",
+  "slug": "krypton-metre",
+  "path": "spheres/noble/krypton-metre.html",
+  "blurb": "Z = 36 · from 1960 to 1983 the metre was 1,650,763.73 wavelengths of an orange-red line of krypton-86, so that line is exactly 605.7802 nm; since 1983 the metre is the distance light travels in 1/299,792,458 s, and krypton's line is a measurement again.",
+  "seal": "a6f6f6fc29c801874472865ed6e2ad7257fcd84a5eb0eba718d96d3fc3ea9ff8",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Xenon: The Gentlest Rocket",
+  "slug": "xenon-ion-engine",
+  "path": "spheres/noble/xenon-ion-engine.html",
+  "blurb": "Z = 54 · a xenon ion pushed through 1,500 volts leaves at 47.0 km/s, ten times a chemical rocket's exhaust (specific impulse 4,788 s); but a kilowatt of beam power gives only 42.6 mN of thrust, the weight of a few sheets of paper.",
+  "seal": "a75bbdf3ee5eccfd87b2ed5231e587bf3577c47401c08c3edb71eff6adf5ee79",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Radon: The Noble Gas That Dies",
+  "slug": "radon-equilibrium",
+  "path": "spheres/noble/radon-equilibrium.html",
+  "blurb": "Z = 86 · not eternal: radon-222 decays with a half-life of 3.82 days, but radium-226 (1,600 years) keeps making it. In a sealed jar the radon's activity climbs to 50% of the radium's in one half-life and 99.6% in 30 days: secular equilibrium.",
+  "seal": "46643a617500ef09e17d3501e4e6ee745587aa002fffdb09e7198fa7d4b6ac69",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "Oganesson: The Shell That 118 Closes",
+  "slug": "oganesson-shells",
+  "path": "spheres/noble/oganesson-shells.html",
+  "blurb": "Z = 118 · filling orbitals in Madelung's order (lowest n + l first) closes a p-shell after 2, 10, 18, 36, 54, 86, 118 electrons: exactly helium, neon, argon, krypton, xenon, radon and oganesson. But at 118 relativity smears the shells, and the last noble gas may not be noble.",
+  "seal": "2881c1670adb4fce34ec40c792481dc1654db71b5c38de81d929c9b1e84f7087",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Hydrogen: The 21-Centimetre Whisper",
+  "slug": "hydrogen-21-cm",
+  "path": "spheres/noble/hydrogen-21-cm.html",
+  "blurb": "Z = 1, one before helium · the electron's and proton's tiny magnets can point together or apart; the gap gives a radio line at 1421.2 MHz from the formula (measured 1420.406), 21.1 cm long: the line that maps the hydrogen of the whole galaxy.",
+  "seal": "4a602e2ad6a02e781f40270c315bf4671e6ca7dc773b34a4c9f007502fd8e9b1",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Fluorine: One Electron Short",
+  "slug": "fluorine-electronegativity",
+  "path": "spheres/noble/fluorine-electronegativity.html",
+  "blurb": "Z = 9, one before neon · Pauling's electronegativity from bond energies: Δχ = √(D(H–F) − ½[D(H–H) + D(F–F)]) in eV = √2.82, so χ(F) = 2.20 + 1.68 = 3.88 (tabulated 3.98, the highest of any element).",
+  "seal": "df04bb7e8b16fd7d35b2bc77e6ce7fba27a59931eb4b426bf237337c1d6d6d74",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Chlorine: The 9 : 6 : 1 Fingerprint",
+  "slug": "chlorine-nine-six-one",
+  "path": "spheres/noble/chlorine-nine-six-one.html",
+  "blurb": "Z = 17, one before argon · 75.76% chlorine-35 and 24.24% chlorine-37 average to 35.453; a Cl₂ molecule picks two atoms at random, so a mass spectrometer sees peaks at 70, 72, 74 in the ratio 9.8 : 6.3 : 1, the 9 : 6 : 1 fingerprint.",
+  "seal": "1e54218e193c51eb79ced6b57fe3ba90ec27e0bb2483b2436e2ed94faec1c12b",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Bromine: A Liquid That Breathes",
+  "slug": "bromine-red-vapour",
+  "path": "spheres/noble/bromine-red-vapour.html",
+  "blurb": "Z = 35, one before krypton, one of only two elements liquid at room temperature · from its boiling point (58.8 °C) and heat of vaporisation (29.96 kJ/mol), Clausius–Clapeyron gives a vapour pressure at 25 °C of 0.292 atm (about 30 kPa): an open bottle fills with red-brown fumes.",
+  "seal": "a21adfc53ed685b3b5014e69ef98d8c15b16015eabf2a698a277861383024649",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Iodine-131: Two Clocks at Once",
+  "slug": "iodine-131-two-clocks",
+  "path": "spheres/noble/iodine-131-two-clocks.html",
+  "blurb": "Z = 53, one before xenon · iodine-131 (half-life 8.03 days) treats the thyroid, which also clears iodine biologically (about 80 days). The removals add as rates, 1/T = 1/8.03 + 1/80, so the dose halves every 7.29 days and 5.8% remains after a month.",
+  "seal": "b16b732d5b2ec93dc9b000ea937c6b0d2802baf97abcc2385de22d4d8f3b235a",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Astatine: Less Than a Gram on Earth",
+  "slug": "astatine-rarest",
+  "path": "spheres/noble/astatine-rarest.html",
+  "blurb": "Z = 85, one before radon, the rarest natural element · astatine-218 (half-life 1.5 s) comes from a 0.02% side-branch of the uranium-238 chain; at steady state, with the crust's uranium (approximate, AMBER), the entire crust holds well under a gram at any moment.",
+  "seal": "e8dd86846b2a3d0ee93adcfdfb30a502e34c09befcc4697407ec5c85077ef6da",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "Argon Condenses by Itself, and the Ledger",
+  "slug": "argon-condenses",
+  "path": "spheres/noble/argon-condenses.html",
+  "blurb": "80 argon-like atoms in a flat box, each pair pulling gently at a distance and pushing hard up close, cooled slowly from a hot gas: 54% gather into one droplet with no one telling them where. With the pull switched off (control) the largest group is 16%. Then a blind colony, and the ledger.",
+  "seal": "d9a61700aaa2abb6f85659774ec33612745d810ecfa9f467ab1dd7ca51eee780",
+  "claim": "LIT"
+ }
+]

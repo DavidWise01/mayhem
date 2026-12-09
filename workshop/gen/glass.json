@@ -1,0 +1,137 @@
+[
+ {
+  "n": "α",
+  "name": "The Kalman Filter",
+  "slug": "kalman-filter",
+  "path": "spheres/glass/kalman-filter.html",
+  "blurb": "Track something moving from noisy readings by blending each new reading with a prediction, weighted by how much you trust each. The filter even knows its own error, and the page checks that it is right.",
+  "seal": "9e3eeb4eb6d4ea478c32b1dd70752b2c41b5f8c368c0cfe64a86a0eb7635a9d4",
+  "claim": "LIT"
+ },
+ {
+  "n": "β",
+  "name": "The Perceptron",
+  "slug": "perceptron",
+  "path": "spheres/glass/perceptron.html",
+  "blurb": "The first learning machine: nudge a line whenever it misclassifies a point. If any straight line can separate the two kinds, it finds one in a bounded number of nudges; for XOR, it never can.",
+  "seal": "6f943c15c360e56a63b0ad06d10163d4d401829e7b99c5e51bf203a0b3992efe",
+  "claim": "LIT"
+ },
+ {
+  "n": "γ",
+  "name": "The k-Means Glazier",
+  "slug": "k-means",
+  "path": "spheres/glass/k-means.html",
+  "blurb": "Drop four centres among scattered points; give each point to its nearest centre; move each centre to the middle of its points; repeat. The total spread can only fall, and the four hidden groups appear.",
+  "seal": "3ee45c337c570acceb1cd344c2783baee8a8d7fef9fc628e0328310c71c24d8c",
+  "claim": "LIT"
+ },
+ {
+  "n": "δ",
+  "name": "PageRank",
+  "slug": "pagerank",
+  "path": "spheres/glass/pagerank.html",
+  "blurb": "A surfer clicks random links, and now and then jumps to a random page. How often they land on each page is its rank. Following the surfer and solving the equations directly give the same answer.",
+  "seal": "cbb361bae232daf19cd2a9afd7ee74022c707897b43d807e7ce1309dd8f7ae56",
+  "claim": "LIT"
+ },
+ {
+  "n": "ε",
+  "name": "Wallis's Product",
+  "slug": "wallis-product",
+  "path": "spheres/glass/wallis-product.html",
+  "blurb": "Multiply 2/1 · 2/3 · 4/3 · 4/5 · 6/5 · 6/7 and on forever, and the product creeps up to π/2. A product of plain fractions hides the circle's number.",
+  "seal": "61a65b3ed1ea8e09138ec110feaebc05fc7319dad2ef506b463588ca216c917b",
+  "claim": "LIT"
+ },
+ {
+  "n": "ζ",
+  "name": "The Bell Numbers",
+  "slug": "bell-numbers",
+  "path": "spheres/glass/bell-numbers.html",
+  "blurb": "How many ways can n people split into groups? 1, 2, 5, 15, 52, 203 … The page lists every split for up to ten people and matches Peirce's simple triangle of sums.",
+  "seal": "50c0879315957a81ab6e6f532a1a83182623f6441325aa3d2f6a359a0635e1fa",
+  "claim": "LIT"
+ },
+ {
+  "n": "η",
+  "name": "The de Bruijn Ring",
+  "slug": "de-bruijn",
+  "path": "spheres/glass/de-bruijn.html",
+  "blurb": "A ring of 16 bits in which every 4-bit pattern appears exactly once as you slide a window round: the shortest possible way to show them all. Built here up to 14 bits per word.",
+  "seal": "b70c3b3d1e0c31395a6acbb7129251340eccbac96e4e2827dda536d77069b9a5",
+  "claim": "LIT"
+ },
+ {
+  "n": "θ",
+  "name": "Stirling's Formula",
+  "slug": "stirling-formula",
+  "path": "spheres/glass/stirling-formula.html",
+  "blurb": "n! grows ferociously, yet √(2πn)(n/e)ⁿ tracks it with an error of only about 1/(12n): under 1% already at 10! and 0.05% at 170!.",
+  "seal": "6340954f60c758d125a2373bb5e53909d98a92e1ed7d5c2327546ce883b412a4",
+  "claim": "LIT"
+ },
+ {
+  "n": "ι",
+  "name": "The Partition Numbers",
+  "slug": "partition-numbers",
+  "path": "spheres/glass/partition-numbers.html",
+  "blurb": "In how many ways can 100 be written as a sum of whole numbers? 190,569,292. Euler's pentagonal trick gets it in a few steps, and Ramanujan saw that p(5k + 4) is always a multiple of 5.",
+  "seal": "5c35cbebfe97371a9029ba9f67e3da5e0e421732740c9215c9f710daf6ef7056",
+  "claim": "LIT"
+ },
+ {
+  "n": "κ",
+  "name": "The Salesman's Tour",
+  "slug": "salesman-tour",
+  "path": "spheres/glass/salesman-tour.html",
+  "blurb": "Visit nine cities and come home by the shortest road. The page tries all 20,160 tours to find the best, and shows that simply uncrossing crossed roads (2-opt) finds it every time.",
+  "seal": "ce57f492ffa1e9f9d017dcedc6234bb7e4b3682d7bec29e4bf682b1a770e966b",
+  "claim": "LIT"
+ },
+ {
+  "n": "λ",
+  "name": "Gradient Descent in Jacobi Space",
+  "slug": "gradient-descent",
+  "path": "spheres/glass/gradient-descent.html",
+  "blurb": "Roll downhill on a tilted bowl by steps proportional to the slope. In the bowl's own principal axes the zigzag is plain: each axis shrinks on its own, and the slowest sets the pace, (κ − 1)/(κ + 1) per step.",
+  "seal": "1d48d7c8c46e5cf1d1adb19bf9d6571fbdc87c355b8d13ea68458b62565a6887",
+  "claim": "LIT"
+ },
+ {
+  "n": "μ",
+  "name": "The Kelly Criterion",
+  "slug": "kelly-criterion",
+  "path": "spheres/glass/kelly-criterion.html",
+  "blurb": "A coin that wins 60% at even money: bet 20% of your pot each time and it grows fastest. Bet less and you grow slowly; bet twice that and you shrink, even though every single bet favours you.",
+  "seal": "dd2d52c3f22f8fea200f0d97d23f60226f6015b4f98f855c9b6e39c8a28edca2",
+  "claim": "LIT"
+ },
+ {
+  "n": "ν",
+  "name": "The Satisfiability Cliff",
+  "slug": "sat-transition",
+  "path": "spheres/glass/sat-transition.html",
+  "blurb": "Random logic puzzles: 20 switches, rules that each name three switches. With 3 rules per switch almost every puzzle can be solved; with 6, almost none. The cliff sits near 4.26.",
+  "seal": "149abbf7ed26182254f01fd3016e5c2fbba846d2b2fa72cc3a84eac8f8a08805",
+  "claim": "LIT"
+ },
+ {
+  "n": "ξ",
+  "name": "The Magic Hexagon",
+  "slug": "magic-hexagon",
+  "path": "spheres/glass/magic-hexagon.html",
+  "blurb": "Place 1 to 19 in a hexagon of 19 cells so all fifteen straight lines add to 38. There is exactly one way, up to turning and flipping, and no magic hexagon of any other size exists.",
+  "seal": "3b763b2b3f4683b0cdd664324b847283fd8bd1c7cfb75313eb0fea26f2028d3d",
+  "claim": "LIT"
+ },
+ {
+  "n": "ο",
+  "name": "The Vicsek Flock",
+  "slug": "the-vicsek-flock",
+  "path": "spheres/glass/the-vicsek-flock.html",
+  "blurb": "The fifteenth light gathers the other fourteen: each re-proved, three hundred birds that each copy their neighbours' heading and fall into one flock with no leader, and a blind colony posing as emergent, rejected.",
+  "seal": "884063cd5ce81cf429d6e0f019f5b20daffa2b273302fdced197b1e8a0fca999",
+  "claim": "LIT"
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Four Coloured Lines",
+  "slug": "balmer-h-alpha",
+  "path": "spheres/hydrogen/balmer-h-alpha.html",
+  "blurb": "Balmer (1885) found hydrogen’s visible lines fit one rule, 1/λ = R(1/2² − 1/n²); for n = 3 it gives 656.470 nm in vacuum, the red H-alpha line that colours glowing nebulae.",
+  "seal": "5841df0944bfbe48907be268bbf60aab714350d53d9dedfff3bd4898bffd82ba",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "The Ladder Inside the Atom",
+  "slug": "bohr-hydrogen-ladder",
+  "path": "spheres/hydrogen/bohr-hydrogen-ladder.html",
+  "blurb": "Bohr (1913): the electron sits on orbits of fixed energy −hcR/n²; with the proton’s finite mass (the reduced mass) the ionisation energy is 13.59829 eV, against 13.5984 eV measured.",
+  "seal": "00929dc39ecd3ae74adf776e6719de65c7877301c621051873755f9fd76916d8",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "The Heavier Twin",
+  "slug": "hydrogen-deuterium-shift",
+  "path": "spheres/hydrogen/hydrogen-deuterium-shift.html",
+  "blurb": "The heavier deuteron drags the electron less, so deuterium’s 1S–2S line sits higher by 0.75cR∞(μ_D − μ_H) = 671.0070 GHz on the reduced masses alone, against 670.994334606 GHz measured (2010); the 12.7 MHz left over is the deuteron’s size and structure.",
+  "seal": "b761b847d724af800309481c3a661bc40ca4f9f59fa519a171bcbbe7876e4d2d",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Adding Einstein",
+  "slug": "dirac-hydrogen-levels",
+  "path": "spheres/hydrogen/dirac-hydrogen-levels.html",
+  "blurb": "Bohr with the reduced mass misses the measured 1S–2S frequency by 22.99 GHz; Dirac’s relativistic levels close it to -7.102 GHz.",
+  "seal": "5b1c4a0ee2b83454e8098ac82a05d9b96f2866bea722d46b8f0cc1769f417635",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "The Last Big Nudge",
+  "slug": "lamb-shift-1s",
+  "path": "spheres/hydrogen/lamb-shift-1s.html",
+  "blurb": "Quantum electrodynamics lifts the 1S level by about 8172.742 MHz (the proton’s size contributes 1.1062 MHz of it); taking 7/8 of the 1S shift off Dirac’s line leaves 48.7 MHz, about 2.0e-8 of the line, for recoil and higher-order terms.",
+  "seal": "468d511bde581a0804ac5425215aa1e413a54c8a35facbad7bce924ee289ac36",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Fifteen Digits",
+  "slug": "two-photon-1s-2s",
+  "path": "spheres/hydrogen/two-photon-1s-2s.html",
+  "blurb": "Two photons at 243.135 nm, fired from opposite sides, drive 1S–2S together: their first-order Doppler shifts (2.468 GHz at 300 m/s) cancel, leaving the second-order shift, 1.235 kHz; even at 5.8 K hydrogen’s mean speed is 349 m/s; Parthey et al. (2011): 2466061413187035 ± 10 Hz, 4.06e-15 relative.",
+  "seal": "2732a41b6e92ebae983c6d2bb9762dac79224e4a64c644f1e5bb9ca434fbff07",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: One Line, Two Unknowns",
+  "slug": "rydberg-and-proton-radius",
+  "path": "spheres/hydrogen/rydberg-and-proton-radius.html",
+  "blurb": "One line, two unknowns: every hydrogen frequency depends on the Rydberg constant and on the proton’s size; between the two disputed radii the 1S Lamb shift moves by 98.5 kHz, shifting the inferred cR∞ by 114.9 kHz, 3.492e-11 relative, 8612 times the 1S–2S line’s own uncertainty; so a second line is needed, and the second lines are where the trouble was.",
+  "seal": "08a477bc60aae5042b003ddd4abc43c26de7a01f848b007f85b91d896d47dfe2",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "The Shrinking Proton",
+  "slug": "proton-radius-puzzle",
+  "path": "spheres/hydrogen/proton-radius-puzzle.html",
+  "blurb": "Muonic hydrogen (2010, 2013) gave 0.84087 ± 0.00039 fm; the value from hydrogen spectroscopy and electron scattering was 0.8775 ± 0.0051 fm, 7.16 standard deviations away: the proton-radius puzzle.",
+  "seal": "37e3c2d66ead64a5005ac8af31fd7219440243f90a3378b2e368c5d22b39d5cb",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "The Puzzle Mostly Settles",
+  "slug": "proton-radius-settling",
+  "path": "spheres/hydrogen/proton-radius-settling.html",
+  "blurb": "Newer electronic-hydrogen measurements moved toward the muonic value; the 2026 2S–nS result, 0.8433 ± 0.0031 fm, sits 0.78σ from muonic hydrogen and agrees with CODATA 2022.",
+  "seal": "b050368be02ce47787887ab044b2e857225924e5cc42b320bd5368913be14122",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "The Mirror Atom",
+  "slug": "antihydrogen-1s-2s",
+  "path": "spheres/hydrogen/antihydrogen-1s-2s.html",
+  "blurb": "Antihydrogen, an antiproton with a positron, trapped at CERN, shows the same 1S–2S line as hydrogen to 2 parts in 10¹² (ALPHA, 2018): within 4.93 kHz of 2466 THz, as CPT symmetry requires.",
+  "seal": "cabde5db4c46426fdbbb8f4d2ecf1d31c499cdd81703bdf76be348eef2d99479",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "The Galaxy’s Radio Glow",
+  "slug": "hydrogen-21cm-line",
+  "path": "spheres/hydrogen/hydrogen-21cm-line.html",
+  "blurb": "The electron’s and proton’s spins flip between aligned and opposed at 1420405751.768 Hz, a wavelength of 21.106 cm; hydrogen masers run on it, and radio telescopes map the galaxy’s cold hydrogen with it.",
+  "seal": "7c0fdbd0b4204169c53aef81c6b860dfc0dd7bea680b01312aa1169956e901ae",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "The Mirror’s Radio Note",
+  "slug": "antihydrogen-hyperfine",
+  "path": "spheres/hydrogen/antihydrogen-hyperfine.html",
+  "blurb": "ALPHA measured antihydrogen’s ground-state hyperfine splitting to 4 parts per million (2026), 5.68 kHz, matching hydrogen’s; hydrogen’s is known to 7 parts in 10¹³, 5.71e+6 times finer: room for antimatter to catch up.",
+  "seal": "6d4018a27c7053648355fa3918e43f005f9916466095b3f02741ca2a2a63aba8",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "One Line Still Disagrees",
+  "slug": "hydrogen-2s-8d-tension",
+  "path": "spheres/hydrogen/hydrogen-2s-8d-tension.html",
+  "blurb": "Not every line agrees: the 2S–8D measurement (2022) gave 0.8584 ± 0.0051 fm, 3.43σ from muonic hydrogen and 2.53σ from the same group’s 2026 2S–nS value; whether the cause is an experimental effect or something in the theory is open (AMBER).",
+  "seal": "d64b7fa3843e45ef88a402c34e5f2f73efa0c8ec16032c97c36c00fa14977d7e",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-hydrogen",
+  "path": "spheres/hydrogen/critic-of-hydrogen.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 12 LIT, 1 AMBER, 0 DEAD; strongest: why one line cannot fix two unknowns; weakest: the 2S–8D tension; of five claims it accepts 2 and rejects 3: \"Bohr gets 15 digits\" (off by 9.32e-6), \"the proton is 0.8775 fm\" (11.7σ from the muonic value at today’s precision), and \"every line agrees\" (2S–8D, 2.53σ); then a blind colony is rejected, and the ledger of every shelf runs below.",
+  "seal": "5dfd8610cf4c724ae3b6e29e54ff592e759f3d5b08175a03b888959fc3c3e1b3",
+  "claim": "LIT"
+ }
+]

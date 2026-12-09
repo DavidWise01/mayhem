@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "The Mandelbrot Set",
+  "slug": "the-mandelbrot-set",
+  "path": "spheres/together/the-mandelbrot-set.html",
+  "blurb": "{{ STATE ; mathea, geometria }}: take z → z² + c, start at 0, and keep the c whose orbit never runs away. One line of algebra draws the most complicated shape in mathematics; its area is about 1.5066.",
+  "seal": "253507f7296a0474545c2d363ef36f94ca5c387c3f7c5ac190cd842f1884b543",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "The Copies Within",
+  "slug": "the-copies-within",
+  "path": "spheres/together/the-copies-within.html",
+  "blurb": "Along the real axis the Mandelbrot set is a string of bulbs, each a smaller copy of the last, shrinking by the same factor every time: Feigenbaum's δ = 4.6692. The same number turns up in dripping taps and heart rhythms. As above, so below, inside one shape.",
+  "seal": "d846435777c38d02eea973109591f3f604f5569b381d1f1e4db3ab732de6d06a",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Julia Sets",
+  "slug": "julia-sets",
+  "path": "spheres/together/julia-sets.html",
+  "blurb": "Fix c and colour the starting points z whose orbits stay bounded: a Julia set. If c is inside the Mandelbrot set the shape is one solid piece; outside, it shatters into dust of zero area. The Mandelbrot set is the map of which Julia sets hold together.",
+  "seal": "a3415dcada794397da569d454d8792503ff5d69d07fca2ad96e222bcde735d37",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "The Josephson Staircase",
+  "slug": "the-josephson-staircase",
+  "path": "spheres/together/the-josephson-staircase.html",
+  "blurb": "A Josephson junction, two superconductors with a thin barrier, behaves like a driven pendulum. Shine microwaves on it and its voltage locks onto exact steps of hf/2e, wide plateaus in current: the basis of the world's voltage standard. Between them, finer steps make a devil's staircase, self-similar again.",
+  "seal": "2e97224792a00e1c5468aa9007c2db75d026e194f59198a94c2843271d1f92f4",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "The Temperature of Space",
+  "slug": "the-temperature-of-space",
+  "path": "spheres/together/the-temperature-of-space.html",
+  "blurb": "[[ SPACE ; cosmea, quanta ]]: space is light at 2.7255 K, 1.6 billion photons for every particle of matter. Saha's equation with that ratio says hydrogen first held its electrons at about 3,760 K, redshift 1,380: the moment space turned transparent. Kelvin's scale, written across the cosmos.",
+  "seal": "fc9f16af41b3e33bfbbaf16a7769a15d38830b9f2c00f1a3f65468bf9c6d2237",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "The Jacobi Integral",
+  "slug": "the-jacobi-integral",
+  "path": "spheres/together/the-jacobi-integral.html",
+  "blurb": "In a frame turning with the Earth and the Moon, a spacecraft's energy isn't kept, but one combination of position, speed and spin is: Jacobi's integral. It fixes where a craft can never go and marks five balance points, where space telescopes park.",
+  "seal": "79ea9958600e89c9b9190d52e9f97810b550e14c18e96d3bc59192bc057930b6",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "Jacobi Space",
+  "slug": "jacobi-space",
+  "path": "spheres/together/jacobi-space.html",
+  "blurb": "A tilted cloud of stars hides its shape in a muddle of cross-terms. Turn the coordinates by Jacobi's rotations, each one zeroing a pair of cross-terms, until only the diagonal is left: the cloud's true axes, 3 : 1.5 : 0.5, read straight off. In Jacobi space the shape speaks plainly.",
+  "seal": "a89731100f44ad8d1001bebd2a7b15be85d5525b795b61defdbc7ec35f79faa3",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Where −1 Equals +1",
+  "slug": "where-minus-one-equals-plus-one",
+  "path": "spheres/together/where-minus-one-equals-plus-one.html",
+  "blurb": "Casimir's vacuum pulls two mirrors together; blackbody light at temperature T pushes on a wall. The two are equal when the gap times the temperature is 1.5068 mm·K, for any gap. The −1 and the +1 of the last two batches are one quantum field, counted once between walls and once as heat.",
+  "seal": "f8f76d58612b2c3915a65ef7f2ae41b8d68a5ff084b440b85f374840691163a3",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Mercury’s Perihelion",
+  "slug": "mercurys-perihelion",
+  "path": "spheres/together/mercurys-perihelion.html",
+  "blurb": "(( GALACTIC ; universal, percepta )): Mercury's orbit slowly turns, 43 arcseconds a century more than all the other planets' pulls explain. Einstein's 1915 theory adds one term to Newton's orbit equation, and the orbit turns by exactly that.",
+  "seal": "9d4e80e1b755035fa7adb1bd8de8cafcba1532c4f666af011aea2f3b5c876efc",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Hawking Against the Sky",
+  "slug": "hawking-against-the-sky",
+  "path": "spheres/together/hawking-against-the-sky.html",
+  "blurb": "Hawking showed black holes glow, colder the heavier: a solar-mass hole at 6 × 10⁻⁸ K, colder than the 2.7 K sky, so it still grows. Only one lighter than about two-thirds of the Moon is hotter than the sky and shrinking. Its entropy grows with its horizon's area, not its volume.",
+  "seal": "484014f8067f1712be489bdff38df4f64b3ae331961e51d62ecaf019f1a169fb",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Einstein–Podolsky–Rosen, and Bell",
+  "slug": "einstein-podolsky-rosen-and-bell",
+  "path": "spheres/together/einstein-podolsky-rosen-and-bell.html",
+  "blurb": "In 1935 Einstein, Podolsky and Rosen argued that entangled pairs must carry hidden instructions. Bell showed any such instructions cap a certain correlation sum at 2; quantum mechanics gives 2√2. Simulated here, 2.823 against 2.001: perception of one particle settles the other.",
+  "seal": "e913b13e95dececd09da30a86e237f73cb0a6b8fdd1ec6d8fee9beae5fc468c7",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "The Einstein–Rosen Bridge",
+  "slug": "the-einstein-rosen-bridge",
+  "path": "spheres/together/the-einstein-rosen-bridge.html",
+  "blurb": "Around a black hole, space is stretched: walking out from the horizon covers more distance than the radius changes. As a surface, that geometry is Flamm's paraboloid; mirrored below the throat it is the bridge Einstein and Rosen described in 1935, a wormhole that pinches shut faster than light can cross.",
+  "seal": "2c599026963af1da3b3b843e9be7beee6fdc140aaef79d42f60bb77dded23afa",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "All of Them Together",
+  "slug": "all-of-them-together",
+  "path": "spheres/together/all-of-them-together.html",
+  "blurb": "{{ [[ (( )) ]] }}: Einstein's c and G, the quantum's ħ and Kelvin's k make one set of units, and in them every crossover these batches found is a plain number: 0.6580 where Casimir equals heat, 1.2655 for Wien's peak, 0.4299 where heat takes over from Casimir, 1/8π for a black hole's temperature times its mass.",
+  "seal": "a10b7644f76235541f936a68166e66b50b028e4695cf30739d801f879ba3450c",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Sandpile, and the Ledger",
+  "slug": "the-sandpile",
+  "path": "spheres/together/the-sandpile.html",
+  "blurb": "Drop grains one at a time; any site holding four passes one to each neighbour. Nobody tunes anything, yet the pile settles at the edge of collapse and its avalanches follow one power law over three decades: small and huge by the same rule, self-similar, as above so below. A pile that cannot pass grains on never makes an avalanche. Then a blind colony is rejected, and the ledger of every batch, added together.",
+  "seal": "3e75fb5e9372a337024bca76fdc8387b4a63d544bd035c513216e04a4d079e1f",
+  "claim": "LIT"
+ }
+]

@@ -1,0 +1,19 @@
+{
+ "HEAD": "<!-- ===================================================================================================\n     v0+101 · 2026-12-09 · CELLULAR WARFARE XXXV, ANTIMATTER (appended; nothing above edited). From the pasted fix list, item 34.4. Form 6 | 1 | 6 + critic. Folder spheres/antimatter.\n     in: Dirac pair threshold 1.021998 MeV; Anderson 1932 track 63 -> 23 MeV/c (a proton would carry 281.9 keV); 2 x 510.99895 keV back to back; positronium 6.8028 eV; antiproton threshold 6 m_p c^2 = 5629.6 MeV (Bevatron 6.2 GeV, 1955); BASE q/m equal to 16 ppt;\n     centre: E = 2mc^2, 1 g + 1 g = 1.7975e14 J = 42.96 kt; fission converts 0.091%;\n     out: PET dx = c dt/2 = 7.49 cm per 500 ps; ALPHA-g (0.75 +- 0.13 +- 0.16) g, 1.21 sigma from 1 g, 8.49 sigma from -1 g; eta 6.12e-10 (CMB) vs 6.143e-10 (BBN), 0.12 sigma; Sakharov + kaon |eps| 2.228e-3; T2K+NOvA 2025 delta_CP NO interval includes 0; why matter won (AMBER);\n     Fix 34.1: probe scan adds 30 factors 1 +- 10^-k (hydrogen advisories 3 -> 0). Fix 34.2: ghost check samples 2 s and counts requestAnimationFrame frames. Fix 34.3: build_shelf.sh --pages-only, gated by a ledger stamp over every lib and test.\n     =================================================================================================== -->\n",
+ "LLMS": "\\n## 2026-12-09 · Cellular Warfare XXXV: antimatter, form 6 | 1 | 6 + critic (a billion and one)\\n- in: Dirac’s two answers, Anderson’s positron, two photons of 511 keV, positronium, the antiproton, twins to 16 ppt; centre: E = 2mc², all of the mass; out: PET, antimatter falls down, the baryon-to-photon ratio, Sakharov and kaon CP violation, neutrino CP, why matter won (AMBER).\\n- 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, the cumulative ledger; every probe reads a declared measurement.\\n",
+ "ARIA": "Cellular Warfare XXXV: antimatter, six in, all of the mass turned to light at the centre, six out, plus a critic of all thirteen and the ledger",
+ "H2": "Cellular Warfare XXXV · Antimatter",
+ "SUB": "{{ 6 × 1 × 6 }} + 1 critic · a billion and one",
+ "ELI5": "Every particle has a mirror twin with the opposite charge: antimatter. When a particle meets its twin, both vanish in a flash of light. Six pages lead in: an equation with two answers, a track that bent the wrong way, two flashes flying apart, a tiny atom that eats itself, a giant machine built to make the antiproton, and twins weighed equal to sixteen parts in a trillion. The middle page shows why antimatter is the strongest fuel there is: all of the mass becomes energy. Six pages lead out: antimatter in hospital scanners, antimatter falling down not up, the one extra particle of matter per billion that became everything, the recipe for making it, the neutrino hunt, and the big unanswered question, why matter won, marked AMBER. Then a grumpy judge checks all thirteen.",
+ "DATEU": "2026_12_09",
+ "PREV": "hydrogen",
+ "PREV2": "gminus2",
+ "PREV3": "constancy",
+ "BG": "#f4eef8",
+ "LINE": "#5a2a6a",
+ "INK": "#0a0612",
+ "GLOW": "rgba(255,122,208,.18)",
+ "SHADOW": "rgba(90,42,106,.35)",
+ "FOLDER": "antimatter",
+ "ROMAN": "XXXV"
+}

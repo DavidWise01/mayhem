@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Sums Under a Curve",
+  "slug": "sums-under-a-curve",
+  "path": "spheres/riemann/sums-under-a-curve.html",
+  "blurb": "Riemann defined the area under a curve as the limit of sums of thin strips. Take each strip's height at its left edge and doubling the strips halves the error; take it at the middle and the error quarters.",
+  "seal": "7330fdc2368d466adb058d340d4de559da1839824f001524c5eadd9854fc3850",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "The Rearrangement Theorem",
+  "slug": "the-rearrangement-theorem",
+  "path": "spheres/riemann/the-rearrangement-theorem.html",
+  "blurb": "1 − ½ + ⅓ − ¼ + … adds to ln 2. Shuffle the same terms, using each exactly once, and it can add to π, or to −1, or to anything at all. Riemann proved it in 1853.",
+  "seal": "f19494d0276879ae51ffb9ef5b72b53186d65b70931c6611f0d2e8030f188368",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "ζ(2) and ζ(4)",
+  "slug": "zeta-of-two",
+  "path": "spheres/riemann/zeta-of-two.html",
+  "blurb": "Add 1 + 1/4 + 1/9 + 1/16 + … , the reciprocals of the squares, and you get π²/6. Add the fourth powers and you get π⁴/90. Riemann's ζ function begins here, as these sums.",
+  "seal": "05bd3f2e462636cbcb8ac298ee891156cb9d6e697563b48070d4c201b4fe9568",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "The Euler Product",
+  "slug": "the-euler-product",
+  "path": "spheres/riemann/the-euler-product.html",
+  "blurb": "Because every whole number factors into primes in exactly one way, a sum over all numbers equals a product over primes. Multiply 1/(1 − 1/p²) over the primes below a million and π²/6 appears again.",
+  "seal": "346cae27819f1d6d1b091ab4856c579378b3824916b81369c7e9df801c1a1e46",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "The Zeros on the Critical Line",
+  "slug": "the-zeros-on-the-critical-line",
+  "path": "spheres/riemann/the-zeros-on-the-critical-line.html",
+  "blurb": "Along the line Re s = ½ the zeta function can be turned into a real wave, Hardy's Z(t). Every time the wave crosses zero, ζ has a zero. Up to height 50 there are 10, the first at 14.134725. Riemann guessed they all lie on this line.",
+  "seal": "d0c527436a5df32fb16124989e79351f725dd6ba66b8f4a09211d67cff277f98",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Counting Primes",
+  "slug": "counting-primes",
+  "path": "spheres/riemann/counting-primes.html",
+  "blurb": "There are 78,498 primes below a million. Gauss's x/ln x misses by 6,116; the logarithmic integral by 130; Riemann's R(x), which corrects for prime powers, by 29.",
+  "seal": "29a2fc2bf516867c6a4649c3b484a50f6ce11d76040096e7a849d96c6672b8e5",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Cauchy–Riemann Equations",
+  "slug": "the-cauchy-riemann-equations",
+  "path": "spheres/riemann/the-cauchy-riemann-equations.html",
+  "blurb": "A function of a complex number has a derivative only if its real and imaginary parts are locked together: u_x = v_y and u_y = −v_x. For z² + eᶻ they hold to 3 × 10⁻¹⁰; for the mirror image z̄ they fail outright.",
+  "seal": "d07e3b9e449655a027a2c89d7e7e519b095c134c002861bc8fe92ac225fc4f37",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "The Riemann Sphere",
+  "slug": "the-riemann-sphere",
+  "path": "spheres/riemann/the-riemann-sphere.html",
+  "blurb": "Wrap the complex plane around a ball by drawing lines from the north pole: every circle on the ball lands on the plane as a perfect circle, and infinity becomes just the north pole. Projecting from the centre instead bends circles into ellipses.",
+  "seal": "00e92a982abd48959edcc1d8007bcd02b0d2c68939280f393728779e18066870",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Curvature from Inside",
+  "slug": "curvature-from-inside",
+  "path": "spheres/riemann/curvature-from-inside.html",
+  "blurb": "Carry an arrow round a circle on a ball, never turning it, and it comes home turned: by exactly the enclosed area times the curvature. Riemann's idea, in 1854, was to measure curvature from inside a space, without any outside.",
+  "seal": "de17c55cdcf52cd4c418eca06e49fed2ce41b7c5b5ac55952f6acd5aad1633b1",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "The Surface of √z",
+  "slug": "the-surface-of-root-z",
+  "path": "spheres/riemann/the-surface-of-root-z.html",
+  "blurb": "Follow √z as z goes once round 0 and you come back with −√z: you have crossed to another sheet. It takes two trips to return; the cube root takes three. Riemann glued the sheets into one surface on which the function is single-valued.",
+  "seal": "d55cbecc905fd2f0121351dce0cc1d1cc8861e7fe4cf22db0711ca196270071b",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "The Riemann Problem",
+  "slug": "the-riemann-problem",
+  "path": "spheres/riemann/the-riemann-problem.html",
+  "blurb": "Start a flow with one value on the left and another on the right: what happens? Fast behind slow makes a sharp shock that moves at the average speed; slow behind fast spreads into a smooth fan. Every modern shock-capturing code solves this problem at every cell edge.",
+  "seal": "24e0a89799a53eafd518b4773e01b3873a9f556f05913630525b22414ed96e9d",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "The Riemann–Lebesgue Lemma",
+  "slug": "the-riemann-lebesgue-lemma",
+  "path": "spheres/riemann/the-riemann-lebesgue-lemma.html",
+  "blurb": "Multiply a smooth curve by a faster and faster wave and integrate: the ups and downs cancel, and the integral fades like 1/n. High frequencies average away; it is why Fourier series of smooth functions settle down.",
+  "seal": "d786ea6c887c8c568b2e49073b6ccc4f061c8198b1c76df597df17d0c36e4841",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Explicit Formula",
+  "slug": "the-explicit-formula",
+  "path": "spheres/riemann/the-explicit-formula.html",
+  "blurb": "Riemann's 1859 paper rebuilt the prime count from the zeros of ζ: each zero adds a wave, and together they draw the staircase of the primes. With 108 zeros the rebuilt staircase sits on the true one to 0.06; without them it misses by 0.7.",
+  "seal": "172af220fe71f699f5975a83f62dfab06d52982bb22ecfef338e38d3965b6b1f",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Zeros Repel, and the Ledger",
+  "slug": "the-zeros-repel",
+  "path": "spheres/riemann/the-zeros-repel.html",
+  "blurb": "The fourteenth canvas answers the other thirteen: the zeros of ζ, which nobody placed, keep their distance from one another like the energy levels of a quantum system, almost never crowding together, while the same number of random points often do. Then a blind colony is rejected, and the ledger of every earlier batch.",
+  "seal": "49afc25e8bc4bbfba4fbb6ee35c1b849233b146541b55d44d08c3c9ba88d73ba",
+  "claim": "LIT"
+ }
+]

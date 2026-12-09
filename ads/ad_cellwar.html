@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advertisement · Cellular Warfare, three to move</title>
+<style>
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#1d7a4a,#0c4a30 55%,#c98a1a);display:flex;align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;color:#2a1a0e}
+.ad{width:min(760px,94vw);margin:5vh 0;background:#f3dca0;background-image:repeating-linear-gradient(0deg,rgba(140,100,40,.10) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,rgba(140,100,40,.08) 0 1px,transparent 1px 8px);border:4px solid #b5321a;box-shadow:0 0 0 6px #d9a21b,0 0 0 10px #2a1a0e,0 30px 70px rgba(0,0,0,.45);padding:38px 46px 30px}
+.kick{font:700 12px Arial,Helvetica,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#b5321a;text-align:center}
+h1{font:700 clamp(30px,6vw,54px)/1.04 Georgia,serif;text-align:center;margin:.25em 0 .2em;letter-spacing:-.01em}
+h1 i{color:#b5321a}
+canvas{display:block;width:100%;aspect-ratio:2/1;margin:14px 0 8px;border:3px solid #2a1a0e;background:#e7b07c}
+.cols{columns:2;column-gap:30px;font-size:16px;line-height:1.55;text-align:justify}
+.cols p{margin:0 0 .8em}
+.cols p:first-child::first-letter{float:left;font:700 54px/0.85 Georgia,serif;color:#b5321a;padding:4px 6px 0 0}
+.eli5{margin:16px 0;padding:14px 18px;background:#fffaf0;border:3px solid #1f3fa0;font-size:17px;line-height:1.5}
+.eli5 b{color:#b5321a}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #2a1a0e;margin-top:14px;padding-top:10px;font:12px Arial,Helvetica,sans-serif}
+.brand{font:700 26px Georgia,serif;letter-spacing:.06em}
+.small{font-size:10px;color:#4a2a10;max-width:60%}
+</style></head><body>
+<div class="ad">
+<div class="kick">Advertisement · a war you can count on your fingers</div>
+<h1>Nobody marches alone.<br><i>Three to move.</i></h1>
+<canvas id="c" width="1200" height="600" aria-label="a live board: red stacks that sense hunt gold resources while blue stacks wander, drawn on load"></canvas>
+<div class="cols">
+<p>A dot is a soldier. A bar is two. A group may step one square a turn only when it carries three: one for supplies, one to guard, one to lead. Everything else stands its post.</p>
+<p>From that single rule, thirteen laws follow, and we proved every one. Twenty-eight ways to build a neon stack. One hundred and forty-four ways to build yours. Eight against six leaves five, not two. Hold fifty-nine per cent of the board and a supply line suddenly runs through all of it.</p>
+<p>The board fights back, too: a glider of five cells walks by itself, and two colours of life share one battlefield without ever changing who lives.</p>
+<p>And on page fourteen, an army that can see meets an army that wanders. Forty games. Forty wins. Fifteen planted errors. Fifteen caught.</p>
+</div>
+<div class="eli5"><b>Like you're five:</b> Dots are soldiers, bars are two soldiers. A group needs 3 to walk: supplies, a guard and a leader. We checked every rule of the game, and then played a war: the side that can see where it's going beats the side wearing a blindfold, every single time.</div>
+<div class="foot"><div><div class="brand">MAYHEM</div>keeper ERIS · 13 laws + 1 war · 15 of 15 caught · ledger 796 / 756 / 0</div><div class="small">Illustration drawn on load: a live skirmish, sensing red against wandering blue. Ornament is ornament.</div></div>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height, N=18; let s=1; const r=()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296;
+  const res=new Set(); while(res.size<60) res.add(Math.floor(r()*N)+','+Math.floor(r()*N));
+  const U=[]; for(let i=0;i<6;i++){ U.push({s:0,x:1,y:2+i*3,v:3}); U.push({s:1,x:N-2,y:2+i*3,v:3}); } let turn=0;
+  function step(){ const side=turn%2; for(const u of U){ if(u.s!==side||u.v<3) continue; let d=[[1,0],[-1,0],[0,1],[0,-1]][Math.floor(r()*4)];
+      if(!side){ let b=null,bd=1e9; for(const k of res){ const [x,y]=k.split(',').map(Number), dd=Math.abs(x-u.x)+Math.abs(y-u.y); if(dd<bd){bd=dd;b=[x,y];} } for(const e of U) if(e.s&&e.v>0&&e.v<u.v){ const dd=Math.abs(e.x-u.x)+Math.abs(e.y-u.y); if(dd<bd){bd=dd;b=[e.x,e.y];} } if(b){ const dx=b[0]-u.x, dy=b[1]-u.y; if(dx||dy) d=Math.abs(dx)>=Math.abs(dy)?[Math.sign(dx),0]:[0,Math.sign(dy)]; } }
+      u.x=Math.min(N-1,Math.max(0,u.x+d[0])); u.y=Math.min(N-1,Math.max(0,u.y+d[1])); const k=u.x+','+u.y; if(res.has(k)){ res.delete(k); u.v++; }
+      for(const e of U) if(e!==u&&e.v>0&&u.v>0&&e.x===u.x&&e.y===u.y){ if(e.s===u.s){u.v+=e.v;e.v=0;} else if(u.v>e.v){u.v-=e.v;e.v=0;} else if(e.v>u.v){e.v-=u.v;u.v=0;} else {u.v=0;e.v=0;} } }
+    turn++; }
+  (function f(){ if(turn<400&&performance.now()%3<2) step(); const cx=W/2, cy=H*.58, a=.55;
+    const P=(x,y,z)=>[cx+(x-y)*26, cy+(x+y-N)*26*a-z];
+    const gr=g.createLinearGradient(0,0,0,H); gr.addColorStop(0,'#2f9a5a'); gr.addColorStop(1,'#0c4a30'); g.fillStyle=gr; g.fillRect(0,0,W,H);
+    for(let x=0;x<N;x++) for(let y=0;y<N;y++){ const q=[P(x,y,0),P(x+1,y,0),P(x+1,y+1,0),P(x,y+1,0)]; g.fillStyle=res.has(x+','+y)?'#ffc83a':((x+y)%2?'#1d6a44':'#257a50'); g.beginPath(); q.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])); g.fill(); }
+    U.filter(u=>u.v>0).sort((p,q)=>(p.x+p.y)-(q.x+q.y)).forEach(u=>{ const h=u.v*10, b=P(u.x+.5,u.y+.5,0), t=P(u.x+.5,u.y+.5,h); g.fillStyle=u.s?'#2a6ae8':'#e8402a'; g.fillRect(b[0]-9,t[1],18,b[1]-t[1]); g.fillStyle=u.s?'#8ab0ff':'#ffa090'; g.fillRect(b[0]-9,t[1]-5,18,6); });
+    const tot=k=>U.filter(u=>u.s===k).reduce((a,u)=>a+Math.max(0,u.v),0);
+    g.fillStyle='rgba(6,40,26,.9)'; g.fillRect(0,0,W,64); g.font='700 30px Georgia,serif'; g.fillStyle='#fff2c0'; g.fillText('turn '+turn+' · red sees: '+tot(0)+' · blue wanders: '+tot(1),W*.04,44); requestAnimationFrame(f); })();
+})();
+</script>
+</body></html>

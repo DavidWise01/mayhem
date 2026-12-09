@@ -1,0 +1,1 @@
+{"slug": "breakdown-threshold", "seal": "242073d8291db11918aa4bda6be68d969e88e23013b172ac0daae7cdb69ca4a9", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

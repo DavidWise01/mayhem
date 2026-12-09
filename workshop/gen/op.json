@@ -1,0 +1,137 @@
+[
+ {
+  "n": "1",
+  "name": "Goldbach's Comet",
+  "slug": "goldbach-comet",
+  "path": "spheres/op/goldbach-comet.html",
+  "blurb": "Every even number we have ever checked is a sum of two primes. Plot how many ways, number by number, and the counts streak out like a comet's tail.",
+  "seal": "cef67aa3fb4727d22c713e9160bb12d36722d10fe1ad20bb89bd41dd194d8a71",
+  "claim": "LIT"
+ },
+ {
+  "n": "2",
+  "name": "The Digits of π",
+  "slug": "pi-digits",
+  "path": "spheres/op/pi-digits.html",
+  "blurb": "Four hundred digits of π, computed twice by methods that share nothing: a spigot that drips digits using only whole numbers, and Machin's arctangents in big integers. They agree to the last digit.",
+  "seal": "50653187f58ee7f3133f29d2b015f358da3f47d80d8e75e3775f4541033ebe67",
+  "claim": "LIT"
+ },
+ {
+  "n": "3",
+  "name": "The Phantom Jam",
+  "slug": "traffic-waves",
+  "path": "spheres/op/traffic-waves.html",
+  "blurb": "Cars on a ring road move forward when the space ahead is free. Under half full, traffic flows freely; over half, jams form from nothing and travel backwards. The flow is exactly min(ρ, 1 − ρ).",
+  "seal": "345e33885ef5cb2f3d3594970a4dac43ac2bbe41b3721ee5efef285c908a96d7",
+  "claim": "LIT"
+ },
+ {
+  "n": "4",
+  "name": "The Honeycomb Coins",
+  "slug": "circle-packing",
+  "path": "spheres/op/circle-packing.html",
+  "blurb": "Push coins together on a table: in a square grid they cover 78.5%, in a honeycomb 90.69%, and no arrangement of equal circles does better.",
+  "seal": "591df6f93af68c68ed3be1e659f93e85bb2f6bdd1115e20766c3eeee01475b4e",
+  "claim": "LIT"
+ },
+ {
+  "n": "5",
+  "name": "The Three Doors",
+  "slug": "monty-hall",
+  "path": "spheres/op/monty-hall.html",
+  "blurb": "A car behind one of three doors. You pick one; the host, who knows, opens another to show a goat and offers a swap. Swapping wins two times in three, and the page counts every case to prove it.",
+  "seal": "b774335ad9f051e501e0e2d92328b2e03c43089fa2b45f51495b0e9180b1b352",
+  "claim": "LIT"
+ },
+ {
+  "n": "6",
+  "name": "The Birthday Party",
+  "slug": "birthday-paradox",
+  "path": "spheres/op/birthday-paradox.html",
+  "blurb": "Only 23 people are needed for an even chance that two share a birthday; with 70 it is a near-certainty, 99.9%. The handshakes, not the days, are what count.",
+  "seal": "90682c26027d249193eaef912aacd7e9c3308eedd5ab5882c53aa0a48a0964ab",
+  "claim": "LIT"
+ },
+ {
+  "n": "7",
+  "name": "Wigner's Semicircle",
+  "slug": "wigner-semicircle",
+  "path": "spheres/op/wigner-semicircle.html",
+  "blurb": "Fill a big symmetric matrix with random numbers and find its eigenvalues: they always pile into the same perfect semicircle, whatever the randomness. Order out of noise, in the spectrum.",
+  "seal": "d0598cc18fcf42268726e4de10d8d8889f86af6b6283ecddfff48c544fac5219",
+  "claim": "LIT"
+ },
+ {
+  "n": "8",
+  "name": "The Euler Spiral",
+  "slug": "euler-spiral",
+  "path": "spheres/op/euler-spiral.html",
+  "blurb": "A curve whose bend grows steadily as you travel along it: railways and roads use it to ease into curves, and it winds forever into two points, (½, ½) and (−½, −½).",
+  "seal": "8d3da8bcb50d03716e31e32cd83fc11bfe498791e6644bffb202dfb6eafbe3da",
+  "claim": "LIT"
+ },
+ {
+  "n": "9",
+  "name": "The Plucked String",
+  "slug": "plucked-string",
+  "path": "spheres/op/plucked-string.html",
+  "blurb": "Pluck a string and the bend splits into two waves running opposite ways; they reflect off the ends upside down and, one period later, rebuild the exact starting shape.",
+  "seal": "cb82d799c99d89f4e382978a667408696b259100649795c21c58ee7271853591",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "The Basel Problem",
+  "slug": "zeta-two",
+  "path": "spheres/op/zeta-two.html",
+  "blurb": "Add up 1 + 1/4 + 1/9 + 1/16 + … forever and you get π²/6. Multiply 1/(1 − 1/p²) over every prime and you get it again. Circles and primes, joined.",
+  "seal": "7ce870302ef13962e221a2d6711d42091ca73ea5fc668f4ae3a6a34e6ee5b6be",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Josephus's Circle",
+  "slug": "josephus-circle",
+  "path": "spheres/op/josephus-circle.html",
+  "blurb": "Stand n people in a circle and send out every second one until one remains: the survivor's place has a formula, and in binary it is just the top bit moved to the bottom.",
+  "seal": "657a3af3b0f3be2afcea76e34b3ecb20e794324c5208c594ab20ebb769068faa",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "The Pythagoras Tree",
+  "slug": "pythagoras-tree",
+  "path": "spheres/op/pythagoras-tree.html",
+  "blurb": "On each square build a right triangle, and on its two short sides build two more squares, forever: the tree branches without end, yet every level holds exactly the area of the trunk.",
+  "seal": "02638234fa984777d15bb526a0d27bf0a2ca59e27548ae355e37b2c0790fc21c",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Torricelli's Tank",
+  "slug": "torricelli-tank",
+  "path": "spheres/op/torricelli-tank.html",
+  "blurb": "Water leaves a hole in a tank as fast as if it had fallen from the surface: √(2gh). So the level falls fast at first, then slower, and a tank four times as deep takes only twice as long to drain.",
+  "seal": "ea4d29745a91ebe798093ae21ee5c4c6dd7c527d36cbf019437fbc96dc54f17f",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "Simpson's Paradox",
+  "slug": "simpsons-paradox",
+  "path": "spheres/op/simpsons-paradox.html",
+  "blurb": "Treatment A cures more small kidney stones and more large ones, yet fewer stones overall. It is not a trick of arithmetic: A was given the hard cases.",
+  "seal": "30c99be0cd0b9e829cec28d7916e2fe49bf8148a8762ecd37050c82fb527445e",
+  "claim": "LIT"
+ },
+ {
+  "n": "15",
+  "name": "The Gallery",
+  "slug": "the-gallery",
+  "path": "spheres/op/the-gallery.html",
+  "blurb": "The fifteenth piece hangs the other fourteen: each re-proved in turn, Schelling's town sorting itself into neighbourhoods nobody chose, and a blind colony posing as emergent, rejected.",
+  "seal": "859a176f9e00d38e9931102c5888f13fc0081d068ec796e2dba18373dd8ec383",
+  "claim": "LIT"
+ }
+]

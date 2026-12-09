@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advertisement · Half-Steps III · 1962</title>
+<style>
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#2a5fd0,#1a3f9a 55%,#1fa39a);display:flex;align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;color:#2a1a0e}
+.ad{width:min(760px,94vw);margin:5vh 0;background:#f3dca0;background-image:repeating-linear-gradient(0deg,rgba(140,100,40,.10) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,rgba(140,100,40,.08) 0 1px,transparent 1px 8px);border:4px solid #b5321a;box-shadow:0 0 0 6px #d9a21b,0 0 0 10px #2a1a0e,0 30px 70px rgba(0,0,0,.45);padding:38px 46px 30px}
+.kick{font:700 12px Arial,Helvetica,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#b5321a;text-align:center}
+h1{font:700 clamp(30px,6vw,54px)/1.04 Georgia,serif;text-align:center;margin:.25em 0 .2em;letter-spacing:-.01em}
+h1 i{color:#b5321a}
+canvas{display:block;width:100%;aspect-ratio:2/1;margin:14px 0 8px;border:3px solid #2a1a0e;background:#e7b07c}
+.cols{columns:2;column-gap:30px;font-size:16px;line-height:1.55;text-align:justify}
+.cols p{margin:0 0 .8em}
+.cols p:first-child::first-letter{float:left;font:700 54px/0.85 Georgia,serif;color:#b5321a;padding:4px 6px 0 0}
+.eli5{margin:16px 0;padding:14px 18px;background:#fffaf0;border:3px solid #1f3fa0;font-size:17px;line-height:1.5}
+.eli5 b{color:#b5321a}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #2a1a0e;margin-top:14px;padding-top:10px;font:12px Arial,Helvetica,sans-serif}
+.brand{font:700 26px Georgia,serif;letter-spacing:.06em}
+.small{font-size:10px;color:#4a2a10;max-width:60%}
+</style></head><body>
+<div class="ad">
+<div class="kick">Advertisement · the first maths department in history</div>
+<h1>Before the names,<br>there were the numbers.<br><i>We checked those too.</i></h1>
+<canvas id="c" width="1200" height="600" aria-label="a space-time diagram of a ring road, run on load, with phantom traffic jams drifting backward"></canvas>
+<div class="cols">
+<p>Three thousand four hundred years ago, a royal architect poured water before a sledge and halved the men he needed. A king turned a temple so that the sun would reach his statues on two mornings a year. Palace clerks at Pylos measured grain in two-hundred-and-fortieths.</p>
+<p>Priests read the night from tables of stars. A scribe at Byblos wrote a language in twenty-two letters. A farmer-poet timed his harvest by the Pleiades, which have since drifted five weeks. Two crews on Samos dug a kilometre through a mountain and met in the middle.</p>
+<p>Thirteen stops between the stops, from 1395 to 315 BCE, on papyrus, stone, clay, bone, palm leaf and pottery. Where no mathematician's name survives, we say so. Each page redoes the sums when you open it. Fifteen deliberately wrong versions are planted. All fifteen are caught.</p>
+<p>And at the end, a traffic jam that comes from nowhere and drives backward.</p>
+</div>
+<div class="eli5"><b>Like you're five:</b> Very long ago, before we know most people's names, people were already measuring, counting and building with clever maths. We checked their numbers with a computer, and said honestly where a story is only a legend.</div>
+<div class="foot"><div><div class="brand">MAYHEM</div>keeper ERIS · 726 claims re-proved · 681 faults caught · 0 unresolved</div><div class="small">Illustration drawn on load: a phantom traffic jam, computed on load, not copied. Ornament is ornament.</div></div>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height, L=300, N=48; let pos=[], vel=new Array(N).fill(0); for(let i=0;i<N;i++) pos.push(Math.floor(i*L/N));
+  g.fillStyle='#f4fbf0'; g.fillRect(0,0,W,H); g.fillStyle='rgba(143,207,136,.35)'; for(let y=0;y<H;y+=40) g.fillRect(0,y,W,20); const rows=150, cw=W/L, ch=(H-70)/rows;
+  for(let t=0;t<rows+100;t++){ for(let i=0;i<N;i++){ const gap=(pos[(i+1)%N]-pos[i]-1+L)%L; let v=Math.min(vel[i]+1,5,gap); if(v>0&&Math.random()<.3) v--; vel[i]=v; } for(let i=0;i<N;i++) pos[i]=(pos[i]+vel[i])%L; if(t>=100){ const y=H-(t-100)*ch; for(let i=0;i<N;i++){ g.fillStyle=vel[i]===0?'#b5321a':vel[i]<3?'#d9a21b':'#1f3fa0'; g.fillRect(pos[i]*cw,y,cw+1,ch+1); } } }
+  g.fillStyle='rgba(244,251,240,.92)'; g.fillRect(0,0,W,64); g.font='700 30px Georgia,serif'; g.fillStyle='#2a1a0e'; g.fillText('no accident, no roadworks, still a jam',W*.04,44);
+})();
+</script>
+</body></html>

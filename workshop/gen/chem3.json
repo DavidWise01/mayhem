@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Sodium: Hand It Over and Lock the Cube",
+  "slug": "salt-lattice",
+  "path": "spheres/chem3/salt-lattice.html",
+  "blurb": "(1|1) · one past neon, sodium gives its electron to chlorine and the ions lock into a cube. Summed over the whole crystal (Madelung constant 1.74756), Born–Landé gives 755 kJ/mol (measured 787; AMBER for the simple repulsion): why salt melts only at 801 °C.",
+  "seal": "2dee05058cf61c9cce8eca2cd9d254edea8ac41baae89b0871e106d3241004e2",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Magnesium: The White Flare",
+  "slug": "magnesium-flare",
+  "path": "spheres/chem3/magnesium-flare.html",
+  "blurb": "(1|2) · two past neon, magnesium gives both to oxygen: 601.6 kJ per mole of MgO, 24.75 kJ per gram of metal, so hot and white it lights flares and burns even in carbon dioxide.",
+  "seal": "6d832e65d4468e0821c91f732242782afbe3d7ff25b8c9c2510079b638c4b0e3",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Aluminium: Robbing Iron of Its Oxygen",
+  "slug": "thermite",
+  "path": "spheres/chem3/thermite.html",
+  "blurb": "(1|3) · aluminium wants oxygen more than iron does: 2Al + Fe₂O₃ → Al₂O₃ + 2Fe gives −1675.7 − (−824.2) = −851.5 kJ (Goldschmidt, 1893), enough to melt the iron it frees: it welds railway track.",
+  "seal": "46e04bfbd9bd21f9bcbc0b900b2fe61d28df090efef9548113250ce281ef2ac6",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Silicon: The Open Cage, 34% Full",
+  "slug": "silicon-open-cage",
+  "path": "spheres/chem3/silicon-open-cage.html",
+  "blurb": "(1|4) · four bonds like carbon: each atom at the centre of a tetrahedron of four others (the diamond lattice). Touching spheres there fill only π√3/16 = 34.01% of space, against 74.05% for the tightest packing: an open cage, the chip and the solar cell.",
+  "seal": "c261c0bae671769ad06028d424389a2478c8dc8d3594973c9f6207426bc67e3d",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Phosphorus: Your Weight in ATP Every Day",
+  "slug": "atp-your-weight",
+  "path": "spheres/chem3/atp-your-weight.html",
+  "blurb": "(1|5) · phosphorus holds the cell's energy cheque, ATP; its last phosphate bond releases about 30.5 kJ/mol. A 2,000-kcal day with about half captured means 137 mol, 70 kg of ATP made and spent per day, about your own weight (AMBER: the half is approximate).",
+  "seal": "ed99cb288aa5eec20622601e0064af744a413fb24473f326347150606d0cb256",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Sulfur: Six Cells Make Twelve Volts",
+  "slug": "twelve-volt-battery",
+  "path": "spheres/chem3/twelve-volt-battery.html",
+  "blurb": "(1|6) · sulfur rides in sulfate and runs the car battery: Pb + PbO₂ + 2H₂SO₄ → 2PbSO₄ + 2H₂O, +1.685 V at one plate and −0.356 V at the other, 2.041 V a cell; six in series give 12.25 V, the \"12-volt\" battery (Planté, 1859).",
+  "seal": "5588088e7892ac8b47a84c9b3d27e4826be0f5039c3f272499ca3618ecedb5fb",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "Chlorine: Counted in Electrons",
+  "slug": "chlorine-by-the-amp-hour",
+  "path": "spheres/chem3/chlorine-by-the-amp-hour.html",
+  "blurb": "(1|7) · one short of argon, chlorine is made by pulling electrons out of salt water: 2Cl⁻ → Cl₂ + 2e⁻, so one amp-hour (0.0373 mol of electrons) makes 1.323 g of chlorine (Faraday, 1834).",
+  "seal": "e7b2ec7eb9c781513d0bf7be8b33fb1a38fac71ffe879f8f82661d4b3bb35f30",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Argon [1|8]: The Same War, One Row Down",
+  "slug": "third-shell",
+  "path": "spheres/chem3/third-shell.html",
+  "blurb": "[1|8] · the third shell closes at 18, so sodium to argon sit 1, 2, 3, 4, 3, 2, 1, 0 electrons from the nearest closure (10 or 18): exactly their usual valences, the same 1-2-3-4-3-2-1-0 as the row above, which is why the table is a table.",
+  "seal": "da5a2fcae24681feb47f63444d5c717448c1eda2130ba6c9a8dea681413244c3",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Gibbs: Energy Against Disorder",
+  "slug": "gibbs-ice",
+  "path": "spheres/chem3/gibbs-ice.html",
+  "blurb": "A change goes by itself when ΔG = ΔH − TΔS < 0. Melting ice costs ΔH = 6.01 kJ/mol but gains ΔS = 22.0 J/(mol·K), so they cancel at 273.2 K: at −10 °C ΔG = +224 J (stays ice), at +10 °C −216 J (melts).",
+  "seal": "fbcf1fc10a94c0b1f4ac7fc341f6953428d20aa14932a875013c5a98fe384c20",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "pH: A Weak Acid Only Half-Fights",
+  "slug": "vinegar-half-fights",
+  "path": "spheres/chem3/vinegar-half-fights.html",
+  "blurb": "Acetic acid gives up its proton only partly (Kₐ = 10^−4.76): 0.1 mol/L gives [H⁺] = 1.31 mmol/L, pH 2.88, not the 1.00 of a strong acid that surrenders every proton: only 1.3% of its molecules fight.",
+  "seal": "22ccf67b54650f054e525f72b9b9991af805d2dff7519f5053a33eb0217d3610",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Nernst: A Battery Fades as Supplies Run Down",
+  "slug": "nernst-supplies",
+  "path": "spheres/chem3/nernst-supplies.html",
+  "blurb": "A zinc–copper cell gives 1.10 V with equal concentrations; with copper ions 100 times richer (Q = 0.01), E = E° − (RT/nF) ln Q with n = 2 gives 1.159 V: a battery pushes harder while its enemy is well supplied and fades as supplies run down.",
+  "seal": "f3a6ec1d5d22daa233bd43d7dfdd221e826ff4eec1885d062ae7ce0c59281b0c",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Graham: The Light Escape First",
+  "slug": "graham-escape",
+  "path": "spheres/chem3/graham-escape.html",
+  "blurb": "At one temperature every molecule carries the same average kinetic energy, so speed goes as 1/√mass: hydrogen (2.016) leaks through a pinhole 3.98× faster than oxygen (32.00). Isotopes were separated this way, and hydrogen balloons go flat overnight.",
+  "seal": "1ec3309777e22e7b0d0adb18b2ab86a2f8f53394983a6c519b0f64729b0ad38e",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Equilibrium: The War Ends in a Truce",
+  "slug": "equilibrium-truce",
+  "path": "spheres/chem3/equilibrium-truce.html",
+  "blurb": "H₂ + I₂ ⇌ 2HI with K = [HI]²/[H₂][I₂] = 50: from 1 mol/L of each, fighting stops at [HI] = 1.559 and [H₂] = [I₂] = 0.220. Not a victory but a truce, forward and backward running at the same rate (Guldberg & Waage, 1864).",
+  "seal": "fa7ceda05133e005235656023dd5044795285d1b6af32053c5548fc2d9832380",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "Who Keeps the Hydrogen: The Strongest Bond Wins, and the Ledger",
+  "slug": "who-keeps-the-hydrogen",
+  "path": "spheres/chem3/who-keeps-the-hydrogen.html",
+  "blurb": "24 hydrogens, 24 red fluorines, 24 blue chlorines on a 16 × 16 board for 800 turns. A free halogen may steal a bonded hydrogen only if its own bond is stronger (H–F 570 > H–Cl 432): red ends holding 96%. No stealing (control) 49%; equal bonds (second control) 49%. Then a blind colony, and the ledger.",
+  "seal": "cf74759bb86bbd63989a0b2e0d0bc75f8002738fcc3fd0b4476e926bf8cfd62a",
+  "claim": "LIT"
+ }
+]

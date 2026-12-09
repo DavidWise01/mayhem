@@ -1,0 +1,82 @@
+[
+ {
+  "n": "I",
+  "steward": "Wolfram's Row",
+  "name": "Rule 110 · the Universal Row",
+  "slug": "rule-110-row",
+  "path": "spheres/stewards/rule-110-row.html",
+  "blurb": "Rule 110: a one-line cellular automaton that can compute anything a computer can; gliders crawl through its noise.",
+  "seal": "973addbde75535780f6787135261b56f2eb2bd6b9b379fbcb109eeac8c4dbeed",
+  "claim": "LIT"
+ },
+ {
+  "n": "II",
+  "steward": "May's Map",
+  "name": "Feigenbaum's Ladder",
+  "slug": "feigenbaum-ladder",
+  "path": "spheres/stewards/feigenbaum-ladder.html",
+  "blurb": "The logistic map doubles its period faster and faster on the way to chaos; the rungs shrink by 4.669 every time.",
+  "seal": "82579aa82ca214f4ea6a787a3c18a69f789c021a6e7c65c0792dbac51cbba0e2",
+  "claim": "LIT"
+ },
+ {
+  "n": "III",
+  "steward": "Bak's Heap",
+  "name": "The Abelian Heap",
+  "slug": "abelian-heap",
+  "path": "spheres/stewards/abelian-heap.html",
+  "blurb": "Two sandpiles, the same grains, dropped in a different order: they always end up identical, grain for grain.",
+  "seal": "bef8674cb91667fbebefdd0fade17713e5d570aab79317d31eb11afeb08f47ce",
+  "claim": "LIT"
+ },
+ {
+  "n": "IV",
+  "steward": "Bouton's Table",
+  "name": "Grundy's Garden",
+  "slug": "grundy-garden",
+  "path": "spheres/stewards/grundy-garden.html",
+  "blurb": "Take 1, 3 or 4 stones: every position has a Grundy number, and the numbers repeat every seven stones.",
+  "seal": "5f566ff0b82d038fc0d9635dd9fcc96868dbe018d5fd14b799b1ea3e234c96a4",
+  "claim": "LIT"
+ },
+ {
+  "n": "V",
+  "steward": "Lorenz's Weather",
+  "name": "Rössler's Spiral",
+  "slug": "rossler-spiral",
+  "path": "spheres/stewards/rossler-spiral.html",
+  "blurb": "Otto Rössler's 1976 attractor: one fold, one stretch, a spiral that never closes.",
+  "seal": "4b6fdd8431cb1fbafc53088a366a0d4ec149296d00c1b0ec8e34774e9c21c7db",
+  "claim": "LIT"
+ },
+ {
+  "n": "VI",
+  "steward": "Axelrod's Round",
+  "name": "Hawk and Dove",
+  "slug": "hawk-and-dove",
+  "path": "spheres/stewards/hawk-and-dove.html",
+  "blurb": "Fight or share: when a fight costs more than the prize, the population settles with V/C of its members as hawks.",
+  "seal": "6d4cc9b46a8a6ce4eacfedd8b4bc4ef12bb0847a6df0589d6ed43b1a6dc58d63",
+  "claim": "LIT"
+ },
+ {
+  "n": "VII",
+  "steward": "Lagrange's Arms",
+  "name": "The Long Swing",
+  "slug": "the-long-swing",
+  "path": "spheres/stewards/the-long-swing.html",
+  "blurb": "Nine pendulums, released together from 10° to 170°: the higher the swing, the longer the period, exactly as the elliptic integral says.",
+  "seal": "1385eaa035e15e131fc21b7f459945bdb71468fff1d415ef51e974751b8498c6",
+  "claim": "LIT"
+ },
+ {
+  "n": "VIII",
+  "steward": "Langton's Highway",
+  "name": "The Four-Turn Ant",
+  "slug": "four-turn-ant",
+  "path": "spheres/stewards/four-turn-ant.html",
+  "blurb": "Langton's ant with four colours and the rule LLRR: it grows a symmetric, ever-larger shape, and every step can be undone.",
+  "seal": "98ed4c4bea0a162c4b1bdfafae5d87117eadf096b394623911711c0d1d1ed40f",
+  "claim": "LIT"
+ }
+]

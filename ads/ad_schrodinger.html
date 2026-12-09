@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>SCHRÖDINGER · the electron, drawn true</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{margin:0;background:radial-gradient(ellipse at 50% 30%,#4ad8f8 0,#14708a 45%,#06303a 100%);color:#fff3d6;font-family:Georgia,"Times New Roman",serif;min-height:100vh;display:flex;justify-content:center}
+.ad{max-width:820px;margin:34px 18px;padding:34px 40px;border:6px double #ffd06a;background:rgba(6,40,52,.55);box-shadow:0 0 60px rgba(255,180,60,.35)}
+.kick{font:700 13px "Courier New",monospace;letter-spacing:.35em;color:#ffb03a;text-align:center}
+h1{font-size:54px;line-height:1.02;text-align:center;margin:10px 0 6px;color:#fff;text-shadow:0 0 18px #ffb03a}
+h1 em{color:#ffd06a;font-style:italic}
+canvas{display:block;margin:18px auto;width:100%;max-width:640px;height:300px;border-radius:4px;background:radial-gradient(circle at 50% 50%,#1a88a8,#06303a)}
+.cap{font:12px "Courier New",monospace;color:#d8c8ff;text-align:center;margin-top:-8px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:20px;font-size:17px;line-height:1.5}
+.eli5{margin:22px 0 6px;padding:16px 20px;background:#fff3d6;color:#2a0c5a;border:3px solid #ffb03a;font-size:18px;line-height:1.5}
+.eli5 b{color:#9a2a6a}
+.stamp{display:inline-block;font:700 12px "Courier New",monospace;padding:1px 6px;margin:0 2px;border:2px solid}
+.lit{color:#7aff9a;border-color:#7aff9a}.amb{color:#ffb03a;border-color:#ffb03a}
+.foot{margin-top:22px;text-align:center;font:700 15px "Courier New",monospace;letter-spacing:.15em;color:#ffd06a}
+.orn{font:11px "Courier New",monospace;color:#b8a8e8;text-align:center;margin-top:10px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}h1{font-size:38px}}
+</style></head><body><div class="ad">
+<div class="kick">CELLULAR WARFARE XIV · MAYHEM · {{ 6 × 1 × 6 }} + 1</div>
+<h1>Forget the little planets.<br>The electron is a cloud.<br><em>And now you can see it.</em></h1>
+<canvas id="c" width="1280" height="600"></canvas>
+<div class="cap">hydrogen's 1s cloud, sampled point by point from |ψ|², the gold ring at a₀ · drawn live, nothing baked</div>
+<div class="eli5"><b>Like you're five:</b> Old drawings show electrons whizzing round the middle of an atom on little tracks, like planets. Schrödinger's equation says the electron is really a cloud: thick near the middle, fading out. These pages solve his equation for real, and the computer finds hydrogen's exact energy all by itself. The cloud is busiest at exactly the distance the old drawings used, but a third of the time the electron is closer in. Fourteen pages, and a grumpy judge checks every one.</div>
+<div class="cols">
+<div>Gentlemen, in 1926 an Austrian on a ski holiday wrote one equation, and the whole of chemistry fell out of it.<br><br>Give it only the proton's pull: it finds <b>−13.6054 eV</b> on its own. Ask for the red line: <b>656.47 nm</b>. Ask where the electron lives: busiest at exactly <b>52.92 pm</b>, but inside that <b>32.3%</b> of the time.</div>
+<div><span class="stamp lit">12 LIT</span><span class="stamp amb">1 AMBER</span><span class="stamp lit">0 DEAD</span><br><br>Now with a <b>shelf index</b> on the Mayhem hub: fourteen shelves, <b>196 pages</b>, one click each.<br><br>And a new <b>pipeline guard</b> that checks every page's code and lists every hard-coded comparison. It caught nothing in the old shelves; a careful read caught one slip here, fixed before shipping.</div>
+</div>
+<div class="foot">978 CLAIMS RE-PROVED · 951 FAULTS CAUGHT · 0 UNRESOLVED</div>
+<div class="orn">ornament: this page is an advertisement; the proofs live on the fourteen pages in spheres/schrodinger</div>
+</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d'),W=c.width,H=c.height;
+const N=[['1s','#4ad8f8'],['a₀','#ffd06a'],['−13.6 eV','#ffffff'],['656 nm','#ff6a6a'],['32.3%','#7aff9a'],['n²','#c89aff']];
+const st=[];for(let i=0;i<220;i++)st.push([Math.random()*W,Math.random()*H,Math.random()]);
+let f=0;(function d(){f++;g.clearRect(0,0,W,H);for(const s of st){g.fillStyle='rgba(255,240,210,'+(.3+.5*Math.abs(Math.sin(f*.01+s[2]*9)))+')';g.fillRect(s[0],s[1],2,2);}
+const t=f*.012,cx=W/2,cy=H/2;
+if(!window._C){window._C=[];let s=7;const rr=()=>(s=(s*1664525+1013904223)>>>0)/4294967296;while(window._C.length<2600){const x=(rr()*2-1)*6,y=(rr()*2-1)*6,z=(rr()*2-1)*6,r=Math.hypot(x,y,z);if(rr()<Math.exp(-2*r))window._C.push([x,y,z]);}}const ca=Math.cos(t*.4),sa=Math.sin(t*.4);for(const [x,y,z] of window._C){const X=x*ca-z*sa,Z=x*sa+z*ca,sc=300/(300+Z*20);g.fillStyle='rgba(74,216,248,'+(0.35+0.4*sc).toFixed(2)+')';g.fillRect(cx+X*42*sc,cy+y*42*sc,2,2);}g.strokeStyle='#ffd06a';g.lineWidth=3;g.shadowColor='#ffd06a';g.shadowBlur=14;g.beginPath();g.ellipse(cx,cy,42,42*.35,0,0,7);g.stroke();g.shadowBlur=0;
+N.forEach(([l,col],i)=>{const a=t*1.1+i*1.047,x=cx+260*Math.cos(a),y=cy+110*Math.sin(a);g.strokeStyle='rgba(200,180,255,.25)';g.beginPath();g.moveTo(cx,cy);g.lineTo(x,y);g.stroke();g.shadowColor=col;g.shadowBlur=18;g.fillStyle=col;g.beginPath();g.arc(x,y,12,0,7);g.fill();g.shadowBlur=0;g.font='bold 26px "Courier New",monospace';g.fillText(l,x+16,y-12);});
+requestAnimationFrame(d);})();
+</script></body></html>

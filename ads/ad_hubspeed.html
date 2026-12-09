@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advertisement · Half-Steps III · 1962</title>
+<style>
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#2a5fd0,#1a3f9a 55%,#1fa39a);display:flex;align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;color:#2a1a0e}
+.ad{width:min(760px,94vw);margin:5vh 0;background:#f3dca0;background-image:repeating-linear-gradient(0deg,rgba(140,100,40,.10) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,rgba(140,100,40,.08) 0 1px,transparent 1px 8px);border:4px solid #b5321a;box-shadow:0 0 0 6px #d9a21b,0 0 0 10px #2a1a0e,0 30px 70px rgba(0,0,0,.45);padding:38px 46px 30px}
+.kick{font:700 12px Arial,Helvetica,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#b5321a;text-align:center}
+h1{font:700 clamp(30px,6vw,54px)/1.04 Georgia,serif;text-align:center;margin:.25em 0 .2em;letter-spacing:-.01em}
+h1 i{color:#b5321a}
+canvas{display:block;width:100%;aspect-ratio:2/1;margin:14px 0 8px;border:3px solid #2a1a0e;background:#e7b07c}
+.cols{columns:2;column-gap:30px;font-size:16px;line-height:1.55;text-align:justify}
+.cols p{margin:0 0 .8em}
+.cols p:first-child::first-letter{float:left;font:700 54px/0.85 Georgia,serif;color:#b5321a;padding:4px 6px 0 0}
+.eli5{margin:16px 0;padding:14px 18px;background:#fffaf0;border:3px solid #1f3fa0;font-size:17px;line-height:1.5}
+.eli5 b{color:#b5321a}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #2a1a0e;margin-top:14px;padding-top:10px;font:12px Arial,Helvetica,sans-serif}
+.brand{font:700 26px Georgia,serif;letter-spacing:.06em}
+.small{font-size:10px;color:#4a2a10;max-width:60%}
+</style></head><body>
+<div class="ad">
+<div class="kick">Advertisement · the first maths department in history</div>
+<h1>Nine seconds at the door.<br>Now one and a half.<br><i>We moved one line.</i></h1>
+<canvas id="c" width="1200" height="600" aria-label="a space-time diagram of a ring road, run on load, with phantom traffic jams drifting backward"></canvas>
+<div class="cols">
+<p>The front hall of Mayhem had fifty-two galleries, each hanging fourteen little windows onto its pages. Every gallery hung its windows first, then covered them with a cloth until you walked past. Seven hundred windows built and covered on every visit, for nothing.</p>
+<p>We timed it with a stopwatch inside the browser, and found the minute it went. Now each gallery covers its windows before it goes on the wall. One line moved in each gallery; not another character changed.</p>
+<p>The door that took nine seconds now takes one and a half. Every window still opens when you reach it; we walked all fifty-four galleries to be sure.</p>
+<p>The old front hall is kept exactly as it was, slow on purpose, so the record stays true.</p>
+</div>
+<div class="eli5"><b>Like you're five:</b> The front page was building 730 little picture windows and then covering them all up straight away, which made it slow. Now it covers them before it builds them, so the page opens six times faster. The pictures still appear when you scroll to them.</div>
+<div class="foot"><div><div class="brand">MAYHEM</div>keeper ERIS · hub 9 s → 1.5 s · 52 lines moved · 54 of 54 galleries still live</div><div class="small">Illustration drawn on load: two bars to scale, 9 seconds before and 1.5 after. Ornament is ornament. Ornament is ornament.</div></div>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height; g.fillStyle='#f4fbf0'; g.fillRect(0,0,W,H);
+  const top=110, bh=(H-top-60)/2.6, sc=(W*.86)/9; let t0=performance.now();
+  (function f(){ const k=Math.min(1,(performance.now()-t0)/2500); g.fillStyle='#f4fbf0'; g.fillRect(0,64,W,H-64);
+    g.fillStyle='#b5321a'; g.fillRect(W*.07,top,9*sc*k,bh); g.fillStyle='#1f3fa0'; g.fillRect(W*.07,top+bh*1.4,1.5*sc*k,bh);
+    g.font='700 24px Georgia,serif'; g.fillStyle='#2a1a0e'; g.fillText('before: 9 s',W*.07,top-10); g.fillText('after: 1.5 s',W*.07,top+bh*1.4-10); if(k<1) requestAnimationFrame(f); })();
+  g.fillStyle='rgba(244,251,240,.92)'; g.fillRect(0,0,W,64); g.font='700 30px Georgia,serif'; g.fillStyle='#2a1a0e'; g.fillText('the same door, six times quicker',W*.04,44);
+})();
+</script>
+</body></html>

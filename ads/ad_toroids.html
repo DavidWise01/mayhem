@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Patricia never guesses the twist.</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#1f4e9c,#132f63 70%);font-family:"Cormorant Garamond","EB Garamond",Georgia,serif;color:#2a1d14}
+.ad{width:min(780px,94vw);margin:5vh 0;background:linear-gradient(180deg,#f8eed2,#efdfb6);border:3px solid #2a1d14;outline:8px solid #d4a52a;outline-offset:4px;box-shadow:0 0 0 18px #1f7a4a,0 0 0 22px #d4a52a,0 30px 70px rgba(0,0,0,.5);padding:34px 44px 28px}
+.kick{font:italic 600 13px Georgia,serif;letter-spacing:.3em;text-transform:uppercase;color:#a3262a;text-align:center}
+h1{margin:.15em 0 .1em;font:400 clamp(34px,6vw,58px)/1.06 "Uncial Antiqua","Cormorant Garamond",Georgia,serif;color:#1f4e9c;text-align:center}
+h1::first-letter{color:#a3262a;font-size:1.3em}
+canvas{display:block;width:100%;aspect-ratio:3/2;margin:18px 0;border:3px solid #2a1d14;box-shadow:0 0 0 5px #d4a52a;background:#1f4e9c}
+p{font-size:19px;line-height:1.55;margin:.6em 0}.cols{columns:2;column-gap:28px;font-size:17px}
+.eli5{background:#fffaf0;border:3px solid #2a1d14;box-shadow:inset 0 0 0 5px #f8eed2,inset 0 0 0 8px #d4a52a;padding:14px 18px;font-size:19px}
+.sig{margin-top:18px;display:flex;justify-content:space-between;align-items:end;border-top:3px double #2a1d14;padding-top:10px;font:italic 15px Georgia,serif}
+.sig b{font:400 24px "Uncial Antiqua",Georgia,serif;color:#a3262a}
+small{display:block;font-size:12px;color:#4a3626;margin-top:10px}
+</style></head><body><div class="ad">
+<div class="kick">(( toroids )) · keeper: Patricia · leaf 23</div>
+<h1>Patricia never guesses the twist.</h1>
+<canvas id="c" width="900" height="600" aria-label="ions in a ring-shaped magnetic field, drifting out with no twist and held in with Patricia's twist"></canvas>
+<p>Hot ions in a magnetic ring slide into the wall, every one. A twist in the field holds them, but twist costs current. So Patricia adds it a little at a time and counts who stays in: 0 of 8, then 1, then 6, then all 8. She stops at 0.03. Not a hair more.</p>
+<div class="eli5"><b>Like you're five:</b> this wing is all rings, and Patricia is in charge. Her job is keeping super-hot gas floating inside a doughnut-shaped magnet. She tests each amount of twist and keeps the smallest one that works. We made fourteen pages about rings, and every page checks its own sums while you watch.</div>
+<div class="cols">
+<p><b>Thirteen rings, all tested.</b> A charged ring can't trap a charge: a saddle, never a bowl. A smoke ring glides at Γ/2πd. Every two Hopf circles link exactly once. The least-bent doughnut has its hole √2 times its tube, bending 2π².</p>
+<p><b>And the ones you can eat.</b> A ring of dough cooks 3.3 times faster than a ball. A ribbon's link of 6 is twist 2.74 plus writhe 3.26. A glider walks home round a 12 × 12 ring in 48 steps. Fifteen planted mistakes, fifteen caught; the whole world re-checked: 502 claims, 441 faults, 0 left over.</p>
+</div>
+<div class="sig"><span>Mayhem · the salon wing<br>open to anyone with a browser</span><b>Measured to the ring.</b></div>
+<small>Ornament: the illumination, gold and knotwork style are decoration, in the manner of insular manuscripts, not copied from any. Patricia here is a small measuring search written for the toroids wing, named by the user. The animation is drawn by hand; the 0, 1, 6, 8 counts come from the page's own simulation.</small>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height; let seed=(Date.now()^(Math.random()*1e9))>>>0; const R=()=>(seed=(seed*1664525+1013904223)>>>0)/4294967296;
+ const tries=[[0,0],[.01,1],[.02,6],[.03,8]], ions=[]; for(let i=0;i<8;i++) ions.push({u:R()*6.283,v:R()*6.283,r:.2+.3*R(),sp:.01+.01*R()}); let fr=0;
+ const P=(u,v,r,z)=>{ const RR=2.6, x=(RR+r*Math.cos(v))*Math.cos(u), y=(RR+r*Math.cos(v))*Math.sin(u), zz=r*Math.sin(v)+z; const cp=.45, sp=Math.sin(.45); return [W/2+x*110, H*.55+(y*Math.sin(cp)*0.55-zz*Math.cos(cp))*110]; };
+ function draw(){ fr++; const ti=Math.floor(fr/240)%4, [k,kept]=tries[ti], ph=(fr%240)/240;
+  const gr=g.createRadialGradient(W/2,H/2,20,W/2,H/2,W*.7); gr.addColorStop(0,'#1f4e9c'); gr.addColorStop(1,'#132f63'); g.fillStyle=gr; g.fillRect(0,0,W,H); g.strokeStyle='#d4a52a'; g.lineWidth=5; g.strokeRect(9,9,W-18,H-18);
+  g.strokeStyle='rgba(248,240,220,.3)'; g.lineWidth=1; for(let j=0;j<10;j++){ g.beginPath(); for(let i=0;i<=80;i++){ const q=P(i/80*6.283,j/10*6.283,.9,0); i?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1]); } g.stroke(); }
+  ions.forEach((o,i)=>{ const lost=i>=kept, dz=lost?ph*1.6*(i%2?1:-1):0; const tr=[]; for(let s=0;s<30;s++){ const uu=o.u+o.sp*(fr-s*3), vv=o.v+(k>0?k*30:0)*(fr-s*3)*.01; tr.push(P(uu,vv,o.r,lost?dz*(1-s/30):0)); } g.strokeStyle=lost?'rgba(192,57,43,.8)':'rgba(227,181,58,.9)'; g.lineWidth=2.5; g.beginPath(); tr.forEach((q,j)=>j?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1])); g.stroke(); g.fillStyle=lost?'#c0392b':'#e3b53a'; g.beginPath(); g.arc(tr[0][0],tr[0][1],6,0,7); g.fill(); });
+  g.fillStyle='#e3b53a'; g.font='600 30px "Uncial Antiqua",Georgia,serif'; g.fillText('twist '+k.toFixed(2)+': '+kept+' of 8 kept',36,60); requestAnimationFrame(draw); }
+ draw();
+})();
+</script></body></html>

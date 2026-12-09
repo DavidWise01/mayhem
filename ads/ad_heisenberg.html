@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>HEISENBERG · the blur is the point</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{margin:0;background:radial-gradient(ellipse at 50% 30%,#e8c84a 0,#8a7014 45%,#3a2e06 100%);color:#fff3d6;font-family:Georgia,"Times New Roman",serif;min-height:100vh;display:flex;justify-content:center}
+.ad{max-width:820px;margin:34px 18px;padding:34px 40px;border:6px double #ffd06a;background:rgba(46,38,6,.55);box-shadow:0 0 60px rgba(255,180,60,.35)}
+.kick{font:700 13px "Courier New",monospace;letter-spacing:.35em;color:#ffb03a;text-align:center}
+h1{font-size:54px;line-height:1.02;text-align:center;margin:10px 0 6px;color:#fff;text-shadow:0 0 18px #ffb03a}
+h1 em{color:#ffd06a;font-style:italic}
+canvas{display:block;margin:18px auto;width:100%;max-width:640px;height:300px;border-radius:4px;background:radial-gradient(circle at 50% 50%,#a8881a,#3a2e06)}
+.cap{font:12px "Courier New",monospace;color:#d8c8ff;text-align:center;margin-top:-8px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:20px;font-size:17px;line-height:1.5}
+.eli5{margin:22px 0 6px;padding:16px 20px;background:#fff3d6;color:#2a0c5a;border:3px solid #ffb03a;font-size:18px;line-height:1.5}
+.eli5 b{color:#9a2a6a}
+.stamp{display:inline-block;font:700 12px "Courier New",monospace;padding:1px 6px;margin:0 2px;border:2px solid}
+.lit{color:#7aff9a;border-color:#7aff9a}.amb{color:#ffb03a;border-color:#ffb03a}
+.foot{margin-top:22px;text-align:center;font:700 15px "Courier New",monospace;letter-spacing:.15em;color:#ffd06a}
+.orn{font:11px "Courier New",monospace;color:#b8a8e8;text-align:center;margin-top:10px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}h1{font-size:38px}}
+</style></head><body><div class="ad">
+<div class="kick">CELLULAR WARFARE XIII · MAYHEM · {{ 6 × 1 × 6 }} + 1</div>
+<h1>Know where it is?<br>Then you don't know where it's going.<br><em>That's not a flaw. That's the atom.</em></h1>
+<canvas id="c" width="1280" height="600"></canvas>
+<div class="cap">a wave packet squeezed in place while its momentum spreads · drawn live, nothing baked</div>
+<div class="eli5"><b>Like you're five:</b> Tiny things are waves, and a wave can't be sharp in where it is and how fast it goes at the same time. Squeeze one and the other blurs. That blur is why atoms are the size they are, why nothing can sit perfectly still, why electrons can walk through thin walls, and why empty space pushes two mirrors together. A baseball has the blur too, just far too small to ever notice. Fourteen pages, and a grumpy judge checks every one.</div>
+<div class="cols">
+<div>Gentlemen, in 1927 a German sold the world a product with a built-in limitation, and made it the selling point: <i>you can't have both</i>.<br><br>The floor: <b>½ħ</b>, computed, never beaten. The atom it builds: <b>52.92 pm</b>, <b>−13.606 eV</b>, exactly. The nuclear force's messenger: predicted <b>140 MeV</b>, found <b>139.6</b>. Empty space, pushing: <b>1.30 mPa</b>.</div>
+<div><span class="stamp lit">11 LIT</span><span class="stamp amb">2 AMBER</span><span class="stamp lit">0 DEAD</span><br><br>The fine print: <b>x p − p x = iħ</b>. Try it with twelve-by-twelve matrices and the last slot pays <b>−11</b>. No finite grid can hold it.<br><br>The critic threw out the most famous mix-up, <i>"it's only because measuring disturbs things"</i>: page 1 measures nothing, and the blur is still there.</div>
+</div>
+<div class="foot">964 CLAIMS RE-PROVED · 936 FAULTS CAUGHT · 0 UNRESOLVED</div>
+<div class="orn">ornament: this page is an advertisement; the proofs live on the fourteen pages in spheres/heisenberg</div>
+</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d'),W=c.width,H=c.height;
+const N=[['Δx','#ffd06a'],['Δp','#7ad8ff'],['½ħ','#ffffff'],['iħ','#ff7aa8'],['52.92 pm','#7aff9a'],['140 MeV','#c89aff']];
+const st=[];for(let i=0;i<220;i++)st.push([Math.random()*W,Math.random()*H,Math.random()]);
+let f=0;(function d(){f++;g.clearRect(0,0,W,H);for(const s of st){g.fillStyle='rgba(255,240,210,'+(.3+.5*Math.abs(Math.sin(f*.01+s[2]*9)))+')';g.fillRect(s[0],s[1],2,2);}
+const t=f*.012,cx=W/2,cy=H/2;
+const w=40+110*(.5+.5*Math.sin(t*.9));g.lineWidth=4;g.shadowColor='#ffd06a';g.shadowBlur=14;g.strokeStyle='#ffd06a';g.beginPath();for(let x=0;x<=W;x+=3){const e=Math.exp(-(((x-cx)/w)**2)/2),y=cy-120*e*Math.cos((x-cx)*(6/w)-t*5);x?g.lineTo(x,y):g.moveTo(x,y);}g.stroke();g.shadowBlur=0;g.fillStyle='rgba(255,208,106,.85)';g.fillRect(cx-w,H-70,2*w,10);g.fillStyle='rgba(122,216,255,.85)';const pw=2400/w;g.fillRect(cx-pw,H-50,2*pw,10);
+N.forEach(([l,col],i)=>{const a=t*1.1+i*1.047,x=cx+260*Math.cos(a),y=cy+110*Math.sin(a);g.strokeStyle='rgba(200,180,255,.25)';g.beginPath();g.moveTo(cx,cy);g.lineTo(x,y);g.stroke();g.shadowColor=col;g.shadowBlur=18;g.fillStyle=col;g.beginPath();g.arc(x,y,12,0,7);g.fill();g.shadowBlur=0;g.font='bold 26px "Courier New",monospace';g.fillText(l,x+16,y-12);});
+requestAnimationFrame(d);})();
+</script></body></html>

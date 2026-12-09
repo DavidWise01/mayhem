@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Hydrogen: Share to Look Like Helium, Then Burn",
+  "slug": "hydrogen-shares-and-burns",
+  "path": "spheres/chemwar/hydrogen-shares-and-burns.html",
+  "blurb": "(1) · one electron short of helium's [2], so two hydrogens share a pair and both look full. 2H₂ + O₂ → 2H₂O breaks 2 H–H and 1 O=O and makes 4 O–H: −482 kJ by bond energies (measured −483.6 for steam).",
+  "seal": "d2cd639606ebdd9e2106b11588a04d7a102cfa9d5717b5ca555be6cab656c8c8",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Helium [2]: The Fortress With No Gap",
+  "slug": "helium-fortress",
+  "path": "spheres/chemwar/helium-fortress.html",
+  "blurb": "[2] · two electrons fill the first shell. Each partly hides the nucleus from the other; the variational guess Z_eff = 27/16 gives a ground state of −77.5 eV and an ionisation energy of 23.1 eV (measured 24.6, the highest of any element).",
+  "seal": "ec54ec083b9a1c7c7909a784a991a866fc9d11f4c7ceaf5fc34535cf30efd795",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Lithium: Give the One Away",
+  "slug": "lithium-gives-away",
+  "path": "spheres/chemwar/lithium-gives-away.html",
+  "blurb": "(3| · one electron past [2], lithium would rather lose it than fight for five more. 2Li + 2H₂O → 2LiOH + H₂: one gram of lithium frees 0.0720 mol of hydrogen, 1.615 litres at 0 °C and 1 atm.",
+  "seal": "96d359e14785ebf72fcafc6333195be9f8d2f61687ebbf24cbcf9131070d94a0",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Beryllium: Shapes From the War Between Pairs",
+  "slug": "beryllium-shapes",
+  "path": "spheres/chemwar/beryllium-shapes.html",
+  "blurb": "|4) · two outer electrons, two bonds. Electron pairs push apart like charges on a ball; letting 2, 3 and 4 settle gives 180°, 120° and 109.47°: BeCl₂ straight, BF₃ flat, CH₄ a tetrahedron (VSEPR).",
+  "seal": "89cf0e059c278179b19d724a75159d9945dd9ecaaedb0d0a2296c41187071aed",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Boron: The Neutron Eater",
+  "slug": "boron-neutron-shield",
+  "path": "spheres/chemwar/boron-neutron-shield.html",
+  "blurb": "(5| · 19.9% boron-10 and 80.1% boron-11 average to 10.811. Boron-10 swallows slow neutrons (about 3,840 barns) and splits into helium and lithium: boron rods stop reactors and boron shields stop neutrons.",
+  "seal": "980b28ed876794e0b9845c563c490e319ac02673c610bba41bf17fa7efd633c0",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Carbon: 18 Ways to Build Eight",
+  "slug": "carbon-skeletons",
+  "path": "spheres/chemwar/carbon-skeletons.html",
+  "blurb": "|6) · four outer electrons, four bonds, the builder. Counting every different skeleton of n carbons (trees, no carbon with more than 4 bonds): 1, 1, 1, 2, 3, 5, 9, 18 for n = 1 to 8: 18 octanes (Cayley, 1875).",
+  "seal": "31b0091383f595ca0cff0633ac57f58e145309a6d8699f32c2a73460d6846769",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "Nitrogen: The Triple Bond Behind Every Blast",
+  "slug": "nitrogen-triple-bond",
+  "path": "spheres/chemwar/nitrogen-triple-bond.html",
+  "blurb": "(7) · three short of the octet, two nitrogens share three pairs: N≡N, 945 kJ/mol. Explosives are crammed with nitrogen that wants to fall back into N₂. Ammonia, N₂ + 3H₂ → 2NH₃: −93 kJ by bond energies (measured −92).",
+  "seal": "764a9a09f60c00c8c86c33dd5f49366df3305a1f8a9a41f44c864ff7b9fe42ea",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Oxygen [8]: The Octet, Counted",
+  "slug": "oxygen-octet",
+  "path": "spheres/chemwar/oxygen-octet.html",
+  "blurb": "[8] · two short of the octet, oxygen pulls two electrons in. Counting each shared pair as two electrons for each atom and lone pairs as two, the centre of H₂O, NH₃, CH₄, CO₂, HF and O₂ lands on 8 every time (Lewis, 1916).",
+  "seal": "0371e0e1278411696f0365a1d23d65ab3734ed628cff1ba100abf2e454ac850b",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Fluorine: Cheap to Start, Violent to Finish",
+  "slug": "fluorine-takes",
+  "path": "spheres/chemwar/fluorine-takes.html",
+  "blurb": "(9) · one electron short of [1|0], fluorine takes from almost anything. Its F–F bond is oddly weak (159 kJ/mol, below chlorine's 242) and H–F very strong (570), so H₂ + F₂ → 2HF releases 545 kJ by bond energies (measured 546.6).",
+  "seal": "b4d0dbe7047756f86fae7994dbd0f2fea9696132693931efc0082d60d2563df4",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Neon [1|0]: How Far Each of the Ten Must Go",
+  "slug": "ten-at-war",
+  "path": "spheres/chemwar/ten-at-war.html",
+  "blurb": "[1|0] · shells close at 2 and 10, so each of the ten is at war for the distance to its nearest closure: H to Ne need 1, 0, 1, 2, 3, 4, 3, 2, 1, 0 electrons gained or lost, exactly their usual valences. Reading [8] as a closure would make oxygen inert.",
+  "seal": "1af5f9142e896843c70ce0ba32a3898c052200fe37baae57b6f6b51c31d70e4c",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "TNT Balanced: Atoms Are Never Made",
+  "slug": "tnt-balanced",
+  "path": "spheres/chemwar/tnt-balanced.html",
+  "blurb": "TNT, C₇H₅N₃O₆, has too little oxygen to burn itself fully. The smallest whole numbers that balance its decomposition: 2 C₇H₅N₃O₆ → 3 N₂ + 5 H₂O + 7 CO + 7 C: soot for the black smoke, and three triple-bonded N₂ for the blast.",
+  "seal": "6a8f5affed82b401ecd76aa50dd8284d04a6b73c9497d6c93f867423c42b072b",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Hess: One Battle or Two, the Same Spoils",
+  "slug": "hess-two-roads",
+  "path": "spheres/chemwar/hess-two-roads.html",
+  "blurb": "Carbon burnt straight to CO₂ gives −393.5 kJ/mol; burnt first to CO (−110.5) and the CO then to CO₂ (−283.0) gives −393.5. Energy is a state, not a route (Hess, 1840).",
+  "seal": "e505f8b7b36d80fa21fa98ecca6470aa4494e0d1e2342ab06671bcfbfdbead31",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Ten Degrees Doubles the Battle",
+  "slug": "arrhenius-ten-degrees",
+  "path": "spheres/chemwar/arrhenius-ten-degrees.html",
+  "blurb": "A reaction goes only when a collision carries at least the activation energy Eₐ, a fraction e^(−Eₐ/RT) of them. With Eₐ = 52.9 kJ/mol, 25 °C to 35 °C multiplies that fraction by 2.00: why fire spreads by heating its neighbours (Arrhenius, 1889).",
+  "seal": "079ed4bc6dc1dfceca1613a33c4855ee50feb5600dc9927ddb56db11d5c47ce7",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "Chemical Warfare: Valence Builds Molecules, and the Ledger",
+  "slug": "molecules-assemble",
+  "path": "spheres/chemwar/molecules-assemble.html",
+  "blurb": "44 atoms (32 H, 6 O, 2 C, 2 N, 2 F) wander a 16 × 16 board for 1,500 turns, bonding on contact only while both still have a free valence: 76% end in finished molecules with every shell closed (H₂, H₂O, HF, …). Bonding blindly on every contact (control): 0%. Then a blind colony, and the ledger.",
+  "seal": "539c27bf8d33353e4d3938f1474e34411eb3c6ecfb29145c5eaff59548cd6189",
+  "claim": "LIT"
+ }
+]

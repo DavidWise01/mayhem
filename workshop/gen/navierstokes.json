@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "{{ Poiseuille’s Channel }}",
+  "slug": "poiseuilles-channel",
+  "path": "spheres/navier-stokes/poiseuilles-channel.html",
+  "blurb": "Push fluid between two still walls and it flows fastest in the middle, in a parabola, because the walls hold the fluid touching them still. Double the gap and eight times as much flows.",
+  "seal": "1f19aefca3f9fb9f5e2796986aa080ab7204f09630390b1f4b94b49cb572751b",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "{{ The Impulsively Started Plate }}",
+  "slug": "the-impulsively-started-plate",
+  "path": "spheres/navier-stokes/the-impulsively-started-plate.html",
+  "blurb": "Jerk a wall into motion and the fluid beside it is dragged along, but the drag spreads only by diffusion: after four times as long the dragged layer is twice as thick, not four. Boundary layers stay thin.",
+  "seal": "4f3f36b96be01bde0e11fbbdb8c6b3c20464c63ee9e6016100610d5250ecd5f4",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "{{ The Pressure Brace }}",
+  "slug": "the-pressure-brace",
+  "path": "spheres/navier-stokes/the-pressure-brace.html",
+  "blurb": "Water cannot pile up or thin out anywhere, and pressure is what makes sure of it. Take a messy flow, remove the part that swells and shrinks, and what's left flows without crowding: that removal is the job pressure does at every instant.",
+  "seal": "16d7747620eb518c61b1edbb97027b04bfde7679bed2de391780ec74fc540f66",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "{{ d’Alembert’s Paradox }}",
+  "slug": "dalemberts-paradox",
+  "path": "spheres/navier-stokes/dalemberts-paradox.html",
+  "blurb": "Flow without any viscosity around a cylinder pushes as hard on the back as on the front: zero drag. It contradicts everyday experience, and the escape is in the viscous term, the brace a perfect fluid lacks.",
+  "seal": "1a069121bacefbbd04ac07c57d5a50a6dcabbcd5a0dfbc788ba15c23fda6a7f5",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "[[ The Taylor–Green Vortex ]]",
+  "slug": "the-taylor-green-vortex",
+  "path": "spheres/navier-stokes/the-taylor-green-vortex.html",
+  "blurb": "A checkerboard of whirls in a box with wraparound edges: a full Navier–Stokes solver keeps their shape exactly and lets them fade as e^(−2νt). One of the few exact solutions, and the first test of any solver.",
+  "seal": "21d93d9dd61200b65f665811d712fbf11bb4f318e4f8cfd3f0a7f90f31689ea9",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "[[ The Energy Budget ]]",
+  "slug": "the-energy-budget",
+  "path": "spheres/navier-stokes/the-energy-budget.html",
+  "blurb": "In a box with no walls and no stirring, a flow loses energy only through viscosity, at exactly 2ν times its enstrophy. The flow's push on itself shuffles energy between big and small whirls but never makes or destroys any.",
+  "seal": "3905421bda6caa2228dcaf62ccc5e2f1979263661a5ef8e1de05c7ae8dfd90d8",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "[[ What an Ideal Fluid Keeps ]]",
+  "slug": "what-an-ideal-fluid-keeps",
+  "path": "spheres/navier-stokes/what-an-ideal-fluid-keeps.html",
+  "blurb": "Switch viscosity off in a two-dimensional box: energy and the summed squared spin are both kept to 10⁻¹¹. In 2D a whirl cannot be stretched. In 3D it can, and whether the spin can blow up in finite time is a million-dollar question.",
+  "seal": "16f49b4c9b0ee10653d00711d57b6728ede3c748f5c7bed9447849f190150abd",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "[[ The Lid-Driven Cavity ]]",
+  "slug": "the-lid-driven-cavity",
+  "path": "spheres/navier-stokes/the-lid-driven-cavity.html",
+  "blurb": "A square box of fluid whose lid slides sideways: the lid drives one big whirl, pushed toward the downstream corner. On a 41 × 41 grid the whirl's centre lands within 0.01 of the 1982 benchmark at Reynolds number 100.",
+  "seal": "fb5ecf6202da9590b3058066cc940b32fc6595e896e91861c46fab09fe32616a",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "(( Taylor–Couette ))",
+  "slug": "taylor-couette",
+  "path": "spheres/navier-stokes/taylor-couette.html",
+  "blurb": "Fill the gap between two cylinders with fluid and spin the inner one: the swirl speed across the gap is Ar + B/r, not a straight line, and the torque matches the exact formula. Spin faster and it breaks into stacked doughnut-shaped vortices.",
+  "seal": "99889234b0b8826da6ee54636d85edb931b21098a0ada48d47a955b21d4665f9",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "(( The Lamb–Oseen Vortex ))",
+  "slug": "the-lamb-oseen-vortex",
+  "path": "spheres/navier-stokes/the-lamb-oseen-vortex.html",
+  "blurb": "A thin whirl left to itself spreads by viscosity: its core widens as √t and its peak spin falls, while its total spin stays exactly the same. The profile stays a Gaussian, matched to 0.01% of its peak.",
+  "seal": "7ee079592c1577a5a16643874eb10acf5d065f355d689f07b0b72ad7b11d1d26",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "(( Kelvin’s Vortex Polygon ))",
+  "slug": "kelvins-vortex-polygon",
+  "path": "spheres/navier-stokes/kelvins-vortex-polygon.html",
+  "blurb": "Equal whirls placed evenly round a ring turn together like a wheel at (N − 1)Γ/(4πR²). Nudge them: a ring of 5 stays round, a ring of 9 breaks apart. Rings of up to 6 are stable, 8 or more are not.",
+  "seal": "ff688e53840ab038b5a979d32bca369a955f9e761613aaec520ed880e914c395",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "(( The Ekman Spiral ))",
+  "slug": "the-ekman-spiral",
+  "path": "spheres/navier-stokes/the-ekman-spiral.html",
+  "blurb": "On a spinning planet, friction at the ground fights the Coriolis turning: the wind just above the ground is turned 45° from the wind aloft and spirals round to it with height. Nansen saw icebergs drift to the right of the wind; Ekman explained why.",
+  "seal": "cc64666d62faa67a46c28f01edf7d5fcbf79c2401bf4d26a682bc532ac2944c3",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "(( The Burgers Vortex ))",
+  "slug": "the-burgers-vortex",
+  "path": "spheres/navier-stokes/the-burgers-vortex.html",
+  "blurb": "Stretch a whirl along its axis and it thins and spins faster, as a skater pulls in her arms; viscosity spreads it out again. The two balance in a Gaussian core of fixed radius √(4ν/α), whatever shape it started.",
+  "seal": "20dab374fcaa87705720cce162c489618506ff2efeb2498603c184e294705c98",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "{{[[(( Big Whirls Nobody Stirs ))]]}}, and the Ledger",
+  "slug": "big-whirls-nobody-stirs",
+  "path": "spheres/navier-stokes/big-whirls-nobody-stirs.html",
+  "blurb": "The fourteenth sheet nests all three keepers. In a box of Navier–Stokes fluid holding only small whirls, the small whirls merge into big ones that nobody drew: the energy-weighted size moves from wavenumber 9.5 to 6.7. Without the flow's push on itself (the control) it stays put. Then a blind colony is rejected, and the ledger of every earlier batch.",
+  "seal": "e0ea93371afdcd283d0caa0b97614be72cfe1b9005dcf0bd6780067074a5218a",
+  "claim": "LIT"
+ }
+]

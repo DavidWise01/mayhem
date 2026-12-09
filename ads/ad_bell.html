@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>ENTANGLEMENT · two against 2√2</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{margin:0;background:radial-gradient(ellipse at 50% 30%,#7affd8 0,#14183a 45%,#02040a 100%);color:#fff3d6;font-family:Georgia,"Times New Roman",serif;min-height:100vh;display:flex;justify-content:center}
+.ad{max-width:820px;margin:34px 18px;padding:34px 40px;border:6px double #ffb03a;background:rgba(6,10,20,.6);box-shadow:0 0 60px rgba(122,255,216,.3)}
+.kick{font:700 13px "Courier New",monospace;letter-spacing:.35em;color:#ffb03a;text-align:center}
+h1{font-size:54px;line-height:1.02;text-align:center;margin:10px 0 6px;color:#fff;text-shadow:0 0 18px #ff7ad8}
+h1 em{color:#ffd06a;font-style:italic}
+canvas{display:block;margin:18px auto;width:100%;max-width:640px;height:300px;border-radius:4px;background:radial-gradient(circle at 50% 50%,#1a2a5a,#02040a)}
+.cap{font:12px "Courier New",monospace;color:#e0e8ff;text-align:center;margin-top:-8px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:20px;font-size:17px;line-height:1.5}
+.eli5{margin:22px 0 6px;padding:16px 20px;background:#fff3d6;color:#14183a;border:3px solid #ffb03a;font-size:18px;line-height:1.5}
+.eli5 b{color:#c8501a}
+.stamp{display:inline-block;font:700 12px "Courier New",monospace;padding:1px 6px;margin:0 2px;border:2px solid}
+.lit{color:#7aff9a;border-color:#7aff9a}.amb{color:#ffb03a;border-color:#ffb03a}
+.foot{margin-top:22px;text-align:center;font:700 15px "Courier New",monospace;letter-spacing:.15em;color:#ffd06a}
+.orn{font:11px "Courier New",monospace;color:#c8d0f0;text-align:center;margin-top:10px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}h1{font-size:38px}}
+</style></head><body><div class="ad">
+<div class="kick">CELLULAR WARFARE XXVII · MAYHEM · {{ 6 × 1 × 6 }} + 1</div>
+<h1>Every secret plan scores two.<br>Nature scores 2.83.<br><em>We tried all sixteen plans.</em></h1>
+<canvas id="c" width="1280" height="600"></canvas>
+<div class="cap">the CHSH score climbing through every local plan and past it, as a pair is measured at four settings · drawn live</div>
+<div class="eli5"><b>Like you're five:</b> Imagine twins who agree on secret answers before they're split up and quizzed in different cities. There's a score for how well their answers match, and with any secret plan it can never go above 2. We checked all sixteen possible plans! But two linked particles, called entangled, score 2.83. Real experiments in 1982 and 2015 measured it. And even so, the link can't send a message: each side, on its own, just looks like a fair coin.</div>
+<div class="cols">
+<div>Gentlemen, consider a pair that <i>keeps no secret plan</i>, and still agrees too well.<br><br>Sixteen local plans, all tried: the best score is <b>2</b>. Two entangled particles at four angles: <b>2.8284</b>. Orsay, 1982: <b>2.697 ± 0.015</b>, forty-six sigma over the line. Delft, 2015, with no loopholes: <b>2.42</b>.</div>
+<div><span class="stamp lit">12 LIT</span><span class="stamp amb">1 AMBER</span><span class="stamp lit">0 DEAD</span><br><br>And it sends no message: Bob's coin stays at <b>0.5</b> whatever Alice does.<br><br>Our ledger now names its own slowest work, starting with an <b>81.9 s</b> old fault. Nothing hidden, including our costs.</div>
+</div>
+<div class="foot">1160 CLAIMS RE-PROVED · 1155 FAULTS CAUGHT · 0 UNRESOLVED</div>
+<div class="orn">ornament: this page is an advertisement; the proofs live on the fourteen pages in spheres/bell</div>
+</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d'),W=c.width,H=c.height;
+const st=[];for(let i=0;i<180;i++)st.push([Math.random()*W,Math.random()*H,Math.random()]);
+const X=k=>80+k/24*(W-200),Y=s=>H-60-s/4*(H-130);
+let f=0;(function d(){f++;g.clearRect(0,0,W,H);for(const s of st){g.fillStyle='rgba(220,230,255,'+(.12+.5*Math.abs(Math.sin(f*.01+s[2]*9)))+')';g.fillRect(s[0],s[1],2,2);}
+[[2,'#ff7ad8','EVERY SECRET PLAN: 2'],[2.8284,'#7affd8','ENTANGLED: 2.8284']].forEach(([v,col,l])=>{g.strokeStyle=col;g.lineWidth=3;g.shadowColor=col;g.shadowBlur=12;g.beginPath();g.moveTo(X(0),Y(v));g.lineTo(X(24),Y(v));g.stroke();g.shadowBlur=0;g.font='bold 22px "Courier New",monospace';g.fillStyle=col;g.fillText(l,X(0),Y(v)-10);});
+const k=(f/20)%26;for(let i=0;i<Math.min(16,k);i++){g.fillStyle='#ff7ad8';g.beginPath();g.arc(X(i),Y(2),6,0,7);g.fill();}
+if(k>16){const q=Math.min(1,(k-16)/6);g.fillStyle='#7affd8';g.shadowColor='#7affd8';g.shadowBlur=24;g.beginPath();g.arc(X(16+q*7),Y(2+q*.8284),12,0,7);g.fill();g.shadowBlur=0;}
+requestAnimationFrame(d);})();
+</script></body></html>

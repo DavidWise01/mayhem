@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Ten Digits and a Zero",
+  "slug": "ten-digits-and-a-zero",
+  "path": "spheres/ten/ten-digits-and-a-zero.html",
+  "blurb": "Ten signs, 0 to 9, and their place say everything: 2026 is two thousands, no hundreds, two tens and six. The zero that holds an empty place came from India, through al-Khwarizmi, to Europe.",
+  "seal": "1c818aa0fdae81bc13190913fe5b5aca1c0f394494021142a673bd4ca5243371",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "The Difference Engine",
+  "slug": "the-difference-engine",
+  "path": "spheres/ten/the-difference-engine.html",
+  "blurb": "Babbage's first engine needed no multiplication. Set the first row of differences of a polynomial, then add, add, add: x² + x + 41 rolls out 41, 43, 47, 53, 61, … for ever, exactly.",
+  "seal": "a2cc9aac41abb2e137488fafddaf38bd85790386ec5afd20f3643d68ab6ee190",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Note G",
+  "slug": "note-g",
+  "path": "spheres/ten/note-g.html",
+  "blurb": "In 1843 Ada Lovelace published, in her Note G, a step-by-step plan for the Analytical Engine to compute Bernoulli numbers: B1 = 1/6, B3 = −1/30, B5 = 1/42, B7 = −1/30. It is often called the first computer program.",
+  "seal": "1d3ec9c8e039ac6587ba6921e6c99778db7798e1267f6b0578c5318744601b89",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Anticipating Carriage",
+  "slug": "anticipating-carriage",
+  "path": "spheres/ten/anticipating-carriage.html",
+  "blurb": "Add 1 to 999…9 and every place turns over, one after another: fifty steps for fifty digits. Babbage's 'anticipating carriage' looked at which wheels stood at 9 and settled every carry at once.",
+  "seal": "bbea301257b93746d296fba8037b03b6770d71fdd533bc5be68ef58277d58c48",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "One Seventh",
+  "slug": "one-seventh",
+  "path": "spheres/ten/one-seventh.html",
+  "blurb": "1/7 = 0.142857142857…: six digits round and round. Multiply 142857 by 2, 3, 4, 5 or 6 and you get the same six digits, rotated. Base 10 makes such cyclic numbers for 7, 17, 19, 23, 29, 47, 59, 61, 97.",
+  "seal": "91547793f99af1bbf8b8f2278090ea769e36ee0c807bac9562e5bff535c6f892",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Casting Out Nines",
+  "slug": "casting-out-nines",
+  "path": "spheres/ten/casting-out-nines.html",
+  "blurb": "Add a number's digits, and again, until one digit is left. Do it to both factors and to the answer: if the small numbers don't agree, the multiplication is wrong. It catches 98% of wrong digits and never a swapped pair.",
+  "seal": "fa3ad340fe6fcc6deb3c75118801450b90dbf0a23d80d6596ccf7a7c9e78e70d",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "Briggs's Logarithms",
+  "slug": "briggs-logarithms",
+  "path": "spheres/ten/briggs-logarithms.html",
+  "blurb": "Henry Briggs turned logarithms into base 10 in 1617: multiply by adding, with log 2 = 0.30103. Tables of them were full of copying errors; printing them without error was what Babbage's engines were for.",
+  "seal": "6979ec19658a9d44974a0c2b410777c407ddbe2e09089d0435637e1050db98dc",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Cycles of Cards",
+  "slug": "cycles-of-cards",
+  "path": "spheres/ten/cycles-of-cards.html",
+  "blurb": "The Analytical Engine read its instructions from punched cards borrowed from the Jacquard loom, and could go back and repeat a group of them. Three cards, used again and again, sum a thousand squares.",
+  "seal": "562d6f9e54dcf624f60e748060ef650bb990edd7037cfb903dafe80d85d84561",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "First Digits",
+  "slug": "first-digits",
+  "path": "spheres/ten/first-digits.html",
+  "blurb": "Write the powers of two in base 10 and look at the first digit: 1 leads 30.1% of the time, 9 only 4.6%. The same law, log₁₀(1 + 1/d), runs through river lengths, prices and populations.",
+  "seal": "01d2cf8c8ddbd40d8e899395b9e5c5bbaf06de23f51a643234580c6fd650ff5f",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Rules for Dividing",
+  "slug": "rules-for-dividing",
+  "path": "spheres/ten/rules-for-dividing.html",
+  "blurb": "In base 10, 3 and 9 divide a number when they divide its digit sum, 11 when it divides the alternating sum, and 7 when it divides 'the rest minus twice the last digit'. Change the base and the rules change.",
+  "seal": "3a32f69dbe37b63334ecc10286a5de6251e74c9b39ca9247e9294677329d2dd0",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "A Tenth",
+  "slug": "a-tenth",
+  "path": "spheres/ten/a-tenth.html",
+  "blurb": "Babbage's wheels counted in tens, so 0.1 was exact. Today's binary computers can't hold a tenth: 0.1 + 0.2 comes out 0.30000000000000004, and of the tenths 0.1 to 0.9 only 0.5 is exact.",
+  "seal": "ac67760a774b9cbccf0627e3112572130c1f190f8ef69db20a0062fb7328a185",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "The Store",
+  "slug": "the-store",
+  "path": "spheres/ten/the-store.html",
+  "blurb": "Babbage's plans gave the Analytical Engine's store columns of 50 decimal digits. That holds 41! = 33,452,526,613,163,807,108,170,062,053,440,751,665,152,000,000,000 but not 42!.",
+  "seal": "3f9ec69f0bb3dcfaa5eca2955f15c8960b5ff401b616ca65f92898ff98f75493",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Check Digit",
+  "slug": "the-check-digit",
+  "path": "spheres/ten/the-check-digit.html",
+  "blurb": "The last digit of a card or account number is a check: double every second digit, add them all, and the total must end in 0. It catches every wrong digit and nearly every swapped pair, except 09 and 90.",
+  "seal": "a586033b1adca381016f7bcc3762a41e0111de335ddcce2552ed0b2ee4005924",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "Carries That Cascade, and the Ledger",
+  "slug": "carries-that-cascade",
+  "path": "spheres/ten/carries-that-cascade.html",
+  "blurb": "The fourteenth page answers the other thirteen and everything before them: a pile where any square holding four hands one to each neighbour, like an overflowing digit, organises itself to the edge of avalanches of every size; a blind colony rejected; and the ledger of every earlier batch.",
+  "seal": "02b6ae46601833e4a61ad9a9173eada7d124bf56570c95dde74d6c6b4b6c4701",
+  "claim": "LIT"
+ }
+]

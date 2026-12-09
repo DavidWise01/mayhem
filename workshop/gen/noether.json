@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Time Gives Energy",
+  "slug": "time-gives-energy",
+  "path": "spheres/noether/time-gives-energy.html",
+  "blurb": "If the laws are the same today as tomorrow, energy is conserved. That is Noether's theorem, 1918: every continuous symmetry of the laws hands you a quantity that never changes.",
+  "seal": "413724e50a4acdc15dadf573b1a0ea04c0abc17a8f6c3cf9efbbfcf7185b0639",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Space Gives Momentum",
+  "slug": "space-gives-momentum",
+  "path": "spheres/noether/space-gives-momentum.html",
+  "blurb": "If the laws are the same here as over there, total momentum is conserved. Five bodies tug each other into tangled orbits; their total momentum never changes.",
+  "seal": "9c5f823699caabd2e480bed7b9bf3d411b6f3bf32eab710542f8aef33de61a0c",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Rotation Gives Spin",
+  "slug": "rotation-gives-spin",
+  "path": "spheres/noether/rotation-gives-spin.html",
+  "blurb": "If the laws have no favourite direction, angular momentum is conserved. A planet pulled straight at its sun keeps x·v_y − y·v_x fixed for ever, speeding up close in and slowing far out.",
+  "seal": "f1e53c33fc0471e54d7fadd4e3c13a0585e8659cdf8fd06344024785852459c4",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Equal Areas",
+  "slug": "equal-areas",
+  "path": "spheres/noether/equal-areas.html",
+  "blurb": "Kepler found in 1609 that a planet sweeps equal areas in equal times. It is angular momentum conservation drawn as geometry: 200 slices of the same size, alike to 3 × 10⁻¹⁴.",
+  "seal": "41f7658e27ee3645c9d904f9e988665704891571d2432d996c1c79f0083b94a1",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "The Hidden Symmetry",
+  "slug": "the-hidden-symmetry",
+  "path": "spheres/noether/the-hidden-symmetry.html",
+  "blurb": "An inverse-square pull has a symmetry nobody sees at first, rotations in four dimensions, and Noether's theorem turns it into a conserved arrow that keeps the ellipse from turning. Change the law slightly and the orbit becomes a rosette.",
+  "seal": "54a2cd157a26e27ee1a4285e8456d9fddf9e3d8b32a4a8038c290a67a6d5bf34",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "The Steady Centre",
+  "slug": "the-steady-centre",
+  "path": "spheres/noether/the-steady-centre.html",
+  "blurb": "If the laws look the same to someone gliding past at constant speed, the centre of mass moves in a straight line at constant speed, whatever the bodies do. A quiet conserved quantity from the boost symmetry.",
+  "seal": "f3c77e6731838857213a9ffae8b7cfcc0556135cd83e0119fb5405dbf99ad869",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "Phase Gives Charge",
+  "slug": "phase-gives-charge",
+  "path": "spheres/noether/phase-gives-charge.html",
+  "blurb": "Turn the phase of every quantum wave by the same angle and nothing measurable changes. That symmetry conserves probability, and in electromagnetism, electric charge. A packet hits a barrier, half tunnels through, none is lost.",
+  "seal": "84a619d62e296f64dd2bcdfc5b6b527b951bd52f2f88042f0fda59a1b80ef5f3",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "The Spinning Book",
+  "slug": "the-spinning-book",
+  "path": "spheres/noether/the-spinning-book.html",
+  "blurb": "Spin a book about its middle axis and it flips over and over, yet its energy and angular momentum never change. Conservation does not stop the tumbling; it fixes the two surfaces the motion must stay on.",
+  "seal": "270bb47c585b552750465977c9a2e774922c5e3ba9513d74ddcacb295c7ed358",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Invariants",
+  "slug": "invariants",
+  "path": "spheres/noether/invariants.html",
+  "blurb": "Noether's doctorate was in invariant theory: quantities unchanged by a group of transformations. Any polynomial unchanged by shuffling its inputs is built from the elementary ones; Newton's identities show how.",
+  "seal": "44360c2c5183da52a84e37eb3da468aed4b27a0606275f10c95f956bf434af82",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Chains That Stop",
+  "slug": "chains-that-stop",
+  "path": "spheres/noether/chains-that-stop.html",
+  "blurb": "Noether's 1921 paper on ideals made one condition central: every ascending chain must stop. Rings with it now bear her name, Noetherian, and the condition is why so much of algebra can be finished in finitely many steps.",
+  "seal": "b0ee4a5cc8ea066537579c354041da84c838223b52de24861d743b3d6add8309",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Twin Notes",
+  "slug": "twin-notes",
+  "path": "spheres/noether/twin-notes.html",
+  "blurb": "A square drum plays many notes twice, because a quarter turn swaps a vibration pattern with its twin. A rectangle with sides 1 : ⁴√2 has no such symmetry and no repeated note. Symmetry makes degeneracy.",
+  "seal": "8e30ce7108ae508f682dc087a8da1c1500b39b1c02ed74bdce7c52f2a571b4e3",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "A String Keeps Its Energy",
+  "slug": "a-string-keeps-its-energy",
+  "path": "spheres/noether/a-string-keeps-its-energy.html",
+  "blurb": "A field is a crowd of oscillators, and Noether's theorem works there too: a plucked string's energy, motion plus stretch, is conserved because its law is the same at every moment. Friction breaks the symmetry and the energy leaks.",
+  "seal": "f0763795fd91fe99459288d6712d0716de85fa99083651f93f9448e884c550a9",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Charge In, Charge Out",
+  "slug": "charge-in-charge-out",
+  "path": "spheres/noether/charge-in-charge-out.html",
+  "blurb": "Charge conservation, the phase symmetry of page 7, seen in wires: at every junction of a circuit the current in equals the current out. One ampere through a random tangle of 59 resistors balances at all 30 junctions.",
+  "seal": "2e796c7ba6285a23d650c7844b4b4531b99f5d45d95598d86cffcb3434a6c3ce",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "Broken Symmetry, and the Ledger",
+  "slug": "broken-symmetry",
+  "path": "spheres/noether/broken-symmetry.html",
+  "blurb": "The fourteenth page answers the other thirteen and everything before them: tiny magnets whose rules favour neither up nor down still all choose one, a symmetry the rules keep and the state breaks; a blind colony rejected; and the ledger of every earlier batch.",
+  "seal": "ce8c9be0b81303cb15ba66a7fab7d65da4f56a21b632cd2b915faaa9dc9872ca",
+  "claim": "LIT"
+ }
+]

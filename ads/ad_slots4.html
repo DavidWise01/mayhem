@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advertisement · Slots IV · 1962</title>
+<style>
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#2a5fd0,#1a3f9a 55%,#1fa39a);display:flex;align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;color:#2a1a0e}
+.ad{width:min(760px,94vw);margin:5vh 0;background:#f3dca0;background-image:repeating-linear-gradient(0deg,rgba(140,100,40,.10) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,rgba(140,100,40,.08) 0 1px,transparent 1px 8px);border:4px solid #b5321a;box-shadow:0 0 0 6px #d9a21b,0 0 0 10px #2a1a0e,0 30px 70px rgba(0,0,0,.45);padding:38px 46px 30px}
+.kick{font:700 12px Arial,Helvetica,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#b5321a;text-align:center}
+h1{font:700 clamp(30px,6vw,54px)/1.04 Georgia,serif;text-align:center;margin:.25em 0 .2em;letter-spacing:-.01em}
+h1 i{color:#b5321a}
+canvas{display:block;width:100%;aspect-ratio:2/1;margin:14px 0 8px;border:3px solid #2a1a0e;background:#e7b07c}
+.cols{columns:2;column-gap:30px;font-size:16px;line-height:1.55;text-align:justify}
+.cols p{margin:0 0 .8em}
+.cols p:first-child::first-letter{float:left;font:700 54px/0.85 Georgia,serif;color:#b5321a;padding:4px 6px 0 0}
+.eli5{margin:16px 0;padding:14px 18px;background:#fffaf0;border:3px solid #1f3fa0;font-size:17px;line-height:1.5}
+.eli5 b{color:#b5321a}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #2a1a0e;margin-top:14px;padding-top:10px;font:12px Arial,Helvetica,sans-serif}
+.brand{font:700 26px Georgia,serif;letter-spacing:.06em}
+.small{font-size:10px;color:#4a2a10;max-width:60%}
+</style></head><body>
+<div class="ad">
+<div class="kick">Advertisement · the first maths department in history</div>
+<h1>Algebra had a name.<br>Chaos had a birthday.<br><i>We checked both.</i></h1>
+<canvas id="c" width="1200" height="600" aria-label="a Tusi couple drawn fresh on each load: a small circle rolling inside a large one, one rim point sliding on a straight line"></canvas>
+<div class="cols">
+<p>In Baghdad a man completed a square and gave the world two words, algebra and algorithm. In Isfahan a poet fixed the calendar so well that it slips one day in four thousand years. In Maragha a small wheel rolled inside a large one and drew a perfectly straight line.</p>
+<p>In Samarkand, π to sixteen places. In Venice, a stammering teacher won a duel over cube puzzles. In Scotland, two imaginary runners invented the logarithm. In Göttingen, a teenager drew seventeen equal sides with nothing but a ruler and compass.</p>
+<p>Thirteen of them, one every ninety years, from 810 to 1890, on glazed tile, palm leaf, vellum and the printed page. Each page redoes their sums when you open it. Fifteen deliberately wrong versions are planted. All fifteen are caught.</p>
+<p>And at the end, a path across a board appears all at once, the moment enough squares are open.</p>
+</div>
+<div class="eli5"><b>Like you're five:</b> A thousand years of clever people in Baghdad, Persia, India, Samarkand, Italy, Scotland, Switzerland, Germany and France. Every answer they wrote down, the computer checked again. One of them even discovered chaos.</div>
+<div class="foot"><div><div class="brand">MAYHEM</div>keeper ERIS · 684 claims re-proved · 636 faults caught · 0 unresolved</div><div class="small">Illustration drawn on load: a Tusi couple, computed, not copied. Ornament is ornament.</div></div>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height;
+  const bg=g.createRadialGradient(W/2,H/2,20,W/2,H/2,W*.6); bg.addColorStop(0,'#3fb0c8'); bg.addColorStop(1,'#0f5a7a'); g.fillStyle=bg; g.fillRect(0,0,W,H);
+  g.strokeStyle='rgba(243,220,160,.4)'; g.lineWidth=2; for(let y=0;y<H+50;y+=50) for(let x=0;x<W+50;x+=50){ g.beginPath(); for(let q=0;q<=16;q++){ const a=q/16*6.2832, rr=q%2?10:22; g.lineTo(x+rr*Math.cos(a),y+rr*Math.sin(a)); } g.stroke(); }
+  const cx=W/2, cy=H*.55, R=H*.38, r=R/2, a=Math.random()*6.28; g.strokeStyle='#fff6dc'; g.lineWidth=5; g.beginPath(); g.arc(cx,cy,R,0,7); g.stroke();
+  const ccx=cx+(R-r)*Math.cos(a), ccy=cy+(R-r)*Math.sin(a); g.fillStyle='rgba(31,163,154,.6)'; g.beginPath(); g.arc(ccx,ccy,r,0,7); g.fill(); g.stroke();
+  g.strokeStyle='#d9a21b'; g.lineWidth=4; g.beginPath(); g.moveTo(cx-R,cy); g.lineTo(cx+R,cy); g.stroke(); const px=ccx+r*Math.cos(-a), py=ccy+r*Math.sin(-a); g.fillStyle='#b5321a'; g.beginPath(); g.arc(px,py,14,0,7); g.fill();
+  g.font='700 30px Georgia,serif'; g.fillStyle='#fff6dc'; g.fillText('circles in, a straight line out',W*.04,H*.1);
+})();
+</script>
+</body></html>

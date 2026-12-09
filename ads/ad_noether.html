@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Some things never change. She proved why.</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background-color:#2a1f5c;background-image:conic-gradient(from 0deg at 50% 50%,#c0182f 0 12.5%,#1f3fb5 0 25%,#138a4a 0 37.5%,#f0a020 0 50%,#6b2fa0 0 62.5%,#c0182f 0 75%,#1f3fb5 0 87.5%,#138a4a 0 100%);background-size:140px 140px;font-family:"Cormorant Garamond",Georgia,serif}
+.ad{width:min(760px,94vw);background:#fbf4e4;padding:40px 46px 30px;border:6px solid #2a2320;border-radius:160px 160px 10px 10px;box-shadow:0 0 0 6px #f0a020,0 0 0 12px #2a2320,0 24px 60px rgba(0,0,0,.45)}
+.over{font:600 13px Georgia,serif;letter-spacing:.4em;text-transform:uppercase;color:#c0182f;text-align:center}
+h1{margin:.2em 0 .3em;text-align:center;font:700 clamp(38px,6.6vw,64px)/1 "Cormorant Garamond",Georgia,serif;color:#2a2320}
+h1 span{background:linear-gradient(90deg,#c0182f,#6b2fa0,#1f3fb5,#138a4a,#f0a020);-webkit-background-clip:text;background-clip:text;color:transparent}
+canvas{display:block;width:100%;aspect-ratio:16/9;background:#14246e;border:6px solid #2a2320;box-shadow:0 0 0 3px #f0a020}
+.cap{font:italic 14px Georgia,serif;color:#4a3b30;margin:8px 0 18px;text-align:center}
+.cols{columns:2;column-gap:28px;font-size:17px;line-height:1.5;color:#1f1a17}
+.cols p{margin:0 0 .8em}.cols p:first-child::first-letter{float:left;font:700 60px/.85 "Cormorant Garamond",Georgia,serif;color:#6b2fa0;margin:4px 6px 0 0}
+.five{margin:18px 0;padding:12px 16px;background:#fffaf0;border:4px solid #2a2320;border-image:linear-gradient(90deg,#c0182f,#f0a020,#138a4a,#1f3fb5,#6b2fa0) 1;font-size:16.5px;line-height:1.5}
+.five b{color:#6b2fa0}
+.sig{display:flex;justify-content:space-between;align-items:flex-end;margin-top:16px;border-top:2px solid #2a2320;padding-top:10px}
+.sig .brand{font:700 28px "Cormorant Garamond",Georgia,serif;letter-spacing:.08em}.sig .brand span{color:#c0182f}
+.sig small{font:12px Georgia,serif;color:#4a3b30;letter-spacing:.12em;text-transform:uppercase;text-align:right}
+.orn{font:10px Arial,sans-serif;color:#777;margin-top:8px}
+</style></head><body>
+<div class="ad">
+ <div class="over">A law of nature, in glass</div>
+ <h1>Some things never change.<br><span>She proved why.</span></h1>
+ <canvas id="c" width="1280" height="720" aria-label="a stained-glass rose window turning slowly, its pattern changing but its symmetry never broken, beside a swinging pendulum whose total energy bar never moves"></canvas>
+ <div class="cap">The glass shifts, the symmetry holds. The pendulum swings, the energy stays. Both are made fresh on every visit.</div>
+ <div class="cols">
+  <p>In 1918 a mathematician at Göttingen, who for years could lecture only under a male colleague's name, proved the most beautiful theorem in physics.</p>
+  <p>Her name was Emmy Noether. Every symmetry of nature's laws, she showed, comes with something that is never lost. Same rules every moment: energy is kept. Same rules everywhere: momentum is kept. Same in every direction: spin is kept.</p>
+  <p>We put her theorem to work in fourteen windows. A planet keeps its spin to fourteen decimal places. A quantum wave tunnels through a wall and not one part in ten billion goes missing. A spinning book flips over five times and keeps its energy throughout.</p>
+  <p>And the fourteenth? It re-runs every page we have ever built and plants every mistake we know of. Three hundred seventy-six claims re-proved. Three hundred six faults caught. Zero left standing.</p>
+ </div>
+ <div class="five"><b>Like you're five:</b> Emmy Noether found that whenever nature's rules stay the same, something gets kept forever: the same at every moment keeps energy, the same in every place keeps motion. Our pages show it working, and the last page checks every page we ever made.</div>
+ <div class="sig"><div class="brand">MAYHEM <span>· NOETHER</span></div><small>Fourteen windows<br>Nothing lost</small></div>
+ <div class="orn">Ornament: the window, the colours and the copy are decoration. The numbers in the copy are the pages' own checked results.</div>
+</div>
+<script>
+(()=>{ const cv=document.getElementById('c'), g=cv.getContext('2d'), W=cv.width, H=cv.height, n=[6,8,12][(Math.random()*3)|0], seeds=[]; for(let k=0;k<18;k++) seeds.push([Math.random()*.95,Math.random()*Math.PI/n,(Math.random()*5)|0,Math.random()*6.28]);
+  const pal=['#e0243f','#3a5fe0','#1fae5e','#f6b030','#8a46c8'], w=200, h=200, off=document.createElement('canvas'); off.width=w; off.height=h; const og=off.getContext('2d'), im=og.createImageData(w,h);
+  let th=1.3, om=0, t0=performance.now(), last=t0; const rgb=c=>[parseInt(c.slice(1,3),16),parseInt(c.slice(3,5),16),parseInt(c.slice(5,7),16)];
+  function frame(now){ const t=Math.max(0,(now-t0)/1000), dt=Math.min(.05,Math.max(0,(now-last)/1000)); last=now; for(let k=0;k<10;k++){ const s=dt/10; om+=-.5*s*9*Math.sin(th); th+=s*om; om+=-.5*s*9*Math.sin(th); }
+    const S=seeds.map(([r,a,c,p])=>[ (r+.04*Math.sin(t*.4+p))*Math.cos(a), (r+.04*Math.sin(t*.4+p))*Math.sin(a), c]); const d=im.data, wedge=Math.PI/n;
+    for(let y=0;y<h;y++) for(let x=0;x<w;x++){ const o=4*(y*w+x), dx=(x-w/2)/(w/2), dy=(y-h/2)/(h/2), r=Math.hypot(dx,dy); if(r>1){ d[o+3]=0; continue; } let a=Math.atan2(dy,dx)+t*.05; a=((a%(2*wedge))+2*wedge)%(2*wedge); if(a>wedge) a=2*wedge-a; const px=r*Math.cos(a), py=r*Math.sin(a); let b1=9,b2=9,bi=0; for(let i=0;i<S.length;i++){ const dd=(px-S[i][0])**2+(py-S[i][1])**2; if(dd<b1){ b2=b1; b1=dd; bi=i; } else if(dd<b2) b2=dd; } const lead=Math.sqrt(b2)-Math.sqrt(b1)<.025||r>.96; const c=lead?[42,35,32]:rgb(pal[S[bi][2]]); const gl=.8+.3*(1-r); d[o]=Math.min(255,c[0]*(lead?1:gl)); d[o+1]=Math.min(255,c[1]*(lead?1:gl)); d[o+2]=Math.min(255,c[2]*(lead?1:gl)); d[o+3]=255; }
+    og.putImageData(im,0,0); const bg=g.createRadialGradient(W*.35,H/2,20,W*.35,H/2,W*.6); bg.addColorStop(0,'#3554c8'); bg.addColorStop(1,'#14246e'); g.fillStyle=bg; g.fillRect(0,0,W,H);
+    g.save(); g.shadowColor='rgba(255,243,196,.7)'; g.shadowBlur=40; g.drawImage(off,W*.35-300,H/2-300,600,600); g.restore();
+    const px=W*.82, py=120, L=330, bx=px+L*Math.sin(th), by=py+L*Math.cos(th); g.strokeStyle='#fff3c4'; g.lineWidth=3; g.beginPath(); g.moveTo(px,py); g.lineTo(bx,by); g.stroke(); g.fillStyle='#f6b030'; g.beginPath(); g.arc(bx,by,22,0,7); g.fill(); g.strokeStyle='#2a2320'; g.lineWidth=3; g.stroke();
+    const KE=.5*om*om/9, PE=1-Math.cos(th), E=KE+PE, sc=140; g.fillStyle='#3a5fe0'; g.fillRect(W-90,H-60-PE*sc,40,PE*sc); g.fillStyle='#f6b030'; g.fillRect(W-90,H-60-E*sc,40,KE*sc); g.strokeStyle='#2a2320'; g.strokeRect(W-90,H-60-E*sc,40,E*sc);
+    g.fillStyle='#fff3c4'; g.font='600 24px "Cormorant Garamond",Georgia,serif'; g.fillText(n+'-fold symmetry, with mirrors',40,H-36); g.fillText('energy',W-120,H-30);
+    requestAnimationFrame(frame); }
+  requestAnimationFrame(frame); })();
+</script>
+</body></html>

@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "The Metal That Pushes Magnets Away",
+  "slug": "meissner-london-depth",
+  "path": "spheres/supercond/meissner-london-depth.html",
+  "blurb": "A superconductor does not just carry current without loss: cooled in a magnetic field it pushes the field out (Meissner and Ochsenfeld, 1933); the London equations make the field die inside as e^(−x/λ) with λ = √(m/μ₀ne²) = 16.80 nm for 10²⁹ electrons per m³, so 100 nm in only 0.26% of it is left.",
+  "seal": "39ab4e41e1a8485a2db63fc6cd9b6897bb81ca4a6ab257b6642a5c115087060a",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Partners Who Won’t Split",
+  "slug": "bcs-energy-gap",
+  "path": "spheres/supercond/bcs-energy-gap.html",
+  "blurb": "Below its critical temperature the electrons pair up (Cooper, 1956) and breaking a pair costs a gap Δ; BCS theory gives Δ(0) = (π/e^γ) kT_c = 1.764 kT_c, so niobium, T_c = 9.25 K, has Δ = 1.406 meV (measured about 1.5): no electron can be scattered with less energy, so current flows without resistance.",
+  "seal": "f2acf13880deb98f39900a41ed19ced3ee176425180073fff729c3c588263d09",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "One Number for Every Superconductor",
+  "slug": "bcs-ratio",
+  "path": "spheres/supercond/bcs-ratio.html",
+  "blurb": "The same theory predicts one number for every weak-coupling superconductor, the ratio of the full pair-breaking energy to kT_c: 2Δ/kT_c = 2π e^{−γ} = 3.5278 with γ = 0.5772156649, Euler's constant; aluminium and tin measure close to 3.53 (Bardeen, Cooper and Schrieffer, 1957, Nobel 1972).",
+  "seal": "90ccdb91d43f15e99a6f5c5773c6061a54a1149f65b7175f56b49a352c1b2444",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Heavier Atoms, Colder Start",
+  "slug": "isotope-effect",
+  "path": "spheres/supercond/isotope-effect.html",
+  "blurb": "Heavier isotopes of mercury superconduct at lower temperature, as T_c ∝ M^−½: 4.185 K at mass 199.5 becomes 4.1447 K at 203.4, a drop of 40.3 mK (Maxwell; Reynolds and colleagues, 1950): the vibrating ions, phonons, are the glue that pairs the electrons.",
+  "seal": "5c42b11ca07f76b2b6ccd20ffe444dabd4b5e44468216e1e8e4ca675ea483389",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Magnetism Counted in Pairs",
+  "slug": "flux-quantum-pairs",
+  "path": "spheres/supercond/flux-quantum-pairs.html",
+  "blurb": "Magnetic flux through a superconducting ring comes only in whole units Φ₀ = h/2e = 2.0678e-15 Wb (Deaver and Fairbank; Doll and Näbauer, 1961): the charge in the denominator is 2e, the direct sign that the carriers are pairs, not single electrons.",
+  "seal": "7e917c6ce66996e2603a6a033b8bb0c15022cff3d1df522ed30f2dced864a502",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "A Field Too Strong",
+  "slug": "critical-field-lead",
+  "path": "spheres/supercond/critical-field-lead.html",
+  "blurb": "A strong enough field destroys superconductivity: H_c(T) = H_c(0)[1 − (T/T_c)²]; lead, H_c(0) = 80.3 mT and T_c = 7.19 K, survives up to 52.90 mT at 4.2 K (liquid helium): perfect conduction has a limit, and magnets must stay below it.",
+  "seal": "e2364103539e63f2ea691133f56501b7db68c4567c1413b45ad39f71877ea720",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: A Volt Made of Frequency",
+  "slug": "josephson-volt",
+  "path": "spheres/supercond/josephson-volt.html",
+  "blurb": "Two superconductors separated by a thin barrier pass a supercurrent with no voltage; hold a voltage V across it and the current oscillates at f = 2eV/h, 483597.848 GHz per volt (Josephson, 1962, Nobel 1973); run backwards, microwaves at 70 GHz fix the voltage of each junction at f/K_J, so a 10 V standard needs 69085 junctions in series; since 2019 K_J is exact by definition, and every precise volt on Earth is a frequency.",
+  "seal": "e516d66844f45c6f1559b7cb2c8cb5c924d10e63fdb151b5bf6537a9b04b8bc5",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Reading the Brain’s Magnetism",
+  "slug": "squid-magnetometer",
+  "path": "spheres/supercond/squid-magnetometer.html",
+  "blurb": "A superconducting ring with two Josephson junctions, a SQUID (1964), counts flux in units of Φ₀; one quantum through 1 mm² is 2.068 nT, and resolving 1e-6 of a quantum gives 2.068 fT, below the roughly 100 fT the brain's currents make outside the skull: magnetoencephalography reads thought as magnetism.",
+  "seal": "edd5d054bdea20349e0fb6814964c973095091cfdf1ef4135e636330953694fa",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "A Magnet That Never Needs Plugging In",
+  "slug": "mri-superconducting-magnet",
+  "path": "spheres/supercond/mri-superconducting-magnet.html",
+  "blurb": "Most MRI scanners hold 1.5 T in a niobium-titanium coil carrying current with no resistance, so it runs for years without a power supply; hydrogen nuclei in that field precess at 63.866 MHz (42.577478 MHz per tesla), the radio note the scanner listens for (first human scan, 1977).",
+  "seal": "7533e0365d3574f2051d641e4aee487b8e182d1364929f8c6c7cc3ffb13176af",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Ten Tonnes on a Square Metre",
+  "slug": "superconducting-levitation",
+  "path": "spheres/supercond/superconducting-levitation.html",
+  "blurb": "A field pushes like a gas, with pressure B²/2μ₀; at 0.5 T that is 99.47 kPa, enough to hold up 10.14 tonnes on every square metre: superconducting magnets float trains and let a magnet hover, pinned, over a cooled disc.",
+  "seal": "00c75508531e270cd462e72432b461cf1d6ac5c0992661514b7c65f3dd0de2ec",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Above the Boiling Point of Nitrogen",
+  "slug": "cuprate-liquid-nitrogen",
+  "path": "spheres/supercond/cuprate-liquid-nitrogen.html",
+  "blurb": "Copper-oxide ceramics broke the old ceiling (Bednorz and Müller, 1986); YBa₂Cu₃O₇ superconducts up to 93 K (1987), 15.64 K above liquid nitrogen's 77.36 K boiling point, so it can be cooled with plentiful liquid nitrogen instead of scarce helium at 4.22 K; nearly four decades on, nobody agrees on what pairs their electrons.",
+  "seal": "ae603f6cbc76dd0415beb6f8f479b579009bcca7c52d4cd0f77b77c29875ce14",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Two Hundred Kelvin, Under a Diamond",
+  "slug": "hydride-high-pressure",
+  "path": "spheres/supercond/hydride-high-pressure.html",
+  "blurb": "Hydrogen sulphide squeezed to 155 GPa, 1.530e+6 atmospheres, superconducts at 203 K (Drozdov, Eremets and colleagues, 2015), confirmed by other groups: phonon pairing pushed to its limit, but only inside a diamond anvil.",
+  "seal": "81f2a38c385e85a7f37a08c19544c84759130c60b3bb0ac50d19e23f0c7ace79",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Claims That Didn’t Hold",
+  "slug": "room-temperature-claims",
+  "path": "spheres/supercond/room-temperature-claims.html",
+  "blurb": "The highest confirmed critical temperature at ordinary pressure is about 133 K (a mercury cuprate), still 160.15 K short of a room at 293.15 K; a 2020 claim of 288 K (15 °C) at 267 GPa was retracted in 2022, and the 2023 LK-99 claim at ambient pressure failed replication (AMBER: claims keep arriving; none confirmed).",
+  "seal": "44ce13466d1879775cd0d91faab5925e1c980ca6e6e668336b28c77514e249bb",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-superconductivity",
+  "path": "spheres/supercond/critic-of-superconductivity.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 12 LIT, 1 AMBER, 0 DEAD; strongest: the Josephson frequency; weakest: the room-temperature race; of five claims it accepts 2 and rejects 3: \"room temperature at ordinary pressure\" (the confirmed record is 133 K, 160.15 K short), \"any current in any field\" (lead fails above 52.90 mT at 4.2 K), and \"just a perfect conductor\" (a perfect conductor would trap a field it was cooled in; a superconductor expels it); then a blind colony is rejected, and the ledger of every shelf runs below.",
+  "seal": "155af047fcf56e1c4a7f2724d02d08d3619e1b2ecfcdd59d0904b521ccf240fe",
+  "claim": "LIT"
+ }
+]

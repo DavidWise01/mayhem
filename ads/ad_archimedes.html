@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Give us a place to stand.</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background-color:#c4502a;background-image:linear-gradient(90deg,rgba(217,207,184,.9) 2px,transparent 2px),linear-gradient(0deg,rgba(217,207,184,.9) 2px,transparent 2px),linear-gradient(135deg,#c4502a 0 25%,#e0a030 25% 50%,#2b4fa8 50% 75%,#1f8a5a 75%);background-size:22px 22px,22px 22px,88px 88px;font-family:"Palatino Linotype",Palatino,Georgia,serif}
+.ad{width:min(760px,94vw);background:#f4ecd8;padding:40px 46px 30px;border:14px solid transparent;border-image:repeating-linear-gradient(45deg,#3a2a1e 0 10px,#e0a030 10px 20px,#c4502a 20px 30px,#efe6d2 30px 40px) 14;box-shadow:0 24px 60px rgba(58,42,30,.55)}
+.over{font:700 12px "Cinzel","Trajan Pro",Georgia,serif;letter-spacing:.4em;text-transform:uppercase;color:#c4502a}
+h1{margin:.2em 0 .3em;font:700 clamp(36px,6.5vw,62px)/1.02 "Cinzel","Trajan Pro",Georgia,serif;letter-spacing:.03em;color:#2b4fa8;text-shadow:2px 2px 0 #e0a030}
+canvas{display:block;width:100%;aspect-ratio:16/9;background:#2b4fa8;border:8px solid #3a2a1e;box-shadow:0 0 0 3px #e0a030}
+.cap{font:italic 14px Georgia,serif;color:#5a4030;margin:8px 0 18px}
+.cols{columns:2;column-gap:28px;font-size:16.5px;line-height:1.52;color:#3a2a1e}
+.cols p{margin:0 0 .8em}.cols p:first-child::first-letter{float:left;font:700 58px/.85 "Cinzel",Georgia,serif;color:#c4502a;margin:4px 6px 0 0}
+.five{margin:18px 0;padding:12px 16px;background:#fffaf0;border:8px solid transparent;border-image:repeating-linear-gradient(90deg,#1f8a5a 0 8px,#efe6d2 8px 16px,#e0a030 16px 24px,#efe6d2 24px 32px) 8;font-size:16px;line-height:1.5}
+.five b{color:#c4502a}
+.sig{display:flex;justify-content:space-between;align-items:flex-end;margin-top:16px;border-top:2px solid #3a2a1e;padding-top:10px}
+.sig .brand{font:700 27px "Cinzel",Georgia,serif;letter-spacing:.08em}.sig .brand span{color:#c4502a}
+.sig small{font:12px Georgia,serif;color:#5a4030;letter-spacing:.12em;text-transform:uppercase;text-align:right}
+.orn{font:10px Arial,sans-serif;color:#777;margin-top:8px}
+</style></head><body>
+<div class="ad">
+ <div class="over">Syracuse, Sicily · since the third century BC</div>
+ <h1>Give us a place to stand.</h1>
+ <canvas id="c" width="1280" height="720" aria-label="polygons doubling from 6 to 96 sides inside and outside a circle, squeezing pi between two numbers, on a mosaic laid fresh on each visit"></canvas>
+ <div class="cap">Six sides, then twelve, twenty-four, forty-eight, ninety-six. Watch π get cornered. The mosaic behind it is laid anew on every visit.</div>
+ <div class="cols">
+  <p>Twenty-two centuries ago a man in Syracuse trapped π between two fractions, weighed the sphere against the cylinder, and counted the sand it would take to fill the universe.</p>
+  <p>He did not have a computer. He had a stick, a tray of sand and the most patient mind of the ancient world. His name was Archimedes.</p>
+  <p>We set his work in fourteen mosaic panels and ran every claim. The sphere fills two-thirds of its cylinder. The Sun god's herd is 50,389,082 head, exactly. A crown with 30% silver displaces 64.9 cubic centimetres of water, not 51.8, and the cheat is caught.</p>
+  <p>And the fourteenth? It re-runs every page we have ever built and plants every mistake we know of. Three hundred ninety claims re-proved. Three hundred twenty-one faults caught. Zero left standing.</p>
+ </div>
+ <div class="five"><b>Like you're five:</b> Archimedes worked out how seesaws balance, why boats float and how big π is, more than 2,000 years ago, with just sand and a stick to draw in. Our pages show his ideas working, and the last page checks every page we ever made.</div>
+ <div class="sig"><div class="brand">MAYHEM <span>· ARCHIMEDES</span></div><small>Fourteen panels<br>Every claim weighed</small></div>
+ <div class="orn">Ornament: the mosaic, the colours and the copy are decoration. The numbers in the copy are the pages' own checked results. The “place to stand” saying is attributed to him by Pappus.</div>
+</div>
+<script>
+(()=>{ const cv=document.getElementById('c'), g=cv.getContext('2d'), W=cv.width, H=cv.height, ts=20, off=document.createElement('canvas'); off.width=W; off.height=H; const o=off.getContext('2d');
+  const P=[[196,80,42],[224,160,48],[43,79,168],[31,138,90],[239,230,210]]; o.fillStyle='#d9cfb8'; o.fillRect(0,0,W,H); const ph=Math.random()*6, k=5+((Math.random()*6)|0);
+  for(let y=0;y<H;y+=ts) for(let x=0;x<W;x+=ts){ const dx=(x-W/2)/(H/2), dy=(y-H/2)/(H/2), r=Math.hypot(dx,dy), a=Math.atan2(dy,dx), ci=r>1.25?((x/ts+y/ts)%7<2?1:2):(((Math.floor(r*5+Math.cos(k*a+ph)*.6)%4)+4)%4); const c=P[ci], s=.82+Math.random()*.25; o.save(); o.translate(x+ts/2+(Math.random()-.5)*3,y+ts/2+(Math.random()-.5)*3); o.rotate((Math.random()-.5)*.2); o.fillStyle='rgb('+c.map(v=>Math.min(255,v*s)|0).join(',')+')'; o.fillRect(-ts*.42,-ts*.42,ts*.84,ts*.84); o.restore(); }
+  const t0=performance.now();
+  function frame(now){ const t=Math.max(0,(now-t0)/1000), step=Math.floor(t/2.2)%6, n=6*2**Math.min(4,step), R=250, cx=W/2, cy=H/2;
+    g.drawImage(off,0,0); g.fillStyle='rgba(43,79,168,.55)'; g.beginPath(); g.arc(cx,cy,R+40,0,7); g.fill();
+    g.strokeStyle='#efe6d2'; g.lineWidth=5; g.beginPath(); g.arc(cx,cy,R,0,7); g.stroke();
+    const poly=(r,c)=>{ g.strokeStyle='#3a2a1e'; g.lineWidth=7; g.beginPath(); for(let i=0;i<=n;i++){ const a=i*2*Math.PI/n; i?g.lineTo(cx+r*Math.cos(a),cy+r*Math.sin(a)):g.moveTo(cx+r*Math.cos(a),cy+r*Math.sin(a)); } g.stroke(); g.strokeStyle=c; g.lineWidth=3.5; g.stroke(); };
+    poly(R/Math.cos(Math.PI/n),'#e05a30'); poly(R,'#2bb06e');
+    const lo=n*Math.sin(Math.PI/n), hi=n*Math.tan(Math.PI/n); g.font='700 40px "Cinzel",Georgia,serif'; g.lineWidth=6; g.strokeStyle='#3a2a1e'; const s1=lo.toFixed(5)+'  <  π  <  '+hi.toFixed(5); g.strokeText(s1,cx-330,H-40); g.fillStyle='#efe6d2'; g.fillText(s1,cx-330,H-40);
+    const s2=n+' sides'; g.strokeText(s2,40,70); g.fillText(s2,40,70);
+    requestAnimationFrame(frame); }
+  requestAnimationFrame(frame); })();
+</script>
+</body></html>

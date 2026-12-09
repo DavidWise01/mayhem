@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Clockmaker’s Fox · cut paper</title>
+<style>
+body{margin:0;background:#1c1a24;display:flex;flex-direction:column;align-items:center;padding:24px 12px;font-family:Georgia,serif;color:#efe8da}
+canvas{width:min(92vw,900px);aspect-ratio:3/2;box-shadow:0 18px 50px rgba(0,0,0,.6)}
+h1{font:400 30px/1.2 Georgia,serif;letter-spacing:.06em;margin:30px 0 4px;text-align:center}
+.st{max-width:780px;font-size:17px;line-height:1.7;margin-top:10px}.st p{margin:0 0 14px}
+.eli5{max-width:780px;border:2px dashed #e0a040;padding:12px 18px;margin:14px 0;font-size:17px;line-height:1.6}
+.eli5 b{display:block;letter-spacing:.2em;font-size:12px;text-transform:uppercase;color:#e0a040;margin-bottom:4px}
+.orn{font:italic 12px Georgia;color:#9a92a8;margin-top:8px}
+</style></head><body>
+<canvas id="c"></canvas>
+<h1>The Clockmaker’s Fox</h1>
+<div class="st">
+<p>Above a clock shop in a town of steep roofs lived a fox made of nothing but habit. Every night at the stroke of twelve she climbed out onto the tiles, walked the ridge of the roof from the chimney to the weathervane, and sat beneath the moon until the clock struck one.</p>
+<p>The clockmaker, an old man named Teodor, had noticed her years ago. He never chased her. He began, instead, to set his finest clocks by her: when the fox reached the weathervane, the town’s bell should be finishing its twelfth stroke. If it wasn’t, he climbed the tower and fixed the bell.</p>
+<p>One winter the fox stopped coming. Teodor waited three nights, then a fourth. On the fifth night, he walked the ridge himself, from chimney to weathervane, slowly, in his slippers, and sat beneath the moon until one. The town bell, it turned out, was eleven seconds late. He fixed it in the morning.</p>
+<p>In spring she came back, with two cubs. They walked the ridge in a line. Teodor’s clocks have been right ever since, and he says it is not because of him.</p>
+</div>
+<div class="eli5"><b>Like you’re five</b>A fox walked across the same roof at the same time every night, and a clockmaker used her walk to check that the town’s bell rang on time. When she disappeared for the winter, he walked the roof himself to keep checking, and found the bell was a little late. In spring the fox came back with babies. The picture is cut paper: shapes snipped out of coloured paper and layered on top of each other, so everything is flat, sharp-edged and casts a little shadow.</div>
+<div class="orn">ornament: the roofline, stars and paper layers are cut fresh at runtime; no two prints match</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d');const W=c.width=1500,H=c.height=1000;let s=Math.floor(Math.random()*1e9);const R=()=>(s=(s*1664525+1013904223)>>>0)/4294967296;
+function layer(path,col,sh=8){g.save();g.shadowColor='rgba(0,0,0,.45)';g.shadowBlur=sh;g.shadowOffsetY=sh*.5;g.fillStyle=col;g.beginPath();path();g.fill();g.restore();
+ g.save();g.globalAlpha=.06;for(let i=0;i<400;i++){g.fillStyle=R()<.5?'#fff':'#000';g.fillRect(R()*W,R()*H,2,2);}g.restore();}
+// sky bands
+['#2a2a54','#34346a','#46447e','#5a5490'].forEach((col,i)=>layer(()=>{g.moveTo(0,0);g.lineTo(W,0);g.lineTo(W,H*(.25+i*.12));for(let x=W;x>=0;x-=50)g.lineTo(x,H*(.25+i*.12)+Math.sin(x*.004+i)*20);},col,4));
+// moon
+layer(()=>{g.arc(W*.74,H*.22,95,0,6.283);},'#f2e6c0',20);
+layer(()=>{g.arc(W*.71,H*.2,20,0,6.283);g.moveTo(W*.78+14,H*.26);g.arc(W*.78,H*.26,14,0,6.283);},'#e2d4a8',0);
+// stars: cut diamonds
+for(let i=0;i<40;i++){const x=R()*W,y=R()*H*.45,r=3+R()*5;layer(()=>{g.moveTo(x,y-r*2);g.lineTo(x+r,y);g.lineTo(x,y+r*2);g.lineTo(x-r,y);},'#f2e6c0',2);}
+// far roofs
+layer(()=>{g.moveTo(0,H);let x=0;g.lineTo(0,H*.62);while(x<W){const w=80+R()*120,h=60+R()*90;g.lineTo(x,H*.62);g.lineTo(x+w/2,H*.62-h);g.lineTo(x+w,H*.62);x+=w;}g.lineTo(W,H);},'#2a2440',8);
+// near roof with chimney and weathervane
+layer(()=>{g.moveTo(0,H);g.lineTo(0,H*.8);g.lineTo(W*.15,H*.62);g.lineTo(W*.85,H*.62);g.lineTo(W,H*.8);g.lineTo(W,H);},'#141220',10);
+layer(()=>{g.rect(W*.2,H*.5,60,H*.12);},'#141220',6);
+layer(()=>{g.rect(W*.84-3,H*.46,6,H*.16);g.moveTo(W*.84-40,H*.47);g.lineTo(W*.84+40,H*.47);g.lineTo(W*.84+30,H*.45);g.lineTo(W*.84-30,H*.45);g.moveTo(W*.84+40,H*.47);g.lineTo(W*.84+55,H*.46);g.lineTo(W*.84+40,H*.45);},'#141220',4);
+// windows lit below the ridge
+for(let i=0;i<5;i++){const x=W*(.25+i*.12);layer(()=>{g.rect(x,H*.72,40,50);},'#e0a040',6);layer(()=>{g.rect(x+18,H*.72,4,50);g.rect(x,H*.745,40,4);},'#141220',0);}
+// fox: sitting silhouette in amber paper with three cubs
+const fox=(x,y,k)=>layer(()=>{g.moveTo(x,y);g.quadraticCurveTo(x-30*k,y-10*k,x-25*k,y-60*k);g.lineTo(x-35*k,y-85*k);g.lineTo(x-20*k,y-75*k);g.lineTo(x-10*k,y-90*k);g.lineTo(x-5*k,y-70*k);g.quadraticCurveTo(x+20*k,y-50*k,x+15*k,y);g.quadraticCurveTo(x+70*k,y+5*k,x+80*k,y-30*k);g.quadraticCurveTo(x+60*k,y-5*k,x,y);},'#d06a2a',8);
+fox(W*.6,H*.62,1.6);fox(W*.69,H*.62,.7);fox(W*.73,H*.62,.7);
+// cut-paper border
+layer(()=>{g.rect(0,0,W,26);g.rect(0,H-26,W,26);g.rect(0,0,26,H);g.rect(W-26,0,26,H);},'#efe8da',6);
+</script></body></html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advertisement · Cellular Warfare IV, doubly magic</title>
+<style>
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#0a1a6a,#3a7aff 55%,#7ac800);display:flex;align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;color:#2a1a0e}
+.ad{width:min(760px,94vw);margin:5vh 0;background:#f3dca0;background-image:repeating-linear-gradient(0deg,rgba(140,100,40,.10) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,rgba(140,100,40,.08) 0 1px,transparent 1px 8px);border:4px solid #b5321a;box-shadow:0 0 0 6px #d9a21b,0 0 0 10px #2a1a0e,0 30px 70px rgba(0,0,0,.45);padding:38px 46px 30px}
+.kick{font:700 12px Arial,Helvetica,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#b5321a;text-align:center}
+h1{font:700 clamp(30px,6vw,54px)/1.04 Georgia,serif;text-align:center;margin:.25em 0 .2em;letter-spacing:-.01em}
+h1 i{color:#b5321a}
+canvas{display:block;width:100%;aspect-ratio:2/1;margin:14px 0 8px;border:3px solid #2a1a0e;background:#e7b07c}
+.cols{columns:2;column-gap:30px;font-size:16px;line-height:1.55;text-align:justify}
+.cols p{margin:0 0 .8em}
+.cols p:first-child::first-letter{float:left;font:700 54px/0.85 Georgia,serif;color:#b5321a;padding:4px 6px 0 0}
+.eli5{margin:16px 0;padding:14px 18px;background:#fffaf0;border:3px solid #1f3fa0;font-size:17px;line-height:1.5}
+.eli5 b{color:#b5321a}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #2a1a0e;margin-top:14px;padding-top:10px;font:12px Arial,Helvetica,sans-serif}
+.brand{font:700 26px Georgia,serif;letter-spacing:.06em}
+.small{font-size:10px;color:#4a2a10;max-width:60%}
+</style></head><body>
+<div class="ad">
+<div class="kick">Advertisement · where every heavy thing comes to rest</div>
+<h1>Eighty-two and one twenty-six.<br><i>Doubly magic.</i></h1>
+<canvas id="c" width="1200" height="600" aria-label="heavy nuclei falling down a proton-neutron chart and settling on the lead lines, drawn on load"></canvas>
+<div class="cols">
+<p>Thirteen, doubled, plus one: twenty-seven, aluminium. Doubled again, and four times over: two hundred and eight, lead. A slip in the middle (twenty-seven twice is fifty-four) lands on polonium-216, which is two alpha decays from the very same lead. All roads.</p>
+<p>Inside the nucleus, protons and neutrons fill their floors and close at two, eight, twenty, twenty-eight, fifty, eighty-two and one hundred and twenty-six. A bowl alone gets three of them. Add the twist of spin against orbit, and all seven fall into place.</p>
+<p>Lead-208 closes both at once. It is weighed by a drop of liquid to within a seventh of a per cent. Thorium walks down to it in six alphas and four betas, and leaves 42.65 MeV behind for the Earth's warm heart.</p>
+<p>And on page fourteen, sixty heavy nuclei fall wherever the energy takes them. Three in four land on lead. Fifteen planted errors. Fifteen caught.</p>
+</div>
+<div class="eli5"><b>Like you're five:</b> Inside every atom is a tiny ball with its own floors. Lead has both its floors completely full, so it's the safest place for a heavy atom to end up. Your numbers lead straight there, and when we let sixty wobbly heavy atoms fall, most of them land on lead too.</div>
+<div class="foot"><div><div class="brand">MAYHEM</div>keeper ERIS · Z 82 | N 126 · 15 of 15 caught · ledger 838 / 801 / 0</div><div class="small">Illustration drawn on load: nuclei falling to the lead lines. Ornament is ornament.</div></div>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height; let s=11; const r=()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296;
+  const X=n=>W*.08+(n-118)/38*W*.84, Y=z=>H*.92-(z-78)/16*H*.78; const P=[]; for(let i=0;i<40;i++){ let A=212+Math.floor(r()*30), Z=Math.round(A/(2+.015*Math.pow(A,2/3)))+Math.floor(r()*5)-2; const path=[[A,Z]]; while(Z>83&&path.length<20){ if(r()<.65){A-=4;Z-=2;} else Z+=1; path.push([A,Z]); } if(Z===83&&r()<.6){ Z=82; path.push([A,Z]); } P.push(path); }
+  (function f(){ const t=performance.now()/1000, k=Math.floor((t*3)%30); const gr=g.createLinearGradient(0,0,W,H); gr.addColorStop(0,'#3a7aff'); gr.addColorStop(1,'#0a1a6a'); g.fillStyle=gr; g.fillRect(0,0,W,H);
+    g.shadowColor='#ffd06a'; g.shadowBlur=20; g.strokeStyle='#ffd06a'; g.lineWidth=5; g.beginPath(); g.moveTo(0,Y(82)); g.lineTo(W,Y(82)); g.moveTo(X(126),64); g.lineTo(X(126),H); g.stroke(); g.shadowBlur=0;
+    for(const p of P){ g.strokeStyle='rgba(200,220,255,.4)'; g.lineWidth=2; g.beginPath(); p.slice(0,k+1).forEach(([A,Z],i)=>{ const x=X(A-Z), y=Y(Z); i?g.lineTo(x,y):g.moveTo(x,y); }); g.stroke(); const [A,Z]=p[Math.min(k,p.length-1)], done=k>=p.length-1&&Z<=83; g.fillStyle=done?'#ffd06a':'#cfe0ff'; g.beginPath(); g.arc(X(A-Z),Y(Z),done?10:7,0,7); g.fill(); }
+    g.fillStyle='rgba(4,10,48,.9)'; g.fillRect(0,0,W,64); g.font='700 30px Georgia,serif'; g.fillStyle='#eaf2ff'; g.fillText('heavy nuclei falling · gold lines: 82 protons, 126 neutrons',W*.04,44); requestAnimationFrame(f); })();
+})();
+</script>
+</body></html>

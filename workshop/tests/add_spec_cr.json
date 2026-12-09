@@ -1,0 +1,19 @@
+{
+ "FOLDER": "cosmicrays",
+ "ROMAN": "XXXIX",
+ "PREV": "darkenergy",
+ "PREV2": "darkmatter",
+ "PREV3": "neutrino",
+ "H2": "Cellular Warfare XXXIX · Cosmic Rays",
+ "SUB": "{{ 6 × 1 × 6 }} + 1 critic · a baseball in one particle",
+ "ELI5": "Tiny particles from space hit the top of our air all the time, and a few carry more energy than anything people have ever built. Six pages lead in: a balloon that found radiation coming from the sky, particles that should die before reaching the ground but don’t, because their clocks slow down, one particle becoming ten billion in the air, how fast the big ones get rare, the Oh-My-God particle that carried a baseball’s worth of energy, and the old light that slows the fastest ones down. The middle page is a detector the size of a county, which found that the biggest ones come from outside our galaxy. Six pages lead out: a particle from an empty patch of sky, why their paths bend, how big a machine would have to be to make them, a puzzle about too many muons, the sky as a collider two hundred times stronger than ours, and the big open question, what makes them, marked AMBER. Then a grumpy judge checks all thirteen.",
+ "ARIA": "Cellular Warfare XXXIX: cosmic rays, six in, the Pierre Auger Observatory at the centre, six out, plus a critic of all thirteen and the ledger",
+ "HEAD": "<!-- ===================================================================================================\n     v0+107 · 2026-12-09 · CELLULAR WARFARE XXXIX, COSMIC RAYS (appended; nothing above edited). From the pasted fix list, item 38.5. Form 6 | 1 | 6 + critic. Folder spheres/cosmicrays.\n     in: Hess 1912, 5.3 km: 0.532 of the air column overhead; muons 2.197 us, c tau 658.6 m: 1.29e-10 vs 31.8% at gamma 19.88; shower ~1e10 particles at 10 EeV over ~20 km2; integral spectrum E^-1.7: 1.58e-7 from 1e15 to 1e19 eV; Oh-My-God 3.2e20 eV = 51.3 J, gamma 3.41e11; GZK head-on 2.512e20 eV, cut-off ~5-6e19;\n     centre: Auger ~1600 tanks / 3000 km2, dipole 6.5% above 8 EeV at > 5.2 sigma, 125 deg from the galactic centre;\n     out: Amaterasu 2.44e20 eV, 39.1 J, Local Void; deflection p 1.59 deg/kpc, Fe 41.3; Hillas B*R 108 uG kpc; muon puzzle 30-60%; OMG on nitrogen 2889 TeV = 212 x LHC; what makes them (AMBER);\n     Fix 38.1: topic-overlap gate in the generator. Fix 38.2: shared critic template (critic_tpl.py). Fix 38.3: overlap gate over the ten Cellular Warfare shelves (notes/overlap-world.md).\n     =================================================================================================== -->\n",
+ "LLMS": "\\n## 2026-12-09 · Cellular Warfare XXXIX: cosmic rays, form 6 | 1 | 6 + critic (a baseball in one particle)\\n- in: Hess’s balloon, muons and time dilation, the air shower, the spectrum, the Oh-My-God particle, the GZK cut-off; centre: the Pierre Auger Observatory and its dipole; out: Amaterasu, magnetic deflection, the Hillas limit, the muon puzzle, nature’s collider, what makes them (AMBER).\\n- 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, the cumulative ledger; every probe reads a declared measurement.\\n",
+ "DATEU": "2026_12_09",
+ "BG": "#f8eeea",
+ "LINE": "#6a2a1a",
+ "INK": "#0c0404",
+ "GLOW": "rgba(255,122,90,.18)",
+ "SHADOW": "rgba(106,42,26,.35)"
+}

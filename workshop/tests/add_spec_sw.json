@@ -1,0 +1,19 @@
+{
+ "FOLDER": "spaceweather",
+ "ROMAN": "XL",
+ "PREV": "cosmicrays",
+ "PREV2": "darkenergy",
+ "PREV3": "darkmatter",
+ "H2": "Cellular Warfare XL · Space Weather",
+ "SUB": "{{ 6 × 1 × 6 }} + 1 critic · the Sun reaches the ground",
+ "ELI5": "The Sun doesn’t just shine: it breathes out a wind of tiny charged particles, and sometimes it throws whole clouds of them at us. Six pages lead in: the wind itself, the magnetic bubble that shields Earth, the radiation belts a little satellite found in 1958, why the northern lights are green below and red above, the 1859 storm that set telegraph paper on fire, and the 1989 storm that switched off Quebec in ninety seconds. The middle page is the ruler every storm is measured on. Six pages lead out: thirty-eight satellites lost to a small storm, the night in May 2024 when everyone saw the aurora, a giant cloud that missed us in 2012, a burst the trees remember from the year 774, how much warning we get, and the big open question, when the next huge one comes, marked AMBER. Then a grumpy judge checks all thirteen.",
+ "ARIA": "Cellular Warfare XL: space weather, six in, the Dst ruler at the centre, six out, plus a critic of all thirteen and the ledger",
+ "HEAD": "<!-- ===================================================================================================\n     v0+108 · 2026-12-09 · CELLULAR WARFARE XL, SPACE WEATHER (appended; nothing above edited). From the pasted fix list, item 39.5. Form 6 | 1 | 6 + critic. Folder spheres/spaceweather.\n     in: solar wind 400 km/s, 5 /cm3: 4.33 days, 1.34 nPa; magnetopause 10.2 RE; Van Allen 1958: 10 MeV proton at L=1.5 gyrates 50 km; aurora 557.7 nm 2.223 eV, 630.0 nm 1.968 eV; Carrington 1859 17.6 h = 2361 km/s, about -900 nT; Quebec 1989 -589 nT, 6 million for 9 h;\n     centre: Dst and the ring current, DPS: E_dip 8.39e17 J; -412 nT 1.66e16 J;\n     out: Starlink 2022 38 of 49, density +50-125%; May 2024 G5, -412 nT, Ap 271; July 2012 near miss > 3000 km/s; Miyake 774 +1.2% 14C; L1 warning 63 min / 10.6 min; the next big one (AMBER);\n     Fix 39.1: overlap gate counts filled discs as blocks, label-on-label at 10%. Fix 39.2: on-object labels marked or allow-listed. Fix 39.3: a stopped build undoes its own changes.\n     =================================================================================================== -->\n",
+ "LLMS": "\\n## 2026-12-09 · Cellular Warfare XL: space weather, form 6 | 1 | 6 + critic (the Sun reaches the ground)\\n- in: the solar wind, the magnetopause, the Van Allen belts, the aurora, Carrington 1859, Quebec 1989; centre: the ring current and the Dst ruler; out: Starlink 2022, May 2024, the July 2012 near miss, the 774 tree rings, the L1 warning, the next big one (AMBER).\\n- 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, the cumulative ledger; every probe reads a declared measurement.\\n",
+ "DATEU": "2026_12_09",
+ "BG": "#e8f4f0",
+ "LINE": "#1a4a5a",
+ "INK": "#02060a",
+ "GLOW": "rgba(90,255,154,.18)",
+ "SHADOW": "rgba(26,74,90,.35)"
+}

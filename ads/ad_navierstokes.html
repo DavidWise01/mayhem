@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nobody stirred it. It stirred itself.</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:linear-gradient(160deg,#2a9d9d,#23306b 50%,#c2476b);font-family:"Source Serif 4",Georgia,serif;color:#141a3a}
+.ad{width:min(780px,94vw);margin:5vh 0;background:#fbf3e2;border:2px solid #141a3a;border-radius:4px;box-shadow:0 0 0 10px #e6a531,0 0 0 14px #141a3a,0 30px 70px rgba(0,0,0,.45);padding:32px 42px 28px}
+.kick{font:italic 600 13px "Playfair Display",Georgia,serif;letter-spacing:.26em;text-transform:uppercase;color:#c2476b;text-align:center}
+h1{margin:.15em 0 .1em;font:700 clamp(34px,6vw,58px)/1.04 "Playfair Display",Georgia,serif;color:#23306b;text-align:center}
+h1 i{color:#c2476b}
+canvas{display:block;width:100%;aspect-ratio:3/2;margin:18px 0;border:3px solid #141a3a;border-radius:4px;background:#23306b}
+p{font-size:18px;line-height:1.55;margin:.6em 0}.cols{columns:2;column-gap:28px;font-size:16px}
+.eli5{background:#fff;border:3px solid #23306b;border-radius:14px;box-shadow:8px 8px 0 #2a8c8c;padding:14px 18px;font-size:18px}
+.sig{margin-top:18px;display:flex;justify-content:space-between;align-items:end;border-top:2px solid #141a3a;padding-top:10px;font:italic 15px Georgia,serif}
+.sig b{font:700 22px "Playfair Display",Georgia,serif;color:#c2476b}
+small{display:block;font-size:12px;color:#3a3f5c;margin-top:10px}
+</style></head><body><div class="ad">
+<div class="kick">{{ jane [[ toph (( patricia )) ]] }} · sheet 24</div>
+<h1>Nobody stirred it. <i>It stirred itself.</i></h1>
+<canvas id="c" width="900" height="600" aria-label="a live two-dimensional Navier–Stokes flow in which small whirls merge into big ones"></canvas>
+<p>Fill a box with tiny whirls and let the fluid obey its own equations. The little ones find each other and merge into big ones nobody drew. Switch off the fluid's push on itself and nothing merges at all. That's the Navier–Stokes nonlinear term doing its work, and the same term nobody can yet prove stays tame in three dimensions.</p>
+<div class="eli5"><b>Like you're five:</b> the Navier–Stokes equations are the rules for how water and air move. We made fourteen pages about them, in three nested parts: Jane's braces (what holds a flow), Toph's boxes (flow in a box), Patricia's rings (spinning flow). Every page runs a real fluid program and checks its own sums while you watch.</div>
+<div class="cols">
+<p><b>{{ Braces. [[ Boxes.</b> Double the gap, eight times the flow. A dragged layer thickens as √t. Pressure removes every pile-up, to 10⁻¹⁵. A frictionless cylinder feels no drag. Whirls in a box fade as e^(−2νt), exactly. A lid drives one whirl to within 0.01 of the 1982 benchmark.</p>
+<p><b>(( Rings.</b> Between spinning cylinders, Ar + B/r. A ring of 5 whirls holds; 9 breaks. The wind near the ground turns 45°. A stretched whirl settles at √(4ν/α). Fifteen planted mistakes, fifteen caught; the whole world re-checked: 516 claims, 456 faults, 0 left over.</p>
+</div>
+<div class="sig"><span>Mayhem · the salon wing<br>open to anyone with a browser</span><b>The equations, run. Then checked.</b></div>
+<small>Ornament: the marbled style and frame are decoration. The flow in the picture is a real 32 × 32 spectral Navier–Stokes run computed in your browser from random small whirls; it is smaller than the 64 × 64 run on sheet 14.</small>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height, N=32, n=N*N, TAU=2*Math.PI;
+ function fft1(re,im,inv){ const m=re.length; for(let i=1,j=0;i<m;i++){ let b=m>>1; for(;j&b;b>>=1) j^=b; j^=b; if(i<j){ let q=re[i]; re[i]=re[j]; re[j]=q; q=im[i]; im[i]=im[j]; im[j]=q; } } for(let len=2;len<=m;len<<=1){ const a=TAU/len*(inv?1:-1), wr=Math.cos(a), wi=Math.sin(a); for(let i=0;i<m;i+=len){ let cr=1,ci=0; for(let k=0;k<len/2;k++){ const p=i+k, q=p+len/2, ur=re[p],ui=im[p], vr=re[q]*cr-im[q]*ci, vi=re[q]*ci+im[q]*cr; re[p]=ur+vr; im[p]=ui+vi; re[q]=ur-vr; im[q]=ui-vi; const t=cr*wr-ci*wi; ci=cr*wi+ci*wr; cr=t; } } } if(inv) for(let i=0;i<m;i++){ re[i]/=m; im[i]/=m; } }
+ function fft2(re,im,inv){ const r=new Float64Array(N), q=new Float64Array(N); for(let y=0;y<N;y++){ for(let x=0;x<N;x++){ r[x]=re[y*N+x]; q[x]=im[y*N+x]; } fft1(r,q,inv); for(let x=0;x<N;x++){ re[y*N+x]=r[x]; im[y*N+x]=q[x]; } } for(let x=0;x<N;x++){ for(let y=0;y<N;y++){ r[y]=re[y*N+x]; q[y]=im[y*N+x]; } fft1(r,q,inv); for(let y=0;y<N;y++){ re[y*N+x]=r[y]; im[y*N+x]=q[y]; } } }
+ const kx=new Float64Array(n), ky=new Float64Array(n), k2=new Float64Array(n), mask=new Float64Array(n); for(let y=0;y<N;y++) for(let x=0;x<N;x++){ const i=y*N+x, a=x<N/2?x:x-N, b=y<N/2?y:y-N; kx[i]=a; ky[i]=b; k2[i]=a*a+b*b; mask[i]=(Math.abs(a)<N/3&&Math.abs(b)<N/3)?1:0; }
+ let wr, wi; const reset=()=>{ wr=new Float64Array(n); wi=new Float64Array(n); for(let i=0;i<n;i++){ const k=Math.sqrt(k2[i]); if(k>=5&&k<=7){ wr[i]=Math.random()-.5; wi[i]=Math.random()-.5; } } fft2(wr,wi,true); let m=0; for(let i=0;i<n;i++){ wi[i]=0; m=Math.max(m,Math.abs(wr[i])); } for(let i=0;i<n;i++) wr[i]*=12/m; fft2(wr,wi,false); };
+ const rhs=(ar,ai)=>{ const ur=new Float64Array(n),ui=new Float64Array(n),vr=new Float64Array(n),vi=new Float64Array(n),xr=new Float64Array(n),xi=new Float64Array(n),yr=new Float64Array(n),yi=new Float64Array(n); for(let i=0;i<n;i++){ const pr=k2[i]?ar[i]/k2[i]:0, pi=k2[i]?ai[i]/k2[i]:0; ur[i]=-ky[i]*pi; ui[i]=ky[i]*pr; vr[i]=kx[i]*pi; vi[i]=-kx[i]*pr; xr[i]=-kx[i]*ai[i]; xi[i]=kx[i]*ar[i]; yr[i]=-ky[i]*ai[i]; yi[i]=ky[i]*ar[i]; } fft2(ur,ui,true); fft2(vr,vi,true); fft2(xr,xi,true); fft2(yr,yi,true); const nr=new Float64Array(n), ni=new Float64Array(n); for(let i=0;i<n;i++) nr[i]=ur[i]*xr[i]+vr[i]*yr[i]; fft2(nr,ni,false); const or=new Float64Array(n), oi=new Float64Array(n); for(let i=0;i<n;i++){ or[i]=-nr[i]*mask[i]-1e-3*k2[i]*ar[i]; oi[i]=-ni[i]*mask[i]-1e-3*k2[i]*ai[i]; } return [or,oi]; };
+ const step=dt=>{ const [a,b]=rhs(wr,wi), m2r=wr.map((v,i)=>v+dt/2*a[i]), m2i=wi.map((v,i)=>v+dt/2*b[i]), [c2,d2]=rhs(m2r,m2i); for(let i=0;i<n;i++){ wr[i]+=dt*c2[i]; wi[i]+=dt*d2[i]; } };
+ reset(); let fr=0;
+ function draw(){ fr++; step(.02); step(.02); if(fr%900===0) reset(); const pr=Float64Array.from(wr), pi=Float64Array.from(wi); fft2(pr,pi,true); let m=0; for(const v of pr) m=Math.max(m,Math.abs(v)); const s=Math.min(W,H)/N*.92, x0=(W-N*s)/2, y0=(H-N*s)/2;
+  g.fillStyle='#23306b'; g.fillRect(0,0,W,H); for(let y=0;y<N;y++) for(let x=0;x<N;x++){ const v=pr[y*N+x]/m; g.fillStyle=v>0?'rgba(240,180,60,'+(.1+.9*v)+')':'rgba(143,196,232,'+(.1-.9*v)+')'; g.fillRect(x0+x*s,y0+y*s,s+.7,s+.7); } g.strokeStyle='#e6a531'; g.lineWidth=4; g.strokeRect(x0,y0,N*s,N*s);
+  requestAnimationFrame(draw); }
+ draw();
+})();
+</script></body></html>

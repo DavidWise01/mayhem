@@ -1,0 +1,1 @@
+{"slug": "terrestrial-gamma-flashes", "seal": "de45172151a18d8cb61d2e4d2c8d46a52616c803fd17e6d4812b87e0d493173c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

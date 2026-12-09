@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Amenemhet: A Pot That Keeps Even Hours",
+  "slug": "amenemhet-water-clock",
+  "path": "spheres/ancients2/amenemhet-water-clock.html",
+  "blurb": "1530 BCE slot · Amenemhet, an official under Amenhotep I (c. 1520), whose tomb says he made a water clock. Water leaves a hole at √(2gh), so a straight pot slows as it empties: 10% off even hours. Walls flaring as the fourth root of depth make the level fall evenly.",
+  "seal": "713c4e84c7600a5971e6e441b7cade76a11c57b0b1669f50931c5dd5673a2f46",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Senenmut: The Year That Wanders",
+  "slug": "senenmut-wandering-year",
+  "path": "spheres/ancients2/senenmut-wandering-year.html",
+  "blurb": "1440 BCE slot · Senenmut, Hatshepsut's steward (c. 1470), whose tomb holds the oldest Egyptian star ceiling. 36 decans of 10 days plus 5 make the 365-day civil year; it slips a day every four years against Sirius, travelling round the seasons in 1,460 years.",
+  "seal": "c2691a3536f0241bf8034169bc80089a5448f11825b60e8347e48b38c038db4d",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Maya’s Cubit Rod: Every Fraction Carved",
+  "slug": "maya-cubit-rod",
+  "path": "spheres/ancients2/maya-cubit-rod.html",
+  "blurb": "1350 BCE slot · Maya, Tutankhamun's treasurer (c. 1330), whose cubit rod survives. Seven palms of four digits, the digits cut into 2, 3 … 16 parts; the finest mark is 1.17 mm. One tick serving every scale would need 1/720,720 of a digit, 26 nanometres, so each scale was carved separately.",
+  "seal": "fb3f9c66e9a5d6ea4d23970263f46e0cf03d40aa719bb3155fc121f0ab36e91a",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Hori’s Ramp: A Scribe’s Test",
+  "slug": "hori-ramp",
+  "path": "spheres/ancients2/hori-ramp.html",
+  "blurb": "1260 BCE slot · Hori, scribe of Ramesses II's reign (c. 1250), who in Papyrus Anastasi I mocks a rival with problems. A ramp 730 cubits long, 55 wide, rising to 60 holds 1,204,500 cubic cubits, half the block it fits in; counted as a block it would be twice that.",
+  "seal": "bad8754300ba521e40201d2430ec7e1ac2ee71df3721c6ef7d54989b5bfeb19d",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Wu Ding’s Diviners: Sixty Days on the Bones",
+  "slug": "wu-ding-sixty-days",
+  "path": "spheres/ancients2/wu-ding-sixty-days.html",
+  "blurb": "1170 BCE slot · the diviners of the Shang king Wu Ding (oracle bones, c. 1250–1200), named on the bones by the dozen though none as a mathematician. Ten stems and twelve branches step together; they meet again after lcm(10, 12) = 60 days, using only the 60 pairs that agree in odd and even.",
+  "seal": "73c55e0c886de40cb799e713c1e79a0a762265988e8885dc4769874336bcb378",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "The Duke of Zhou: A Shadow and a Square",
+  "slug": "duke-of-zhou-gnomon",
+  "path": "spheres/ancients2/duke-of-zhou-gnomon.html",
+  "blurb": "1080 BCE slot · the Duke of Zhou (c. 1040), by legend: his dialogue on the right triangle was written down a thousand years later. An 8-chi gnomon at latitude 34.4° casts 1.50 chi at midsummer and 12.9 at midwinter (records: 1.6 and 13.5); a 7 × 7 square minus four 3-4 triangles leaves 25.",
+  "seal": "8c496727e57f1bda4c372a4ac63af46cf5ac4231058994b48996f6c9246ae88e",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "Hiram’s Bronze Sea: Is π Three?",
+  "slug": "hiram-bronze-sea",
+  "path": "spheres/ancients2/hiram-bronze-sea.html",
+  "blurb": "990 BCE slot · Hiram of Tyre, the bronze-worker who in the scriptural account cast the great basin for Solomon's temple (c. 960); a craftsman, not a mathematician. Ten cubits across, thirty round: π = 3, 4.5% low; or a line round the inside of a wall 0.225 cubits thick, 1.35 handbreadths.",
+  "seal": "0ff1fba3a6797c8bc51f319778292ff0209fb42970853d019a4780011810fa68",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Lagadha: Five Years in Whole Numbers",
+  "slug": "lagadha-five-year-yuga",
+  "path": "spheres/ancients2/lagadha-five-year-yuga.html",
+  "blurb": "900 BCE slot · Lagadha, author of the Vedanga Jyotisha; dates for him run from about 1200 to 400 BCE, so this slot is uncertain. A five-year cycle of 1,830 days holds 62 lunar months (0.05% short), 67 star months (0.03%) and 1,860 lunar days, 30 to a month.",
+  "seal": "2a6a3f176bf9e43ca41ed9b2e99efd5531304afd9128e5884802470b13760eac",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Baudhayana: A Cord Across the Square",
+  "slug": "baudhayana-diagonal",
+  "path": "spheres/ancients2/baudhayana-diagonal.html",
+  "blurb": "810 BCE slot · Baudhayana (Śulba-sūtra, c. 800), rules for fire altars laid out with cords. The diagonal is the side plus a third, plus a fourth of that, less a thirty-fourth of that: 577/408, √2 to 2 × 10⁻⁶, the same fraction behind the Babylonian tablet. His square-to-circle rule is 1.7% large.",
+  "seal": "8f6242f77b44438f913de7fadbf27d124fba9e305d129f3794ba0256044eafd0",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Nabonassar: When Eclipses Come Back",
+  "slug": "nabonassar-saros",
+  "path": "spheres/ancients2/nabonassar-saros.html",
+  "blurb": "720 BCE slot · Nabonassar, king of Babylon from 747; not a mathematician, but the continuous eclipse record, and the era astronomers later counted from, begin in his reign. 223 lunar months, 242 nodal and 239 anomalistic all come within 0.22 days: an eclipse returns, alike, after 18 years 11 days.",
+  "seal": "456e8f3db47071d81c9f2a62602ee15f0fc95a07bb565c5834294a669607d89d",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Thales: A Right Angle and a Pyramid’s Shadow",
+  "slug": "thales-shadow",
+  "path": "spheres/ancients2/thales-shadow.html",
+  "blurb": "630 BCE slot · Thales of Miletus (c. 600). Every point on a circle sees the diameter at a right angle (5,000 random points). By the story, he measured a pyramid when his stick's shadow equalled the stick: 31.4 m of shadow plus half the 230-m base gives 146.6 m.",
+  "seal": "9fb16ce4388c68a0e40fef5bbd09872d329fc018ef6e6dac13b89b69c0314b2e",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Pythagoras: Triangles, Strings and the Comma",
+  "slug": "pythagoras-comma",
+  "path": "spheres/ancients2/pythagoras-comma.html",
+  "blurb": "540 BCE slot · Pythagoras (c. 530) and his school. Every whole-number right triangle comes from m² − n², 2mn, m² + n²: 158 with hypotenuse under 1,000, the same 158 a full search finds. Twelve fifths overshoot seven octaves by 531441/524288, 23.46 cents: no tuning of pure fifths closes.",
+  "seal": "dbbad6cc0190745bc2ab4d2b6ed279dd8b6fb4218b11bb65c1b8e47f95642da9",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Hippocrates of Chios: A Curved Area, Exactly",
+  "slug": "hippocrates-lune",
+  "path": "spheres/ancients2/hippocrates-lune.html",
+  "blurb": "450 BCE slot · Hippocrates of Chios (c. 440). On the chord of a quarter circle draw a semicircle outward: the moon-shape between them has area exactly ½, the triangle's. Grid counting gives 0.5000. The first curved area found exactly, which made squaring the circle look possible.",
+  "seal": "6181e5e061c6970e0ea9815f4dbb236e73225a8c378fa437000ef499c71847a0",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "Clocks That Fall Into Step, and the Ledger",
+  "slug": "clocks-in-step",
+  "path": "spheres/ancients2/clocks-in-step.html",
+  "blurb": "Two thousand clocks of different speeds, each nudged toward the crowd's average; nobody conducts, yet above a critical coupling they fall into step, r = √(1 − K_c/K) to within 0.005. Uncoupled clocks stay noise. Then a blind colony is rejected, and the ledger of every batch.",
+  "seal": "0733a75ee04c24a1c8bd4fdc08710600fa060e84dc998f363eb6d19ac82718f8",
+  "claim": "LIT"
+ }
+]

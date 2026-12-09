@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Dot and Bar: ..||...| Weighs 11",
+  "slug": "dot-and-bar",
+  "path": "spheres/cellwar/dot-and-bar.html",
+  "blurb": "A dot is one unit, a bar is two. Your \"..||...|\" is 8 marks (5 dots, 3 bars) and weighs 5 + 6 = 11: eight marks is neon's closed outer shell, but weight 11 is sodium. \"..|...|.\" (6 dots, 2 bars) is both: 8 marks and weight 10.",
+  "seal": "b30eaca6f4d2569241d1ed95c3f7bb47f72d811e50b006bc94b3fc531d9567ef",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Neon: 28 Stacks That Are Closed",
+  "slug": "twenty-eight-neons",
+  "path": "spheres/cellwar/twenty-eight-neons.html",
+  "blurb": "A stack of 8 marks weighing 10 needs exactly 6 dots and 2 bars, in C(8,2) = 28 orders. Every one is a \"neon\": the full octet carrying neon's 10. The game treats an 8-mark stack as closed: it neither attacks nor can be taken.",
+  "seal": "1123945735e4edc75842078c8665155783eef0add9283baa331645a9f615433b",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "How Many Stacks Weigh n: Fibonacci",
+  "slug": "fibonacci-stacks",
+  "path": "spheres/cellwar/fibonacci-stacks.html",
+  "blurb": "Each stack ends in a dot (leaving n−1) or a bar (leaving n−2), so the number of stacks weighing n is F(n+1): 1, 2, 3, 5, 8, …. Weight 3, the smallest that moves, has 3 forms; weight 11 has 144.",
+  "seal": "a894115961c6b084c750fbd0e2708cce4fe5df4399a14a1239a22c1a8fb7f41c",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Three to Move: Resource, Guard, Walker",
+  "slug": "three-to-move",
+  "path": "spheres/cellwar/three-to-move.html",
+  "blurb": "A stack moves only if it weighs at least 3: one resource, one guard and one walker. Of stacks weighing 1 to 8, 6 can move. Your weight-11 stack splits into 3 movers of 3, with a bar left behind on guard.",
+  "seal": "02aadcafb6368c1761165991f719bfb1dc93392543511c922c2b2a2f4655901c",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Take a Dot or a Bar: Never Leave a Three",
+  "slug": "take-a-dot-or-a-bar",
+  "path": "spheres/cellwar/take-a-dot-or-a-bar.html",
+  "blurb": "Each turn a player removes a dot (1) or a bar (2) from one pile; whoever takes the last wins. The losing piles are exactly the multiples of 3. A pile of 11 is a win for the player to move: take a bar, leave 9, then always answer x with 3 − x (Bachet, 1612).",
+  "seal": "c6e7251122538756b418d63f0236d0108f781c2768458197da6101e0722be48f",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Eight Against Six: The Square Law",
+  "slug": "square-law",
+  "path": "spheres/cellwar/square-law.html",
+  "blurb": "With aimed fire each army loses units at a rate set by the other's size, so A² − B² never changes. 8 against 6, equally skilled, ends with √(64 − 36) = 5.29 survivors, not 2 (Lanchester, 1916).",
+  "seal": "5365a34f5a8a41c28002c33236e741103f60bc24ea2f2bd31645a82d7f66e0b4",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "Resource, Walker, Guard: A Third of Each",
+  "slug": "three-roles-cycle",
+  "path": "spheres/cellwar/three-roles-cycle.html",
+  "blurb": "Walkers raid resources, guards stop walkers, resources outbuild guards. Two commanders each answering the other's history (fictitious play, Brown 1951) settle on a third of each: the only mix that can't be exploited, and why every mover is one of each.",
+  "seal": "8e6f74164bdb8dbba72678b4b8ff3eed9b6c8ef00a45ac6888cc388244946e9c",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "The Danger Diamond: 25 Cells in 3 Turns",
+  "slug": "danger-diamond",
+  "path": "spheres/cellwar/danger-diamond.html",
+  "blurb": "One cell a turn, no diagonals: after k turns a mover can be on any of 2k² + 2k + 1 cells, a diamond, 25 for k = 3. With diagonals it would be a 49-cell square, so a defender counts danger in diamonds.",
+  "seal": "b979ab75cab42de443c4ca58f3f8e21cba2980512bc73a0bfa4cfa40c0e14547",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Supply Lines: Hold 59% and You Hold It All",
+  "slug": "supply-percolation",
+  "path": "spheres/cellwar/supply-percolation.html",
+  "blurb": "A supply line is a side-to-side chain of friendly cells from your edge to the far one. On 50 × 50 boards a line gets through in 40 of 40 at 70% occupation and 0 of 40 at 50%: the switch is at 59.27% (site percolation on the square grid).",
+  "seal": "81d814ceb52564793841661b0f385d2c381e9243bd1dbcf7e9dd744e8d1e8a49",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "The Glider: A Walker Made of the Rule",
+  "slug": "glider-walks",
+  "path": "spheres/cellwar/glider-walks.html",
+  "blurb": "In Conway's Life (1970) a cell is born with exactly 3 neighbours and survives with 2 or 3. The five-cell glider is the same shape one cell down and one across after 4 turns: a walker made of nothing but the rule.",
+  "seal": "eb2efaa11c335873e4aaa46f9f0680d6e77911815100b2f4184f2a0ed637fe90",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Two Armies on One Life Board",
+  "slug": "immigration-two-armies",
+  "path": "spheres/cellwar/immigration-two-armies.html",
+  "blurb": "Each newborn takes the colour of most of its three parents (the Immigration variant). From a random 30 × 30 start, red left and blue right, after 60 turns the live cells are exactly the plain-Life cells (179, 74 red): colour never changes who lives, only whose they are.",
+  "seal": "c73be7c1346448a132982c562f852093d9fd81855a00bbb95986bd846ccf1d06",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Split and Merge: No Unit Made or Lost",
+  "slug": "split-and-merge",
+  "path": "spheres/cellwar/split-and-merge.html",
+  "blurb": "Every split peels a mover of 3 off a stack, every merge adds two stacks together, so moving never makes or loses units: 5,000 random splits and merges keep the army at exactly 102 units. Only resources (+1 each) and battle change the total.",
+  "seal": "1af3cfcd42d6ca6dc100cc90da59091123ed05262ca2ce7dfc6e983a1bcc319f",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Blind Walker: √n Cells in n Turns",
+  "slug": "blind-walker",
+  "path": "spheres/cellwar/blind-walker.html",
+  "blurb": "A walker that picks a random direction each turn ends, on average, a squared distance n from home after n turns (98.9 over 4,000 walkers of 100 turns): only √100 = 10 cells. Crossing a 40-cell board blind takes about 1,600 turns; sensing takes 40.",
+  "seal": "e312a4e01bb5a74fe9486d1388ef8b3964a00fd7ddcbbfe9ab2d3ead14aace1a",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "Cellular Warfare: Sensing Beats Wandering, and the Ledger",
+  "slug": "cellular-war",
+  "path": "spheres/cellwar/cellular-war.html",
+  "blurb": "Two armies of six stacks on an 18 × 18 board with 70 resources, 300 turns, every stack under the 3-to-move rule: the army that senses beats the army that wanders in 40 of 40 games; wanderer against wanderer (control) the first side wins 23 of 40. Then a blind colony, and the ledger.",
+  "seal": "e9d943843ca4b878a5a2b520e3a24233dcb04de7bb9dcd6a672b4d9d4a1297d3",
+  "claim": "LIT"
+ }
+]

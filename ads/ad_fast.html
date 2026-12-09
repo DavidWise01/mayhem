@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advertisement · Cellular Warfare VI, the fast walk</title>
+<style>
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#24063a,#b02ab8 55%,#c8961a);display:flex;align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;color:#2a1a0e}
+.ad{width:min(760px,94vw);margin:5vh 0;background:#f3dca0;background-image:repeating-linear-gradient(0deg,rgba(140,100,40,.10) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,rgba(140,100,40,.08) 0 1px,transparent 1px 8px);border:4px solid #b5321a;box-shadow:0 0 0 6px #d9a21b,0 0 0 10px #2a1a0e,0 30px 70px rgba(0,0,0,.45);padding:38px 46px 30px}
+.kick{font:700 12px Arial,Helvetica,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#b5321a;text-align:center}
+h1{font:700 clamp(30px,6vw,54px)/1.04 Georgia,serif;text-align:center;margin:.25em 0 .2em;letter-spacing:-.01em}
+h1 i{color:#b5321a}
+canvas{display:block;width:100%;aspect-ratio:2/1;margin:14px 0 8px;border:3px solid #2a1a0e;background:#e7b07c}
+.cols{columns:2;column-gap:30px;font-size:16px;line-height:1.55;text-align:justify}
+.cols p{margin:0 0 .8em}
+.cols p:first-child::first-letter{float:left;font:700 54px/0.85 Georgia,serif;color:#b5321a;padding:4px 6px 0 0}
+.eli5{margin:16px 0;padding:14px 18px;background:#fffaf0;border:3px solid #1f3fa0;font-size:17px;line-height:1.5}
+.eli5 b{color:#b5321a}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #2a1a0e;margin-top:14px;padding-top:10px;font:12px Arial,Helvetica,sans-serif}
+.brand{font:700 26px Georgia,serif;letter-spacing:.06em}
+.small{font-size:10px;color:#4a2a10;max-width:60%}
+</style></head><body>
+<div class="ad">
+<div class="kick">Advertisement · for the gold in your ring</div>
+<h1>It took two dead stars<br><i>and eight seconds.</i></h1>
+<canvas id="c" width="1200" height="600" aria-label="two neutron stars spiralling together and flinging out gold and violet sparks, drawn on load"></canvas>
+<div class="cols">
+<p>The slow walk climbs politely to lead and goes no further. For uranium, for thorium, for most of the gold you will ever touch, something less polite was required: a flood of neutrons so thick that a nucleus swallows three hundred before it can change its mind.</p>
+<p>One iron atom. One hundred and eighty neutrons. When the flood stops and the dust settles, it is uranium. Give the slow walk the same neutrons and it circles lead forever.</p>
+<p>There is only one place thick enough with neutrons: the inside of a neutron star, torn open in a collision. The uranium it sent us was one part in four the light kind when the Earth was young, and two billion years ago, in Gabon, it ran as a reactor all by itself.</p>
+<p>On page fourteen, five floods, five landings among the heaviest elements nature makes. Fifteen planted errors. Fifteen caught.</p>
+</div>
+<div class="eli5"><b>Like you're five:</b> To make uranium and gold, you need a flood of neutrons so thick that atoms swallow hundreds in a blink. That only happens when two dead stars crash. We checked the flood, used uranium as a clock for the Earth, and found the natural nuclear reactor that ran in Africa long ago.</div>
+<div class="foot"><div><div class="brand">MAYHEM</div>keeper ERIS · Fe-56 + 180 n → U · 15 of 15 caught · ledger 866 / 831 / 0</div><div class="small">Illustration drawn on load: a neutron-star merger. Ornament is ornament.</div></div>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height; let s=17; const r=()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; let sp=[];
+  (function f(){ const t=(performance.now()/1000)%10, ph=t/10; const gr=g.createRadialGradient(W/2,H/2,10,W/2,H/2,W*.7); gr.addColorStop(0,'#5a1a6a'); gr.addColorStop(1,'#10021a'); g.fillStyle=gr; g.fillRect(0,0,W,H);
+    const cx=W/2, cy=H*.58; if(ph<.7){ const q=ph/.7, d=260*(1-q*q), a=q*q*40; for(const k of [0,1]){ const x=cx+d*Math.cos(a+k*Math.PI), y=cy+d*Math.sin(a+k*Math.PI)*.45; g.shadowColor='#7ad8ff'; g.shadowBlur=40; g.fillStyle='#e8f8ff'; g.beginPath(); g.arc(x,y,22,0,7); g.fill(); } g.shadowBlur=0; sp=[]; }
+    else { if(sp.length<300) for(let i=0;i<20;i++){ const a=r()*6.2832, v=2+r()*6; sp.push({x:cx,y:cy,vx:v*Math.cos(a),vy:v*Math.sin(a)*.6,c:r()<.4?'#ffd06a':'#ff5af0'}); } g.shadowColor='#ffffff'; g.shadowBlur=60; g.fillStyle='#ffffff'; g.beginPath(); g.arc(cx,cy,26,0,7); g.fill(); g.shadowBlur=0; for(const p of sp){ p.x+=p.vx; p.y+=p.vy; g.fillStyle=p.c; g.beginPath(); g.arc(p.x,p.y,3,0,7); g.fill(); } }
+    g.fillStyle='rgba(16,2,26,.9)'; g.fillRect(0,0,W,64); g.font='700 30px Georgia,serif'; g.fillStyle='#fff0ff'; g.fillText(ph<.7?'two neutron stars, spiralling in':'the flood: uranium and gold, in seconds',W*.04,44); requestAnimationFrame(f); })();
+})();
+</script>
+</body></html>

@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Your Chain Lands on Lead",
+  "slug": "chain-to-lead",
+  "path": "spheres/magic/chain-to-lead.html",
+  "blurb": "13 tokens × 2 = 26, + a singlet = 27 (aluminium-27). 27 × 2 = 54, not 52 (flagged). But 26 × 2 = 52 and 52 × 4 = 208, lead-208 (= 13 × 2⁴); and 54 × 4 = 216, polonium-216, two alpha decays above lead-208 in the thorium chain. Either reading lands on lead.",
+  "seal": "cd9be74ed64762056814187b857ddd4ba5831bb6c2d5a7a10e6948e15684a8ec",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "The Bowl: First Guess at Nuclear Shells",
+  "slug": "oscillator-bowl",
+  "path": "spheres/magic/oscillator-bowl.html",
+  "blurb": "Put the nucleons in a smooth 3D bowl (harmonic oscillator): shell N holds (N+1)(N+2) of each kind, so shells close at 2, 8, 20, 40, 70, 112, 168. Right for 2, 8, 20; wrong after: the real closures are 28, 50, 82, 126.",
+  "seal": "e33d2339d0923e08fa5c58e0c41402898467c56722b6d0f7978b8212135b68f1",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "The Twist: Spin-Orbit Makes the Magic",
+  "slug": "spin-orbit-magic",
+  "path": "spheres/magic/spin-orbit-magic.html",
+  "blurb": "A nucleon spinning with its orbit is bound tighter than one spinning against it. Each level splits; the high-j halves fall into the shell below, and the gaps move to 2, 8, 20, 28, 50, 82, 126, the magic numbers (Mayer & Jensen, 1949).",
+  "seal": "30e8e85cbde241807cf134f313fd948a9be27cff3d303fde7528b4ce936ca84c",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Doubly Magic: Lead-208 and Its Family",
+  "slug": "doubly-magic-chart",
+  "path": "spheres/magic/doubly-magic-chart.html",
+  "blurb": "Closed shells of protons and neutrons at once: He-4, O-16, Ca-40, Ca-48, Ni-56, Sn-132, Pb-208. Lead-208, 82 + 126 = 208, is the heaviest stable one, the end of the thorium chain, the most tightly closed nucleus in nature.",
+  "seal": "b9d3672b0ee114b23a6024327df3fe5e7d136949992766ce0712f8690af7a6c1",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "The Odd One Decides the Spin",
+  "slug": "odd-one-decides",
+  "path": "spheres/magic/odd-one-decides.html",
+  "blurb": "Aluminium-27's 13th proton lands in the d5/2 level, so its spin is 5/2, as measured. The same model gives O-17, P-31, K-39, Ca-41, Y-89, Zr-91, Pb-207, Pb-209: nine of nine. One honest miss: bismuth-209 (measured 9/2, model 7/2).",
+  "seal": "e6061302fab695c03d1e44be6c538750c877ad25786573debf200c1e8cf44976",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "The Liquid Drop Weighs Lead-208",
+  "slug": "liquid-drop-lead",
+  "path": "spheres/magic/liquid-drop-lead.html",
+  "blurb": "Volume 15.75A − surface 17.8A^⅔ − Coulomb 0.711Z(Z−1)/A^⅓ − asymmetry 23.7(N−Z)²/A + pairing: lead-208 is bound by 1,634.3 MeV (7.857 per nucleon), against 1,636.4 measured, within 0.13% (Weizsäcker, 1935).",
+  "seal": "25d93b4936286bd2aef07ac33da8e47380b5b2abb8171535128aa95930c27744",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Valley: Why 27 Is Aluminium and 208 Is Lead",
+  "slug": "valley-of-stability",
+  "path": "spheres/magic/valley-of-stability.html",
+  "blurb": "For each mass the drop picks the best balance of protons and neutrons: asymmetry wants N = Z, Coulomb wants fewer protons. A = 27 → Z = 13 (aluminium); A = 208 → Z = 82 (lead, with 44 spare neutrons). Your 27 and your 208 both sit on the valley floor.",
+  "seal": "3897424b72a208715cf60ef508e9ec43fbd5e703c0ddc98c9ea6596494580f33",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "The Iron Peak: Everything Falls Toward It",
+  "slug": "iron-peak",
+  "path": "spheres/magic/iron-peak.html",
+  "blurb": "Binding per nucleon peaks at A = 58, Z = 26 (8.86 MeV; measured peak iron-56 to nickel-62). Lighter nuclei gain by fusing, heavier by splitting or shedding alphas: why heavy elements fall downhill towards lead.",
+  "seal": "f0ff7382ea7e7afef09b332bc9a15be0b154c6778b35591ff2a53802556c4e82",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "27 = 3³: Nuclei Have One Density",
+  "slug": "twenty-seven-cube",
+  "path": "spheres/magic/twenty-seven-cube.html",
+  "blurb": "R = 1.2 A^⅓ fm: aluminium-27 has radius 3.60 fm (27 = 3³, a 3 × 3 × 3 cube of nucleons), lead-208 7.11 fm, and both hold 0.138 nucleons per fm³: every nucleus is a drop of one fixed density, about 2 × 10¹⁷ kg/m³.",
+  "seal": "474ee63f1675d14c562cb4d686aca73460e20ef20629a3085c484027114a54c6",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "The Thorium Staircase Down to Lead",
+  "slug": "thorium-staircase",
+  "path": "spheres/magic/thorium-staircase.html",
+  "blurb": "Thorium-232 loses 24 in mass, which only alphas can do: 6 alpha decays. They remove 12 protons but thorium has only 8 more than lead, so 4 beta decays put protons back. The chain passes radium-224, radon-220 and polonium-216 (your 216).",
+  "seal": "8eb96ee4b3489c29ce66b8d1c67fb07a1686a83ff860ff0571910cc977abfc2b",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Weigh the Chain: 42.65 MeV a Thorium",
+  "slug": "chain-weighed",
+  "path": "spheres/magic/chain-weighed.html",
+  "blurb": "Thorium-232 (232.0380553 u) minus lead-208 (207.9766521 u) minus six helium-4 (4.0026032 u each) leaves 0.04578 u: × 931.494 MeV/u = 42.65 MeV per atom, the heat that keeps the Earth's inside warm.",
+  "seal": "90c66f1d0faf5347ccecf00fa0fb532c76627e70b240f4a617dc663e773934ff",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Two Wars, Two Sets of Truces",
+  "slug": "two-kinds-of-magic",
+  "path": "spheres/magic/two-kinds-of-magic.html",
+  "blurb": "Electrons in the atom close at 2, 10, 18, 36, 54, 86 (helium to radon; your 54 is xenon); nucleons at 2, 8, 20, 28, 50, 82, 126. They share only 2: electrons feel a point-charge pull and almost no spin-orbit, nucleons a flat-bottomed well with a strong twist.",
+  "seal": "6c59755cf21b96e7e643d58be22b65eb2bd5ae53a6c2ab3a15e81f786acf7007",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Why Lead Holds and Uranium Splits",
+  "slug": "drop-splits",
+  "path": "spheres/magic/drop-splits.html",
+  "blurb": "Stretch a charged drop: surface tension pulls it back, proton repulsion pushes it apart. It splits by itself when Z²/A exceeds 2a_S/a_C = 50.07 (Bohr & Wheeler, 1939). Lead-208 sits at 32.3 (65% of the limit), uranium-238 at 35.6 (71%).",
+  "seal": "65dd5af01499a736ea2d2f6caf545c521eec7daa6385bceb73c3b04527475ba5",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "Every Fall Ends at Lead, and the Ledger",
+  "slug": "fall-to-lead",
+  "path": "spheres/magic/fall-to-lead.html",
+  "blurb": "60 heavy nuclei each take, step by step, whichever of α, β⁻, β⁺ releases the most energy (α only above 4 MeV). With a shell bonus at 50, 82, 126 (8 MeV, hand-set, AMBER): 75% end on lead or bismuth. Random decays (control) 18%; no shells (second control) 7%. Then a blind colony, and the ledger.",
+  "seal": "f4c02fa2d72ff05a7074b9dc415c13813a2dd2f2a52bf2229a6beceb3e3377fb",
+  "claim": "LIT"
+ }
+]

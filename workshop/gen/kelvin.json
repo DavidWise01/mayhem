@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Absolute Zero",
+  "slug": "absolute-zero",
+  "path": "spheres/kelvin/absolute-zero.html",
+  "blurb": "Cool a gas at fixed volume and its pressure falls in a straight line. Every gas, thinned out enough, points that line at the same place: −273.15 °C, where the pressure would vanish. Kelvin made it the zero of his scale. Casimir's vacuum was the −1; this is the floor the +1 stands on.",
+  "seal": "122e4ffd7af1e492b10bae4904a3cd90410391275430beab1ffdd9014c4bb564",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "The Carnot Engine",
+  "slug": "the-carnot-engine",
+  "path": "spheres/kelvin/the-carnot-engine.html",
+  "blurb": "The best possible heat engine, running between a hot and a cold reservoir, turns a fraction 1 − T_cold/T_hot of the heat into work, whatever it is made of. Kelvin saw that this gives a way to define temperature itself, with no thermometer substance at all.",
+  "seal": "c7920cc2ba429c1dc0c215e461e8b5ef713ea26d4cee2b988ae45693145f4aed",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Joule–Kelvin Cooling",
+  "slug": "joule-kelvin-cooling",
+  "path": "spheres/kelvin/joule-kelvin-cooling.html",
+  "blurb": "Squeeze a real gas through a porous plug from high to low pressure and it cools, because its molecules pull on each other and must do work to separate. Above an inversion temperature it warms instead. Joule and Kelvin measured it in the 1850s; refrigerators and liquid air depend on it.",
+  "seal": "8779c109ff2c2a8932339dc98e0b735c9ef5a92d7bbae06d65e664038abbbaa8",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Kelvin’s Age of the Earth",
+  "slug": "kelvins-age-of-the-earth",
+  "path": "spheres/kelvin/kelvins-age-of-the-earth.html",
+  "blurb": "In 1862 Kelvin treated the Earth as a molten globe cooling by conduction, and asked how long it takes for the ground to warm with depth as mines show. His answer, about 100 million years, was good arithmetic on incomplete physics: the Earth is 4,540 million years old.",
+  "seal": "d4d59f425c567d38561416d9345e1ae2194adb7a3dedb3b4b8826944cc1b02a0",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Kelvin’s Age of the Sun",
+  "slug": "kelvins-age-of-the-sun",
+  "path": "spheres/kelvin/kelvins-age-of-the-sun.html",
+  "blurb": "What keeps the Sun shining? As coal it would last 5,000 years. Shrinking under its own gravity, as Kelvin and Helmholtz proposed, about 16 million. The Solar System is 4.57 billion years old: only nuclear fusion, unknown to Kelvin, will do.",
+  "seal": "843ca862068260f7ba3b44a6ccabdb4c2a65b5792ab0ae6238e9075802c2c452",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "The Law of Squares",
+  "slug": "the-law-of-squares",
+  "path": "spheres/kelvin/the-law-of-squares.html",
+  "blurb": "A long undersea cable is a resistance with capacitance all along it, so a signal doesn't travel down it, it seeps. Kelvin's law of squares (1855): the delay grows with the square of the length. Double the cable, four times the wait. It shaped the Atlantic telegraph.",
+  "seal": "c384498aff69e90919d7347136f45b4cb98f33bcd7704058cf892dcb822042fb",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Tide-Predicting Machine",
+  "slug": "the-tide-predicting-machine",
+  "path": "spheres/kelvin/the-tide-predicting-machine.html",
+  "blurb": "Tides are a sum of pure rhythms set by the Moon and Sun. Fit their sizes from a month of readings and you can run the sum forward for years. Kelvin built a machine of pulleys and a wire to do it in 1872, one of the first analogue computers.",
+  "seal": "88c242efb7441c5b9a35e855a85ae46cf0e4a1cde56ae6f08725b7a278569cc6",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "The Circulation Theorem",
+  "slug": "the-circulation-theorem",
+  "path": "spheres/kelvin/the-circulation-theorem.html",
+  "blurb": "In a fluid without friction, the swirl measured around any loop that moves with the fluid never changes, however the loop is stretched. Kelvin proved it in 1869 and hoped atoms were knotted vortex rings, permanent because of it. The atoms were wrong; the theorem, and the knot tables it inspired, were not.",
+  "seal": "d9666853664d71e85d9747248fd019c9a5826ea00fb05484a5c03d455b48d8c8",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "The Kelvin–Helmholtz Instability",
+  "slug": "the-kelvin-helmholtz-instability",
+  "path": "spheres/kelvin/the-kelvin-helmholtz-instability.html",
+  "blurb": "Wind blowing over water raises waves only above a threshold: gravity smooths long waves, surface tension smooths short ones. In between, at a wavelength of 1.7 cm, waves first grow when the wind beats 6.7 m/s. The same shear rolls clouds into breaking-wave billows.",
+  "seal": "01c9824f609621b8f87c19a605b5bcc0f256c383f0df2c254e6332018f006e73",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "The Kelvin Wake",
+  "slug": "the-kelvin-wake",
+  "path": "spheres/kelvin/the-kelvin-wake.html",
+  "blurb": "A duck, a canoe and a battleship in deep water all leave a V-shaped wake with the same half-angle: 19.47°, arcsin ⅓. Kelvin explained it in 1887. Deep water has no length of its own, so the pattern is the same at every size: as above, so below.",
+  "seal": "9469e704d23842ec1b057f301b492c0791c927cc2b584c28123d4c9bd369c45a",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "The Kelvin Equation",
+  "slug": "the-kelvin-equation",
+  "path": "spheres/kelvin/the-kelvin-equation.html",
+  "blurb": "Water evaporates more easily from a curved surface. A droplet one nanometre across needs air almost three times saturated just to survive. That is why clouds form on dust, salt and smoke: as above in the sky, so below in the smallest drop, but the law changes with size.",
+  "seal": "c155d40b518c169da8be74be32acfcd298021adc1feabc80e45678e06ef1c1b7",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Below Zero, Above Infinity",
+  "slug": "below-zero-above-infinity",
+  "path": "spheres/kelvin/below-zero-above-infinity.html",
+  "blurb": "Kelvin's scale starts at zero and has no top, but for systems whose energy has a ceiling, like spins in a magnetic field, temperature can pass through infinity and come out negative. A negative-temperature system is hotter than any positive one. The +1 and the −1 meet here, through 1/T.",
+  "seal": "c0586616ed5a150bfa288323fc193df19f12413404e64422c210e24c6f2a54c0",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Unreachable Zero",
+  "slug": "the-unreachable-zero",
+  "path": "spheres/kelvin/the-unreachable-zero.html",
+  "blurb": "Magnetic cooling can divide a salt's temperature by a hundred each cycle, but never take it to zero: every real salt keeps a little internal field, and each cycle only divides. Absolute zero is the floor of Kelvin's scale and can be approached without end, never reached.",
+  "seal": "b6a4af3b57bd44c293dc8f06626f6bcbe0ada616bfb1c660f4cec621d72be881",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "Kac’s Ring, and the Ledger",
+  "slug": "kacs-ring",
+  "path": "spheres/kelvin/kacs-ring.html",
+  "blurb": "Kelvin first stated that heat always spreads and never gathers by itself: the arrow of time. Kac's ring shows how an arrow appears from rules with none: balls stepping round a ring, flipping colour at fixed markers, exactly reversible, still mix and stay mixed. A ring without markers never mixes. Then a blind colony is rejected, and the ledger of every earlier batch.",
+  "seal": "0ff36b0c9260546b9708a707a6d9d52333f4b7d9d01ac5d39c6697257eabf028",
+  "claim": "LIT"
+ }
+]

@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>THE REACTOR · the brake made of late neutrons</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{margin:0;background:radial-gradient(ellipse at 50% 30%,#3a7aff 0,#0a1e4a 45%,#010410 100%);color:#fff3d6;font-family:Georgia,"Times New Roman",serif;min-height:100vh;display:flex;justify-content:center}
+.ad{max-width:820px;margin:34px 18px;padding:34px 40px;border:6px double #ffb03a;background:rgba(2,8,26,.6);box-shadow:0 0 60px rgba(90,168,255,.35)}
+.kick{font:700 13px "Courier New",monospace;letter-spacing:.35em;color:#ffb03a;text-align:center}
+h1{font-size:54px;line-height:1.02;text-align:center;margin:10px 0 6px;color:#fff;text-shadow:0 0 18px #5aa8ff}
+h1 em{color:#ffd06a;font-style:italic}
+canvas{display:block;margin:18px auto;width:100%;max-width:640px;height:300px;border-radius:4px;background:radial-gradient(circle at 50% 50%,#14306a,#010410)}
+.cap{font:12px "Courier New",monospace;color:#c8e0ff;text-align:center;margin-top:-8px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:20px;font-size:17px;line-height:1.5}
+.eli5{margin:22px 0 6px;padding:16px 20px;background:#fff3d6;color:#061a3a;border:3px solid #ffb03a;font-size:18px;line-height:1.5}
+.eli5 b{color:#c8501a}
+.stamp{display:inline-block;font:700 12px "Courier New",monospace;padding:1px 6px;margin:0 2px;border:2px solid}
+.lit{color:#7aff9a;border-color:#7aff9a}.amb{color:#ffb03a;border-color:#ffb03a}
+.foot{margin-top:22px;text-align:center;font:700 15px "Courier New",monospace;letter-spacing:.15em;color:#ffd06a}
+.orn{font:11px "Courier New",monospace;color:#b8d0f0;text-align:center;margin-top:10px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}h1{font-size:38px}}
+</style></head><body><div class="ad">
+<div class="kick">CELLULAR WARFARE XXI · MAYHEM · {{ 6 × 1 × 6 }} + 1</div>
+<h1>Sixty-five neutrons in ten thousand<br>come late.<br><em>They are the brake.</em></h1>
+<canvas id="c" width="1280" height="600"></canvas>
+<div class="cap">power against time at ρ = 0.001 · red: prompt neutrons alone · blue: with the late ones · drawn live, solved, not baked</div>
+<div class="eli5"><b>Like you're five:</b> A reactor splits uranium atoms, and every split shoots out neutrons that split more. If they all came out at once, the reaction would run away twenty thousand times bigger in one second, far too fast for anyone to steer. But about one neutron in 154 comes out late, many seconds late. Those few slowpokes hold the whole reaction to their pace, so it grows gently, doubling about every 38 seconds, and people have time to steer it with control rods. And even switched off, a reactor keeps making heat, so it always needs cooling.</div>
+<div class="cols">
+<div>Gentlemen, consider a car that <i>will not leave</i> until its slowest passenger is aboard.<br><br>Prompt neutrons alone: a period of <b>0.100 s</b>. Add six groups of stragglers averaging <b>13.03 s</b> late and solve the inhour equation: <b>55.0 s</b>. Five hundred and fifty times slower, from <b>0.65%</b> of the neutrons.</div>
+<div><span class="stamp lit">12 LIT</span><span class="stamp amb">1 AMBER</span><span class="stamp lit">0 DEAD</span><br><br>And honest about the brake's limit: past <b>one dollar</b> it comes off. At $1.5, a <b>0.308 s</b> period. That page wears AMBER.<br><br>Off is not cold: <b>6.02%</b> of full power a second after shutdown.</div>
+</div>
+<div class="foot">1076 CLAIMS RE-PROVED · 1059 FAULTS CAUGHT · 0 UNRESOLVED</div>
+<div class="orn">ornament: this page is an advertisement; the proofs live on the fourteen pages in spheres/reactor</div>
+</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d'),W=c.width,H=c.height;
+const b=0.0065,a=[0.033,0.219,0.196,0.395,0.115,0.042],l=[0.0124,0.0305,0.111,0.301,1.14,3.01];
+const rho=w=>w*1e-4+a.reduce((s,x,i)=>s+b*x*w/(w+l[i]),0);let lo=1e-6,hi=10;for(let k=0;k<200;k++){const m=Math.sqrt(lo*hi);rho(m)>0.001?hi=m:lo=m;}const T=1/lo;
+const st=[];for(let i=0;i<160;i++)st.push([Math.random()*W,Math.random()*H,Math.random()]);
+let f=0;(function d(){f++;g.clearRect(0,0,W,H);for(const s of st){g.fillStyle='rgba(200,225,255,'+(.15+.5*Math.abs(Math.sin(f*.01+s[2]*9)))+')';g.fillRect(s[0],s[1],2,2);}
+const s=(f/4)%75,X=x=>80+x/60*(W-200),Y=v=>H-60-Math.min(1,v)*(H-130);
+g.strokeStyle='rgba(255,255,255,.25)';g.lineWidth=2;g.beginPath();g.moveTo(80,H-60);g.lineTo(W-100,H-60);g.stroke();
+g.strokeStyle='#ff5a5a';g.lineWidth=5;g.beginPath();g.moveTo(X(0),Y(0));g.lineTo(X(Math.min(s,0.9)),Y(1));g.stroke();
+g.strokeStyle='#5aa8ff';g.lineWidth=6;g.shadowColor='#5aa8ff';g.shadowBlur=16;g.beginPath();for(let x=0;x<=Math.min(s,60);x+=.2){const y=Y((Math.exp(x/T)-1)/(Math.exp(60/T)-1));x?g.lineTo(X(x),y):g.moveTo(X(x),y);}g.stroke();g.shadowBlur=0;
+const rx=W-70,ry=H/2+120*Math.sin(f*.03);g.fillStyle='#d0d8e0';g.fillRect(rx-10,ry-120,20,240);
+g.font='bold 26px "Courier New",monospace';g.fillStyle='#ff8a8a';g.fillText('prompt only: 0.100 s',100,60);g.fillStyle='#8ac8ff';g.fillText('with the late ones: '+T.toFixed(1)+' s',100,96);g.fillStyle='#fff';g.fillText(Math.min(s,60).toFixed(0)+' s',X(Math.min(s,60))-20,H-24);
+requestAnimationFrame(d);})();
+</script></body></html>

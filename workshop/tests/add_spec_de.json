@@ -1,0 +1,19 @@
+{
+ "FOLDER": "darkenergy",
+ "ROMAN": "XXXVIII",
+ "PREV": "darkmatter",
+ "PREV2": "neutrino",
+ "PREV3": "antimatter",
+ "H2": "Cellular Warfare XXXVIII · Dark Energy",
+ "SUB": "{{ 6 × 1 × 6 }} + 1 critic · a revisit of the expansion shelf with 2025 data",
+ "ELI5": "The universe is not just expanding, it is speeding up, and nobody knows what is pushing. Scientists call the push dark energy, and it is more than two-thirds of everything. Six pages lead in: galaxies rushing apart, the slowing everyone expected, exploding stars that came out too dim, a universe that is flat but missing most of its stuff, a ruler printed in the sky by ancient sound waves, and the moment the braking turned into speeding up. The middle page shows how little dark energy there is in each cubic metre, and how much it adds up to. Six pages lead out: the worst prediction in physics, the age of the universe, two speedometers that disagree, a 2025 hint that dark energy is weakening, a lonely far future, and the big open question, what it is, marked AMBER. Some of these pages revisit the expansion shelf with newer measurements. Then a grumpy judge checks all thirteen.",
+ "ARIA": "Cellular Warfare XXXVIII: dark energy, six in, the cosmological constant at the centre, six out, plus a critic of all thirteen and the ledger",
+ "HEAD": "<!-- ===================================================================================================\n     v0+105 · 2026-12-09 · CELLULAR WARFARE XXXVIII, DARK ENERGY (appended; nothing above edited). From the pasted fix list, item 37.5. Form 6 | 1 | 6 + critic. Folder spheres/darkenergy.\n     NOTE: 7 of the 13 topics repeat the frozen expansion shelf (spheres/cosmos); its numbers agree (q0 -0.5273 vs -0.528, age 13.791 vs 13.79, SN 0.388 mag both, doubling 12.15 Gyr = e-folding 17.53 x ln 2); the tension is updated (SH0ES 73.04 +- 1.04, 4.89 sigma -> 73.17 +- 0.86, 5.80 sigma).\n     in: 1/H0 14.51 Gyr; matter-only q0 0.50, age 9.67; SN at z=0.5: 70.0% of matter-only flux; flat, missing 0.685; BAO 147 Mpc, DESI DR2 14M; turnover z 0.632, Lambda ahead z 0.296;\n     centre: rho_L 5.845e-27 kg/m3 = 3.49 proton masses/m3, q0 -0.528;\n     out: vacuum mismatch 10^122.9; age 13.79; tension 5.80 sigma, CCHP 70.39 1.50 sigma; DESI w0wa 3.1 sigma, 2.8-4.2 with SNe; e-fold 17.53 Gyr; what it is (AMBER);\n     Fix 37.1: overlap gate sees strokes, rings and dots. Fix 37.2: notes linked from the hub. Fix 37.4: fault gate in the self-test.\n     =================================================================================================== -->\n",
+ "LLMS": "\\n## 2026-12-09 · Cellular Warfare XXXVIII: dark energy, form 6 | 1 | 6 + critic (a revisit of the expansion shelf with 2025 data)\\n- in: Hubble’s law, the expected slowing, the supernovae, flatness, the BAO ruler, the turnover; centre: the cosmological constant, 3.49 proton masses per m³; out: the vacuum mismatch, the age, the Hubble tension (5.80σ), DESI’s weakening hint, the far future, what it is (AMBER).\\n- 7 of 13 topics repeat the expansion shelf (spheres/cosmos); the two independently written libraries agree.\\n",
+ "DATEU": "2026_12_09",
+ "BG": "#eef8f6",
+ "LINE": "#1f5a50",
+ "INK": "#030a0a",
+ "GLOW": "rgba(122,255,208,.18)",
+ "SHADOW": "rgba(31,90,80,.35)"
+}

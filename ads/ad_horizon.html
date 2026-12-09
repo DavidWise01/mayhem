@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>HORIZON · the two-and-one black hole</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{margin:0;background:radial-gradient(ellipse at 50% 30%,#7a3ad0 0,#3a1470 45%,#1e0a40 100%);color:#fff3d6;font-family:Georgia,"Times New Roman",serif;min-height:100vh;display:flex;justify-content:center}
+.ad{max-width:820px;margin:34px 18px;padding:34px 40px;border:6px double #ffd06a;background:rgba(40,12,80,.55);box-shadow:0 0 60px rgba(255,180,60,.35)}
+.kick{font:700 13px "Courier New",monospace;letter-spacing:.35em;color:#ffb03a;text-align:center}
+h1{font-size:54px;line-height:1.02;text-align:center;margin:10px 0 6px;color:#fff;text-shadow:0 0 18px #ffb03a}
+h1 em{color:#ffd06a;font-style:italic}
+canvas{display:block;margin:18px auto;width:100%;max-width:640px;height:300px;border-radius:4px;background:radial-gradient(circle at 50% 50%,#5a2a9a,#2a0c5a)}
+.cap{font:12px "Courier New",monospace;color:#d8c8ff;text-align:center;margin-top:-8px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:20px;font-size:17px;line-height:1.5}
+.eli5{margin:22px 0 6px;padding:16px 20px;background:#fff3d6;color:#2a0c5a;border:3px solid #ffb03a;font-size:18px;line-height:1.5}
+.eli5 b{color:#9a2a6a}
+.stamp{display:inline-block;font:700 12px "Courier New",monospace;padding:1px 6px;margin:0 2px;border:2px solid}
+.lit{color:#7aff9a;border-color:#7aff9a}.amb{color:#ffb03a;border-color:#ffb03a}
+.foot{margin-top:22px;text-align:center;font:700 15px "Courier New",monospace;letter-spacing:.15em;color:#ffd06a}
+.orn{font:11px "Courier New",monospace;color:#b8a8e8;text-align:center;margin-top:10px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}h1{font-size:38px}}
+</style></head><body><div class="ad">
+<div class="kick">CELLULAR WARFARE IX · MAYHEM · {{ 6 × 1 × 6 }} + 1</div>
+<h1>It's two wide.<br>It's one fuzzy.<br><em>It's the end of the ruler.</em></h1>
+<canvas id="c" width="1280" height="600"></canvas>
+<div class="cap">a Planck-mass black hole with its six numbers in orbit · drawn live, nothing baked</div>
+<div class="eli5"><b>Like you're five:</b> Squash anything small enough and even light can't get out: that's a black hole. The Sun would have to fit in a ball 3 kilometres wide. Now take the tiniest black hole there could be, one Planck mass, about a hundredth of a milligram. Measure it with nature's own ruler and every answer is a plain number: it's 2 wide, 1 fuzzy, lives 5,120 pi ticks, holds about 18 bits. Fourteen pages show it, and a grumpy judge checks all of them, and even says the middle page is the shakiest.</div>
+<div class="cols">
+<div>Gentlemen, we sold you light in lumps. Then the ruler nature uses. This season, we sell you <i>the place the ruler stops</i>.<br><br>The Sun, squeezed to <b>2.95 km</b>. A hole of <b>136 million suns</b>, thinner than water. Every black hole, big or small, glows with waves <b>15.9 times</b> its own size. One mountain-mass hole, born with the universe, <b>finishing today</b>.</div>
+<div><span class="stamp lit">9 LIT</span><span class="stamp amb">4 AMBER</span><span class="stamp lit">0 DEAD</span><br><br>The critic took the centre itself down to AMBER: the formulas that make it pure numbers are least trusted exactly there. It threw out <i>"every black hole is denser than lead"</i>, <i>"Hawking radiation has been detected"</i>, and <i>"the Planck length proves space is grainy."</i><br><br>And the Milky Way's hole: shadow computed <b>53.3 µas</b>, photographed <b>51.8 ± 2.3</b>.</div>
+</div>
+<div class="foot">908 CLAIMS RE-PROVED · 876 FAULTS CAUGHT · 0 UNRESOLVED</div>
+<div class="orn">ornament: this page is an advertisement; the proofs live on the fourteen pages in spheres/horizon</div>
+</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d'),W=c.width,H=c.height;
+const N=[['r = 2','#ffd06a'],['size = 1','#7ad8ff'],['T = 1/8π','#ff7aa8'],['life = 5120π','#7aff9a'],['S = 4π','#c89aff'],['P = 1/15360π','#ff9a3a']];
+const st=[];for(let i=0;i<220;i++)st.push([Math.random()*W,Math.random()*H,Math.random()]);
+let f=0;(function d(){f++;g.clearRect(0,0,W,H);for(const s of st){g.fillStyle='rgba(255,240,210,'+(.3+.5*Math.abs(Math.sin(f*.01+s[2]*9)))+')';g.fillRect(s[0],s[1],2,2);}
+const t=f*.012,cx=W/2,cy=H/2;
+for(let k=0;k<3;k++){g.beginPath();for(let a=0;a<=6.3;a+=.03){const r=120+k*28,x=cx+r*Math.cos(a+t*(1.4-k*.3)),y=cy+r*.28*Math.sin(a+t*(1.4-k*.3));a?g.lineTo(x,y):g.moveTo(x,y);}g.strokeStyle=['#ffd06a','#ff8a2a','#d04a1a'][k];g.lineWidth=6-k*1.5;g.globalAlpha=.85;g.stroke();g.globalAlpha=1;}
+g.shadowColor='#ffd06a';g.shadowBlur=30;g.fillStyle='#000';g.beginPath();g.arc(cx,cy,70,0,7);g.fill();g.shadowBlur=0;
+N.forEach(([l,col],i)=>{const a=t*1.1+i*1.047,x=cx+260*Math.cos(a),y=cy+110*Math.sin(a);g.strokeStyle='rgba(200,180,255,.25)';g.beginPath();g.moveTo(cx,cy);g.lineTo(x,y);g.stroke();g.shadowColor=col;g.shadowBlur=18;g.fillStyle=col;g.beginPath();g.arc(x,y,12,0,7);g.fill();g.shadowBlur=0;g.font='bold 26px "Courier New",monospace';g.fillText(l,x+16,y-12);});
+requestAnimationFrame(d);})();
+</script></body></html>

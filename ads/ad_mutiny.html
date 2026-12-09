@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advertisement · Mutiny, 1977 → 1994</title>
+<style>
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#2a5fd0,#1a3f9a 55%,#1fa39a);display:flex;align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;color:#2a1a0e}
+.ad{width:min(760px,94vw);margin:5vh 0;background:#f3dca0;background-image:repeating-linear-gradient(0deg,rgba(140,100,40,.10) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,rgba(140,100,40,.08) 0 1px,transparent 1px 8px);border:4px solid #b5321a;box-shadow:0 0 0 6px #d9a21b,0 0 0 10px #2a1a0e,0 30px 70px rgba(0,0,0,.45);padding:38px 46px 30px}
+.kick{font:700 12px Arial,Helvetica,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#b5321a;text-align:center}
+h1{font:700 clamp(30px,6vw,54px)/1.04 Georgia,serif;text-align:center;margin:.25em 0 .2em;letter-spacing:-.01em}
+h1 i{color:#b5321a}
+canvas{display:block;width:100%;aspect-ratio:2/1;margin:14px 0 8px;border:3px solid #2a1a0e;background:#e7b07c}
+.cols{columns:2;column-gap:30px;font-size:16px;line-height:1.55;text-align:justify}
+.cols p{margin:0 0 .8em}
+.cols p:first-child::first-letter{float:left;font:700 54px/0.85 Georgia,serif;color:#b5321a;padding:4px 6px 0 0}
+.eli5{margin:16px 0;padding:14px 18px;background:#fffaf0;border:3px solid #1f3fa0;font-size:17px;line-height:1.5}
+.eli5 b{color:#b5321a}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #2a1a0e;margin-top:14px;padding-top:10px;font:12px Arial,Helvetica,sans-serif}
+.brand{font:700 26px Georgia,serif;letter-spacing:.06em}
+.small{font-size:10px;color:#4a2a10;max-width:60%}
+</style></head><body>
+<div class="ad">
+<div class="kick">Advertisement · the first maths department in history</div>
+<h1>Before the web, before the cloud,<br>there was a beige box and a modem.<br><i>We checked its arithmetic.</i></h1>
+<canvas id="c" width="1200" height="600" aria-label="a space-time diagram of a ring road, run on load, with phantom traffic jams drifting backward"></canvas>
+<div class="cols">
+<p>In 1977 a chip learned to count forever and nobody could stop it. By 1981 a computer on every desk was reaching a million bytes through addresses that overlapped every sixteen. Its colour card had room for exactly four colours, and not one more.</p>
+<p>Copy-makers wrote their own start-up code in clean rooms, bound by a rule that every byte must add up to zero. Spreadsheets learned to think in the right order. Files were squeezed, sent at twelve hundred bits a second, fifty-one minutes a floppy, and fingerprinted so that no crackle went unnoticed.</p>
+<p>Players far away were drawn where they were probably going. Chat ran on servers joined like a tree. Chips doubled every two years. And the first search engines learned that rare words matter most.</p>
+<p>Thirteen pages, one more on small worlds. Fifteen planted errors. Fifteen caught.</p>
+</div>
+<div class="eli5"><b>Like you're five:</b> When computers first came into homes, people had to solve lots of puzzles to make them work: how to fit a picture in a tiny memory, how to send a file over a telephone, how to catch mistakes, how to find things. We made a page for thirteen of those puzzles, and each page checks its own sums every time you open it.</div>
+<div class="foot"><div><div class="brand">MAYHEM</div>keeper ERIS · 13 + 1 pages · 15 of 15 planted errors caught · ledger 754 / 711 / 0</div><div class="small">Illustration drawn on load: a green-screen terminal on a beige case, typing out the 13 results. Ornament is ornament. No characters, quotes or logos from the drama the name nods to. Ornament is ornament.</div></div>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height;
+  const L=['> HCF ........ 65,536 ADDRESSES','> 8088 ....... 4,096 NAMES, 1 BYTE','> CGA ........ 16,000 OF 16,384','> ROM ........ SUM = 0 MOD 256','> SHEET ...... C1 = 238','> LZW ........ 191 CODES, 45%','> CRC ........ MISSED 0 (SUM: 42)','> MODEM ...... 51.2 MIN A FLOPPY','> FLOPPY ..... 1,440 KiB','> NETPLAY .... 0.078 vs 1.25','> IRC ........ 11 LINKS, ONCE EACH','> CHIPS ...... x2 EVERY 1.86 YR','> SEARCH ..... MODEM PAGE FIRST','CONNECT 1200'];
+  let t0=performance.now();
+  (function f(){ const n=Math.floor((performance.now()-t0)/90); g.fillStyle='#e9e1c6'; g.fillRect(0,0,W,H);
+    g.fillStyle='#cfc4a2'; g.fillRect(W*.08,70,W*.84,H-110); g.fillStyle='#0b3a33'; const sx=W*.12, sy=95, sw=W*.76, sh=H-170; g.fillRect(sx,sy,sw,sh);
+    const gr=g.createRadialGradient(sx+sw/2,sy+sh/2,10,sx+sw/2,sy+sh/2,sw*.7); gr.addColorStop(0,'rgba(60,200,140,.25)'); gr.addColorStop(1,'rgba(0,0,0,.35)'); g.fillStyle=gr; g.fillRect(sx,sy,sw,sh);
+    g.font='700 17px "Courier New",monospace'; g.fillStyle='#8dffb8'; let used=0;
+    for(let i=0;i<L.length;i++){ const s=L[i]; const k=Math.max(0,Math.min(s.length,n-used)); used+=s.length+4; if(k<=0) break; g.fillText(s.slice(0,k)+((k<s.length&&Math.floor(n/4)%2)?'_':''),sx+16,sy+26+i*((sh-30)/L.length)); }
+    g.globalAlpha=.12; g.fillStyle='#000'; for(let y=sy;y<sy+sh;y+=3) g.fillRect(sx,y,sw,1); g.globalAlpha=1;
+    g.fillStyle='rgba(244,251,240,.92)'; g.fillRect(0,0,W,64); g.font='700 30px Georgia,serif'; g.fillStyle='#2a1a0e'; g.fillText('thirteen machines, re-proved on the screen',W*.04,44);
+    if(n<700) requestAnimationFrame(f); })();
+})();
+</script>
+</body></html>

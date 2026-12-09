@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>PAULI · one to a seat</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{margin:0;background:radial-gradient(ellipse at 50% 30%,#e84a8a 0,#8a1448 45%,#4a0a28 100%);color:#fff3d6;font-family:Georgia,"Times New Roman",serif;min-height:100vh;display:flex;justify-content:center}
+.ad{max-width:820px;margin:34px 18px;padding:34px 40px;border:6px double #ffd06a;background:rgba(60,8,36,.55);box-shadow:0 0 60px rgba(255,180,60,.35)}
+.kick{font:700 13px "Courier New",monospace;letter-spacing:.35em;color:#ffb03a;text-align:center}
+h1{font-size:54px;line-height:1.02;text-align:center;margin:10px 0 6px;color:#fff;text-shadow:0 0 18px #ffb03a}
+h1 em{color:#ffd06a;font-style:italic}
+canvas{display:block;margin:18px auto;width:100%;max-width:640px;height:300px;border-radius:4px;background:radial-gradient(circle at 50% 50%,#b82a6a,#4a0a2a)}
+.cap{font:12px "Courier New",monospace;color:#d8c8ff;text-align:center;margin-top:-8px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:20px;font-size:17px;line-height:1.5}
+.eli5{margin:22px 0 6px;padding:16px 20px;background:#fff3d6;color:#2a0c5a;border:3px solid #ffb03a;font-size:18px;line-height:1.5}
+.eli5 b{color:#9a2a6a}
+.stamp{display:inline-block;font:700 12px "Courier New",monospace;padding:1px 6px;margin:0 2px;border:2px solid}
+.lit{color:#7aff9a;border-color:#7aff9a}.amb{color:#ffb03a;border-color:#ffb03a}
+.foot{margin-top:22px;text-align:center;font:700 15px "Courier New",monospace;letter-spacing:.15em;color:#ffd06a}
+.orn{font:11px "Courier New",monospace;color:#b8a8e8;text-align:center;margin-top:10px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}h1{font-size:38px}}
+</style></head><body><div class="ad">
+<div class="kick">CELLULAR WARFARE XII · MAYHEM · {{ 6 × 1 × 6 }} + 1</div>
+<h1>No two alike.<br>Never. Not once.<br><em>That's why you don't fall through the floor.</em></h1>
+<canvas id="c" width="1280" height="600"></canvas>
+<div class="cap">electrons stacked two to a rung, one up, one down · drawn live, nothing baked</div>
+<div class="eli5"><b>Like you're five:</b> Electrons play musical chairs with a strict rule: one player per chair, and two can share a room only if one spins up and one spins down. That one rule builds the layers of every atom, makes the noble gases lazy, stiffens metal, holds up dead stars, and gives quarks three colours. Its secret: turn an electron all the way around once and it comes back with a minus sign. Fourteen pages, and a grumpy judge checks every one.</div>
+<div class="cols">
+<div>Gentlemen, in 1925 a young Austrian sold the universe its strictest house rule: <i>no two electrons alike</i>.<br><br>It seats them <b>2, 8, 18, 32</b> to a shell. It finds every noble gas, <b>2 through 118</b>, by counting. It holds copper at <b>38 GPa</b> with no heat at all. And it caps a dead star at <b>1.43 suns</b>.</div>
+<div><span class="stamp lit">10 LIT</span><span class="stamp amb">3 AMBER</span><span class="stamp lit">0 DEAD</span><br><br>The secret ingredient: turn an electron <b>360°</b> and it comes back <b>−1</b>. Turn it <b>720°</b> and it's itself again.<br><br>The critic threw out the oldest myth in chemistry, <i>"electrons avoid each other because they repel"</i>: uncharged neutrons obey the rule too, with a <b>58 MeV</b> Fermi sea.</div>
+</div>
+<div class="foot">950 CLAIMS RE-PROVED · 921 FAULTS CAUGHT · 0 UNRESOLVED</div>
+<div class="orn">ornament: this page is an advertisement; the proofs live on the fourteen pages in spheres/pauli</div>
+</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d'),W=c.width,H=c.height;
+const N=[['2','#7aff9a'],['8','#ff7aa8'],['18','#7ad8ff'],['32','#ffd06a'],['360° = −1','#ffffff'],['1.43 ☉','#c89aff']];
+const st=[];for(let i=0;i<220;i++)st.push([Math.random()*W,Math.random()*H,Math.random()]);
+let f=0;(function d(){f++;g.clearRect(0,0,W,H);for(const s of st){g.fillStyle='rgba(255,240,210,'+(.3+.5*Math.abs(Math.sin(f*.01+s[2]*9)))+')';g.fillRect(s[0],s[1],2,2);}
+const t=f*.012,cx=W/2,cy=H/2;
+for(let r=0;r<8;r++){const y=H-60-r*60,ww=180;g.strokeStyle='rgba(255,220,240,.6)';g.lineWidth=2;g.beginPath();g.moveTo(cx-ww,y);g.lineTo(cx+ww,y);g.stroke();if(r<=((f/40)|0)%9){[[-1,1],[1,-1]].forEach(([s,d])=>{const x=cx+s*60,bob=4*Math.sin(f*.08+r+s);g.shadowColor=d>0?'#7aff9a':'#ff7aa8';g.shadowBlur=14;g.fillStyle=d>0?'#7aff9a':'#ff7aa8';g.beginPath();g.arc(x,y-12+bob,10,0,7);g.fill();g.shadowBlur=0;g.strokeStyle='#fff';g.lineWidth=3;g.beginPath();g.moveTo(x,y-12+bob+d*16);g.lineTo(x,y-12+bob-d*16);g.stroke();});}}
+N.forEach(([l,col],i)=>{const a=t*1.1+i*1.047,x=cx+260*Math.cos(a),y=cy+110*Math.sin(a);g.strokeStyle='rgba(200,180,255,.25)';g.beginPath();g.moveTo(cx,cy);g.lineTo(x,y);g.stroke();g.shadowColor=col;g.shadowBlur=18;g.fillStyle=col;g.beginPath();g.arc(x,y,12,0,7);g.fill();g.shadowBlur=0;g.font='bold 26px "Courier New",monospace';g.fillText(l,x+16,y-12);});
+requestAnimationFrame(d);})();
+</script></body></html>

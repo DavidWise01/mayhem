@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Radiation From Above",
+  "slug": "hess-balloon-1912",
+  "path": "spheres/cosmicrays/hess-balloon-1912.html",
+  "blurb": "Hess (1912) carried electroscopes up in a balloon to about 5300 m; the radiation fell at first, then climbed steeply with height; at 5.3 km only 0.532 of the air column is still overhead, so whatever ionised the air was coming down from above, not up from the ground: radiation from space (Nobel 1936).",
+  "seal": "1ca2f1dce549f03ae5bfb3bee75787580a2012501f5caee6ec96739efd2d2b15",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Particles That Outlive Themselves",
+  "slug": "muon-time-dilation",
+  "path": "spheres/cosmicrays/muon-time-dilation.html",
+  "blurb": "Cosmic rays make muons about 15 km up; a muon lives 2.197 µs, which at nearly light speed is only 658.6 m, so almost none (1.29e-10) should reach the ground; at 2.1 GeV its clock runs 19.88 times slow and 31.8% arrive; they do arrive, as Rossi and Hall measured in 1941.",
+  "seal": "a2defed4f7e62c38afb8e2a2b8fd37de9290010865b549b6ef78c6a952b6ee35",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "One Particle Becomes Ten Billion",
+  "slug": "extensive-air-shower",
+  "path": "spheres/cosmicrays/extensive-air-shower.html",
+  "blurb": "A cosmic ray hitting the top of the air sets off a cascade, each collision making more particles, roughly one particle per GeV at the shower’s peak: at 10 EeV about 1e+10 particles spread over about 20 km² (Pierre Auger found such showers in 1938).",
+  "seal": "89a18bc956e75ab323a56774f9334e383af87d236623840510b7f404eb83e86d",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Fewer and Fewer, Bigger and Bigger",
+  "slug": "cosmic-ray-energy-spectrum",
+  "path": "spheres/cosmicrays/cosmic-ray-energy-spectrum.html",
+  "blurb": "The number of cosmic rays falls steeply with energy, the integral roughly as E^−1.7: from 10^15 eV to 10^19 eV the rate drops by 1.58e-7; above 10 EeV about one particle lands on each square kilometre per year.",
+  "seal": "1898649c9d80863d3f9a7f9c428e8686aa806ee3aa60716888e8ed7f764b5dd1",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "A Baseball in One Particle",
+  "slug": "oh-my-god-particle",
+  "path": "spheres/cosmicrays/oh-my-god-particle.html",
+  "blurb": "On 15 October 1991 the Fly’s Eye in Utah recorded a cosmic ray of (3.2 ± 0.9)×10²⁰ eV: 51.3 joules in one subatomic particle, a 0.145 kg baseball at 26.6 m/s (96 km/h); if a proton, its Lorentz factor was 3.41e+11: the Oh-My-God particle.",
+  "seal": "9beef68016727231fc0652c49a8c4a0a455455868c4a7a48bf1b7755fe0cc194",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "The Wall of Old Light",
+  "slug": "gzk-cutoff",
+  "path": "spheres/cosmicrays/gzk-cutoff.html",
+  "blurb": "Greisen, Zatsepin and Kuzmin (1966): a proton fast enough meets the cosmic background’s photons head-on and turns into a Δ resonance, losing energy; with the average photon (6.344e-4 eV) the threshold is 2.512e+20 eV, and the hotter photons in the tail bring the cut-off down to about 5–6×10¹⁹ eV; a 3.2×10²⁰ eV particle must have come from closer than about 30 megaparsecs.",
+  "seal": "fa96afe2411136062a2d29fefd0253cef23dfd9f4cd3ffca3b4a2bf167a3b388",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: Three Thousand Square Kilometres of Water",
+  "slug": "pierre-auger-dipole",
+  "path": "spheres/cosmicrays/pierre-auger-dipole.html",
+  "blurb": "The Pierre Auger Observatory in Argentina spreads about 1600 water tanks of 12 tonnes over 3000 km² and watches the night air with fluorescence telescopes; above 8 EeV its arrival directions show a dipole of 6.5% at more than 5.2σ, pointing 125° away from the galactic centre: the highest-energy cosmic rays come from outside our galaxy.",
+  "seal": "b73824f972729baf25c9d78861acb3043847b95314477821e3eaa392ab13cd58",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "From an Empty Patch of Sky",
+  "slug": "amaterasu-local-void",
+  "path": "spheres/cosmicrays/amaterasu-local-void.html",
+  "blurb": "On 27 May 2021 the Telescope Array in Utah caught a cosmic ray of 2.44×10²⁰ eV (± 0.29 statistical), 39.1 joules, reported in 2023 and named Amaterasu; its direction points back to the Local Void, where there is almost nothing to make it.",
+  "seal": "ad96a34ee1f041def9638c97b58f53d85fb99330029360c52cccb3013cfb2b99",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Why the Arrows Wander",
+  "slug": "magnetic-deflection-charge",
+  "path": "spheres/cosmicrays/magnetic-deflection-charge.html",
+  "blurb": "Cosmic rays are charged, so magnetic fields bend them: in a 3 µG galactic field a 10²⁰ eV proton circles on a radius of 36.0 kpc and bends about 1.59° per kiloparsec, but an iron nucleus (charge 26) bends about 41.3°: whether arrows point home depends on what the particles are.",
+  "seal": "880ee41e1ca6d3d29999e0e4f83ef95cdc763f1bf3cea1f5352ac7309a025237",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "How Big a Machine?",
+  "slug": "hillas-criterion",
+  "path": "spheres/cosmicrays/hillas-criterion.html",
+  "blurb": "Hillas (1984): an accelerator can only push a particle while it stays inside, so it needs magnetic field × size ≥ E/(Zec): for 10²⁰ eV protons about 108 µG·kpc; few places qualify: jets of active galaxies, their radio lobes, gamma-ray bursts, young magnetars.",
+  "seal": "5b625cb9b19cef94a179aea92f9818b444b70e317d1b228a5048fe84367f312f",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Too Many Muons",
+  "slug": "air-shower-muon-puzzle",
+  "path": "spheres/cosmicrays/air-shower-muon-puzzle.html",
+  "blurb": "The showers Auger measures contain about 30–60% more muons than models tuned on the Large Hadron Collider predict (2016); the gap grows with energy: either the particle physics of these collisions is not fully known, or the primaries are heavier than thought.",
+  "seal": "72c56db91b725cb0d5604285176417e3e3fccad748f83ac4c8e0d8d0b063aeaf",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "The Biggest Collider Is the Sky",
+  "slug": "natures-collider",
+  "path": "spheres/cosmicrays/natures-collider.html",
+  "blurb": "Nature’s collider: the Oh-My-God particle striking a nitrogen nucleus gives a collision energy of 2889 TeV (775 TeV per nucleon pair), against the LHC’s 13.6 TeV: 212 times higher, on a nucleus ten kilometres up, unwatched.",
+  "seal": "b096ebce32418e5da0d8b6019d2adf17989f896ad81bd66ce26120b525134daa",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "What Makes Them?",
+  "slug": "what-makes-cosmic-rays",
+  "path": "spheres/cosmicrays/what-makes-cosmic-rays.html",
+  "blurb": "What makes them? the dipole says outside the galaxy, the GZK wall says within about a hundred megaparsecs, the Hillas limit allows only a few kinds of place, Amaterasu points to a void and the Oh-My-God particle to no obvious source; no source has been identified (AMBER).",
+  "seal": "ae7f7d79319edbd39cb7590a014e7c4e6ad4d5fb4e68fa8889417dffddf695a3",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-cosmic-rays",
+  "path": "spheres/cosmicrays/critic-of-cosmic-rays.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 12 LIT, 1 AMBER, 0 DEAD; strongest: the Auger dipole; weakest: what makes them; of five claims it accepts 2 and rejects 3: \"without relativity\" (1.29×10⁻¹⁰ would survive), \"our accelerators outdo nature’s\" (213 times short), \"we know what makes them\" (no source identified); then a blind colony is rejected, and the ledger of every shelf runs below.",
+  "seal": "299e6bbcab7183945c44f99f0fbc60e0069d490c182cde4eab7c20afc59751e2",
+  "claim": "LIT"
+ }
+]

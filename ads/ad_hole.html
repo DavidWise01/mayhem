@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>BLACK HOLES · three suns turned to waves</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{margin:0;background:radial-gradient(ellipse at 50% 30%,#ff9a3a 0,#2a1404 40%,#000000 100%);color:#fff3d6;font-family:Georgia,"Times New Roman",serif;min-height:100vh;display:flex;justify-content:center}
+.ad{max-width:820px;margin:34px 18px;padding:34px 40px;border:6px double #ffb03a;background:rgba(5,3,2,.65);box-shadow:0 0 60px rgba(255,154,58,.35)}
+.kick{font:700 13px "Courier New",monospace;letter-spacing:.35em;color:#ffb03a;text-align:center}
+h1{font-size:54px;line-height:1.02;text-align:center;margin:10px 0 6px;color:#fff;text-shadow:0 0 18px #ff9a3a}
+h1 em{color:#ffd06a;font-style:italic}
+canvas{display:block;margin:18px auto;width:100%;max-width:640px;height:300px;border-radius:4px;background:radial-gradient(circle at 50% 50%,#2a1404,#000000)}
+.cap{font:12px "Courier New",monospace;color:#ffe0c0;text-align:center;margin-top:-8px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:20px;font-size:17px;line-height:1.5}
+.eli5{margin:22px 0 6px;padding:16px 20px;background:#fff3d6;color:#2a1a08;border:3px solid #ffb03a;font-size:18px;line-height:1.5}
+.eli5 b{color:#c8501a}
+.stamp{display:inline-block;font:700 12px "Courier New",monospace;padding:1px 6px;margin:0 2px;border:2px solid}
+.lit{color:#7aff9a;border-color:#7aff9a}.amb{color:#ffb03a;border-color:#ffb03a}
+.foot{margin-top:22px;text-align:center;font:700 15px "Courier New",monospace;letter-spacing:.15em;color:#ffd06a}
+.orn{font:11px "Courier New",monospace;color:#f0d0b0;text-align:center;margin-top:10px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}h1{font-size:38px}}
+</style></head><body><div class="ad">
+<div class="kick">CELLULAR WARFARE XXVI · MAYHEM · {{ 6 × 1 × 6 }} + 1</div>
+<h1>Three suns went missing.<br>We found them<br><em>in the shape of space.</em></h1>
+<canvas id="c" width="1280" height="600"></canvas>
+<div class="cap">two black holes spiralling to one, the ripples racing outward · drawn live</div>
+<div class="eli5"><b>Like you're five:</b> A black hole is something squeezed so small that not even light can get out: the whole Sun would have to fit in a ball three kilometres wide. Far away, two black holes circled each other faster and faster until they crashed into one. The new one weighed three Suns less than the two together, because that much stuff had turned into ripples in space itself. A billion years later the ripples reached Earth, stretching our detectors by less than a thousandth of a proton, and we caught them.</div>
+<div class="cols">
+<div>Gentlemen, consider a collision that <i>weighed less afterwards</i>.<br><br>Thirty-six suns and twenty-nine made sixty-two. The other three left as gravitational waves: <b>5.363×10⁴⁷</b> J. They reached LIGO as a strain of <b>10⁻²¹</b>, a change of <b>4.00×10⁻¹⁸</b> m in a 4 km arm.</div>
+<div><span class="stamp lit">12 LIT</span><span class="stamp amb">1 AMBER</span><span class="stamp lit">0 DEAD</span><br><br>And no vacuum cleaner: swap the Sun for a black hole and the Earth's orbit <b>does not change</b>.<br><br>Every fault value in the fine print now comes from the fault itself. We stopped writing them by hand.</div>
+</div>
+<div class="foot">1146 CLAIMS RE-PROVED · 1139 FAULTS CAUGHT · 0 UNRESOLVED</div>
+<div class="orn">ornament: this page is an advertisement; the proofs live on the fourteen pages in spheres/holes</div>
+</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d'),W=c.width,H=c.height;
+const st=[];for(let i=0;i<200;i++)st.push([Math.random()*W,Math.random()*H,Math.random()]);
+const hole=(x,y,r)=>{g.fillStyle='#000';g.beginPath();g.arc(x,y,r,0,7);g.fill();g.strokeStyle='rgba(255,180,90,.9)';g.lineWidth=3;g.shadowColor='#ff9a3a';g.shadowBlur=20;g.beginPath();g.arc(x,y,r*1.5,0,7);g.stroke();g.shadowBlur=0;};
+let f=0;(function d(){f++;g.clearRect(0,0,W,H);for(const s of st){g.fillStyle='rgba(255,235,210,'+(.12+.5*Math.abs(Math.sin(f*.01+s[2]*9)))+')';g.fillRect(s[0],s[1],2,2);}
+const u=(f%700)/700,cx=W/2,cy=H/2;
+for(let i=1;i<9;i++){const r=(i*70+((f*2)%70));g.strokeStyle='rgba(255,154,58,'+Math.max(0,.5-i*.05)+')';g.lineWidth=2;g.beginPath();g.ellipse(cx,cy,r*1.6,r*.7,0,0,7);g.stroke();}
+if(u<.7){const k=u/.7,dd=(1-k*k)*180+12,w=f*(.02+.35*k*k);hole(cx+dd*.55*Math.cos(w),cy+dd*.55*Math.sin(w)*.45,20);hole(cx-dd*.45*Math.cos(w),cy-dd*.45*Math.sin(w)*.45,17);}
+else{hole(cx,cy,28);g.font='bold 28px "Courier New",monospace';g.fillStyle='#ffd06a';g.fillText('62 SUNS · 3 SUNS TO WAVES',cx-200,cy+130);}
+g.font='bold 22px "Courier New",monospace';g.fillStyle='#ffe0c0';g.fillText('36 + 29',50,50);
+requestAnimationFrame(d);})();
+</script></body></html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The Night Train to Kessel Point · art deco</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{margin:0;background:#0c0a12;color:#efe2c2;font-family:Georgia,serif;display:flex;flex-direction:column;align-items:center}
+h1{font-weight:normal;letter-spacing:.3em;margin:22px 0 4px;font-size:24px;text-transform:uppercase}
+.sub{font:12px "Courier New",monospace;color:#c8a860;letter-spacing:.2em}
+canvas{margin:16px 0;max-width:96vw;border:3px solid #c8a860;outline:10px solid #1a1420;box-shadow:0 0 50px rgba(200,168,96,.2)}
+.story{max-width:760px;padding:0 20px 30px;font-size:18px;line-height:1.6}
+.orn{font:11px "Courier New",monospace;color:#8a7458;margin-bottom:24px}
+</style></head><body>
+<h1>The Night Train to Kessel Point</h1><div class="sub">STYLE · ART DECO POSTER · rays, steps and gold, the train’s lamps flicker at random</div>
+<canvas id="c" width="720" height="960"></canvas>
+<div class="story">
+<p>Nobody books the 11:40 to Kessel Point. It runs anyway, because a contract signed in 1931 says it must, and the railway has never found the money to argue. So every night a single blue carriage pulls out under the sunburst arch of Halverden Central, and every night its only passenger is Ottoline Prask, who was hired, at nineteen, to sit in it.</p>
+<p>The contract is specific. The train must run “with not fewer than one traveller.” The company tried a mannequin in 1958; an inspector rode along, wrote “mannequin is not a traveller,” and fined them. Ottoline was the cheapest real person they could find. That was fifty-one years ago. She has read eleven hundred books in that carriage, learned Portuguese from tapes, and knows every lamp along the line by the rhythm of its flicker.</p>
+<p>Tonight, for the first time, someone else got on: a boy of about ten with a ticket he had saved for, who wanted to see the sea at Kessel Point at dawn. Ottoline moved her books off the opposite seat. She showed him the lighthouse you can glimpse at the second tunnel, and the signal box where the keeper waves. At dawn, when the sea came up silver under the last arch, he asked whether she ever got tired of the same journey. She thought about it honestly and said no: it was never the same, because she was never the same, and tonight least of all.</p>
+</div>
+<div class="orn">ornament: the whole page is ornament; drawn on a canvas each load, the lamps’ flicker chosen at random</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d'),W=c.width,H=c.height,R=Math.random;
+const GOLD='#d8b060', DK='#14101c';
+const sky=g.createLinearGradient(0,0,0,H*.7); sky.addColorStop(0,'#1a1440'); sky.addColorStop(.6,'#3a2a6a'); sky.addColorStop(1,'#c86a4a'); g.fillStyle=sky; g.fillRect(0,0,W,H);
+// sunburst rays from the horizon
+const cx=W/2, cy=H*.62; for(let i=0;i<36;i++){ const a0=Math.PI+i*(Math.PI/36), a1=a0+Math.PI/72; g.fillStyle=i%2?'rgba(240,190,110,.16)':'rgba(255,220,150,.07)'; g.beginPath(); g.moveTo(cx,cy); g.lineTo(cx+1400*Math.cos(a0),cy+1400*Math.sin(a0)); g.lineTo(cx+1400*Math.cos(a1),cy+1400*Math.sin(a1)); g.fill(); }
+// the sun: stacked bands
+for(let k=0;k<7;k++){ g.fillStyle=k%2?'#f0a050':'#ffd08a'; g.beginPath(); g.arc(cx,cy,130-k*14,Math.PI,0); g.fill(); }
+// stepped arch (station) in silhouette
+g.fillStyle=DK; g.fillRect(0,cy,W,H-cy);
+const steps=[[60,340],[100,300],[140,262],[180,226]]; for(const [inset,h] of steps){ g.fillRect(inset-60,cy-h,40,h); g.fillRect(W-inset+20,cy-h,40,h); }
+g.strokeStyle=GOLD; g.lineWidth=3; g.beginPath(); g.moveTo(40,cy-340); g.lineTo(40,cy); g.moveTo(W-40,cy-340); g.lineTo(W-40,cy); g.stroke();
+g.beginPath(); g.arc(cx,cy-120,260,Math.PI,0); g.lineWidth=14; g.strokeStyle=DK; g.stroke(); g.lineWidth=2; g.strokeStyle=GOLD; g.beginPath(); g.arc(cx,cy-120,268,Math.PI,0); g.stroke(); g.beginPath(); g.arc(cx,cy-120,252,Math.PI,0); g.stroke();
+// rails converging
+g.strokeStyle=GOLD; g.lineWidth=3; g.beginPath(); g.moveTo(cx-18,cy); g.lineTo(cx-260,H); g.moveTo(cx+18,cy); g.lineTo(cx+260,H); g.stroke();
+for(let k=1;k<12;k++){ const t=k/12, y=cy+(H-cy)*t*t, half=18+242*t*t; g.lineWidth=1+3*t; g.beginPath(); g.moveTo(cx-half,y); g.lineTo(cx+half,y); g.stroke(); }
+// the train: streamlined, head-on
+const ty=cy-10; g.fillStyle='#2a4a8a'; g.beginPath(); g.moveTo(cx-90,ty+140); g.lineTo(cx-90,ty+40); g.quadraticCurveTo(cx,ty-60,cx+90,ty+40); g.lineTo(cx+90,ty+140); g.closePath(); g.fill();
+g.strokeStyle=GOLD; g.lineWidth=2; for(let k=0;k<5;k++){ g.beginPath(); g.moveTo(cx-90+k*4,ty+100+k*8); g.lineTo(cx+90-k*4,ty+100+k*8); g.stroke(); }
+g.fillStyle='#ffe6a8'; g.beginPath(); g.arc(cx,ty+30,20,0,6.283); g.fill();
+g.fillStyle='#ffe6a8'; g.fillRect(cx-70,ty+60,40,18); g.fillRect(cx+30,ty+60,40,18);
+// title band
+g.fillStyle=DK; g.fillRect(0,H-150,W,150); g.strokeStyle=GOLD; g.lineWidth=2; g.strokeRect(20,H-136,W-40,122);
+g.fillStyle=GOLD; g.font='bold 40px Georgia'; g.textAlign='center'; g.fillText('KESSEL POINT',cx,H-82); g.font='18px Georgia'; g.fillText('THE 11:40 · EVERY NIGHT · SINCE 1931',cx,H-46);
+// lamps that flicker at random
+const lamps=[]; for(let i=0;i<14;i++){ const t=(i+1)/14, x=cx+(i%2?1:-1)*(30+300*t*t); if(Math.abs(x-cx)>110) lamps.push([x,cy+(H-150-cy)*t*t-6]); }
+(function f(){ for(const [x,y] of lamps){ const on=R()>.15; g.fillStyle=on?'rgba(255,214,140,'+(0.6+0.4*R()).toFixed(2)+')':DK; g.beginPath(); g.arc(x,y,4,0,6.283); g.fill(); } setTimeout(f,180+R()*300); })();
+</script></body></html>

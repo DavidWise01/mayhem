@@ -1,0 +1,128 @@
+[
+ {
+  "n": "1",
+  "name": "The Game of Life",
+  "slug": "game-of-life",
+  "path": "spheres/comic/game-of-life.html",
+  "blurb": "Four rules on a grid of squares: lonely cells die, crowded cells die, three neighbours make a birth. Out of nothing but that, gliders walk and patterns live and die.",
+  "seal": "0547db7643e34952020c7869c22df6b73d43978b96332cf576c438444107f1db",
+  "claim": "LIT"
+ },
+ {
+  "n": "2",
+  "name": "The Fireflies",
+  "slug": "kuramoto-fireflies",
+  "path": "spheres/comic/kuramoto-fireflies.html",
+  "blurb": "A swarm of fireflies, each with its own rhythm, each nudged by the others: below a critical pull they flash at random; above it, most of them lock into one beat.",
+  "seal": "3daafcb8b4dc9bb4cf03f47df9ce6d70c8f9acf73f467233bf640af36fc6dff6",
+  "claim": "LIT"
+ },
+ {
+  "n": "3",
+  "name": "Dijkstra's Shortcut",
+  "slug": "dijkstra-paths",
+  "path": "spheres/comic/dijkstra-paths.html",
+  "blurb": "Find the cheapest way across a city of tolls: always finish the closest unfinished street corner first, and the answer you get is provably the best.",
+  "seal": "83f000b4a3e060529de7c231fa1dec46ac7ff6b420f83905cf7067df5cdca0d8",
+  "claim": "LIT"
+ },
+ {
+  "n": "4",
+  "name": "The Grammar Tree",
+  "slug": "lsystem-tree",
+  "path": "spheres/comic/lsystem-tree.html",
+  "blurb": "Write one rule, X → F[+X][−X]FX, apply it again and again to a single letter, read the result as turtle steps, and a tree grows; its buds triple every generation.",
+  "seal": "7c2ada86ce8ad01e5c596a591171884b9d79ac14bcc8932ef5ea847835727f0c",
+  "claim": "LIT"
+ },
+ {
+  "n": "5",
+  "name": "The Settling Cells",
+  "slug": "voronoi-cells",
+  "path": "spheres/comic/voronoi-cells.html",
+  "blurb": "Every point belongs to its nearest seed; move each seed to the middle of its own territory and repeat. The jumble of cells relaxes, round by round, toward an even honeycomb.",
+  "seal": "08402e671cdb9e219214f81fc26cbf06ffe3543bb7a8ea93ef7f5f5751b639f1",
+  "claim": "LIT"
+ },
+ {
+  "n": "6",
+  "name": "The Flock",
+  "slug": "boids-flock",
+  "path": "spheres/comic/boids-flock.html",
+  "blurb": "No bird is in charge: each one only turns toward the average heading of its close neighbours, and a scattered crowd becomes one flock flying the same way.",
+  "seal": "93e567115081451cd04a8afeb51e03ffe08948ded822cf10c1909e1782c7205b",
+  "claim": "LIT"
+ },
+ {
+  "n": "7",
+  "name": "The Bézier Swoosh",
+  "slug": "bezier-curves",
+  "path": "spheres/comic/bezier-curves.html",
+  "blurb": "Join the dots, then join the joins, again and again at the same fraction: the last point left standing traces the smooth curve in every font and every logo.",
+  "seal": "c0bcc863ca6a5e1dcc9c93b79eacab11b4eab0479e5d4f58d3ac29b75068bfd4",
+  "claim": "LIT"
+ },
+ {
+  "n": "8",
+  "name": "The Space-Filling Line",
+  "slug": "hilbert-curve",
+  "path": "spheres/comic/hilbert-curve.html",
+  "blurb": "One unbroken line that visits every square of a grid exactly once, folding into itself at every scale; in the limit, a line that fills a whole square.",
+  "seal": "3cd57e58c6416985aabd955735e1120e5a2472516c3f623e82da3a86d45ec0f3",
+  "claim": "LIT"
+ },
+ {
+  "n": "9",
+  "name": "The Leaky Grid",
+  "slug": "percolation",
+  "path": "spheres/comic/percolation.html",
+  "blurb": "Open squares of a grid at random: below about 59% open, water poured on top never reaches the bottom; just above it, it nearly always does. A sharp switch from nothing.",
+  "seal": "9557d86e4b45b8393923fe8f84fa12b1aac0fcb9dea88c8063c7250f099e0298",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "The Ising Magnet",
+  "slug": "ising-magnet",
+  "path": "spheres/comic/ising-magnet.html",
+  "blurb": "A grid of tiny magnets, each wanting to agree with its neighbours, each shaken by heat: cold, they line up into one big magnet; hot past 2.269, it falls apart.",
+  "seal": "3afe9d312b599bd53920e5f0e3799d9da9ef60ebe90375fdd6eea804a57c6663",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "The Stubborn Overshoot",
+  "slug": "fourier-square",
+  "path": "spheres/comic/fourier-square.html",
+  "blurb": "Build a square wave out of smooth sine waves and the corners always overshoot by 9% of the jump. Add a thousand more waves: the bump gets thinner, never shorter.",
+  "seal": "179e1aee745ddb83feac8ba5c38bb4da46f787784df53a956e20cbd1dcf1102e",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "The Lifeguard's Dash",
+  "slug": "fermat-lifeguard",
+  "path": "spheres/comic/fermat-lifeguard.html",
+  "blurb": "A lifeguard runs fast on sand and swims slow in water: the quickest route bends where they meet, at exactly the angle light bends entering glass. Snell's law, from least time.",
+  "seal": "9686c31b6d32e8f097169bf923271df711e2a55ccf7a32c2bbcd25c8a96c6507",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Benford's Ones",
+  "slug": "benford-digits",
+  "path": "spheres/comic/benford-digits.html",
+  "blurb": "Write out 2, 4, 8, 16, 32 … and look only at the first digit: almost a third of the time it's a 1, and a 9 less than one time in twenty. Benford's law, live.",
+  "seal": "7936471e92f80df75c37285cf0a99a88ae11c790a320870d6fc528179ae058d0",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Comic Book",
+  "slug": "the-comic-book",
+  "path": "spheres/comic/the-comic-book.html",
+  "blurb": "Panel fourteen is the whole comic: thirteen panels re-proved in turn, lit up one by one, and a planted impostor universe, where nothing ever moves, caught red-handed.",
+  "seal": "df9f68ce9d7ecefbb553c42fc7d8e3eb68f57f6ab33b626147dfa129969ef5dd",
+  "claim": "LIT"
+ }
+]

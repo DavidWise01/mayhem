@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "The Sideways Push",
+  "slug": "hall-voltage",
+  "path": "spheres/qhall/hall-voltage.html",
+  "blurb": "Push current through a flat conductor in a magnetic field and the moving charges are shoved sideways, building a voltage across it (Hall, 1879); the Hall resistance is B/ne, so a sheet of 3×10¹⁵ electrons per m² in 1 T gives 2080.5 Ω, rising in a straight line with the field — until, in two dimensions and in the cold, it stops being a line.",
+  "seal": "49938868fecf982e0e7458bb83a9de8ff3b430ea9db377490327c7d2070d2c6d",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Electrons Running in Circles",
+  "slug": "cyclotron-orbits",
+  "path": "spheres/qhall/cyclotron-orbits.html",
+  "blurb": "In a field each electron circles at the cyclotron frequency eB/m*; in gallium arsenide, where it moves as if its mass were 0.067 of a free electron’s, the orbit’s quantum of energy ħω_c at 10 T is 17.28 meV, 134 times the thermal energy at 1.5 K: the orbits are sharp, not smeared.",
+  "seal": "04a1bb7a40256086f64b61c317ba7dd93bce213b8e8b36c2125a279ecd267768",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Seats on Each Rung",
+  "slug": "landau-levels",
+  "path": "spheres/qhall/landau-levels.html",
+  "blurb": "The allowed orbits bunch into Landau levels (Landau, 1930), each holding exactly one electron per flux quantum h/e threading the sample: eB/h = 2.4180e+15 states per m² per level at 10 T, the same in any material.",
+  "seal": "61cf511250940cd406fea57e900ae500e580dd7bfeaa598818f9f928944aacd7",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "How Many Rungs Are Full",
+  "slug": "filling-factor",
+  "path": "spheres/qhall/filling-factor.html",
+  "blurb": "The filling factor ν = nh/eB counts how many Landau levels the electrons fill; with 3×10¹⁵ per m², exactly two are full at 6.2035 T, where the level spacing is 10.72 meV against 0.1293 meV of heat.",
+  "seal": "0574d783a3013fbeebd3bd54fef2a3fe72af51a9dafd00ef181141c70b96d1ce",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "A Number That Can’t Be Bent",
+  "slug": "chern-number",
+  "path": "spheres/qhall/chern-number.html",
+  "blurb": "Why the steps are exact: a filled band carries a whole number, its Chern number, the total Berry curvature over the Brillouin zone divided by 2π (Thouless, Kohmoto, Nightingale and den Nijs, 1982; Nobel 2016); computed here on a 24 × 24 lattice for a two-band model at mass 1 it comes out 1.000000, and no smooth change of the material can make it 0.97.",
+  "seal": "e047935f7f3469104347a875df3ac4f5e95e89e398599ee910ada5f47bdc9cc5",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "One-Way Streets at the Edges",
+  "slug": "edge-channels",
+  "path": "spheres/qhall/edge-channels.html",
+  "blurb": "Each full level leaves one channel running one way along the edge, carrying e²/h = 38.740 μS with no resistance along it (Halperin, 1982; Büttiker, 1988); at ν = 2 two channels give 77.481 μS, a Hall plateau of 12906.404 Ω while the resistance along the sample drops to zero.",
+  "seal": "2162f146ee7274a984c57a8b12e0d6d23dd9e8136c15d00d81875080491f4036",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: Steps of h/e²",
+  "slug": "von-klitzing-constant",
+  "path": "spheres/qhall/von-klitzing-constant.html",
+  "blurb": "At 1.5 K and high field, von Klitzing (1980; Nobel 1985) found the Hall resistance pinned at h/e² over a whole number, R_K = 25812.807 Ω, the same in every sample to parts in a billion; since 2019 it is exact by definition, and with the Josephson constant K_J = 2e/h of the last shelf it returns the electron’s charge, 2/(K_J R_K) = 1.602176634e-19 C: the volt and the ohm now come from two quantum effects.",
+  "seal": "30fc34015bed517a0a513542b6b47dd06f8d25b8c5404a7d6025bc6384d33302",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Stairs in a Warm Room",
+  "slug": "graphene-room-temperature",
+  "path": "spheres/qhall/graphene-room-temperature.html",
+  "blurb": "In graphene, one atom thick, electrons move like light at about 10⁶ m/s and the first Landau gap is v_F√(2ħeB) = 243.4 meV at 45 T, 9.4 times the 25.85 meV of a warm room, so the plateau at R_K/2 = 12906.404 Ω survives at room temperature (Novoselov and colleagues, 2007).",
+  "seal": "ef76c5c50df65eeaa2b8cdd9dea16d0d20746cb92ab4106845105a5ab542822d",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "A Third of an Electron",
+  "slug": "fractional-charge",
+  "path": "spheres/qhall/fractional-charge.html",
+  "blurb": "Cleaner samples showed plateaus at fractions too: ν = 1/3 gives 77438.42 Ω (Tsui, Störmer and Gossard, 1982); Laughlin explained it (1983; Nobel 1998 to Laughlin, Störmer and Tsui): the electrons act together and their excitations carry e/3 = 5.3406e-20 C, a third of an electron, measured in shot noise in 1997.",
+  "seal": "e6ce675d91e24619ebd07361cddd676cd9d04be92bb58ef3537d2e9103ceadd6",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Two Lanes, No Magnet",
+  "slug": "quantum-spin-hall",
+  "path": "spheres/qhall/quantum-spin-hall.html",
+  "blurb": "No magnetic field at all: in a mercury telluride well thicker than 6.3 nm the bands invert and each edge carries two channels, one per spin, running opposite ways (Kane and Mele, 2005; Bernevig, Hughes and Zhang, 2006); König and colleagues measured 77.481 μS, 2e²/h, in a 7.3 nm well in 2007: a topological insulator.",
+  "seal": "07fb025be83f87407f7e5d385d99de484bf3315c23007b0514f42b014842bee1",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "The Stairs With No Magnet",
+  "slug": "quantum-anomalous-hall",
+  "path": "spheres/qhall/quantum-anomalous-hall.html",
+  "blurb": "Magnetism inside the material can stand in for the field: chromium-doped (Bi,Sb)₂Te₃ held R_K = 25812.807 Ω at zero applied field (Chang and colleagues, 2013), but only at 30 mK, where heat is 2.585 μeV: the quantum Hall effect without a magnet, so far only in the deep cold.",
+  "seal": "61c87a560fafcae8777369b35c11d09bcc53c1689b68e811283e1c7b711c5d75",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Weighing With Two Quantum Effects",
+  "slug": "kibble-kilogram",
+  "path": "spheres/qhall/kibble-kilogram.html",
+  "blurb": "A Kibble balance weighs a mass against electrical power measured with a Josephson voltage and a quantum Hall resistance; since power goes as V²/R it returns 4/(K_J² R_K) = 6.62607015e-34 J s, Planck’s constant, so since 2019 the kilogram itself rests on these two effects.",
+  "seal": "fe78d545d40277620ecb9c2ba93f9a781a46443437c5cd1c894bbdebd7663220",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Particle That’s Its Own Twin",
+  "slug": "majorana-claims",
+  "path": "spheres/qhall/majorana-claims.html",
+  "blurb": "A Majorana zero mode at a nanowire’s end should give a zero-bias conductance peak of exactly 2e²/h = 77.481 μS; a 2018 Nature claim of that plateau was retracted in 2021, a 2017 Science claim of chiral Majoranas in 2022, Microsoft’s 2025 and 2026 topological-qubit reports are disputed, and 2026 parity readouts used minimal chains without topological protection (AMBER: no topological qubit confirmed).",
+  "seal": "2560af6134f6f5c4853067e0b90b2171a26437a18760758c5e8962ba7a294433",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-quantum-hall",
+  "path": "spheres/qhall/critic-of-quantum-hall.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 12 LIT, 1 AMBER, 0 DEAD; strongest: von Klitzing’s constant; weakest: the Majorana claims; of five claims it accepts 2 and rejects 3: \"the step depends on size and purity\" (it is h/e² in every sample, the Chern number cannot drift), \"a Majorana qubit has been demonstrated\" (retractions and disputes, none confirmed), and \"it needs a magnetic field\" (the anomalous effect holds R_K at zero field); then a blind colony is rejected, and the ledger of every shelf runs below.",
+  "seal": "f36a87590fa656693209021e6081a5abd3d7b38e538d0f27dfc72b827879a13e",
+  "claim": "LIT"
+ }
+]

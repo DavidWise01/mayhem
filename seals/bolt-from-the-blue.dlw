@@ -1,0 +1,1 @@
+{"slug": "bolt-from-the-blue", "seal": "eadbe515c0aacf5e990f3ea4b3d9862e0ec36857ff7e0c3f727d2b30fc0e7a85", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

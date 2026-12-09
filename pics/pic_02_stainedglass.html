@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The Owl Who Kept the Hours · stained glass</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{margin:0;background:#120e0a;color:#f0e4cc;font-family:Georgia,serif;display:flex;flex-direction:column;align-items:center}
+h1{font-weight:normal;letter-spacing:.08em;margin:22px 0 4px;font-size:28px}
+.sub{font:12px "Courier New",monospace;color:#b89868;letter-spacing:.2em}
+canvas{margin:16px 0;max-width:96vw;border-radius:240px 240px 6px 6px;border:12px solid #2a2018;box-shadow:0 0 50px rgba(255,200,120,.15)}
+.story{max-width:760px;padding:0 20px 30px;font-size:18px;line-height:1.6}
+.orn{font:11px "Courier New",monospace;color:#8a7458;margin-bottom:24px}
+</style></head><body>
+<h1>The Owl Who Kept the Hours</h1><div class="sub">STYLE · STAINED GLASS · panes cut fresh each time the page opens</div>
+<canvas id="c" width="760" height="900"></canvas>
+<div class="story">
+<p>When the clockmaker of Varnsted died, the town council voted to let the tower clock run down. It was old, it lost four minutes a week, and everyone had a telephone that knew the time better. So the weights were left where they hung, and on a Tuesday in March, at seventeen minutes past two, the hands stopped.</p>
+<p>That night a barn owl moved into the empty works. She liked the dark gears, the dry beams, the round window of amber glass that the clockmaker had put in behind the face so he could read his work by moonlight. And every hour, because owls are particular, she stepped out onto the minute hand to look at the town.</p>
+<p>Her weight was not much, but it was enough. The hand dipped, the old escapement caught, and the clock lurched forward a minute. An hour later she stepped out again, and it moved again. The town noticed by Friday. Nobody could agree on what was happening, so nobody stopped it. Now Varnsted's clock gains and loses by an owl's appetite, the children set their watches by it out of loyalty, and on clear nights you can see her shape against the amber window, keeping her own kind of time.</p>
+</div>
+<div class="orn">ornament: the whole page is ornament; the panes are a fresh Voronoi cut from random seeds on every load, each pane coloured by the scene beneath its seed</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d'),W=c.width,H=c.height,R=Math.random;
+const CX=W/2, MY=300, MR=170;
+function scene(x,y){
+  const owl=((x-CX)/84)**2+((y-MY-70)/104)**2<1, head=((x-CX)/70)**2+((y-MY+30)/56)**2<1, ear=(Math.abs(x-CX)>36&&Math.abs(x-CX)<62&&y>MY-100&&y<MY-60&&(MY-60-y)<(62-Math.abs(x-CX))*1.6);
+  if(ear) return [58,38,28];
+  if(head){ const face=((x-CX)/54)**2+((y-MY+28)/44)**2<1, eye=Math.hypot(Math.abs(x-CX)-22,y-MY+30)<11, beak=Math.abs(x-CX)<6&&y>MY-18&&y<MY;
+    if(beak) return [230,150,40]; return eye?[20,14,10]:(face?[245,236,214]:[58,38,28]); }
+  if(owl) return [58+((y>MY+40&&Math.abs(x-CX)<40)?120:0),38+((y>MY+50&&Math.abs(x-CX)<40)?100:0),28+((y>MY+50&&Math.abs(x-CX)<40)?80:0)];
+  const dm=Math.hypot(x-CX,y-MY); if(dm<MR) return [240,170,60+40*(dm/MR)];
+  if(dm<MR+16) return [90,60,30];
+  if(y>620){ const roof=Math.abs(x-CX)<240-(y-620)*0; if(y<660&&Math.abs(x-CX)<260) return [110,50,40]; return y>820?[60,80,50]:[120,110,140]; }
+  const t=y/620; return [30+20*t,40+30*t,110+40*t];
+}
+const N=640, P=[]; for(let i=0;i<N;i++){ let x,y; if(i<260){ const a=R()*6.283, r=Math.sqrt(R()); x=CX+r*90*Math.cos(a); y=MY+20+r*150*Math.sin(a); } else if(i<360){ const a=R()*6.283, r=Math.sqrt(R())*(MR+40); x=CX+r*Math.cos(a); y=MY+r*Math.sin(a); } else { x=R()*W; y=R()*H; } P.push([x,y]); }
+const col=P.map(([x,y])=>scene(x,y).map(v=>Math.max(0,Math.min(255,v+(R()-.5)*34))));
+const img=g.createImageData(W,H), idx=new Int16Array(W*H);
+for(let y=0;y<H;y++) for(let x=0;x<W;x++){ let b=0,bd=1e18; for(let i=0;i<N;i++){ const dx=P[i][0]-x, dy=P[i][1]-y, d=dx*dx+dy*dy; if(d<bd){ bd=d; b=i; } } idx[y*W+x]=b; }
+for(let y=0;y<H;y++) for(let x=0;x<W;x++){ const k=y*W+x, i=idx[k]; const edge=(x>0&&idx[k-1]!==i)||(y>0&&idx[k-W]!==i)||(x<W-1&&idx[k+1]!==i)||(y<H-1&&idx[k+W]!==i); const o=k*4; if(edge){ img.data[o]=28; img.data[o+1]=22; img.data[o+2]=18; } else { const sh=.85+.15*Math.sin(x*.05+y*.04+i); img.data[o]=col[i][0]*sh; img.data[o+1]=col[i][1]*sh; img.data[o+2]=col[i][2]*sh; } img.data[o+3]=255; }
+g.putImageData(img,0,0);
+g.fillStyle='rgba(28,22,18,1)'; for(let k=0;k<12;k++){ const a=k/12*6.283-Math.PI/2; g.beginPath(); g.arc(CX+(MR+8)*Math.cos(a),MY+(MR+8)*Math.sin(a),6,0,6.283); g.fill(); }
+</script></body></html>

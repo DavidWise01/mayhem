@@ -1,0 +1,137 @@
+[
+ {
+  "n": "I",
+  "name": "The Twin Primes",
+  "slug": "twin-primes",
+  "path": "spheres/nouveau/twin-primes.html",
+  "blurb": "Primes that sit two apart, like 11 and 13 or 101 and 103, keep turning up however far out you go. Below 100,000 there are exactly 1,224 pairs; whether they ever stop is still unknown.",
+  "seal": "94ad2f506a50f3d0e458283e0b3c038597045bcde7752bdd8643a58c6a2928de",
+  "claim": "LIT"
+ },
+ {
+  "n": "II",
+  "name": "The Giant Component",
+  "slug": "giant-component",
+  "path": "spheres/nouveau/giant-component.html",
+  "blurb": "Scatter dots and join random pairs. Below one link per dot on average the clusters stay small; just past it, a single giant cluster suddenly swallows most of the dots.",
+  "seal": "f5eb218f8ecd20dc6ba56a1a83d7eb0d0500495222869fb1cdebfc8daa379e2d",
+  "claim": "LIT"
+ },
+ {
+  "n": "III",
+  "name": "The Five Platonic Solids",
+  "slug": "platonic-solids",
+  "path": "spheres/nouveau/platonic-solids.html",
+  "blurb": "Only five solids have identical regular faces with the same number meeting at every corner. Built here from their coordinates, all five obey Euler's rule: corners minus edges plus faces is 2.",
+  "seal": "85ed5ff33cd19c68dfd9bb93d82f42956df4fea3d0e519ad4ede911eebc623ab",
+  "claim": "LIT"
+ },
+ {
+  "n": "IV",
+  "name": "The Bell of Many Dice",
+  "slug": "central-limit",
+  "path": "spheres/nouveau/central-limit.html",
+  "blurb": "Add up twelve flat random numbers and do it again and again: the totals pile into a bell. The page measures how close: variance exactly 1, and a kurtosis just −0.1 shy of the perfect bell.",
+  "seal": "ced8b62937b7515c68e23438a57dda8766d506cd52c4fca89f1dcda542641d16",
+  "claim": "LIT"
+ },
+ {
+  "n": "V",
+  "name": "Bertrand's Three Chords",
+  "slug": "bertrand-chords",
+  "path": "spheres/nouveau/bertrand-chords.html",
+  "blurb": "Draw a random chord in a circle: is it longer than the side of the inscribed triangle? One third, one half or one quarter, depending on what you mean by random. All three are right.",
+  "seal": "22c54d17d45bf79dbdbbe5029ed60fb3b400f9ce1c4ec22fc8cae8c726daf72e",
+  "claim": "LIT"
+ },
+ {
+  "n": "VI",
+  "name": "Euler's Constant γ",
+  "slug": "euler-gamma",
+  "path": "spheres/nouveau/euler-gamma.html",
+  "blurb": "Add 1 + 1/2 + 1/3 + … and the sum never stops growing, but it hugs the logarithm, staying ahead by a gap that settles on 0.5772156649…: Euler's γ, still not known to be a fraction or not.",
+  "seal": "1adb96c5e27d9fcb782d27e115fe790719197655e4e58f0263e78df634686b2e",
+  "claim": "LIT"
+ },
+ {
+  "n": "VII",
+  "name": "The Ramsey Party",
+  "slug": "ramsey-party",
+  "path": "spheres/nouveau/ramsey-party.html",
+  "blurb": "At any party of six, some three guests are all friends or all strangers. The page checks all 32,768 ways six guests can know each other, and shows a party of five that escapes.",
+  "seal": "36cde73e38306964432cfaadfc6313bf83c97dc7564c790bef98092c828d4985",
+  "claim": "LIT"
+ },
+ {
+  "n": "VIII",
+  "name": "The Farey Garland",
+  "slug": "farey-fractions",
+  "path": "spheres/nouveau/farey-fractions.html",
+  "blurb": "List every fraction between 0 and 1 with denominators up to n: any two neighbours a/b, c/d satisfy bc − ad = 1. Draw a circle on each fraction and the circles kiss but never overlap.",
+  "seal": "68c30ee0c0e59515fcfbbf70651879d5fa5a621c9de66b4360316ea257cc83da",
+  "claim": "LIT"
+ },
+ {
+  "n": "IX",
+  "name": "The Stable Dance",
+  "slug": "stable-marriage",
+  "path": "spheres/nouveau/stable-marriage.html",
+  "blurb": "Pair up two rows of dancers, each with a wish list, so that no two people both prefer each other to their partners. Gale and Shapley's simple rule always finds such a pairing.",
+  "seal": "8e92feaa3ce64e337b88f9a8c8f97c2759a63a4675ea87308a7bb9434fd3ad14",
+  "claim": "LIT"
+ },
+ {
+  "n": "X",
+  "name": "The Endless Resistor Net",
+  "slug": "resistor-grid",
+  "path": "spheres/nouveau/resistor-grid.html",
+  "blurb": "An endless grid of 1-ohm resistors: between neighbours the resistance is exactly half an ohm, and corner to corner 2/π. The page solves an 81 × 81 net and lands within a thousandth of both.",
+  "seal": "b7f8700c62d7be735dfd72c5d8876bb59886ee7eff77e76437e3e035bc3fc20d",
+  "claim": "LIT"
+ },
+ {
+  "n": "XI",
+  "name": "The Five Still Points",
+  "slug": "lagrange-points",
+  "path": "spheres/nouveau/lagrange-points.html",
+  "blurb": "Around the Earth and Moon there are five places where a small craft, turning with them, feels no net pull: L1 to L5. The page finds all five to a hundred-millionth and draws the landscape they sit in.",
+  "seal": "7def19d9f0e16b85aab099d7f29be6d029a3c1c38ed43e3ad0016d8f0ce149f8",
+  "claim": "LIT"
+ },
+ {
+  "n": "XII",
+  "name": "Jacobi's Four Squares",
+  "slug": "four-squares",
+  "path": "spheres/nouveau/four-squares.html",
+  "blurb": "Every whole number is a sum of four squares, and Jacobi counted exactly how many ways: eight times the sum of its divisors that four does not divide. The page counts by brute force to 300 and matches.",
+  "seal": "dd0526b29d8fe1578cf739de8913997220747d72c4699dd00417ad893048b01c",
+  "claim": "LIT"
+ },
+ {
+  "n": "XIII",
+  "name": "Pick's Pin Board",
+  "slug": "picks-theorem",
+  "path": "spheres/nouveau/picks-theorem.html",
+  "blurb": "Stretch a rubber band round pins on a board: the area inside is the pins inside plus half the pins on the band, minus one. The page checks 200 random shapes against the shoelace formula.",
+  "seal": "0a56fb9fdfdb385475a60d734e9e47308e72cfe58f4137a88ccbcb5cd1bfa5bf",
+  "claim": "LIT"
+ },
+ {
+  "n": "XIV",
+  "name": "The Gambler's Ruin",
+  "slug": "gamblers-ruin",
+  "path": "spheres/nouveau/gamblers-ruin.html",
+  "blurb": "Start with $10, bet $1 at a time, stop at $0 or $20. With a fair coin you double up half the time; tilt the odds to 47% and you make it only 23% of the time. Small edges compound.",
+  "seal": "49a38ba8e6ad7612b0c9c5ef6db48c6b78ff8e37b7c39e90fe30983a292b9e20",
+  "claim": "LIT"
+ },
+ {
+  "n": "XV",
+  "name": "The Sorting Ants",
+  "slug": "the-sorting-ants",
+  "path": "spheres/nouveau/the-sorting-ants.html",
+  "blurb": "The fifteenth panel frames the other fourteen: each re-proved in turn, a nest of ants sorting two kinds of eggs into piles with no plan and no boss, and a blind colony posing as emergent, rejected.",
+  "seal": "ba0c09393d9d7a01a21a5ccdcc34e232cfde6d2488c4a865362abc37dba26470",
+  "claim": "LIT"
+ }
+]

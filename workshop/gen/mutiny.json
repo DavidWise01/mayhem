@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Halt and Catch Fire: The Opcode",
+  "slug": "halt-and-catch-fire-opcode",
+  "path": "spheres/mutiny/halt-and-catch-fire-opcode.html",
+  "blurb": "1977 · the undocumented Motorola 6800 instruction nicknamed HCF: the chip stops running code and its address counter just counts, putting all 65,536 addresses on the bus in turn, one per clock: at 1 MHz the whole memory map is swept every 65.5 ms.",
+  "seal": "5a3b56e94988240a76c45c630047eb2ef81f998d1f1ad5f5e9e7f8805612081f",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Segment:Offset — One Byte, 4,096 Names",
+  "slug": "segment-offset-addressing",
+  "path": "spheres/mutiny/segment-offset-addressing.html",
+  "blurb": "1981 · the Intel 8088 in the IBM PC builds a 20-bit address as segment × 16 + offset from two 16-bit registers, reaching 1 MB. Segments overlap every 16 bytes, so 4,096 different pairs name the same byte; FFFF:FFFF points past the 1 MB edge and wraps.",
+  "seal": "11411bb69e610e8a35ec29d0995e2f9623f079e27027b88968562961e8b778eb",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "CGA: Four Colours in 16 KB",
+  "slug": "cga-sixteen-kilobytes",
+  "path": "spheres/mutiny/cga-sixteen-kilobytes.html",
+  "blurb": "1981 · the IBM Color Graphics Adapter had 16 KB of video memory: 320×200 at 2 bits a pixel (4 colours) needs 16,000 bytes and 640×200 at 1 bit 16,000, just under 16,384. A third bit would need 24,000 bytes, which is why the low-resolution mode stopped at four colours.",
+  "seal": "19196dd4711bbd5aeaec1bae3da3216fc8f38b1807da03e2d82c84d69054b1b1",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "The Clean-Room BIOS: Bytes That Sum to Zero",
+  "slug": "clean-room-bios-checksum",
+  "path": "spheres/mutiny/clean-room-bios-checksum.html",
+  "blurb": "1982 · a compatible PC must honour the expansion-ROM rule: 55 AA, a length in 512-byte blocks, and all bytes summing to 0 mod 256. Clone makers had to meet such rules by writing their own code from specifications (clean room), never copying IBM's. One flipped bit and the machine refuses the ROM.",
+  "seal": "d70a33574ae4c3caa4db1a576ee34501cc637c7d9393a18ff7f50ac5017f522b",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "The Spreadsheet: Recalculate in the Right Order",
+  "slug": "spreadsheet-recalculation-order",
+  "path": "spheres/mutiny/spreadsheet-recalculation-order.html",
+  "blurb": "1983 · electronic spreadsheets (VisiCalc 1979, Lotus 1-2-3 1983) recalculate each cell after the cells it reads. In dependency order A1 = 14, B1 = 17, C1 = 238; one naive pass in row order gets A1, B1 and C1 wrong; a sheet where two cells need each other is caught as circular.",
+  "seal": "0f23d486944a2abc8094155494fc4ec9a2049496ac862f25e9ecdd3e32fbc8f3",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "LZW: A Dictionary That Builds Itself",
+  "slug": "lzw-growing-dictionary",
+  "path": "spheres/mutiny/lzw-growing-dictionary.html",
+  "blurb": "1984 · Welch's LZW (Unix compress, GIF): the dictionary grows with every new string, and the decoder rebuilds the same dictionary from the codes alone. A 635-character modem banner becomes 191 twelve-bit codes, 45% of the raw size, and decodes back exactly.",
+  "seal": "a1ff752888e20bf871a19ab6c44166b1611c71bd17dc6a83691c3c105705861d",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "XMODEM-CRC: Catching Every Short Burst",
+  "slug": "xmodem-crc-bursts",
+  "path": "spheres/mutiny/xmodem-crc-bursts.html",
+  "blurb": "1984 · XMODEM-CRC sends each 128-byte block with a 16-bit CRC instead of an 8-bit sum. On 20,000 random blocks hit by a burst of 1–16 flipped bits, the CRC caught every one, as the algebra guarantees; the old checksum let 42 through.",
+  "seal": "cd3c2a2e966ff615d472b1e1354ce88b35d37b8ecc85f0262706a0b78f3488fe",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "1200 Baud: A Floppy in 51 Minutes",
+  "slug": "twelve-hundred-baud",
+  "path": "spheres/mutiny/twelve-hundred-baud.html",
+  "blurb": "1985 · a 1200 bit/s modem sends each byte as a start bit, 8 data bits and a stop bit (8N1): 10 bits. One 360 KB floppy (368,640 bytes) takes 51.2 minutes of phone time, 25.6 at 2400, if no block is ever resent.",
+  "seal": "e70f93f04240ce49cf3066800e0d18fd9ce2935b9a53a59ffafa097f9f29b784",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "The Floppy: Why 1.44 MB Is 1,440 KiB",
+  "slug": "floppy-geometry",
+  "path": "spheres/mutiny/floppy-geometry.html",
+  "blurb": "1986 · a 5¼-inch double-density disk is 2 × 40 × 9 × 512 = 368,640 bytes (360 KiB). The 3½-inch high-density disk is 2 × 80 × 18 × 512 = 1,474,560 bytes, \"1.44 MB\" only in a mixed unit of 1,000 × 1,024: 1,440 KiB, or 1.47 million bytes.",
+  "seal": "f7aad9f2da7b073275fd2ee09e9ad3ac8e828f67a8eecca1fb7d42b6eb85e2dd",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Dead Reckoning: Drawing Players Between Packets",
+  "slug": "dead-reckoning-netplay",
+  "path": "spheres/mutiny/dead-reckoning-netplay.html",
+  "blurb": "1987 · with updates only every 250 ms, a player running at 5 units/s round a curve of radius 10 is drawn by extrapolating position + velocity × time. The guess is off by 0.078 units, matching v²Δt²/2r, against 1.25 if the screen just holds the last position: 16 times better.",
+  "seal": "f29a64869c8d5100e500bfdfec43ec8a1d273932cc9239d791b25d17a5ab3619",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "IRC: A Tree of Servers, Every Message Once",
+  "slug": "irc-spanning-tree",
+  "path": "spheres/mutiny/irc-spanning-tree.html",
+  "blurb": "1988 · Internet Relay Chat links servers in a spanning tree; each passes a message to every neighbour except the one it came from. On this 12-server network every server gets it exactly once, across 11 links (servers − 1). One extra link makes a loop and copies circle back.",
+  "seal": "6a31420511d987d2f5cbc6f68018bb620f2004f4ace08a188551d7ac23ab1052",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "29,000 to 1.2 Million: The Doubling",
+  "slug": "transistor-doubling",
+  "path": "spheres/mutiny/transistor-doubling.html",
+  "blurb": "1989 · the 8088 (1979) had about 29,000 transistors and the 80486 (1989) about 1.2 million: 41.4 times as many in ten years, a doubling every 1.86 years, close to the two years Moore's 1975 forecast gave.",
+  "seal": "6e6d7775b55725c300cd6edd4a3795fcd39f53c35ee931bfd5eb302d4b448d1e",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Early Web Search: Rare Words Count More",
+  "slug": "tf-idf-search",
+  "path": "spheres/mutiny/tf-idf-search.html",
+  "blurb": "1994 · scoring \"the modem\" by term frequency × inverse document frequency, log(6/df), makes \"the\" (in 5 of 6 documents) worth almost nothing and \"modem\" (in 2) worth a lot, so the page about modem speeds ranks first; raw counts hand first place to the page that just says \"the\" a lot.",
+  "seal": "f96f6253ca8facba087b790726ffd2793b0ad79c634a41e3f5fd6d0123434720",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "Small World, and the Ledger",
+  "slug": "small-world-network",
+  "path": "spheres/mutiny/small-world-network.html",
+  "blurb": "200 machines in a ring, each linked to its 3 nearest on either side, are 17.1 hops apart on average. Rewire just 5% of links at random and the average falls to 5.2 (×0.30), while neighbourhoods stay 86% as interlinked. The plain ring is the control. Then a blind colony, and the ledger.",
+  "seal": "ba16ad3115097ec45976cb0b31289cccd9663bbd74984027259540314ffb2992",
+  "claim": "LIT"
+ }
+]

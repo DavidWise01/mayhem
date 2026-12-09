@@ -1,0 +1,137 @@
+[
+ {
+  "n": "01",
+  "name": "The Book Overhang",
+  "slug": "book-stacking",
+  "path": "spheres/blueprint/book-stacking.html",
+  "blurb": "Stack identical books off a table edge, each balanced over the pile below: n books reach out H(n)/2 book-lengths. Four books put the top one entirely past the edge, and the reach has no limit.",
+  "seal": "1af7b8840e8f89927c1e8ee2d0dc933a743ab338be48318adac101bba919d994",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "The St Petersburg Game",
+  "slug": "st-petersburg",
+  "path": "spheres/blueprint/st-petersburg.html",
+  "blurb": "Flip a coin until heads; win $2 if it comes first, $4 if second, $8 if third, and so on. The average prize is infinite, yet nobody would pay $25 to play. Real averages creep up like log₂ of the plays.",
+  "seal": "722dde4528655b9bdda3674478f9ca81c31780b29f32521ba5d56bf0b134c729",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Bertrand's Box",
+  "slug": "bertrand-box",
+  "path": "spheres/blueprint/bertrand-box.html",
+  "blurb": "Three boxes hold gold–gold, gold–silver and silver–silver coins. Pull a gold coin from a random box: the other coin in that box is gold two times in three, not one in two.",
+  "seal": "f8718fe8f43cac72a38afdfd89343d384dd2158875a62fa39d9d7cebd73f9dfa",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Sleeping Beauty",
+  "slug": "sleeping-beauty",
+  "path": "spheres/blueprint/sleeping-beauty.html",
+  "blurb": "Woken once if a coin lands heads, twice with forgetting if tails: per experiment heads is 1/2, per awakening it is 1/3. Philosophers still argue which count her belief should follow; the page measures both.",
+  "seal": "73119a92560ceeb5a3059e6bc7525ebfccc5232dc51eb93de5a2cd027a27a83a",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Gabriel's Horn",
+  "slug": "gabriels-horn",
+  "path": "spheres/blueprint/gabriels-horn.html",
+  "blurb": "Spin y = 1/x around the axis from x = 1 to infinity: the horn holds only π units of paint, yet its inside surface is infinite. You can fill it, but you can never paint it.",
+  "seal": "a59ea738f868ccea3a20acd7cce421a9ee7a46b79740853ef021aaef10120f63",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "The Blancmange Curve",
+  "slug": "takagi-curve",
+  "path": "spheres/blueprint/takagi-curve.html",
+  "blurb": "Add a zigzag, a zigzag half as big and twice as fast, and so on forever: the result is continuous everywhere and has a tangent nowhere. Its peak is exactly 2/3 and its area exactly 1/2.",
+  "seal": "4a807788476292b599de0cd4054a7e481ccded044cf5df32bcfa78da40980b98",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Devil's Staircase",
+  "slug": "devils-staircase",
+  "path": "spheres/blueprint/devils-staircase.html",
+  "blurb": "A curve that climbs from 0 to 1 without any jump, yet is flat almost everywhere: all its rising happens on the Cantor dust, a set of length zero.",
+  "seal": "617a21ceec565a8215124123a1bc2ec5b7ea12344aca27d60e61a01fa9b23d0c",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Thomae's Popcorn",
+  "slug": "thomae-popcorn",
+  "path": "spheres/blueprint/thomae-popcorn.html",
+  "blurb": "Give each fraction p/q in lowest terms the height 1/q and every irrational 0: the result is continuous at every irrational and jumps at every rational, and its area is zero.",
+  "seal": "35a4b84d39d9cd78265ad0a0e8655fbc10e4671fa3b1849f743521322c0f414b",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "The Riemann Rearrangement",
+  "slug": "riemann-rearrangement",
+  "path": "spheres/blueprint/riemann-rearrangement.html",
+  "blurb": "1 − 1/2 + 1/3 − 1/4 + … adds to ln 2. Reorder the very same terms and it adds to π, or e, or −1, or anything you like. Order matters when a sum only just converges.",
+  "seal": "d1aec882248ebceef3e44bf44a249e562873dd77c066a6b3f56d3783bf827078",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Hilbert's Hotel",
+  "slug": "hilbert-hotel",
+  "path": "spheres/blueprint/hilbert-hotel.html",
+  "blurb": "A hotel with infinitely many rooms, all full, can still take a new guest, or infinitely many, or infinitely many coachloads of infinitely many: Cantor's pairing gives everyone their own room.",
+  "seal": "8ff0a7974947b845febe9bac9b266274a3d272e6e6acce358465f7ab998d1f71",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Regression to the Mean",
+  "slug": "regression-to-the-mean",
+  "path": "spheres/blueprint/regression-to-the-mean.html",
+  "blurb": "Children of very tall parents are, on average, less tall than their parents: not because anything pulls them back, but because extreme results are part luck. The best-fit slope is exactly the correlation.",
+  "seal": "b80b5c036845a5fb46049f386010dfd836fdceba80ce022d215725431d6456a5",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "The Birthday Attack",
+  "slug": "birthday-attack",
+  "path": "spheres/blueprint/birthday-attack.html",
+  "blurb": "A fingerprint with 16.8 million possible values collides after only about 5,000 random tries: the square root, not the half. That is why hash lengths are doubled.",
+  "seal": "7f668b3ca30c1b3abc6df83a7eaaf99047d744f1e54ef92cf5397e9011b52fb6",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Sylvester–Gallai Theorem",
+  "slug": "sylvester-gallai",
+  "path": "spheres/blueprint/sylvester-gallai.html",
+  "blurb": "Scatter finitely many points, not all on one line: some line passes through exactly two of them. In fact there are always at least 3n/7 such 'ordinary' lines.",
+  "seal": "1ab16ac1097e8e145e9a48dbbf5dc8a60565fce113e9c2fbdf0e7e5b2c3bbf51",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Erdős–Szekeres Theorem",
+  "slug": "erdos-szekeres",
+  "path": "spheres/blueprint/erdos-szekeres.html",
+  "blurb": "Any 17 different numbers in any order contain 5 that rise or 5 that fall; 16 can be arranged to avoid both. In general n² + 1 numbers force a monotone run of n + 1.",
+  "seal": "ddc34896e2cebc112f2d8555477fbe3e4c0abadbfbc5ea92c6ab4d95fc442418",
+  "claim": "LIT"
+ },
+ {
+  "n": "15",
+  "name": "The Voter Domains",
+  "slug": "the-voter-domains",
+  "path": "spheres/blueprint/the-voter-domains.html",
+  "blurb": "The fifteenth sheet is the general arrangement of the other fourteen: each re-proved, a grid of voters who now and then copy a random neighbour, growing same-minded districts with no persuader, and a blind colony posing as emergent, rejected.",
+  "seal": "8807d45ad3bf055e3cc0fc6d42627e252634338b061f5a03f9d5a76051692389",
+  "claim": "LIT"
+ }
+]

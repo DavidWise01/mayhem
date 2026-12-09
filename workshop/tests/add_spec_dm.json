@@ -1,0 +1,19 @@
+{
+ "FOLDER": "darkmatter",
+ "ROMAN": "XXXVII",
+ "PREV": "neutrino",
+ "PREV2": "antimatter",
+ "PREV3": "hydrogen",
+ "H2": "Cellular Warfare XXXVII · Dark Matter",
+ "SUB": "{{ 6 × 1 × 6 }} + 1 critic · five parts to one",
+ "ELI5": "Most of the stuff in the universe is invisible. We can’t see it, touch it or catch it, but we can feel its pull: it holds galaxies together and makes them spin. Six pages lead in: a swarm of galaxies moving far too fast, galaxies whose edges spin too fast, two clusters that crashed and left their mass behind, sound waves in the oldest light, the ordinary atoms counted two different ways, and why there wouldn’t have been time to make galaxies without it. The middle page is the universe’s budget: five parts dark matter to every one part of ordinary stuff. Six pages lead out: about three dark particles in every litre around you, why it isn’t neutrinos, why it isn’t dead stars, a tank of xenon that has heard nothing, the neutrinos coming back as a fog, and the big open question, what it is, marked AMBER. Then a grumpy judge checks all thirteen.",
+ "ARIA": "Cellular Warfare XXXVII: dark matter, six in, the budget at the centre, six out, plus a critic of all thirteen and the ledger",
+ "HEAD": "<!-- ===================================================================================================\n     v0+103 · 2026-12-09 · CELLULAR WARFARE XXXVII, DARK MATTER (appended; nothing above edited). From the pasted fix list, item 36.5. Form 6 | 1 | 6 + critic. Folder spheres/darkmatter.\n     in: Zwicky (1000/80)^2 = 156 (he wrote ~400; ~50 today); flat rotation 230 km/s, M(<30)/M(<10) = 3.00, Kepler 133 km/s; Bullet Cluster offset 8 sigma, ~90% dark; Omega_c h2 0.120 / Omega_b h2 0.0224 = 5.36; eta 6.12 -> 0.02234; atoms alone grow to 1.10e-2;\n     centre: Omega_c 0.264, Omega_b 0.0493, 84.3% of matter dark;\n     out: 3.0 per litre at 0.3 GeV/cm3 and 100 GeV; neutrinos < 0.57% of DM (11.2 eV needed); EROS-2 1 of ~42, < 8% of halo; LZ 4.2 t-yr, sigma < 2.2e-48 cm2 at 40 GeV; neutrino fog: xenon B8 4.7 vs SNO 5.09 (x1e6); what it is (AMBER);\n     Fix 36.1: reference gate takes its helpers from op_page.tmpl every run. Fix 36.2: overlap gate on the fixed frame. Fix 36.3: per-page fingerprints, --touched. Fix 36.4: notes/neutrino-sources.md. Also: a fault gate refuses a planted fault that does not fire.\n     =================================================================================================== -->\n",
+ "LLMS": "\\n## 2026-12-09 · Cellular Warfare XXXVII: dark matter, form 6 | 1 | 6 + critic (five parts to one)\\n- in: Zwicky’s cluster, Rubin’s flat curves, the Bullet Cluster, the background’s peaks, the atoms counted twice, too little time to grow; centre: the budget, 84.3% of matter dark; out: three per litre, not neutrinos, not dark stars, LZ’s silence, the neutrino fog, what it is (AMBER).\\n- 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, the cumulative ledger; every probe reads a declared measurement.\\n",
+ "DATEU": "2026_12_09",
+ "BG": "#f2eef8",
+ "LINE": "#3a2a5a",
+ "INK": "#06040c",
+ "GLOW": "rgba(154,122,255,.18)",
+ "SHADOW": "rgba(58,42,90,.35)"
+}

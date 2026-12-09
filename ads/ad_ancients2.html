@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advertisement · The Ancients II · 1962</title>
+<style>
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#2a5fd0,#1a3f9a 55%,#1fa39a);display:flex;align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;color:#2a1a0e}
+.ad{width:min(760px,94vw);margin:5vh 0;background:#f3dca0;background-image:repeating-linear-gradient(0deg,rgba(140,100,40,.10) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,rgba(140,100,40,.08) 0 1px,transparent 1px 8px);border:4px solid #b5321a;box-shadow:0 0 0 6px #d9a21b,0 0 0 10px #2a1a0e,0 30px 70px rgba(0,0,0,.45);padding:38px 46px 30px}
+.kick{font:700 12px Arial,Helvetica,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#b5321a;text-align:center}
+h1{font:700 clamp(30px,6vw,54px)/1.04 Georgia,serif;text-align:center;margin:.25em 0 .2em;letter-spacing:-.01em}
+h1 i{color:#b5321a}
+canvas{display:block;width:100%;aspect-ratio:2/1;margin:14px 0 8px;border:3px solid #2a1a0e;background:#e7b07c}
+.cols{columns:2;column-gap:30px;font-size:16px;line-height:1.55;text-align:justify}
+.cols p{margin:0 0 .8em}
+.cols p:first-child::first-letter{float:left;font:700 54px/0.85 Georgia,serif;color:#b5321a;padding:4px 6px 0 0}
+.eli5{margin:16px 0;padding:14px 18px;background:#fffaf0;border:3px solid #1f3fa0;font-size:17px;line-height:1.5}
+.eli5 b{color:#b5321a}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #2a1a0e;margin-top:14px;padding-top:10px;font:12px Arial,Helvetica,sans-serif}
+.brand{font:700 26px Georgia,serif;letter-spacing:.06em}
+.small{font-size:10px;color:#4a2a10;max-width:60%}
+</style></head><body>
+<div class="ad">
+<div class="kick">Advertisement · the first maths department in history</div>
+<h1>Different clocks.<br>Different peoples.<br><i>One sky.</i></h1>
+<canvas id="c" width="1200" height="600" aria-label="the spiral of fifths, drawn fresh on each load, missing its start by the Pythagorean comma"></canvas>
+<div class="cols">
+<p>An Egyptian official shaped a pot so the water fell at an even pace and the hours came out fair. A Shang diviner dated a bone by two wheels that meet every sixty days. A priest on the Ganges laid a cord across a square and found the same fraction a Babylonian boy had pressed into clay.</p>
+<p>In Babylon they wrote down every eclipse until the pattern showed itself: two hundred and twenty-three moons, and the shadow comes again. In Miletus a man waited for his shadow to equal his height and read a pyramid's height off the sand.</p>
+<p>Thirteen of them, one every ninety years, from 1530 to 450 BCE: on papyrus, bone, bronze, palm leaf, clay and painted pot. Each page redoes their sums when you open it. Fifteen deliberately wrong versions are planted. All fifteen are caught.</p>
+<p>And at the end, two thousand clocks that nobody conducts fall into step. Just like their calendars tried to.</p>
+</div>
+<div class="eli5"><b>Like you're five:</b> People all over the ancient world were trying to keep different rhythms in step: water, moon, sun, stars and music. We visited thirteen of them, one every 90 years, and the computer checked every answer they wrote down. Some are a little bit legend, and the pages say which.</div>
+<div class="foot"><div><div class="brand">MAYHEM</div>keeper ERIS · 656 claims re-proved · 606 faults caught · 0 unresolved</div><div class="small">Illustration drawn on load: the spiral of fifths, computed, not copied. Ornament is ornament.</div></div>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height;
+  const bg=g.createRadialGradient(W/2,H/2,20,W/2,H/2,W*.6); bg.addColorStop(0,'#f3a466'); bg.addColorStop(1,'#c8622a'); g.fillStyle=bg; g.fillRect(0,0,W,H);
+  g.fillStyle='#1a0e08'; g.fillRect(0,H*.88,W,H*.06); g.strokeStyle='#f3a466'; g.lineWidth=3; for(let x=6;x<W;x+=34){ g.beginPath(); g.moveTo(x,H*.93); g.lineTo(x,H*.89); g.lineTo(x+20,H*.89); g.lineTo(x+20,H*.915); g.lineTo(x+10,H*.915); g.stroke(); }
+  const cx=W*.5, cy=H*.47, rot=Math.random()*6.28; g.strokeStyle='rgba(26,14,8,.35)'; g.lineWidth=2; g.beginPath(); g.arc(cx,cy,H*.36,0,7); g.stroke(); let prev=null;
+  for(let k=0;k<=12;k++){ const o=Math.log2(Math.pow(1.5,k)), a=(o%1)*6.2832+rot, r=H*(.12+o*.034), p=[cx+r*Math.cos(a),cy+r*Math.sin(a)]; if(prev){ g.strokeStyle='#1a0e08'; g.lineWidth=4; g.beginPath(); g.moveTo(prev[0],prev[1]); g.lineTo(p[0],p[1]); g.stroke(); } g.fillStyle=k===12?'#b5321a':'#1a0e08'; g.beginPath(); g.arc(p[0],p[1],k===12?12:8,0,7); g.fill(); prev=p; }
+  g.font='700 30px Georgia,serif'; g.fillStyle='#1a0e08'; g.fillText('twelve fifths miss by 531441/524288',W*.04,H*.1);
+})();
+</script>
+</body></html>

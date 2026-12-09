@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two Billion Years. Not One Part in a Hundred Million.</title>
+<style>
+body{margin:0;background:#d9d2c0;display:flex;justify-content:center;padding:30px 12px;font-family:Georgia,"Times New Roman",serif;color:#1a1a1a}
+.ad{max-width:760px;background:#f4eedd;padding:40px 46px 30px;box-shadow:0 0 0 1px #1a1a1a,0 18px 50px rgba(0,0,0,.35)}
+.kicker{font:700 12px/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#6a3a2a;text-align:center}
+h1{font:900 64px/0.95 "Bodoni 72",Didot,Georgia,serif;margin:14px 0 6px;text-align:center;letter-spacing:-.02em}
+h1 em{font-style:italic;color:#6a3a2a}
+canvas{display:block;width:100%;height:330px;margin:20px 0;background:#06101a}
+.cols{columns:2;column-gap:30px;font-size:15px;line-height:1.6;text-align:justify}
+.cols p{margin:0 0 12px}
+.cols p:first-child::first-letter{float:left;font:900 54px/0.8 "Bodoni 72",Didot,Georgia,serif;padding:6px 6px 0 0;color:#6a3a2a}
+.eli5{border:2px solid #1a1a1a;padding:12px 16px;margin:18px 0;background:#fffaf0;font-size:16px;line-height:1.55}
+.eli5 b{font:700 12px "Helvetica Neue",Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#6a3a2a;display:block;margin-bottom:4px}
+.foot{display:flex;justify-content:space-between;align-items:end;border-top:2px solid #1a1a1a;margin-top:18px;padding-top:12px;font:700 11px "Helvetica Neue",Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.stamp{border:3px solid #2a7a3a;color:#2a7a3a;padding:4px 10px;transform:rotate(-4deg)}
+.stamp.a{border-color:#b07a1a;color:#b07a1a;margin-left:8px}
+.orn{font:italic 11px Georgia,serif;color:#777;text-align:center;margin-top:10px}
+</style></head><body><div class="ad">
+<div class="kicker">Cellular Warfare · Shelf Thirty-Two</div>
+<h1>Nature kept<br><em>her word.</em></h1>
+<canvas id="c"></canvas>
+<div class="cols">
+<p>Two billion years ago, in what is now Gabon, a seam of uranium went critical all by itself. Groundwater slowed its neutrons. It ran for ages, and it left its ashes in the rock. Those ashes say that the fine-structure constant, one over 137.036, was the same then as now, to one part in a hundred million.</p>
+<p>Our men checked the rest. Two clocks inside one ytterbium ion have never drifted apart: under 10⁻¹⁸ a year. Laser flashes off the mirrors on the Moon say gravity hasn’t weakened, and the idea that it should is out by 953 standard deviations.</p>
+<p>The first three minutes made a quarter of the universe helium, and we found the same quarter in the oldest gas. Light from a quasar, filtered through a cloud eight billion years old, matches our lab to about a part in a million.</p>
+<p>And because we are honest men, page thirteen is stamped AMBER. Some say α leans one way across the sky, at 4.1 sigma. The most careful instrument yet saw nothing. We’ll tell you when it’s settled.</p>
+</div>
+<div class="eli5"><b>Like you’re five</b>Scientists wondered whether nature’s special numbers might slowly change over billions of years. They checked using a natural nuclear reactor buried in rock, clocks inside single atoms, mirrors left on the Moon, the very first helium, and light from the edge of the universe. Every careful test says the numbers have stayed the same. This advert is for fourteen pages about how they checked.</div>
+<div class="foot"><span>Mayhem · Keeper Eris · 1230 re-proved · 1235 faults · 0 unresolved</span><span><span class="stamp">12 LIT</span><span class="stamp a">1 AMBER</span></span></div>
+<div class="orn">ornament: the two clock hands and the drifting α digits are seeded at runtime</div>
+</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d');let W,H;function rs(){W=c.width=c.clientWidth*devicePixelRatio;H=c.height=c.clientHeight*devicePixelRatio;}rs();addEventListener('resize',rs);
+const seed=Math.random()*6.28;
+function f(t){g.fillStyle='#120a0a';g.fillRect(0,0,W,H);const cx=W/2,cy=H*.5,r=H*.34;
+ g.strokeStyle='#f0c890';g.lineWidth=3*devicePixelRatio;g.beginPath();g.arc(cx,cy,r,0,6.283);g.stroke();
+ for(let k=0;k<12;k++){const a=k/12*6.283;g.beginPath();g.moveTo(cx+r*.88*Math.cos(a),cy+r*.88*Math.sin(a));g.lineTo(cx+r*Math.cos(a),cy+r*Math.sin(a));g.stroke();}
+ const a=t*.6+seed;for(const [col,off] of [['#f0c890',0],['#7ae0ff',0.0000]]){g.strokeStyle=col;g.lineWidth=(col==='#f0c890'?6:2)*devicePixelRatio;g.beginPath();g.moveTo(cx,cy);g.lineTo(cx+r*.8*Math.cos(a+off-1.57),cy+r*.8*Math.sin(a+off-1.57));g.stroke();}
+ g.fillStyle='#f4eedd';g.font=(15*devicePixelRatio)+'px Georgia';g.textAlign='center';g.fillText('1/α = 137.035999 · then and now',cx,H*.95);
+ requestAnimationFrame(()=>f(t+.016));}f(0);
+</script></body></html>

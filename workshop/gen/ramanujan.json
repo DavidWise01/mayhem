@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "1729, the Taxi Number",
+  "slug": "ramanujan-taxicab",
+  "path": "spheres/ramanujan/ramanujan-taxicab.html",
+  "blurb": "Hardy came to visit in taxi number 1729 and called it dull. Ramanujan said no: it is the smallest number that is a sum of two cubes in two different ways, 1³ + 12³ and 9³ + 10³.",
+  "seal": "fd4e3c6ff33d87533cfca60137ffa19a7037e25e8eac0e32984328a404189f4c",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Ramanujan's Series for π",
+  "slug": "ramanujan-pi-series",
+  "path": "spheres/ramanujan/ramanujan-pi-series.html",
+  "blurb": "In 1914 Ramanujan wrote down a series for 1/π that gains eight correct digits with every term. One term already gives π to seven decimal places.",
+  "seal": "ea5c69dfb38cdd437760013c129594bc73eed63407953d7a2bb073e37da65f51",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "The Partition Congruences",
+  "slug": "ramanujan-congruences",
+  "path": "spheres/ramanujan/ramanujan-congruences.html",
+  "blurb": "Count the ways to split n into whole numbers, p(n). Ramanujan noticed that p(4), p(9), p(14), … are always divisible by 5, and found the same trick for 7 and 11.",
+  "seal": "fcdf065b415788c05e00c447716535d66190943f928b17379fc70a4c1420e1b2",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "The Hardy–Ramanujan Formula",
+  "slug": "hardy-ramanujan-asymptotic",
+  "path": "spheres/ramanujan/hardy-ramanujan-asymptotic.html",
+  "blurb": "How many ways to split a thousand? About e^(π√(2n/3))/(4n√3), said Hardy and Ramanujan in 1918, a 32-digit number from one line, right to within 2%.",
+  "seal": "9acfa37375d1fdbcbde4c33f978cdbfb57855fe654ae2028c3eba6408cd79099",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "The Nested Radical",
+  "slug": "ramanujan-nested-radical",
+  "path": "spheres/ramanujan/ramanujan-nested-radical.html",
+  "blurb": "√(1 + 2√(1 + 3√(1 + 4√(1 + …)))) = 3. Ramanujan posed it in 1911 in an Indian journal; nobody answered for months. Sixty layers on a computer agree to 12 decimals.",
+  "seal": "d9e0e9af464d1981d665be26d0fa248fb24abd55e4d882a6e545412cdf61a002",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Highly Composite Numbers",
+  "slug": "highly-composite",
+  "path": "spheres/ramanujan/highly-composite.html",
+  "blurb": "Which numbers have more divisors than any smaller number? 1, 2, 4, 6, 12, 24, 36, 48, 60, 120 … Ramanujan described them all: the first primes, with exponents that never go up.",
+  "seal": "03dba003a809ebba04de5592f9f5d8f04947cb74f49e93b7c728d07c96604b87",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "Sums of Two Squares",
+  "slug": "landau-ramanujan",
+  "path": "spheres/ramanujan/landau-ramanujan.html",
+  "blurb": "Which numbers are a square plus a square? Fermat's rule says which; Landau and Ramanujan counted them: about 0.7642 · x/√(ln x) up to x. Of the first million, 216,341.",
+  "seal": "c87ac8a28b3e7bc3f4a4b80eddddc5ac26f1ea26c82adce04da5fa2f6487ba1c",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Ramanujan's Tau",
+  "slug": "ramanujan-tau",
+  "path": "spheres/ramanujan/ramanujan-tau.html",
+  "blurb": "Multiply out q(1 − q)²⁴(1 − q²)²⁴(1 − q³)²⁴… and read off the coefficients: 1, −24, 252, −1472, 4830. Ramanujan saw three hidden laws in them in 1916; all three proved true.",
+  "seal": "be134e8ff433187a90d6941a76fc3be98058b02adf64330c752feb95bdc0de5d",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "The Perimeter of an Ellipse",
+  "slug": "ramanujan-ellipse",
+  "path": "spheres/ramanujan/ramanujan-ellipse.html",
+  "blurb": "There is no simple formula for the distance around an ellipse. Ramanujan wrote one anyway: π(a + b)(1 + 3h/(10 + √(4 − 3h))), so accurate that for ordinary ellipses it is right to ten digits.",
+  "seal": "af3b01a2dabca098b3c00b3d3a898011c55aaa302dbdcdcfe9ee1c8b52a04db7",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "The Rogers–Ramanujan Identities",
+  "slug": "rogers-ramanujan",
+  "path": "spheres/ramanujan/rogers-ramanujan.html",
+  "blurb": "Split n into parts that end in 1, 4, 6 or 9, or into parts that are at least 2 apart: the number of ways is always the same. Rogers found it in 1894; Ramanujan rediscovered it alone.",
+  "seal": "0536379cb137acb2f7fe825ac0dde25bca4f2327e15a1d6a426b66ead52b7b70",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Ramanujan Primes",
+  "slug": "ramanujan-primes",
+  "path": "spheres/ramanujan/ramanujan-primes.html",
+  "blurb": "There is always a prime between x/2 and x. Ramanujan's short proof of it gave more: after 11 there are always two, after 17 three, after 29 four. Those thresholds are the Ramanujan primes.",
+  "seal": "a75df3907877d21769f3e22a2cda07e6a849454d2d498a16c732167cbfd84c26",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "1 + 2 + 3 + … = −1/12",
+  "slug": "minus-one-twelfth",
+  "path": "spheres/ramanujan/minus-one-twelfth.html",
+  "blurb": "In his first letter to Hardy, Ramanujan wrote that 1 + 2 + 3 + 4 + … = −1/12. The sum itself runs off to infinity, but fade the numbers out gently and −1/12 is exactly what is left behind.",
+  "seal": "3ef46ac8c40d6717f82a7731d7248e878d7429217a57d67cb56caeb5dfda4e80",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Rogers–Ramanujan Continued Fraction",
+  "slug": "ramanujan-continued-fraction",
+  "path": "spheres/ramanujan/ramanujan-continued-fraction.html",
+  "blurb": "A fraction inside a fraction inside a fraction, forever, at q = e^(−2π), equals √((5 + √5)/2) − (1 + √5)/2. Hardy said formulas like this 'defeated me completely'.",
+  "seal": "e6ede141d17441527e8f947caabfb535018566b16c8c65e264d43cac60579379",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Termite Partition",
+  "slug": "the-termite-partition",
+  "path": "spheres/ramanujan/the-termite-partition.html",
+  "blurb": "The fourteenth page answers the other thirteen: each re-proved, then termites gathering scattered chips into piles with no plan and no boss, termites that drop at random as the control, and a blind colony rejected.",
+  "seal": "c0c1d37c425a0a5b86025c74947f1f81279ac941f4d264faaec43aef37606058",
+  "claim": "LIT"
+ }
+]

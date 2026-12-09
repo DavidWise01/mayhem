@@ -1,0 +1,19 @@
+{
+ "FOLDER": "neutrino",
+ "ROMAN": "XXXVI",
+ "PREV": "antimatter",
+ "PREV2": "hydrogen",
+ "PREV3": "gminus2",
+ "H2": "Cellular Warfare XXXVI · The Neutrino",
+ "SUB": "{{ 6 × 1 × 6 }} + 1 critic · nothing was missing",
+ "ELI5": "The neutrino is a ghost particle: it has almost no mass, no electric charge, and it can fly through the whole Earth without touching anything. Sixty billion of them pass through your thumbnail every second. Six pages lead in: a letter about missing energy, the first catch beside a nuclear reactor, why catching one needs light-years of water, the Sun’s endless stream, a famous count that came up two-thirds short, and a tank in Japan that saw neutrinos change kind on their way through the Earth. The middle page is where the mystery was solved: counted two ways, nothing was missing. Six pages lead out: how heavy they must at least be, a supernova’s messengers, weighing one directly, the universe’s ceiling pressing down on the floor, which way up the masses go, and the big open question, whether the neutrino is its own antiparticle, marked AMBER. Then a grumpy judge checks all thirteen.",
+ "ARIA": "Cellular Warfare XXXVI: the neutrino, six in, the Sun counted twice at the centre, six out, plus a critic of all thirteen and the ledger",
+ "HEAD": "<!-- ===================================================================================================\n     v0+102 · 2026-12-09 · CELLULAR WARFARE XXXVI, THE NEUTRINO (appended; nothing above edited). From the pasted fix list, item 35.5. Form 6 | 1 | 6 + critic. Folder spheres/neutrino.\n     in: neutron endpoint 782.3 keV (two-body would be a line); inverse beta threshold 1.8061 MeV (1956); mean free path 2.18e19 cm of water, about 23 ly at 4 MeV; solar flux 6.357e10 /cm2/s; Homestake 2.56 of 7.6 SNU, 33.7%; Super-K up/down asymmetry -0.296 +- 0.048 +- 0.01, 6.04 sigma;\n     centre: SNO 2002 CC 1.76, NC 5.09, model 5.05 (x1e6 /cm2/s): NC/model 1.008, CC/NC 0.346;\n     out: floors 0.0587 eV (normal) / 0.1007 eV (inverted); SN 1987A m < ~20 eV (10.6 s per 20 eV at 10 MeV); KATRIN 2025 m < 0.45 eV; DESI DR2 sum < 0.0642 eV (95%), 0.0055 above the floor; JUNO 59 days, ordering open; KamLAND-Zen T1/2 > 3.8e26 yr, m_bb < 28-122 meV (AMBER: Dirac or Majorana);\n     Fix 35.1: reference gate runs every drawing 3 frames on a stub canvas before any write. Fix 35.2: --prev is required and the hub test asserts the section before the new one. Fix 35.3: add_KEY.py rendered from add_template.txt by make_add.py. Fix 35.4: snap.py captures at a fixed seeded frame.\n     =================================================================================================== -->\n",
+ "LLMS": "\\n## 2026-12-09 · Cellular Warfare XXXVI: the neutrino, form 6 | 1 | 6 + critic (nothing was missing)\\n- in: Pauli’s missing energy, the reactor catch, light-years of water, the Sun’s flux, Homestake’s third, Super-K’s up and down; centre: SNO counted twice; out: the mass floors, SN 1987A, KATRIN, the cosmological ceiling, the ordering, Dirac or Majorana (AMBER).\\n- 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, the cumulative ledger; every probe reads a declared measurement.\\n",
+ "DATEU": "2026_12_09",
+ "BG": "#eef4f8",
+ "LINE": "#2a5a7a",
+ "INK": "#040a10",
+ "GLOW": "rgba(143,216,255,.18)",
+ "SHADOW": "rgba(42,90,122,.35)"
+}

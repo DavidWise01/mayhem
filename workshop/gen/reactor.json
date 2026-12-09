@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Barely More Than One",
+  "slug": "eta-natural-uranium",
+  "path": "spheres/reactor/eta-natural-uranium.html",
+  "blurb": "Each uranium-235 fission frees 2.43 neutrons, but in natural uranium (0.72% U-235) the 99.28% that is uranium-238 also swallows them; per thermal neutron absorbed in the fuel, η = 2.43 × 585 / (681 + 2.68 × 137.9) = 1.353 new neutrons: barely more than 1, so almost nothing may be wasted.",
+  "seal": "4301b3e44d3689131c213705959c673f3e4661cb505855753c4ce1d4b9806356",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "A Hundred Bounces Off Carbon",
+  "slug": "moderator-collisions",
+  "path": "spheres/reactor/moderator-collisions.html",
+  "blurb": "Fission neutrons are born at about 2 MeV but U-235 catches them best at 0.025 eV; each collision cuts the energy by a fixed average log step ξ = 0.1578 in carbon, so ln(2 MeV / 0.025 eV) = 18.20 needs 115.3 bounces off carbon, against 18.2 off hydrogen, which is the neutron's own mass.",
+  "seal": "9578740097c107683e44876cce79d2b9ae72523c563d859ac458d03fe91cdb55",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Water, Graphite or Heavy Water",
+  "slug": "moderating-ratio",
+  "path": "spheres/reactor/moderating-ratio.html",
+  "blurb": "A moderator must slow neutrons without eating them: slowing power over absorption, ξσs/σa, is 68.7 for light water, 212 for graphite (0.1578 × 4.7 / 0.0035) and 4158 for heavy water; hydrogen slows best but steals neutrons, so with only 1.353 to spare, natural uranium runs on graphite or heavy water, never on plain water.",
+  "seal": "1a1ca4207a7f0297359e453907f48dcf731f60f3c60619bd7603bdb4a24d66ed",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Why Fuel Is Enriched",
+  "slug": "enrichment-eta",
+  "path": "spheres/reactor/enrichment-eta.html",
+  "blurb": "Raising uranium-235 from 0.72% to 3.5% lifts η from 1.353 to 1.883: enough spare neutrons to pay for light water's appetite, which is why most of the world's reactors burn enriched fuel in ordinary water.",
+  "seal": "1dbf59431deb36846feae5681a407dc311640fc6bfe234ff6c7028848b5fd4e3",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "A Reaction Too Fast to Touch",
+  "slug": "prompt-period",
+  "path": "spheres/reactor/prompt-period.html",
+  "blurb": "A neutron in a water reactor lives about 10⁻⁴ s from birth to absorption; if every neutron came at once, an excess of only 0.001 per generation gives a period L/ρ = 0.100 s: the power would multiply 22026 times in 1 second, far faster than any rod can move.",
+  "seal": "2b3208955a1d202b1e7fa9c419a73abe11fad3ff84c3cc6307a476c39bf13cb1",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "The Neutrons That Come Late",
+  "slug": "delayed-neutron-groups",
+  "path": "spheres/reactor/delayed-neutron-groups.html",
+  "blurb": "But 0.0065 of fission neutrons (0.65%) are not prompt: they come out of fission fragments that decay first, in 6 groups with decay constants 0.0124 to 3.01 per second and relative yields 0.033, 0.219, 0.196, 0.395, 0.115, 0.042; one neutron in 154 is late; weighted together they arrive 13.03 s late on average (Roberts, Meyer and Wang, 1939).",
+  "seal": "9d23becfffc11e59238e3a3f76cfb5bf9dab12e586cb9a2414b17882ebef7018",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: How a Reactor Is Steered",
+  "slug": "inhour-equation",
+  "path": "spheres/reactor/inhour-equation.html",
+  "blurb": "The inhour equation ρ = ωL + Σ βᵢω/(ω + λᵢ), solved for the same ρ = 0.001 with all 6 delayed groups, gives a period of 55.0 s, not 0.1: 550 times slower, doubling every 38 s; the 0.65% of late neutrons hold the whole reaction back to their pace, which is what lets people and control rods steer it (Fermi, 1942).",
+  "seal": "f96b91235c9d992782a5dce76b109e093b996a0b3b9ac70d8a2e038a315d8806",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "A Tonne Against Four Million",
+  "slug": "fuel-for-a-year",
+  "path": "spheres/reactor/fuel-for-a-year.html",
+  "blurb": "A 3 GW thermal reactor (about 1 GW of electricity at 33%) at 200 MeV a fission splits 1153 kg of uranium a year, against 3.94 million tonnes of coal at 24 MJ/kg; fuel taken out at 45 GWd per tonne has had only 4.73% of its heavy atoms split.",
+  "seal": "d960e042133b7a93bb6457a01d320f7eeec4aa9a541e33334b0de9a6b1aba73c",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "The Heat That Won’t Switch Off",
+  "slug": "decay-heat-after-shutdown",
+  "path": "spheres/reactor/decay-heat-after-shutdown.html",
+  "blurb": "Stopping the chain reaction does not stop the fission fragments decaying; after a year at power, the Way–Wigner rule P/P₀ = 0.0622[t^−0.2 − (t+T)^−0.2] gives 6.02% of full power one second after shutdown and 1.01% after an hour: 30.4 MW still pouring out of a 3000 MW core, which must be cooled (Fukushima Daiichi, 2011).",
+  "seal": "482b2729370e7f8bf9bbf35017f91a146727af79302d41001195134dc2a59d1f",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "The Poison That Grows After Shutdown",
+  "slug": "xenon-pit",
+  "path": "spheres/reactor/xenon-pit.html",
+  "blurb": "Iodine-135 (half-life 6.57 h) made in fission decays into xenon-135 (9.14 h), the strongest neutron absorber known; after a shutdown nothing burns the xenon away, so it piles up and peaks at t = ln(λ_I/λ_X)/(λ_I − λ_X) = 11.13 h, often leaving too little reactivity to restart: the xenon pit.",
+  "seal": "4311d458ea6961086118648127e37f98a9d39372db1cee2d3fc763ee1857aeec",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "When the Brake Comes Off",
+  "slug": "past-one-dollar",
+  "path": "spheres/reactor/past-one-dollar.html",
+  "blurb": "Reactivity measured in units of β is in dollars; past 1 dollar the prompt neutrons alone keep the chain going and the delay no longer brakes it; at 1.5 dollars in a graphite core with 10⁻³ s neutron lifetime, the period is 0.308 s and power multiplies 17154 times in 3 s, the shape of the Chernobyl excursion of 1986 (AMBER: the reactivity inserted there is reconstructed, not measured).",
+  "seal": "4b82633bdf46738d8a7be482bafebcb2d6d4f5492ed33de7a7f627d9749c4370",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Faster Than Light, in Water",
+  "slug": "cherenkov-glow",
+  "path": "spheres/reactor/cherenkov-glow.html",
+  "blurb": "An electron faster than light travels in water, c/n with n = 1.33, throws off a shock-wave of light, as a jet does with sound; that needs v > 0.752c, a kinetic energy above 264 keV, which fission-product beta electrons easily have: the blue glow of a pool reactor (Cherenkov, 1934).",
+  "seal": "cb8a91bd7a7b27908d65bee3edf3dac3133f96013096492a950692c8982afd37",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Ghost Source",
+  "slug": "reactor-antineutrinos",
+  "path": "spheres/reactor/reactor-antineutrinos.html",
+  "blurb": "Each fission's neutron-rich fragments beta-decay about 6 times, each sending out an antineutrino; a 3 GW core does 9.36e+19 fissions a second, so it shines 5.62e+20 antineutrinos a second through its walls and the planet: the source Cowan and Reines used to catch the neutrino in 1956.",
+  "seal": "96852a1fcec640021003f73de8f5d5fb5d53fc67bd451c6fae1d92f272f83173",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-the-reactor",
+  "path": "spheres/reactor/critic-of-the-reactor.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 12 LIT, 1 AMBER, 0 DEAD; strongest: the inhour equation; weakest: the excursion past one dollar, resting on a reconstructed reactivity; of five claims it accepts 2 and rejects 3: \"shutting down makes it cold\" (decay heat is 6.0% a second later), \"fission neutrons are born slow\" (2 MeV is 8e+7 times thermal), and \"below one dollar it runs away in a blink\" (at 0.005, just under β, the period is still 1.3 s); then a blind colony is rejected, and the ledger of every shelf runs below.",
+  "seal": "337537b8923d6ef3a8590661008151224de173c95af3525dbf74d799821a842d",
+  "claim": "LIT"
+ }
+]

@@ -1,0 +1,1 @@
+{"slug": "elves-ring", "seal": "c6e93ea35f74c5f29f4a678d385b5e92051639debe4d6543e3998fc4f0a244d2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

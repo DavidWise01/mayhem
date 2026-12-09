@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Hilbert's Curve Keeps Neighbours",
+  "slug": "hilbert-locality",
+  "path": "spheres/hilbert/hilbert-locality.html",
+  "blurb": "Hilbert's curve threads through every cell of a grid, one step at a time, and stays local: any 256 consecutive steps fit in a patch 21 cells across, where a back-and-forth snake spreads the whole width.",
+  "seal": "4b55dfb5eb84f38f3bbaef5bfd772884ffeb87fd9a80d2882e291e5fb9a55483",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "The Hilbert Matrix",
+  "slug": "hilbert-matrix",
+  "path": "spheres/hilbert/hilbert-matrix.html",
+  "blurb": "The table of fractions 1/(i + j − 1) looks gentle, but it is nearly impossible to invert by computer. Its exact inverse has only whole numbers, as large as 4.2 billion for the 8 × 8 case.",
+  "seal": "f81d4ee6c3cbad8df5b945155fec7724ddbc074ed9a936448f039f33528c388d",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Hilbert Space and Legendre",
+  "slug": "hilbert-legendre",
+  "path": "spheres/hilbert/hilbert-legendre.html",
+  "blurb": "Treat functions as arrows in an infinite-dimensional space and straighten 1, x, x², … to be mutually perpendicular: out come Legendre's polynomials, and any function is a sum of them.",
+  "seal": "abe653823afd345bfd2692991bb9d818433329bb8156003616b53f0732e6d68d",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "The Hilbert Transform",
+  "slug": "hilbert-transform",
+  "path": "spheres/hilbert/hilbert-transform.html",
+  "blurb": "Shift every frequency in a signal by a quarter turn: cosines become sines. Pair a signal with its Hilbert transform and it becomes a spiral whose radius is the envelope.",
+  "seal": "ca4f0471a4b2fe33602f260ceb90896ac8c5b45657aa153b37af339c6f0e1fd9",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Hilbert's Tenth Problem",
+  "slug": "hilbert-tenth",
+  "path": "spheres/hilbert/hilbert-tenth.html",
+  "blurb": "Is there a method to decide whether any whole-number equation has a solution? No, proved Matiyasevich in 1970, and a key step was that x² − xy − y² = ±1 is solved exactly by neighbouring Fibonacci numbers.",
+  "seal": "a3766cc4525c311fb3038d2bf3227b4cfbbeed9c859593a86d12b86e6505cfca",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Hilbert's Third Problem",
+  "slug": "hilbert-third-dehn",
+  "path": "spheres/hilbert/hilbert-third-dehn.html",
+  "blurb": "A cube and a regular tetrahedron of equal volume cannot be cut into matching pieces. Dehn's invariant tells them apart: the cube's right angles are a rational part of π, the tetrahedron's arccos(1/3) is not.",
+  "seal": "7cecdb3570dd76f1318ce85a19f23b47144c7da135aacb6b53b596aca8102cc6",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Hilbert–Pólya Idea",
+  "slug": "hilbert-polya",
+  "path": "spheres/hilbert/hilbert-polya.html",
+  "blurb": "The zeros of Riemann's zeta function repel each other like the energy levels of a quantum system. Hilbert and Pólya guessed they are the eigenvalues of some self-adjoint operator; the page finds 202 of them and measures the repulsion.",
+  "seal": "9ce6cf2e51436937cdda6d64558ac95118233644ee0f1a0108bf7f17110301ab",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Hilbert's Eighteenth Problem",
+  "slug": "hilbert-eighteenth",
+  "path": "spheres/hilbert/hilbert-eighteenth.html",
+  "blurb": "How tightly can equal balls be packed? The greengrocer's stack fills π/√18 = 74.05% of space, each ball touching twelve; Kepler guessed it in 1611 and Hales proved it in 1998.",
+  "seal": "447aba586e10ddd64f4f0d3f57d0f986b72c9e2b1674074c30ba2385df8dc3c7",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Hilbert's Seventh Problem",
+  "slug": "hilbert-seventh",
+  "path": "spheres/hilbert/hilbert-seventh.html",
+  "blurb": "Is 2^√2 transcendental, a root of no whole-number polynomial? Hilbert thought it harder than the Riemann hypothesis; Gelfond and Schneider proved it in 1934. No small polynomial even comes close.",
+  "seal": "9765cdb73e4be9567c1bb1a448a3fd0eba51e0c7f1107c9b0b0340f81c2ebbb2",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Hilbert's First Problem",
+  "slug": "hilbert-first-diagonal",
+  "path": "spheres/hilbert/hilbert-first-diagonal.html",
+  "blurb": "Hilbert's first problem was Cantor's continuum hypothesis. Behind it lies the diagonal argument: from any list of endless binary strings, build one that is on no line of the list.",
+  "seal": "04afe8ee3baa074e3fed802041435fb6ad5b1b774a4b1d926fd67e25df47976d",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "The Entscheidungsproblem",
+  "slug": "hilbert-entscheidung",
+  "path": "spheres/hilbert/hilbert-entscheidung.html",
+  "blurb": "Hilbert hoped a machine could decide every mathematical statement. Turing proved none can, and the busy beaver shows why: of all 20,736 two-state machines, the champion writes 4 ones in 6 steps, but the champions soon outgrow any proof.",
+  "seal": "baacb4529d0ccb93e83b951fbdcffce483b9189768dd440b44fba258a8323e32",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Hilbert's Inequality",
+  "slug": "hilbert-inequality",
+  "path": "spheres/hilbert/hilbert-inequality.html",
+  "blurb": "For any list of numbers, the double sum Σ aₘaₙ/(m + n) never exceeds π times Σ aₙ², and π cannot be lowered. The page measures the stretch of the matrix 1/(m + n) climbing toward π.",
+  "seal": "6baba49757657e325512ba414b9973242c98a6a24678da7bec47dd1b9b9508bb",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Hilbert Cube",
+  "slug": "hilbert-cube",
+  "path": "spheres/hilbert/hilbert-cube.html",
+  "blurb": "A box with infinitely many sides, of lengths 1, ½, ⅓, ¼ …: it has infinitely many directions, yet its longest diagonal is only π/√6 ≈ 1.28, and it is compact.",
+  "seal": "2a060caf9a5e6b1afbbd01ee35c0c501d502d8f4700361e81412faef0c17c766",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Entscheidung Swarm",
+  "slug": "the-entscheidung-swarm",
+  "path": "spheres/hilbert/the-entscheidung-swarm.html",
+  "blurb": "The fourteenth page answers the other thirteen: each re-proved, then a colony of ants choosing between a short and a long bridge with no ant measuring either, settling on the short one by scent alone, and a blind colony rejected.",
+  "seal": "5056736e51253c1716ce5831f71164f561c87e8fcf776e5ec772caa7e8bbb85d",
+  "claim": "LIT"
+ }
+]

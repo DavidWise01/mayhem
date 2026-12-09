@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zero Ohms. Not Approximately. Zero.</title>
+<style>
+body{margin:0;background:#d9d2c0;display:flex;justify-content:center;padding:30px 12px;font-family:Georgia,"Times New Roman",serif;color:#1a1a1a}
+.ad{max-width:760px;background:#f4eedd;padding:40px 46px 30px;box-shadow:0 0 0 1px #1a1a1a,0 18px 50px rgba(0,0,0,.35)}
+.kicker{font:700 12px/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#2a5a7a;text-align:center}
+h1{font:900 64px/0.95 "Bodoni 72",Didot,Georgia,serif;margin:14px 0 6px;text-align:center;letter-spacing:-.02em}
+h1 em{font-style:italic;color:#2a5a7a}
+canvas{display:block;width:100%;height:330px;margin:20px 0;background:#06101a}
+.cols{columns:2;column-gap:30px;font-size:15px;line-height:1.6;text-align:justify}
+.cols p{margin:0 0 12px}
+.cols p:first-child::first-letter{float:left;font:900 54px/0.8 "Bodoni 72",Didot,Georgia,serif;padding:6px 6px 0 0;color:#2a5a7a}
+.eli5{border:2px solid #1a1a1a;padding:12px 16px;margin:18px 0;background:#fffaf0;font-size:16px;line-height:1.55}
+.eli5 b{font:700 12px "Helvetica Neue",Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#2a5a7a;display:block;margin-bottom:4px}
+.foot{display:flex;justify-content:space-between;align-items:end;border-top:2px solid #1a1a1a;margin-top:18px;padding-top:12px;font:700 11px "Helvetica Neue",Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.stamp{border:3px solid #2a7a3a;color:#2a7a3a;padding:4px 10px;transform:rotate(-4deg)}
+.stamp.a{border-color:#b07a1a;color:#b07a1a;margin-left:8px}
+.orn{font:italic 11px Georgia,serif;color:#777;text-align:center;margin-top:10px}
+</style></head><body><div class="ad">
+<div class="kicker">Cellular Warfare · Shelf Twenty-Nine</div>
+<h1>Zero Ohms.<br><em>Not approximately.</em> Zero.</h1>
+<canvas id="c"></canvas>
+<div class="cols">
+<p>Your copper wire is a tired old horse. Every metre of it turns a little of your electricity into heat. Cool the right metal below its critical temperature and that tax drops to nothing, and the metal goes one better: it shoves the magnetic field out of itself, 16.80 nanometres and done.</p>
+<p>Our men did the arithmetic. Electrons travel in pairs, and the price of breaking up a pair is 1.406 milli-electronvolts in niobium. Every ordinary superconductor comes out at the same 3.53. Flux arrives in steps of h/2e, and the 2 is the pair, measured in 1961.</p>
+<p>The centrepiece: give a junction a voltage and it hums at 483,597.848 gigahertz per volt, exactly, by definition. Put 69,085 junctions in a row and they hand you ten volts you can trust. Every serious volt on Earth is now a frequency.</p>
+<p>And because we are honest men, page thirteen is stamped AMBER. Room temperature at ordinary pressure? Claimed in 2020, retracted in 2022. LK-99 in 2023 didn’t replicate. The confirmed record is still 160.15 kelvin short. We'll tell you when it isn't.</p>
+</div>
+<div class="eli5"><b>Like you’re five</b>Some metals, when they get super-duper cold, let electricity slide through with no slowing down at all, and they push magnets away so hard that a magnet can float above them. This advert is for a shelf of fourteen pages about that: why it happens (electrons hold hands in pairs), how doctors use it to see inside you, and why nobody has made it work at room temperature yet.</div>
+<div class="foot"><span>Mayhem · Keeper Eris · 1188 re-proved · 1187 faults · 0 unresolved</span><span><span class="stamp">12 LIT</span><span class="stamp a">1 AMBER</span></span></div>
+<div class="orn">ornament: the floating magnet is drawn fresh each load, its wobble seeded at runtime</div>
+</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d');let W,H;function rs(){W=c.width=c.clientWidth*devicePixelRatio;H=c.height=c.clientHeight*devicePixelRatio;}rs();addEventListener('resize',rs);
+const seed=Math.random()*6.28, frost=[...Array(80)].map(()=>[Math.random(),Math.random()*.15,Math.random()*2]);
+function f(t){g.fillStyle='#06101a';g.fillRect(0,0,W,H);const cx=W/2,dy=H*.62;
+ g.fillStyle='#c8f0ff';g.beginPath();g.ellipse(cx,dy,W*.3,H*.07,0,0,6.283);g.fill();
+ frost.forEach(([x,y,p])=>{g.fillStyle='rgba(255,255,255,'+(.3+.3*Math.sin(t*2+p*3))+')';g.fillRect(cx-W*.28+x*W*.56,dy-H*.03-y*H,2*devicePixelRatio,2*devicePixelRatio);});
+ const my=H*.32+Math.sin(t*1.5+seed)*H*.02, mx=cx+Math.sin(t*.7+seed)*W*.01;
+ g.strokeStyle='rgba(168,138,255,.5)';g.lineWidth=1.5*devicePixelRatio;for(let k=-4;k<=4;k++){g.beginPath();g.moveTo(mx+k*W*.02,my+H*.05);g.quadraticCurveTo(mx+k*W*.05,(my+dy)/2,mx+k*W*.06,dy-H*.04);g.stroke();}
+ g.shadowColor='#a88aff';g.shadowBlur=30;g.fillStyle='#a88aff';g.fillRect(mx-W*.07,my-H*.05,W*.14,H*.1);g.shadowBlur=0;
+ g.fillStyle='#f4eedd';g.font=(14*devicePixelRatio)+'px Georgia';g.textAlign='center';g.fillText('0.5 T holds 10.14 tonnes per square metre',cx,H*.92);
+ requestAnimationFrame(()=>f(t+.016));}f(0);
+</script></body></html>

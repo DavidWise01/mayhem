@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Every Nucleus Is Equally Dense",
+  "slug": "nuclear-density",
+  "path": "spheres/nuclear/nuclear-density.html",
+  "blurb": "Nuclei grow as R = 1.2 A^⅓ fm, so every nucleus, oxygen, iron or lead, has the same density: 0.1382 nucleons per cubic fermi, 2.31e+17 kg/m³, 2.3e+14 times water: nucleons pack like marbles, not like a gas that squeezes.",
+  "seal": "a20aa3f0181c9c7da469330c1d43fd8822529d66bd506f6877907011f92724e9",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "A Nucleus in Five Terms",
+  "slug": "binding-formula",
+  "path": "spheres/nuclear/binding-formula.html",
+  "blurb": "Five terms build a nucleus's binding energy, volume minus surface minus electric repulsion minus neutron–proton imbalance plus pairing (Weizsäcker, 1935; coefficients 15.75, 17.8, 0.711, 23.7, 11.18 MeV): for iron-56 they give 8.846 MeV per nucleon against the measured 8.790 (0.6%).",
+  "seal": "bf3b45fab58d60c0356d8f7626f41c67109c099a8ea67ab727cbc677c718f610",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Why Iron Is at the Top",
+  "slug": "binding-peak-search",
+  "path": "spheres/nuclear/binding-peak-search.html",
+  "blurb": "Search every nucleus for the most tightly bound: the formula peaks at A = 58, Z = 26 (iron), 8.865 MeV per nucleon; the measured champion is nickel-62, beside it: the iron group is where nuclear burning ends.",
+  "seal": "4c6c96668ad4d26355998f530d2e177c6bbce17b60967cb8b439aa1b59245a87",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "The Wall the Sun Climbs Through",
+  "slug": "coulomb-wall",
+  "path": "spheres/nuclear/coulomb-wall.html",
+  "blurb": "Two protons must come within about 2 fm to fuse, against an electric wall of e²/(4πε₀r) = 0.720 MeV; in the Sun's 1.57×10⁷ K core a typical proton has kT = 1.35 keV, 532 times too little: classically the Sun cannot burn; it burns by tunnelling (shelf XIII, page 11; Gamow, 1928).",
+  "seal": "03b000fb81e465b2837d28d626f2cfa430df583c4f5b6381c6ca41cb82897f2b",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "The Valley Where Nuclei Live",
+  "slug": "stability-valley-floor",
+  "path": "spheres/nuclear/stability-valley-floor.html",
+  "blurb": "For each mass the most stable charge is Z = A/(2 + 0.0154A^⅔): light nuclei want equal protons and neutrons, heavy ones need extra neutrons to dilute the electric repulsion; for A = 208 it gives Z = 81.87, and lead-208 has 82.",
+  "seal": "1ff102d2fbd379a5b7930701c84a67cc1692045f97deb384ff2776b3fb4ba7ce",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Where the Simple Model Breaks",
+  "slug": "magic-numbers",
+  "path": "spheres/nuclear/magic-numbers.html",
+  "blurb": "Fill nucleons into the shells of a 3D oscillator and the shells close at 2, 8, 20, 40, 70, 112; nature's extra-stable nuclei close at 2, 8, 20, 28, 50, 82, 126: the first three agree and then the simple model fails; adding a strong spin–orbit force bends the shells into the real numbers (Mayer and Jensen, 1949).",
+  "seal": "b5ce602bacb3633a2551b48a519a2dbe1fd9a2f4f44ec669cc36f595f3470ae2",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: Two Roads to Iron",
+  "slug": "curve-of-binding",
+  "path": "spheres/nuclear/curve-of-binding.html",
+  "blurb": "The curve of binding energy rises steeply to the iron group and falls slowly after it; split uranium-236 (7.641 MeV per nucleon) into two palladium-118 halves (8.436) and the climb up the curve releases 187.7 MeV per split, 9.4e+7 times a typical 2 eV chemical bond; on the light side, fusing up the steep slope pays even more per nucleon: both roads lead to iron.",
+  "seal": "35858f782c374c08be2ea6c9780c277ce6ad5e6456ed4115b6ce47571f733e35",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "A Kilogram, Fully Split",
+  "slug": "kilogram-of-uranium",
+  "path": "spheres/nuclear/kilogram-of-uranium.html",
+  "blurb": "At about 200 MeV per fission, one kilogram of uranium-235 fully split releases 8.21e+13 J, 19.6 kilotons of TNT, the same as 2488 tonnes of coal.",
+  "seal": "ab0b36e8d5a4bdcf72540e9938fc87c09dc627779f2476086e52e7c76853b256",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "The Fusion Reactors Chase",
+  "slug": "deuterium-tritium",
+  "path": "spheres/nuclear/deuterium-tritium.html",
+  "blurb": "Deuterium plus tritium make helium-4 plus a neutron; the masses before and after differ by 0.018883 u, which by E = mc² is 17.589 MeV per reaction, 3.52 MeV per nucleon, 4.2 times what fission gives per nucleon (about 200 MeV over 236): the reaction fusion reactors aim for.",
+  "seal": "cc404c6845bb16a33f6928ae9550cc8c4d5bd197605eeee4d6e79c5d0bdcf9f6",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Four Million Tonnes a Second",
+  "slug": "sun-mass-loss",
+  "path": "spheres/nuclear/sun-mass-loss.html",
+  "blurb": "Four hydrogen atoms weigh 0.0287 u, 0.71%, more than one helium atom; turning them into helium releases 26.73 MeV; to shine at 3.828×10²⁶ W the Sun turns 4.26 million tonnes of mass into light every second, burning 598 million tonnes of hydrogen.",
+  "seal": "8e13af352d218be2da44285b63c0b14e9cceac44b63d01f520cf98ecfb4fb476",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "A Clock Inside Every Living Thing",
+  "slug": "carbon-clock",
+  "path": "spheres/nuclear/carbon-clock.html",
+  "blurb": "Carbon-14, made by cosmic rays and breathed in by everything alive, decays with a half-life of 5730 years; after 10000 years a bone keeps (½)^(10000/5730) = 29.8% of its living level: nuclear decay as a clock (Libby, 1949).",
+  "seal": "28083f80ceecc48d2379d99f50f882118bd9d66295478a01c86451c1eda10eb7",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "The Reactor Nature Built",
+  "slug": "natural-reactor-gabon",
+  "path": "spheres/nuclear/natural-reactor-gabon.html",
+  "blurb": "Uranium-235 (half-life 7.04×10⁸ years) decays faster than uranium-238 (4.468×10⁹), so going back 2×10⁹ years natural uranium was 3.67% U-235 instead of today's 0.72%, about the 3% of reactor fuel; at Oklo in Gabon, groundwater made it a natural nuclear reactor that ran for hundreds of thousands of years (found 1972).",
+  "seal": "501818b6802c2e3f995fb851255e439c5860eca9eca3c8b9520b0fa47efa44eb",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The End of the Periodic Table",
+  "slug": "fission-limit",
+  "path": "spheres/nuclear/fission-limit.html",
+  "blurb": "A nucleus falls apart on its own once electric repulsion beats surface tension, Z²/A > 2a_S/a_C = 50.1; with A ≈ 2.5Z that is Z ≈ 125: the liquid-drop limit of the periodic table; the heaviest made, oganesson (118), lives only because shell effects add stability the drop cannot see (AMBER: a liquid-drop estimate).",
+  "seal": "b72fb572bb5b12a24f3bcb3888ef24938512007338d0a141e669c0a4b1ab9a46",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-the-nucleus",
+  "path": "spheres/nuclear/critic-of-the-nucleus.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 12 LIT, 1 AMBER, 0 DEAD; strongest: the centre and the peak, found by search; weakest: the fission limit, a liquid-drop estimate; of five claims it accepts 2 and rejects 3: \"fusing iron releases energy\" (fusing two iron-56 into tellurium-112 lowers the binding per nucleon: it costs energy, which is why stars that make iron collapse), \"bigger nuclei are denser\" (page 1: all the same), and \"gravity holds the nucleus\" (its pull between two protons 1 fm apart is 1e-37 of a nucleon's binding); then a blind colony is rejected, and the ledger of every shelf runs below.",
+  "seal": "1f18e7afc72daf978f995444f4e5a603e82699517441ab5921713316a222c67c",
+  "claim": "LIT"
+ }
+]

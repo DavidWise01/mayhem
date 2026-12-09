@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "A Black Hole Has a Temperature",
+  "slug": "hawking-temperature",
+  "path": "spheres/hawking/hawking-temperature.html",
+  "blurb": "A black hole glows like a hot body at T = ħc³/(8πGMk) (Hawking, 1974): a solar mass sits at 6.169×10⁻⁸ K, sixty billionths of a degree above absolute zero, 44 million times colder than the sky's leftover Big Bang glow.",
+  "seal": "f267fda39cff73234eb4a3dd6f4373531f5dc195653ef03bdd3b709a9db020ce",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "The Pull at the Edge",
+  "slug": "surface-gravity",
+  "path": "spheres/hawking/surface-gravity.html",
+  "blurb": "The pull at the horizon as seen from far away, the surface gravity κ = c⁴/(4GM), is 1.521×10¹³ m/s² for a solar mass, 1.55 trillion g; it falls as 1/M, so the biggest holes have the gentlest edges.",
+  "seal": "46075242748030abbf1a15b11fb4bce15efe74a793c5429f5b521eb8e2419055",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Acceleration Makes Empty Space Warm",
+  "slug": "unruh-warmth",
+  "path": "spheres/hawking/unruh-warmth.html",
+  "blurb": "Anything accelerating at a sees empty space as warm, T = ħa/(2πck) (Unruh, 1976): standing on Earth that is 3.977×10⁻²⁰ K. Put a = κ, the surface gravity of page 2, and you get exactly the Hawking temperature (ratio 1.000000000000): the glow is what the horizon's acceleration does to the vacuum.",
+  "seal": "47537436249822b618bbf48e37b05973df62b8c0dfb2aafcb0d9c11e5e2ea399",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "The Hotter It Gets, the Faster It Goes",
+  "slug": "negative-heat",
+  "path": "spheres/hawking/negative-heat.html",
+  "blurb": "E = Mc² and T ∝ 1/M give a heat capacity C = dE/dT = −8πGkM²/(ħc) = −2.90×10⁵⁴ J/K for a solar mass: negative, so losing energy makes it hotter (lose 0.1% of the mass, gain 6.17×10⁻¹¹ K), and it runs away; no ordinary object does this.",
+  "seal": "fb1f183126d6671b88f95ad9d5784ff21de5f100ac302b2d17cfd8fc71dba39d",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Every Real Black Hole Is Still Growing",
+  "slug": "cmb-balance",
+  "path": "spheres/hawking/cmb-balance.html",
+  "blurb": "A hole at the temperature of today's sky, 2.7255 K, weighs 4.502×10²² kg, 0.61 Moons: anything heavier is colder than its surroundings and still grows by drinking the Big Bang glow; every black hole ever seen is far heavier, so none is shrinking today.",
+  "seal": "3753165f200723dcbe41f23138de3241b8ed4e1ad83796753eb7845ffd138403",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "White-Hot and Almost Dark",
+  "slug": "sun-hot-hole",
+  "path": "spheres/hawking/sun-hot-hole.html",
+  "blurb": "A hole as hot as the Sun's surface (5772 K) would weigh 2.126×10¹⁹ kg, an asteroid, be 31.6 nm across, and glow with 0.79 microwatts: white-hot and almost perfectly dark, because a surface that small gives off almost nothing.",
+  "seal": "aa6145747dee6622200765bd15fd064364a417daa990aeece69d63df3f48c3b2",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: The Formula With All Four Constants",
+  "slug": "t-times-m",
+  "path": "spheres/hawking/t-times-m.html",
+  "blurb": "Multiply any black hole's temperature by its mass and you get the same number, T·M = ħc³/(8πGk) = 1.2269×10²³ K·kg (checked from 1 tonne to 10⁴⁰ kg). It is the one formula that needs all four constants at once, ħ quantum, c relativity, G gravity, k heat; in Planck units it is exactly 1/(8π).",
+  "seal": "41fa2665761d8a634b019cf2e248b257808dd7c02779eef130cef7b580506044",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "How Many Pieces of Light",
+  "slug": "photon-count",
+  "path": "spheres/hawking/photon-count.html",
+  "blurb": "Each photon carries on average 2.70 kT, so a hole that glows all its mass away sends about N = S/(2.70 k) photons: 10^76.59 for a solar mass, the same order as its entropy, one photon for every 2.7 units (AMBER: photons only, ideal black body).",
+  "seal": "6fab4c0b20b16ff73ed3791944b355f5c3196b48d797490576335cef27c7e0c0",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Halfway Through the Secret",
+  "slug": "page-time",
+  "path": "spheres/hawking/page-time.html",
+  "blurb": "Entropy ∝ M², so half of it has left when M has fallen to M₀/√2; lifetime ∝ M³, so that happens 64.64% of the way through the life (Page, 1993): if the glow carries the information out, it must start doing so by here (AMBER: the arithmetic is exact, the information question is open).",
+  "seal": "f2340e2cadd7a211ac00e83233cc6f47fcfc1d5d43eafeeee9fc408ba4b2c61f",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Where the Glow Seems to Come From",
+  "slug": "trans-planckian",
+  "path": "spheres/hawking/trans-planckian.html",
+  "blurb": "A photon leaving the horizon is stretched by e every 4GM/c³ = 19.7 µs (for a solar mass). Traced backwards, a wave the size of the hole came from a wave smaller than a Planck length once 1.74 ms had passed (ln(r_s/l_P) = 88.1 stretchings): almost all of the glow seems to start below the Planck length (AMBER: an open puzzle, not a contradiction).",
+  "seal": "382d2ff466b46859a9b8948207d255d0ed99022e1047259a427caedf203a1b5a",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "The Last Second",
+  "slug": "last-second",
+  "path": "spheres/hawking/last-second.html",
+  "blurb": "With one second left, a hole weighs 228 tonnes and turns it all into light in that second: 2.05×10²² J, about 4.9 million megatons (AMBER: photons only; all particle kinds make the last second smaller and stranger).",
+  "seal": "bd2372c6a272adc2b6d8209d85f025c59ffb7d5da89f09c033d3c03c0b102765",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "A Black Hole Made of Water",
+  "slug": "sound-holes",
+  "path": "spheres/hawking/sound-holes.html",
+  "blurb": "A fluid flowing faster than its own sound speed traps sound the way a hole traps light; the same formula with κ replaced by the flow's speed gradient gives T = ħ(dv/dx)/(2πk): a gradient of 288 m/s per metre glows at 0.350 billionths of a kelvin (Unruh, 1981; seen in a cold-atom flow, AMBER: an analogue, not gravity).",
+  "seal": "ffd67b7c39a0557248ead03853d20adc1fafd3d9fa7026a96d151192362d9af3",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Hum of a Solar-Mass Black Hole",
+  "slug": "solar-hum",
+  "path": "spheres/hawking/solar-hum.html",
+  "blurb": "The glow of a solar-mass hole peaks at ν = 2.821 kT/h = 3627 Hz, a high note, in radio waves 82.7 km long, and its whole output is 9.00×10⁻²⁹ W: a whisper no instrument will ever catch.",
+  "seal": "33c00907e62ed313ea7b580d8d8ea11ae88b3fe8940efdd8ec1f04840d95c074",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-the-glow",
+  "path": "spheres/hawking/critic-of-the-glow.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 8 LIT, 5 AMBER, 0 DEAD. Strongest: page 3 (Hawking equals Unruh at the surface gravity, to 12 digits) and the centre (one product for every mass). Weakest: everything that follows the glow to its end. Of five claims it accepts 2 and rejects 3. Then a blind colony, and the ledger.",
+  "seal": "a779654d13cc6ea66c7a8a6c9da9bb58dc846ce2fab847516a0211ac290bd36a",
+  "claim": "LIT"
+ }
+]

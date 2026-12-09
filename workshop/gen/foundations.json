@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Light Comes in Lumps",
+  "slug": "the-quantum",
+  "path": "spheres/foundations/the-quantum.html",
+  "blurb": "Light comes in lumps of E = hν with h = 6.62607015×10⁻³⁴ J·s (exact since 2019): one photon of green light at 540 THz (555 nm, where the eye is most sensitive) carries 2.233 eV.",
+  "seal": "8e7d52b5d95e1e5589c7e9dd148e345b85d9c057016b841288eda3dba9727f0d",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "The Peak Moves With Heat",
+  "slug": "wien-peak",
+  "path": "spheres/foundations/wien-peak.html",
+  "blurb": "Maximising Planck's law numerically for the Sun's surface (5,772 K) puts the peak at 502 nm, blue-green; λ_max·T = 2.8971 mm·K, Wien's constant, recovered from Planck's formula alone.",
+  "seal": "3aa589dad91ed2b0f9b1f0a6603654765ea5e7c5e20898568661d0f333da8b63",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Twice as Hot, Sixteen Times as Bright",
+  "slug": "stefan-boltzmann",
+  "path": "spheres/foundations/stefan-boltzmann.html",
+  "blurb": "Add up the light at every wavelength (π × the integral of Planck's law) and divide by T⁴: 5.6704×10⁻⁸ W m⁻² K⁻⁴ numerically, 5.67037×10⁻⁸ from 2π⁵k⁴/(15c²h³): the Stefan–Boltzmann constant, so a body twice as hot glows 16 times brighter.",
+  "seal": "ea2b086d72ebd2180ab321e360884cc29d757792ac5dc88e324148f32b7609b9",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "The Ultraviolet Catastrophe",
+  "slug": "ultraviolet-catastrophe",
+  "path": "spheres/foundations/ultraviolet-catastrophe.html",
+  "blurb": "The classical (Rayleigh–Jeans) law, 2ckT/λ⁴, has no peak and no total: cutting the spectrum at 100 nm, then at 10 nm, multiplies the energy by 1,000 (it grows as 1/λ³ without end), so a warm oven would hold infinite energy in ultraviolet. Planck's lumps of hν starve the short waves and fix it.",
+  "seal": "f5660903862ed735943f785074e310d418dbd0fb9f0e33cb26b22af862844628",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Size, Not Brightness: The Photoelectric Threshold",
+  "slug": "photoelectric",
+  "path": "spheres/foundations/photoelectric.html",
+  "blurb": "A zinc plate holds its electrons with a work function of 4.3 eV, so only photons with hν ≥ 4.3 eV free them: wavelengths below 288.3 nm (ultraviolet). Bright red light frees none, however intense, because it is the size of each lump that counts (Einstein, 1905).",
+  "seal": "51feec83718b344bc087708e0fdfea5af79230319261e890f8c4fa4784986bba",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "h Sets the Size of Every Atom",
+  "slug": "bohr-hydrogen",
+  "path": "spheres/foundations/bohr-hydrogen.html",
+  "blurb": "Quantise the electron's orbit in units of h and hydrogen's ground state comes out at mₑe⁴/(8ε₀²h²) = 13.606 eV (Bohr, 1913; measured 13.598 eV, the 0.06% left over is the proton's own motion). Planck's constant sets the size of every atom.",
+  "seal": "92cdb57a7dd1149110d5c2ce4b4c07bf07a6d11962ca82c3f0ae064120f13944",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: Units Set by Nature Alone",
+  "slug": "planck-units",
+  "path": "spheres/foundations/planck-units.html",
+  "blurb": "Combine ħ (quantum), c (light) and G (gravity) in the only ways that give a length, a time, a mass and a temperature (Planck, 1899): l_P = 1.6163×10⁻³⁵ m, t_P = 5.391×10⁻⁴⁴ s, m_P = 2.1764×10⁻⁸ kg (a speck of dust), T_P = 1.417×10³² K.",
+  "seal": "df082fa2e3fcf3fcf2a7b1c0847829e555c2108040817c667ac1432927299521",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "A Proton Is 10^19.7 Planck Lengths",
+  "slug": "proton-and-planck",
+  "path": "spheres/foundations/proton-and-planck.html",
+  "blurb": "The proton's radius (0.8414 fm) is 10^19.72 Planck lengths: the Planck length is as much smaller than a proton as a proton is than about 1.5 million kilometres, four times the Moon's distance.",
+  "seal": "c7b9fe06dcb62a729a353203f8fc7e349fae9e34e88e431be11fbfb3b093c889",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "A Hole as Big as Its Own Wave",
+  "slug": "planck-black-hole",
+  "path": "spheres/foundations/planck-black-hole.html",
+  "blurb": "Squeeze one Planck mass into a black hole: its Schwarzschild radius 2Gm_P/c² is exactly 2 Planck lengths, while its quantum wavelength ħ/(m_P c) is exactly 1. At the Planck scale the object is as big as its own horizon, so gravity and quantum theory cannot be kept apart.",
+  "seal": "877841536e87b11f5216630325b9abc963b46751263246e0b013cc2f4115bf1f",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Fifteen Orders of Magnitude",
+  "slug": "energy-gap",
+  "path": "spheres/foundations/energy-gap.html",
+  "blurb": "The Planck energy m_Pc² = 1.2209×10¹⁹ GeV, about the energy of a car's fuel tank packed into one particle. The Large Hadron Collider's 13.6 TeV is 10^14.95 times smaller: fifteen orders of magnitude no machine will close.",
+  "seal": "dd20a4539d121c7b60bcb14bcef1ce1697a2f541dd8319c7ba0daa7fa7f700cb",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Black Holes Glow (in Theory)",
+  "slug": "hawking-glow",
+  "path": "spheres/foundations/hawking-glow.html",
+  "blurb": "A black hole glows at T = ħc³/(8πGMk) (Hawking, 1974): a solar mass at 6.17×10⁻⁸ K, far colder than the 2.7 K sky, so it grows instead of shrinking; a Planck mass at exactly T_P/8π = 5.64×10³⁰ K. All four constants of the centre in one formula.",
+  "seal": "e8fd94bebf6aa847d6295db262ba94be55e76398cee3460e314da1d01a26b83c",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "The Electron in Planck Charges: 1/137",
+  "slug": "fine-structure",
+  "path": "spheres/foundations/fine-structure.html",
+  "blurb": "The Planck charge √(4πε₀ħc) = 1.8755×10⁻¹⁸ C. The electron's charge is 0.08542 of it, and squaring gives α = 1/137.036, the fine-structure constant, the number that stopped the Dirac formula at Z = 137 on the element-119 page.",
+  "seal": "be1eb7a3f255efe2bf53c3f8d3e8416bf448c8f6476faf8169e3905591430119",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Sky Is a Perfect Planck Curve",
+  "slug": "cmb-planck-curve",
+  "path": "spheres/foundations/cmb-planck-curve.html",
+  "blurb": "The oldest light in the universe is the most perfect Planck curve ever measured: at 2.7255 K it peaks at 160.2 GHz (1.9 mm, microwaves). The same formula as page 2, written per frequency instead of per wavelength, so the peak sits at a different place.",
+  "seal": "5826d939cbe377fd49740fcfa2dd7a5891aac6b81e0d5d5013123e10c07d118a",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-planck",
+  "path": "spheres/foundations/critic-of-planck.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 10 LIT, 3 AMBER, 0 DEAD. Strongest: page 13 (a measured sky through an exact formula) and page 3. Weakest: page 11 (Hawking radiation is unobserved). Of five claims it accepts the 2 the pages prove and rejects 3, including the popular myth that the Planck length is proven to be the smallest possible length. Then a blind colony, and the ledger.",
+  "seal": "d255c681cabf978726a6f3ea1f4ff4005e39ee9299fe3b3537b209ffbe7521a0",
+  "claim": "LIT"
+ }
+]

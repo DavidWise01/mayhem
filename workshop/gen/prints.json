@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "The Four-Bar Linkage",
+  "slug": "four-bar-linkage",
+  "path": "spheres/prints/four-bar-linkage.html",
+  "blurb": "Four rigid bars and four pins: turn the short crank and the far bar rocks; a point on the middle bar draws a looping curve. Grashof's rule says which bar can turn all the way round.",
+  "seal": "48cdec3ac3090a704adab167aab789fa84105900d1a397ac42b87d4b19ff091b",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "The Involute Gears",
+  "slug": "involute-gears",
+  "path": "spheres/prints/involute-gears.html",
+  "blurb": "Every tooth flank is the curve traced by unwinding a taut string from a circle; that is why two such gears pass motion at a perfectly constant speed ratio.",
+  "seal": "7a47bb75b2cbc0c8b3fc2efdbedc4597928b00ea9d06c59a2205de123946185a",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "The Hanging Chain",
+  "slug": "hanging-chain",
+  "path": "spheres/prints/hanging-chain.html",
+  "blurb": "A chain hung from two posts takes the catenary, y = a·cosh(x/a), not the parabola it resembles: of every curve of its length it hangs lowest.",
+  "seal": "b9a623f2512e6bce41d0e9a49bb31f402150323f16ad8f5399e87f9d441e5efc",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "The Warren Truss",
+  "slug": "warren-truss",
+  "path": "spheres/prints/warren-truss.html",
+  "blurb": "A bridge of triangles: as a load rolls across, every bar takes a share in pure tension or pure compression, worked out joint by joint.",
+  "seal": "0429acae96c990e2404915c4c624a500fc7e21d2fcafd8dd6d42a694cb261727",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Euler's Column",
+  "slug": "euler-column",
+  "path": "spheres/prints/euler-column.html",
+  "blurb": "Press down on a slender column and nothing happens, until the load reaches π²EI/L²; then it bows sideways all at once. Press harder and it finds the next shape.",
+  "seal": "aaac9ff6e7f324f0ef9a1a855a86e37900683b6626e6464c236b0550b4010df6",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "The Geneva Drive",
+  "slug": "geneva-drive",
+  "path": "spheres/prints/geneva-drive.html",
+  "blurb": "A pin on a turning wheel drops into a slot and nudges a star-shaped wheel exactly one step, then locks it still. Continuous motion in, stepped motion out, as in film projectors and watches.",
+  "seal": "47863b7343b584722d391aee0095fda880644dd01476f1e289cafe8ce703eb48",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Damped Springs",
+  "slug": "damped-springs",
+  "path": "spheres/prints/damped-springs.html",
+  "blurb": "Three identical springs with different amounts of drag: lightly damped bounces and overshoots, critically damped returns fastest without overshoot, the heavy one creeps home.",
+  "seal": "f583dcf9b34032ca9ba9be76c3fe9f6aa719781a65c811408244bf3fe888ad73",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "The Joukowski Wing",
+  "slug": "joukowski-wing",
+  "path": "spheres/prints/joukowski-wing.html",
+  "blurb": "Map a circle through z + 1/z and it becomes a wing; add just enough circulation that the air leaves the sharp tail smoothly, and the lift follows: ρUΓ.",
+  "seal": "479f7ea6b5c9a3ca2f9a61a1e23d72538a14054d6e1b3f72c183de5068b991cd",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "The Tower of Hanoi",
+  "slug": "tower-of-hanoi",
+  "path": "spheres/prints/tower-of-hanoi.html",
+  "blurb": "Move a tower of discs to the last peg, one disc at a time, never a big disc on a small one: n discs need exactly 2ⁿ − 1 moves, and the recursive plan finds them.",
+  "seal": "5d58dbb91b07928a100e12d3d30717e4b61f8afbbe07a802a349c4d3063556d4",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "The Planetary Set",
+  "slug": "planetary-gears",
+  "path": "spheres/prints/planetary-gears.html",
+  "blurb": "A sun, three planets and a ring: hold the ring still, turn the arm, and the sun spins exactly three times as fast, a ratio fixed by tooth counts alone.",
+  "seal": "a187c00a685e5653f0d550da49512b106bc6606f77bce152cb05ba602ae00f17",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "The Carnot Cycle",
+  "slug": "carnot-cycle",
+  "path": "spheres/prints/carnot-cycle.html",
+  "blurb": "Two isotherms and two adiabats enclose the most work any engine can get from heat between two temperatures: efficiency 1 − T_cold/T_hot, here 40%. Drawn in pressure, volume and temperature at once.",
+  "seal": "bf1482c0b3a84da18b70dce0619ab42288b8df14927a43113655e7c4e6fb796b",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "The Spirograph",
+  "slug": "spirograph",
+  "path": "spheres/prints/spirograph.html",
+  "blurb": "A toothed wheel rolling inside a ring traces a rosette that closes only after the wheel has gone round r/gcd(R, r) times, with R/gcd(R, r) lobes.",
+  "seal": "c7bd8406ead30bc90378fcd03f2a57302e74461437c42657c2b3a4eba03cb020",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Slider-Crank",
+  "slug": "slider-crank",
+  "path": "spheres/prints/slider-crank.html",
+  "blurb": "An engine's heart: crank, rod and piston. The piston stops dead at the top and bottom, slams harder at the top than the bottom, and is fastest before the crank reaches 90°.",
+  "seal": "e3d29e2d7903a8d74767f7a26cb53309680ace6aa07b39d3f02a02c8434a2f26",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The General Arrangement",
+  "slug": "general-arrangement",
+  "path": "spheres/prints/general-arrangement.html",
+  "blurb": "Sheet 14 is the assembly drawing of the other thirteen: each part is re-inspected in turn and stamped, and a planted perpetual-motion engine must be rejected before the sheet is signed.",
+  "seal": "f089dfe141dc049d20abb2ee341a7b630e64564f975269fdf27e9a6414f866f7",
+  "claim": "LIT"
+ }
+]

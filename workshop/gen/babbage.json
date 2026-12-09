@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "The Error in the Differences",
+  "slug": "the-error-in-the-differences",
+  "path": "spheres/babbage/the-error-in-the-differences.html",
+  "blurb": "Printed tables of logarithms were full of errors, and Babbage hunted them. A single wrong digit, invisible in the table, stands out in the fourth differences as the pattern 1, −4, 6, −4, 1.",
+  "seal": "46fe6741ca7d3642656a1ac73d5bea822c9f55da8c98a097134227a6246a1c02",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Breaking the Vigenère Cipher",
+  "slug": "breaking-the-vigenere-cipher",
+  "path": "spheres/babbage/breaking-the-vigenere-cipher.html",
+  "blurb": "The Vigenère cipher, a repeating key laid over the text, was called unbreakable for three centuries. Babbage broke it around 1854 by counting letters, and never published it. The page breaks three keys from scratch.",
+  "seal": "2477340120064fb692c944520a03abb0471fa13504b4742bf64a4e0a11bec291",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "The Engine That Changes Its Law",
+  "slug": "the-engine-that-changes-its-law",
+  "path": "spheres/babbage/the-engine-that-changes-its-law.html",
+  "blurb": "In 1837 Babbage described an engine that counts 1, 2, 3 … faithfully for as long as you watch, then jumps, because its differences were set that way from the start. Seeing a law hold many times does not prove it holds next time.",
+  "seal": "2bdd22a57447e6b6a85589ebdfcfc79bff995bf0155637e1d41e53d044b11735",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "The Broad Gauge",
+  "slug": "the-broad-gauge",
+  "path": "spheres/babbage/the-broad-gauge.html",
+  "blurb": "Babbage rode a measuring car on Brunel's Great Western Railway in 1838. On a curve a car tips when the outward push overcomes its weight's lever about the outer rail; on Brunel's broad gauge that happens 22% faster than on the standard gauge.",
+  "seal": "c71c555387a24dccc31fda348c5aa66fede37fb0ea688a9a7d6ac1dbe6710c32",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "The Lighthouse Codes",
+  "slug": "the-lighthouse-codes",
+  "path": "spheres/babbage/the-lighthouse-codes.html",
+  "blurb": "Babbage proposed in 1851 that every lighthouse blink its own number so sailors could tell them apart. A sailor can't tell where a lighthouse's cycle starts, so patterns that are rotations of each other look the same: n slots give far fewer than 2ⁿ codes.",
+  "seal": "f4e8a7b1e703f5ab3e449faf9e0dc821097ca8b7be327315ac7069d9d31da7ed",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "The Tic-Tac-Toe Machine",
+  "slug": "the-tic-tac-toe-machine",
+  "path": "spheres/babbage/the-tic-tac-toe-machine.html",
+  "blurb": "In the 1840s Babbage sketched a machine to play tic-tac-toe, hoping to raise money for his engine by exhibiting it. Looking ahead through every game, there are 5,478 positions, and with best play it is always a draw.",
+  "seal": "999a90d33687167911d58b6dc8dba7fe2f0b43ba27d642ff1e8b4badf9572ee8",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Engine That Decides",
+  "slug": "the-engine-that-decides",
+  "path": "spheres/babbage/the-engine-that-decides.html",
+  "blurb": "Babbage's Analytical Engine could step its card reader backward or forward depending on a result in the mill: a conditional jump. A deck of 9 cards uses it to run Euclid's method, finding the greatest common divisor of any two numbers.",
+  "seal": "472535b8b9e9ad2fc58adf5ec5d98c2c01e0056342f94cc5e63f70f9d1f8ffe1",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "The Assurance Tables",
+  "slug": "the-assurance-tables",
+  "path": "spheres/babbage/the-assurance-tables.html",
+  "blurb": "In 1826 Babbage compared the life-assurance offices of his day by their mortality tables and premiums. With Gompertz's law of mortality, the average life is 69.3 years, the middle 71.5, and a fair premium for £1,000 bought at 30 is £11.99 a year.",
+  "seal": "db9f837d1eb0d5c45040ec3b73e645450308c6b3323ba5557b3e8b372464cf38",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Why Thirty-One Digits",
+  "slug": "why-thirty-one-digits",
+  "path": "spheres/babbage/why-thirty-one-digits.html",
+  "blurb": "Difference Engine No. 2 carried 31 digits though it printed far fewer. Nudge its 7th difference by one unit and after 1,000 values the error is C(1000, 7) = 194,280,608,456,793,000. Errors in high differences multiply like binomial coefficients.",
+  "seal": "1ef69a3f37e8af151e7811f6cab7852963107111b8198b0709708a525196b074",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "The Mill’s Table of Multiples",
+  "slug": "the-mills-table-of-multiples",
+  "path": "spheres/babbage/the-mills-table-of-multiples.html",
+  "blurb": "To multiply, the Analytical Engine's mill first built A, 2A, … 9A by eight additions, then for each digit of the multiplier added the right multiple, shifted. Two 21-digit numbers multiply in at most 29 additions, exactly.",
+  "seal": "90bfae904d1ad2eadc093795fd80ceed864180c5dedcad52ae526c2d08552437",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "The Division of Labour",
+  "slug": "the-division-of-labour",
+  "path": "spheres/babbage/the-division-of-labour.html",
+  "blurb": "Babbage's principle, from his 1832 Economy of Machinery: a job split into tasks lets each task be paid at the skill it needs, rather than the master paying himself the top rate for everything. On an illustrative six-task job the saving is 54%.",
+  "seal": "7c0c936eb86664f942b56b99f6fa61b26a9477e4ed85078cb9dd49b0f3ec6ec3",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Casting Out Elevens",
+  "slug": "casting-out-elevens",
+  "path": "spheres/babbage/casting-out-elevens.html",
+  "blurb": "Checking a sum by its remainder after dividing by 9 misses every swap of two neighbouring digits. Checking by 11 catches every one, because 10 leaves a remainder of −1 by eleven, so each place counts with alternating sign.",
+  "seal": "79819880b7350642441f3f142ee2649494e74f2dfaf92fbb47b81ad7a8a8ba30",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Witnesses",
+  "slug": "the-witnesses",
+  "path": "spheres/babbage/the-witnesses.html",
+  "blurb": "Hume argued no testimony could establish a miracle. Babbage, in 1837, answered with arithmetic: independent witnesses multiply the odds. For a one-in-a-thousand event and witnesses truthful 99% of the time, two who agree make it more likely than not.",
+  "seal": "c393d9c5788794c5e7e3d6ef833cfb51496c27c990c0f874b2fd1aebceab84d5",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "A Program Nobody Wrote, and the Ledger",
+  "slug": "a-program-nobody-wrote",
+  "path": "spheres/babbage/a-program-nobody-wrote.html",
+  "blurb": "The fourteenth plate answers the other thirteen: decks of operation cards, copied with small random changes and kept only when they do no worse, grow a deck that computes x³ + x + 1, a program nobody wrote. Blind search with the same budget mostly fails. Then a blind colony is rejected, and the ledger of every earlier batch.",
+  "seal": "d94170e65c15c47ecba106a52ac0d8bf371641a6846069c3482061cdf850b094",
+  "claim": "LIT"
+ }
+]

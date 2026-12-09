@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advertisement · Eternals II, the noble gases</title>
+<style>
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#2a5fd0,#1a3f9a 55%,#1fa39a);display:flex;align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;color:#2a1a0e}
+.ad{width:min(760px,94vw);margin:5vh 0;background:#f3dca0;background-image:repeating-linear-gradient(0deg,rgba(140,100,40,.10) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,rgba(140,100,40,.08) 0 1px,transparent 1px 8px);border:4px solid #b5321a;box-shadow:0 0 0 6px #d9a21b,0 0 0 10px #2a1a0e,0 30px 70px rgba(0,0,0,.45);padding:38px 46px 30px}
+.kick{font:700 12px Arial,Helvetica,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#b5321a;text-align:center}
+h1{font:700 clamp(30px,6vw,54px)/1.04 Georgia,serif;text-align:center;margin:.25em 0 .2em;letter-spacing:-.01em}
+h1 i{color:#b5321a}
+canvas{display:block;width:100%;aspect-ratio:2/1;margin:14px 0 8px;border:3px solid #2a1a0e;background:#e7b07c}
+.cols{columns:2;column-gap:30px;font-size:16px;line-height:1.55;text-align:justify}
+.cols p{margin:0 0 .8em}
+.cols p:first-child::first-letter{float:left;font:700 54px/0.85 Georgia,serif;color:#b5321a;padding:4px 6px 0 0}
+.eli5{margin:16px 0;padding:14px 18px;background:#fffaf0;border:3px solid #1f3fa0;font-size:17px;line-height:1.5}
+.eli5 b{color:#b5321a}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #2a1a0e;margin-top:14px;padding-top:10px;font:12px Arial,Helvetica,sans-serif}
+.brand{font:700 26px Georgia,serif;letter-spacing:.06em}
+.small{font-size:10px;color:#4a2a10;max-width:60%}
+</style></head><body>
+<div class="ad">
+<div class="kick">Advertisement · the first maths department in history</div>
+<h1>They never join anything.<br>They never change.<br><i>Well, five of them don't.</i></h1>
+<canvas id="c" width="1200" height="600" aria-label="a space-time diagram of a ring road, run on load, with phantom traffic jams drifting backward"></canvas>
+<div class="cols">
+<p>The noble gases keep to themselves. Their shells are full, their manners perfect, their company declined. Helium lifts a balloon and quietly leaves the planet. Neon lights a sign at exactly the voltage the rule predicts. Argon keeps time inside rocks for a billion years. Krypton was, for twenty-three years, the metre itself. Xenon pushes spaceships with the force of a few sheets of paper, for ever.</p>
+<p>Two of the seven are not eternal, and we say so: radon lives days, kept alive by radium; oganesson lives less than a thousandth of a second, and may not even be noble.</p>
+<p>Beside each sits the element one place before it, one electron short: hydrogen's radio whisper, fluorine's grab, chlorine's 9 : 6 : 1, bromine's red breath, iodine's two clocks, and astatine, less than a gram on all of Earth.</p>
+<p>And on page fourteen, eighty argon atoms huddle into a droplet with no one telling them to. Fifteen planted errors. Fifteen caught.</p>
+</div>
+<div class="eli5"><b>Like you're five:</b> Noble gases are the proud elements with completely full shells, so they almost never join anything. Most last forever, two don't. Next to each lives the element just before it, always trying to grab one more electron. We made a page for every one of them.</div>
+<div class="foot"><div><div class="brand">MAYHEM</div>keeper ERIS · 7 noble gases + 6 before them · 15 of 15 caught · ledger 782 / 741 / 0</div><div class="small">Illustration drawn on load: seven discharge tubes in each gas\u2019s own glow. Ornament is ornament. Ornament is ornament.</div></div>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height; const G=[['He','#ffb59a'],['Ne','#ff5a2a'],['Ar','#c58aff'],['Kr','#e8e4ff'],['Xe','#7fb6ff'],['Rn','#ff3a5a'],['Og','#b8b8c8']];
+  (function f(){ const t=performance.now()/1000; const gr=g.createRadialGradient(W/2,H*.4,10,W/2,H/2,W*.7); gr.addColorStop(0,'#6a3ab8'); gr.addColorStop(1,'#1a0a40'); g.fillStyle=gr; g.fillRect(0,0,W,H);
+    G.forEach(([s,col],i)=>{ const x=W*(.1+i*.13), y0=100, y1=H-70, fl=.7+.3*Math.sin(t*6+i*1.7)*(s==='Rn'||s==='Og'?Math.max(0,Math.sin(t*1.3+i)):1);
+      g.save(); g.globalAlpha=fl; g.shadowColor=col; g.shadowBlur=30; g.strokeStyle=col; g.lineWidth=16; g.lineCap='round'; g.beginPath(); g.moveTo(x,y0); for(let y=y0;y<=y1;y+=6) g.lineTo(x+10*Math.sin(y*.04+i),y); g.stroke(); g.shadowBlur=0; g.strokeStyle='#fff'; g.lineWidth=4; g.stroke(); g.restore();
+      g.fillStyle='#ffd8f0'; g.font='700 22px Georgia,serif'; g.textAlign='center'; g.fillText(s,x,H-34); });
+    g.textAlign='left'; g.fillStyle='rgba(26,10,64,.9)'; g.fillRect(0,0,W,64); g.font='700 30px Georgia,serif'; g.fillStyle='#ffd8f0'; g.fillText('seven noble gases, each in its own light',W*.04,44); requestAnimationFrame(f); })();
+})();
+</script>
+</body></html>
