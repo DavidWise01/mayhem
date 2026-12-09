@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Five times the Sun, one finger wide.</title>
+<style>
+body{margin:0;background:#d9d2c0;display:flex;justify-content:center;padding:30px 12px;font-family:Georgia,"Times New Roman",serif;color:#1a1a1a}
+.ad{max-width:760px;background:#f4eedd;padding:40px 46px 30px;box-shadow:0 0 0 1px #1a1a1a,0 18px 50px rgba(0,0,0,.35)}
+.kicker{font:700 12px/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#3a2a6a;text-align:center}
+h1{font:900 64px/0.95 "Bodoni 72",Didot,Georgia,serif;margin:14px 0 6px;text-align:center;letter-spacing:-.02em}
+h1 em{font-style:italic;color:#3a2a6a}
+canvas{display:block;width:100%;height:330px;margin:20px 0;background:#05030c}
+.cols{columns:2;column-gap:30px;font-size:15px;line-height:1.6;text-align:justify}
+.cols p{margin:0 0 12px}
+.cols p:first-child::first-letter{float:left;font:900 54px/0.8 "Bodoni 72",Didot,Georgia,serif;padding:6px 6px 0 0;color:#3a2a6a}
+.eli5{border:2px solid #1a1a1a;padding:12px 16px;margin:18px 0;background:#fffaf0;font-size:16px;line-height:1.55}
+.eli5 b{font:700 12px "Helvetica Neue",Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#3a2a6a;display:block;margin-bottom:4px}
+.foot{display:flex;justify-content:space-between;align-items:end;border-top:2px solid #1a1a1a;margin-top:18px;padding-top:12px;font:700 11px "Helvetica Neue",Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.stamp{border:3px solid #2a7a3a;color:#2a7a3a;padding:4px 10px;transform:rotate(-4deg)}
+.stamp.a{border-color:#b07a1a;color:#b07a1a;margin-left:8px}
+.orn{font:italic 11px Georgia,serif;color:#777;text-align:center;margin-top:10px}
+</style></head><body><div class="ad">
+<div class="kicker">Cellular Warfare · Shelf Forty-One</div>
+<h1>Five times hotter than the Sun.<br><em>One finger wide.</em></h1>
+<canvas id="c"></canvas>
+<div class="cols">
+<p>In 1752 a printer from Philadelphia flew a kite into a thunderstorm and put his knuckle to a key. The spark settled it: lightning is electricity. Then he did the clever part. He sharpened it.</p>
+<p>Air is stubborn. A storm pushes ten thousand volts a metre; air wants three million before it gives. A point ten metres up, a centimetre sharp, multiplies the push a thousandfold. The air gives there first. That is the whole lightning rod. It has been saving barns for two hundred and seventy years.</p>
+<p>The centrepiece is one curve: how hard it is to break the air, against height. It halves every five kilometres. Seventy-five kilometres up, ninety volts a metre will do. That is why red sprites dance above storms, and why one flash in 2017 ran eight hundred and twenty-nine kilometres, Texas to Kansas City.</p>
+<p>And because we are honest men, page thirteen is stamped AMBER. In 2012 a camera in China caught a ball of light drifting for one and sixty-four hundredths of a second, glowing with the elements of soil. One ball, once. How it floats, nobody can say. We will not pretend otherwise.</p>
+</div>
+<div class="eli5"><b>Like you’re five</b>Lightning is a giant spark from a cloud to the ground. It is five times hotter than the outside of the Sun, but only as wide as your finger. Air is hard to break, so a sharp metal rod on a roof helps the lightning break the air right at its tip, and the electricity goes down a wire into the ground instead of through the house. High up, the air is thin and easy to break, so strange red flashes light up above storms. If you hear thunder, go inside! Nobody knows what ball lightning is yet. This advert is for fourteen pages about lightning.</div>
+<div class="foot"><span>Mayhem · Keeper Eris · 1356 re-proved · 1379 faults · 0 unresolved</span><span><span class="stamp">12 LIT</span><span class="stamp a">1 AMBER</span></span></div>
+<div class="orn">ornament: every bolt’s path is grown at runtime from a fresh random walk</div>
+</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d');let W,H;function rs(){W=c.width=c.clientWidth*devicePixelRatio;H=c.height=c.clientHeight*devicePixelRatio;}rs();addEventListener('resize',rs);
+const R=Math.random; let bolt=null, life=0;
+function grow(){ const pts=[[W*(.2+.6*R()),0]]; while(pts[pts.length-1][1]<H*.84){ const p=pts[pts.length-1]; pts.push([p[0]+(R()-.5)*W*.06,p[1]+H*(.03+.04*R())]); } const br=[]; for(let k=0;k<3;k++){ const s=pts[2+Math.floor(R()*(pts.length-4))], q=[s.slice()]; for(let j=0;j<5;j++){ const p=q[q.length-1]; q.push([p[0]+(R()-.3)*W*.05*(k%2?1:-1),p[1]+H*.04]); } br.push(q); } return {pts,br}; }
+function path(P){ g.beginPath(); P.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])); g.stroke(); }
+function f(){ const d=devicePixelRatio; g.fillStyle='rgba(5,3,12,.3)'; g.fillRect(0,0,W,H);
+ if(!bolt||life<=0){ if(R()<.03){ bolt=grow(); life=1; } } else { g.strokeStyle='rgba(200,182,255,'+(life*.6)+')'; g.lineWidth=1.5*d; bolt.br.forEach(path); g.shadowColor='#c8b6ff'; g.shadowBlur=20*d; g.strokeStyle='rgba(244,240,255,'+life+')'; g.lineWidth=3*d; path(bolt.pts); g.shadowBlur=0; if(life>.95){ g.fillStyle='rgba(200,182,255,.12)'; g.fillRect(0,0,W,H); } life-=.04; }
+ g.fillStyle='#2a2040'; g.fillRect(0,H*.84,W,H*.16); g.fillStyle='#efeaf8'; g.font=(15*d)+'px Georgia'; g.textAlign='center'; g.fillText('30,000 K · 30 kA · 2.92 seconds per kilometre of thunder',W*.5,H*.95);
+ requestAnimationFrame(f);} f();
+</script></body></html>
