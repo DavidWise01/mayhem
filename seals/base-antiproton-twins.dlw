@@ -1,0 +1,1 @@
+{"slug": "base-antiproton-twins", "seal": "ab14c5ce107a2767476ea1960ec7ebea6956382dbcad052ee264a7e2c38cbff8", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "why-matter-won", "seal": "04a0c273cdc8caadd89d7904f32b9c995ac94e7715f7319e29536a3c33d8af0f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

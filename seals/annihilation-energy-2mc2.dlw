@@ -1,0 +1,1 @@
+{"slug": "annihilation-energy-2mc2", "seal": "e90f17c636a2fc2f8fbc78bb6f1be5c59bcb2077df7dc950e8ef8629e96276f5", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
