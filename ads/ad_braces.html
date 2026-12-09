@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jane doesn't guess. Jane checks.</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background-color:#1d5c94;background-image:linear-gradient(rgba(234,244,255,.1) 1px,transparent 1px),linear-gradient(90deg,rgba(234,244,255,.1) 1px,transparent 1px),linear-gradient(160deg,#2a63c4,#0d3b66);background-size:24px 24px,24px 24px,100% 100%;font-family:"IBM Plex Sans",system-ui,sans-serif;color:#08223d}
+.ad{width:min(780px,94vw);margin:5vh 0;background:#f4f8ff;border:3px solid #08223d;outline:2px solid #eaf4ff;outline-offset:6px;box-shadow:0 0 0 14px #0d3b66,0 30px 70px rgba(0,0,0,.45);padding:32px 42px 28px}
+.kick{font:600 13px "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.26em;text-transform:uppercase;color:#ff7a1a}
+h1{margin:.15em 0 .1em;font:700 clamp(36px,6.5vw,62px)/1.02 "IBM Plex Sans",system-ui,sans-serif;color:#0d3b66;letter-spacing:-.01em}
+h1 span{color:#ff7a1a}
+canvas{display:block;width:100%;aspect-ratio:3/2;margin:18px 0;border:3px solid #08223d;background:#0d3b66}
+p{font-size:18px;line-height:1.55;margin:.6em 0}.cols{columns:2;column-gap:28px;font-size:16px}
+.eli5{background:#fff;border:3px solid #0d3b66;border-left:14px solid #ff7a1a;padding:14px 18px;font-size:18px}
+.sig{margin-top:18px;display:flex;justify-content:space-between;align-items:end;border-top:3px solid #0d3b66;padding-top:10px;font:14px "IBM Plex Mono",monospace}
+.sig b{font:700 22px "IBM Plex Sans",sans-serif;color:#ff7a1a}
+small{display:block;font-size:12px;color:#34506e;margin-top:10px}
+</style></head><body><div class="ad">
+<div class="kick">{{ braces }} · keeper: Jane · sheet 21</div>
+<h1>Jane doesn't guess. <span>Jane checks.</span></h1>
+<canvas id="c" width="900" height="600" aria-label="Jane bracing a wobbly frame live, keeping a brace only when the wobble drops"></canvas>
+<p>Give her a wobbly frame of 25 squares and a pile of braces. No plan. She tries a brace, shakes the frame, and keeps it only if the wobble drops. Twenty frames out of twenty, she finishes rigid with nine braces, the fewest that can possibly work.</p>
+<div class="eli5"><b>Like you're five:</b> a brace is the extra stick that stops a wobbly thing wobbling. Jane is in charge of braces. She doesn't memorise where they go; she tries one and checks. We made fourteen sheets about braces, and every sheet checks its own sums while you watch.</div>
+<div class="cols">
+<p><b>Thirteen braces, all tested.</b> One diagonal makes a square stiff. A column braced at mid-height holds 3.9999 times more. The best brace slope is 35.26°, not 45°. A hanging chain stands up as an arch. Three guy wires hold a mast against wind from 720 directions.</p>
+<p><b>And the braces you type.</b> Balanced { } strings: 1, 2, 5, 14, 42… Ways to brace a set: 1, 2, 5, 15, 52… A wobbly table steadies within a quarter turn on 50 floors out of 50. Fifteen planted mistakes, fifteen caught; the whole world re-checked: 474 claims, 411 faults, 0 left over.</p>
+</div>
+<div class="sig"><span>Mayhem · the salon wing<br>open to anyone with a browser</span><b>Measured, not memorised.</b></div>
+<small>Ornament: the blueprint style and title block are decoration. This Jane is a small measuring learner written for the braces wing, named for the user's agent; it is not the NES agent's code. Blind bracing without measuring succeeds about 1 time in 5.</small>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height, n=5; let seed=(Date.now()^(Math.random()*1e9))>>>0; const R=()=>(seed=(seed*1664525+1013904223)>>>0)/4294967296;
+ let cells, step, par, kept, lastKeep;
+ const reset=()=>{ cells=[]; for(let r=0;r<n;r++) for(let k=0;k<n;k++) cells.push([r,k]); for(let i=cells.length-1;i>0;i--){ const j=(R()*(i+1))|0; [cells[i],cells[j]]=[cells[j],cells[i]]; } step=0; par=[...Array(2*n).keys()]; kept=[]; lastKeep=null; };
+ const f=x=>par[x]===x?x:(par[x]=f(par[x])); reset(); let fr=0;
+ function draw(){ fr++; if(fr%30===0){ if(kept.length<2*n-1&&step<cells.length){ const [r,k]=cells[step++], a=f(r), b=f(n+k); lastKeep=a!==b; if(lastKeep){ par[a]=b; kept.push([r,k]); } lastKeep=[[r,k],lastKeep]; } else if(fr%240===0) reset(); }
+  g.fillStyle='#0d3b66'; g.fillRect(0,0,W,H); g.strokeStyle='rgba(234,244,255,.1)'; for(let x=0;x<W;x+=24){ g.beginPath(); g.moveTo(x,0); g.lineTo(x,H); g.stroke(); } for(let y=0;y<H;y+=24){ g.beginPath(); g.moveTo(0,y); g.lineTo(W,y); g.stroke(); }
+  const left=4*n-4-2*kept.length+0, wob=kept.length<2*n-1?Math.sin(fr*.06)*6*(2*n-1-kept.length)/(2*n-1):0, cw=80, x0=80, y0=500;
+  g.strokeStyle='#eaf4ff'; g.lineWidth=4; for(let r=0;r<=n;r++){ g.beginPath(); g.moveTo(x0+wob*r,y0-r*cw); g.lineTo(x0+n*cw+wob*r,y0-r*cw); g.stroke(); } for(let k=0;k<=n;k++){ g.beginPath(); g.moveTo(x0+k*cw,y0); g.lineTo(x0+k*cw+wob*n,y0-n*cw); g.stroke(); }
+  g.strokeStyle='#ff7a1a'; g.lineWidth=8; for(const [r,k] of kept){ g.beginPath(); g.moveTo(x0+k*cw+wob*r,y0-r*cw); g.lineTo(x0+(k+1)*cw+wob*(r+1),y0-(r+1)*cw); g.stroke(); }
+  if(lastKeep&&!lastKeep[1]){ const [[r,k]]=lastKeep; g.strokeStyle='#ffd23f'; g.lineWidth=4; g.beginPath(); g.moveTo(x0+k*cw,y0-r*cw); g.lineTo(x0+(k+1)*cw,y0-(r+1)*cw); g.moveTo(x0+(k+1)*cw,y0-r*cw); g.lineTo(x0+k*cw,y0-(r+1)*cw); g.stroke(); }
+  g.fillStyle='#ff7a1a'; g.font='700 64px "IBM Plex Sans",system-ui,sans-serif'; g.fillText('JANE',560,140); g.fillStyle='#eaf4ff'; g.font='600 22px "IBM Plex Mono",monospace'; g.fillText('braces kept: '+kept.length+' / 9',560,190); g.fillText('tried: '+step,560,222); g.fillStyle='#ffd23f'; g.fillText(kept.length===2*n-1?'RIGID.':(lastKeep?(lastKeep[1]?'kept':'rejected'):'shaking…'),560,262);
+  requestAnimationFrame(draw); }
+ draw();
+})();
+</script></body></html>

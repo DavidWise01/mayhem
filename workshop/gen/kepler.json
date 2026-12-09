@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "The Third Law",
+  "slug": "the-third-law",
+  "path": "spheres/kepler/the-third-law.html",
+  "blurb": "A planet's year squared equals its distance from the sun cubed. Kepler found it on 15 May 1618, after years of trying, and it holds from Mercury to Saturn to 0.08%.",
+  "seal": "d62c683a755f6055c2631ccbddd065f5778833e828f103e3262f69474a5054f4",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Kepler's Equation",
+  "slug": "keplers-equation",
+  "path": "spheres/kepler/keplers-equation.html",
+  "blurb": "M = E − e sin E: the clock time since closest approach (M) gives the planet's place on its ellipse (E), if you can solve it. Kepler could only guess and refine; Newton's method solves it to 16 digits in a few steps.",
+  "seal": "47dbd165db59cfac67bdfb326802e5fe32802360fa43ea92db77c67406ca58da",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Ellipses",
+  "slug": "ellipses",
+  "path": "spheres/kepler/ellipses.html",
+  "blurb": "From Tycho Brahe's twenty years of Mars observations, Kepler found the orbit is an ellipse with the sun at one focus, sweeping equal areas in equal times. Two thousand years of perfect circles ended.",
+  "seal": "d0fd3b48792aa33f1bf4787126b798f75b127cacde39aaa85a614f3e993e1180",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "The Nested Solids",
+  "slug": "the-nested-solids",
+  "path": "spheres/kepler/the-nested-solids.html",
+  "blurb": "Kepler's first book proposed that the five perfect solids, nested between six spheres, fix the planets' distances. Close (5% to 37%), beautiful, and wrong. He kept following the data until it gave him the true laws.",
+  "seal": "7c8d5dbed3d3d9c61e9369b42e0cfbc305d9deffdc73740b6fb887ff19ea3273",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Stacking Oranges",
+  "slug": "stacking-oranges",
+  "path": "spheres/kepler/stacking-oranges.html",
+  "blurb": "Kepler asserted in 1611 that the greengrocer's pyramid is the densest way to stack equal balls, filling π/√18 ≈ 74% of space. Proving it took until 1998, and a computer-checked formal proof until 2014.",
+  "seal": "9fe20ac8a1adb8f28d2d8e15c350db7476e06ab37a71bec64ceb985204e46151",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Six-Cornered Snow",
+  "slug": "six-cornered-snow",
+  "path": "spheres/kepler/six-cornered-snow.html",
+  "blurb": "Kepler's New Year's gift to a patron in 1611 asked why snowflakes have six arms. Grow ice on a hexagonal grid by a rule that treats every direction alike, and the crystal can only come out six-fold.",
+  "seal": "1d28f26493258a8edcd0a4e71798da098fc38eaa2675a73b53315de6a0cf7d50",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Wine Barrel",
+  "slug": "the-wine-barrel",
+  "path": "spheres/kepler/the-wine-barrel.html",
+  "blurb": "At his second wedding Kepler watched a merchant gauge wine casks with a single rod. Puzzled that one length could price every barrel, he wrote a book on volumes and found the Austrian barrel is near the shape where the rod's answer barely depends on the shape.",
+  "seal": "b64b0050e321b4fdf66d3a1cdaf864113007b7e4ee30e9e3d55fdf0cc7cb0295",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "The Square of Distance",
+  "slug": "the-square-of-distance",
+  "path": "spheres/kepler/the-square-of-distance.html",
+  "blurb": "Kepler's optics of 1604 says light from a point spreads over ever larger spheres, so its strength falls as the square of the distance. Twice as far, a quarter as bright.",
+  "seal": "c298e3e84625603133cb62db02c0705b310159117d445490c948ce654893bf5d",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Star Polyhedra",
+  "slug": "star-polyhedra",
+  "path": "spheres/kepler/star-polyhedra.html",
+  "blurb": "Kepler drew two new regular solids made of pentagram stars: the small and great stellated dodecahedra. For the small one V − E + F = 12 − 30 + 12 = −6. Euler's famous 2 fails, because its faces pass through one another.",
+  "seal": "1eaa341ed6494dace25f861a0c429df8706bd4c5805d2d13c32093d3effc2977",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "The Kepler Triangle",
+  "slug": "the-kepler-triangle",
+  "path": "spheres/kepler/the-kepler-triangle.html",
+  "blurb": "Sides 1, √φ and φ, each the golden ratio times the last, make a right triangle: φ² = φ + 1 is Pythagoras in disguise. Kepler called Pythagoras's theorem and the golden section geometry's two treasures.",
+  "seal": "ed0a1d05cd59730648a73e2adfe85e5039fe75632533adad0c7adb46cf63c133",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Music of the Planets",
+  "slug": "music-of-the-planets",
+  "path": "spheres/kepler/music-of-the-planets.html",
+  "blurb": "Kepler heard each planet sing between its fastest and slowest speeds: Saturn a major third, Mars a fifth, Earth a semitone. With modern orbits the ratios still land within 5% of his intervals.",
+  "seal": "32374f3d4984d5e00a7df2d11bbc88502beec9cfd0c8b3c7ec0774caa5ffca57",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Cannonballs",
+  "slug": "cannonballs",
+  "path": "spheres/kepler/cannonballs.html",
+  "blurb": "Walter Raleigh asked Thomas Harriot how to count a pile of cannonballs, and Harriot's correspondence with Kepler set Kepler thinking about stacking. A square pyramid holding a square number of balls exists only for 1 and 24 layers: 4,900 = 70².",
+  "seal": "9db80de225f924ea6c8f14ce22d533fe8c5c3ee26219c445ef0300255f5ebce7",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Great Conjunctions",
+  "slug": "great-conjunctions",
+  "path": "spheres/kepler/great-conjunctions.html",
+  "blurb": "Jupiter overtakes Saturn every 19.86 years, each meeting 242.7° further round the sky, so the meetings trace a slowly turning triangle. Kepler drew this trigon in his book on the new star of 1604.",
+  "seal": "904d50b0309c01e56258d98738afe98c17a3b827e6b4becc73fba768afdd0a47",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "A Honeycomb Nobody Designs, and the Ledger",
+  "slug": "a-honeycomb-nobody-designs",
+  "path": "spheres/kepler/a-honeycomb-nobody-designs.html",
+  "blurb": "The fourteenth page answers the other thirteen and everything before them: random seeds that each claim their nearest space and then move to its middle settle, unplanned, into mostly hexagons, as in Kepler's bees; a blind colony rejected; and the ledger of every earlier batch.",
+  "seal": "1c0d8da7d0c9bbd6c98c3dc2556e36c5b2976b5ab36c768e7a94ebe3db335e7d",
+  "claim": "LIT"
+ }
+]

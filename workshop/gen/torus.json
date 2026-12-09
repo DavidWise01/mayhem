@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "{{ The Ring Tank }}",
+  "slug": "the-ring-tank",
+  "path": "spheres/torus/the-ring-tank.html",
+  "blurb": "Pump air into a ring-shaped tank and the wall pulls hardest on the inside of the ring: 30% harder than on the outside. Balance the push of the air on each piece of wall against the pull in it, and the stress comes out exactly.",
+  "seal": "a8145a77edd2f680bd3e256bfc0378a2299f2a8b4bce6ff254747cc62bf1c117",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "{{ The Flywheel }}",
+  "slug": "the-flywheel",
+  "path": "spheres/torus/the-flywheel.html",
+  "blurb": "How hard is a ring to spin? Scatter 300,000 points, keep the ones inside a solid ring and add up mass times distance squared: R² + ¾r² per unit mass about its axis. The fat of the tube adds 9% to a thin hoop.",
+  "seal": "3ba69a038ce07e6cf93016b6c2b1eb101a50446eeb2fda2bbe55547638a369ad",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "{{ The Speed That Breaks Any Ring }}",
+  "slug": "the-speed-that-breaks-any-ring",
+  "path": "spheres/torus/the-speed-that-breaks-any-ring.html",
+  "blurb": "Spin a ring and every bit of it must be pulled toward the centre to go round. The pull comes from the tension in the ring, and it is λv², whatever the ring's size. A steel rim bursts at about 250 m/s, big or small.",
+  "seal": "1f666cd60c667a0dfc66db5399a02bdbca92dc1942dafd5d9f802f1205b05349",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "{{ Why a Plasma Ring Needs a Twist }}",
+  "slug": "why-a-plasma-ring-needs-a-twist",
+  "path": "spheres/torus/why-a-plasma-ring-needs-a-twist.html",
+  "blurb": "Wrap a magnetic field into a ring and charged particles follow it round, but slowly slide up or down, ions one way and electrons the other. The separating charges push the whole plasma outward. Every fusion ring twists its field to cancel the slide.",
+  "seal": "8b4c337d2eb4694597ef8912a1f408a43e6488653cdacc87553d186bce1c6b37",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "[[ Glue the Box ]]",
+  "slug": "glue-the-box",
+  "path": "spheres/torus/glue-the-box.html",
+  "blurb": "A doughnut is a square with its opposite edges glued: roll it into a tube, bend the tube round. Count corners, edges and triangles on the glued square and V − E + F comes to 0, a fingerprint no stretching can change.",
+  "seal": "216a21efce3a1ab98fe0d02db8ea62d5a18f129c9582b795bd17b9942ba277a2",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "[[ Lines That Wrap ]]",
+  "slug": "lines-that-wrap",
+  "path": "spheres/torus/lines-that-wrap.html",
+  "blurb": "On the glued box a straight line runs off one edge and comes back on the other. Slope 2/3 closes after 3 wraps across and 2 up; slope √2 never closes and in the end passes near every point of the doughnut.",
+  "seal": "5b51553faed61cf1938207a3049fa4813f7848c858ec3a31be642f212e904775",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "[[ Seven Neighbours ]]",
+  "slug": "seven-neighbours",
+  "path": "spheres/torus/seven-neighbours.html",
+  "blurb": "On a flat map you can never have five countries all touching each other, and four colours always do. On a doughnut seven countries can all touch each other, so seven colours can be needed. The proof is a 7-point, 14-triangle torus.",
+  "seal": "b02b7fcfe7fc3aaf38247910d0b84676dfb19504c1f37184d9ef669d274af781",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "[[ A Walk in a Wraparound Room ]]",
+  "slug": "a-walk-in-a-wraparound-room",
+  "path": "spheres/torus/a-walk-in-a-wraparound-room.html",
+  "blurb": "Let a walker wander a 20 × 20 grid whose edges are glued. Its starting point is forgotten at a rate set by the box's longest wave: each step the leftover unevenness shrinks by (3 + cos(2π/20))/4 = 0.98776, so it takes about 80 steps.",
+  "seal": "3c0e9c1b70f8327514813a722aca8a4a2044ce7e6dc6170632296b067c316f17",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "(( Pappus’s Doughnut ))",
+  "slug": "pappus-doughnut",
+  "path": "spheres/torus/pappus-doughnut.html",
+  "blurb": "Sweep a disc round a circle and the solid it carves has volume = the disc's area × the distance its centre travels: 2π²Rr². Pappus knew it 1,700 years ago; 400,000 random points agree to 0.3%.",
+  "seal": "f7643d1837deaddc95e73ad96da862e9c395d3f0317a4fdda2510955ddd42854",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "(( A Ball and a Saddle ))",
+  "slug": "a-ball-and-a-saddle",
+  "path": "spheres/torus/a-ball-and-a-saddle.html",
+  "blurb": "The outside of a doughnut bends like a ball, the inside like a saddle. Add up the bending over the outside and you get exactly +4π; over the inside, exactly −4π. In total, 0, however the doughnut is squashed.",
+  "seal": "9bb567238beb667dc5e6b41a6888ce9648fe23ab369e7a5483cc836ee1702d56",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "(( Villarceau’s Hidden Circles ))",
+  "slug": "villarceau-hidden-circles",
+  "path": "spheres/torus/villarceau-hidden-circles.html",
+  "blurb": "Slice a ring with a plane tilted just enough to touch the tube in two places and the cut is two perfect circles, crossing each other. So through every point of a doughnut pass four circles: two you expect and two hidden.",
+  "seal": "6a0c0f8b58a2f9c8877db065439ec58a49dc2fa91e3680c1fa84682b2d0a7a02",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "(( The Trefoil ))",
+  "slug": "the-trefoil",
+  "path": "spheres/torus/the-trefoil.html",
+  "blurb": "Draw a line on a ring going twice round the hole and three times round the tube and it closes into a trefoil, a knot that cannot be undone without cutting. Its top view crosses itself 3 times, the fewest any picture of it can.",
+  "seal": "2d9be666c223512b805b5a695a9b2f8faa31a28b49099ca83194bb0d12208372",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "(( The Coil Keeps Its Field ))",
+  "slug": "the-coil-keeps-its-field",
+  "path": "spheres/torus/the-coil-keeps-its-field.html",
+  "blurb": "Wind wire round a ring and the magnetic field stays inside the tube, circling the ring, weaker toward the outside as 1/s. Add up every bit of wire in 120 turns and the field matches Ampère's law to 0.08%; outside, almost nothing.",
+  "seal": "fd1c01acd9977d77f61314dc437b62a2295e20b5d0d9f5e6b80f6ebb059b21bd",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "{{[[(( A Beat Nobody Conducts ))]]}}, and the Ledger",
+  "slug": "a-beat-nobody-conducts",
+  "path": "spheres/torus/a-beat-nobody-conducts.html",
+  "blurb": "The fourteenth sheet nests all three. Five hundred oscillators, each with its own speed, each nudged only toward the crowd's average, lock into one beat with no conductor; their phases live on a 500-dimensional torus. Below the threshold they never do. Then a blind colony is rejected, and the ledger of every earlier batch.",
+  "seal": "00eab09421ded9ece91fa68a5101186dd42511f5d182b638d6c95001b6f0795d",
+  "claim": "LIT"
+ }
+]

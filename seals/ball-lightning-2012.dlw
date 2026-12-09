@@ -1,0 +1,1 @@
+{"slug": "ball-lightning-2012", "seal": "8b7fabbe7067832ba591de792cfe0ba12502171c8e13fb4947fd0f449d659aee", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

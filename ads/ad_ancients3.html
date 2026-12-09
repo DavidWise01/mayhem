@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advertisement · The Ancients III · 1962</title>
+<style>
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#2a5fd0,#1a3f9a 55%,#1fa39a);display:flex;align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;color:#2a1a0e}
+.ad{width:min(760px,94vw);margin:5vh 0;background:#f3dca0;background-image:repeating-linear-gradient(0deg,rgba(140,100,40,.10) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,rgba(140,100,40,.08) 0 1px,transparent 1px 8px);border:4px solid #b5321a;box-shadow:0 0 0 6px #d9a21b,0 0 0 10px #2a1a0e,0 30px 70px rgba(0,0,0,.45);padding:38px 46px 30px}
+.kick{font:700 12px Arial,Helvetica,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#b5321a;text-align:center}
+h1{font:700 clamp(30px,6vw,54px)/1.04 Georgia,serif;text-align:center;margin:.25em 0 .2em;letter-spacing:-.01em}
+h1 i{color:#b5321a}
+canvas{display:block;width:100%;aspect-ratio:2/1;margin:14px 0 8px;border:3px solid #2a1a0e;background:#e7b07c}
+.cols{columns:2;column-gap:30px;font-size:16px;line-height:1.55;text-align:justify}
+.cols p{margin:0 0 .8em}
+.cols p:first-child::first-letter{float:left;font:700 54px/0.85 Georgia,serif;color:#b5321a;padding:4px 6px 0 0}
+.eli5{margin:16px 0;padding:14px 18px;background:#fffaf0;border:3px solid #1f3fa0;font-size:17px;line-height:1.5}
+.eli5 b{color:#b5321a}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #2a1a0e;margin-top:14px;padding-top:10px;font:12px Arial,Helvetica,sans-serif}
+.brand{font:700 26px Georgia,serif;letter-spacing:.06em}
+.small{font-size:10px;color:#4a2a10;max-width:60%}
+</style></head><body>
+<div class="ad">
+<div class="kick">Advertisement · the first maths department in history</div>
+<h1>No calculators.<br>No year zero.<br><i>No excuses.</i></h1>
+<canvas id="c" width="1200" height="600" aria-label="polygons doubling inside a circle, drawn fresh on each load, closing on pi"></canvas>
+<div class="cols">
+<p>A Greek put a planet on two spinning spheres and watched it walk backwards. Another waited for a half moon and measured the Sun. A craftsman nobody can name cut a gear of 127 teeth so a bronze Moon would go round 254 times in 19 years.</p>
+<p>In China, a scholar hid π in a bronze measuring cup, and another cut a circle into 3,072 slices to pin it to four places. In Alexandria, a teacher showed that a flat map of the sky can keep every circle round. In India, a poet packed a sine table into a verse.</p>
+<p>Thirteen of them, one every ninety years, from 360 BCE to 720 CE, on pottery, papyrus, bronze, bamboo, mosaic, palm leaf and vellum. Each page redoes their sums when you open it. Fifteen deliberately wrong versions are planted. All fifteen are caught.</p>
+<p>And at the end, a board of tiny magnets agrees with itself, to Onsager's third decimal.</p>
+</div>
+<div class="eli5"><b>Like you're five:</b> A thousand years of clever people across Greece, China, India, Egypt and England. Their tools were string, sticks, gears and patience. We checked every answer with a computer, and they hold up.</div>
+<div class="foot"><div><div class="brand">MAYHEM</div>keeper ERIS · 670 claims re-proved · 621 faults caught · 0 unresolved</div><div class="small">Illustration drawn on load: polygons doubling inside a circle, computed, not copied. Ornament is ornament.</div></div>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height;
+  const bg=g.createLinearGradient(0,0,W,H); bg.addColorStop(0,'#e2dc9a'); bg.addColorStop(1,'#8a8a3a'); g.fillStyle=bg; g.fillRect(0,0,W,H); g.fillStyle='rgba(40,40,10,.35)'; for(let x=0;x<W;x+=W/16) g.fillRect(x,0,3,H);
+  const cx=W*.5, cy=H*.52, R=H*.4, rot=Math.random()*6.28, cols=['#2a1a0e','#1f3fa0','#1fa39a','#d9a21b','#b5321a'];
+  g.strokeStyle='#2a1a0e'; g.lineWidth=3; g.beginPath(); g.arc(cx,cy,R,0,7); g.stroke();
+  [6,12,24,48,96].forEach((n,k)=>{ g.strokeStyle=cols[k]; g.lineWidth=4-k*.5; g.beginPath(); for(let i=0;i<=n;i++){ const a=i/n*6.2832+rot; g.lineTo(cx+R*Math.cos(a),cy+R*Math.sin(a)); } g.stroke(); });
+  g.font='700 30px Georgia,serif'; g.fillStyle='#2a1a0e'; g.fillText('6 → 3,072 sides: π = 3.14159',W*.04,H*.1);
+})();
+</script>
+</body></html>

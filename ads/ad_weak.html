@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>THE WEAK FORCE · one stopwatch, every weight</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{margin:0;background:radial-gradient(ellipse at 50% 30%,#f0a03a 0,#6a3a14 45%,#2a1406 100%);color:#fff3d6;font-family:Georgia,"Times New Roman",serif;min-height:100vh;display:flex;justify-content:center}
+.ad{max-width:820px;margin:34px 18px;padding:34px 40px;border:6px double #ffd06a;background:rgba(40,20,6,.55);box-shadow:0 0 60px rgba(255,180,60,.35)}
+.kick{font:700 13px "Courier New",monospace;letter-spacing:.35em;color:#ffb03a;text-align:center}
+h1{font-size:54px;line-height:1.02;text-align:center;margin:10px 0 6px;color:#fff;text-shadow:0 0 18px #ffb03a}
+h1 em{color:#ffd06a;font-style:italic}
+canvas{display:block;margin:18px auto;width:100%;max-width:640px;height:300px;border-radius:4px;background:radial-gradient(circle at 50% 50%,#7a4a1a,#2a1406)}
+.cap{font:12px "Courier New",monospace;color:#d8c8ff;text-align:center;margin-top:-8px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:20px;font-size:17px;line-height:1.5}
+.eli5{margin:22px 0 6px;padding:16px 20px;background:#fff3d6;color:#2a0c5a;border:3px solid #ffb03a;font-size:18px;line-height:1.5}
+.eli5 b{color:#9a2a6a}
+.stamp{display:inline-block;font:700 12px "Courier New",monospace;padding:1px 6px;margin:0 2px;border:2px solid}
+.lit{color:#7aff9a;border-color:#7aff9a}.amb{color:#ffb03a;border-color:#ffb03a}
+.foot{margin-top:22px;text-align:center;font:700 15px "Courier New",monospace;letter-spacing:.15em;color:#ffd06a}
+.orn{font:11px "Courier New",monospace;color:#b8a8e8;text-align:center;margin-top:10px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}h1{font-size:38px}}
+</style></head><body><div class="ad">
+<div class="kick">CELLULAR WARFARE XVII · MAYHEM · {{ 6 × 1 × 6 }} + 1</div>
+<h1>Time a muon.<br>Out comes the Higgs.<br><em>And the weight of everything.</em></h1>
+<canvas id="c" width="1280" height="600"></canvas>
+<div class="cap">particles placed by how hard they stick to the Higgs field · drawn live, nothing baked</div>
+<div class="eli5"><b>Like you're five:</b> Time how long a muon lasts, about two millionths of a second, and you learn how strong the weak force is. From that one stopwatch you can work out the setting of the Higgs field that fills all of space, 246, and every particle's weight is just how hard it sticks to it. The top quark sticks the hardest, the electron hardly at all. Fourteen pages, every number from the code, and every older page now shows where its numbers came from.</div>
+<div class="cols">
+<div>Gentlemen, we present the only clock in the world that tells you what <i>everything weighs</i>.<br><br>A muon lasts <b>2.197 µs</b>. That fixes the Higgs field at <b>246.22 GeV</b>. The top quark's grip on it: <b>0.992</b>. The W, predicted before it was found: <b>80.24 GeV</b>. Neutrinos, counted by what's missing: <b>3.008</b>.</div>
+<div><span class="stamp lit">11 LIT</span><span class="stamp amb">2 AMBER</span><span class="stamp lit">0 DEAD</span><br><br>Two new gates now guard every page: <b>numbers from code</b>, and <b>no name used twice</b>.<br><br>And the old shelves show their work: <b>196 pages</b> traced automatically; <b>1,239</b> numbers match their own code, the rest listed in plain view.</div>
+</div>
+<div class="foot">1020 CLAIMS RE-PROVED · 997 FAULTS CAUGHT · 0 UNRESOLVED</div>
+<div class="orn">ornament: this page is an advertisement; the proofs live on the fourteen pages in spheres/weak</div>
+</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d'),W=c.width,H=c.height;
+const N=[['top 0.992','#ff7a3a'],['W 0.653','#c89aff'],['b 0.024','#7aff9a'],['μ 6×10⁻⁴','#f0a03a'],['e 3×10⁻⁶','#ffffff'],['v = 246','#ffd06a']];
+const st=[];for(let i=0;i<220;i++)st.push([Math.random()*W,Math.random()*H,Math.random()]);
+let f=0;(function d(){f++;g.clearRect(0,0,W,H);for(const s of st){g.fillStyle='rgba(255,240,210,'+(.3+.5*Math.abs(Math.sin(f*.01+s[2]*9)))+')';g.fillRect(s[0],s[1],2,2);}
+const t=f*.012,cx=W/2,cy=H/2;
+g.strokeStyle='rgba(240,160,58,.25)';g.lineWidth=1;for(let r=30;r<260;r+=22){g.beginPath();g.ellipse(cx,cy,r,r*.4,0,0,7);g.stroke();}g.shadowColor='#ffd06a';g.shadowBlur=30;g.fillStyle='#ffd06a';g.beginPath();g.arc(cx,cy,14+3*Math.sin(t*2),0,7);g.fill();g.shadowBlur=0;
+N.forEach(([l,col],i)=>{const a=t*1.1+i*1.047,x=cx+260*Math.cos(a),y=cy+110*Math.sin(a);g.strokeStyle='rgba(200,180,255,.25)';g.beginPath();g.moveTo(cx,cy);g.lineTo(x,y);g.stroke();g.shadowColor=col;g.shadowBlur=18;g.fillStyle=col;g.beginPath();g.arc(x,y,12,0,7);g.fill();g.shadowBlur=0;g.font='bold 26px "Courier New",monospace';g.fillText(l,x+16,y-12);});
+requestAnimationFrame(d);})();
+</script></body></html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advertisement · Cellular Warfare V, walk it up</title>
+<style>
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#e86a1a,#3a0e0a 55%,#3a7aff);display:flex;align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;color:#2a1a0e}
+.ad{width:min(760px,94vw);margin:5vh 0;background:#f3dca0;background-image:repeating-linear-gradient(0deg,rgba(140,100,40,.10) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,rgba(140,100,40,.08) 0 1px,transparent 1px 8px);border:4px solid #b5321a;box-shadow:0 0 0 6px #d9a21b,0 0 0 10px #2a1a0e,0 30px 70px rgba(0,0,0,.45);padding:38px 46px 30px}
+.kick{font:700 12px Arial,Helvetica,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#b5321a;text-align:center}
+h1{font:700 clamp(30px,6vw,54px)/1.04 Georgia,serif;text-align:center;margin:.25em 0 .2em;letter-spacing:-.01em}
+h1 i{color:#b5321a}
+canvas{display:block;width:100%;aspect-ratio:2/1;margin:14px 0 8px;border:3px solid #2a1a0e;background:#e7b07c}
+.cols{columns:2;column-gap:30px;font-size:16px;line-height:1.55;text-align:justify}
+.cols p{margin:0 0 .8em}
+.cols p:first-child::first-letter{float:left;font:700 54px/0.85 Georgia,serif;color:#b5321a;padding:4px 6px 0 0}
+.eli5{margin:16px 0;padding:14px 18px;background:#fffaf0;border:3px solid #1f3fa0;font-size:17px;line-height:1.5}
+.eli5 b{color:#b5321a}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #2a1a0e;margin-top:14px;padding-top:10px;font:12px Arial,Helvetica,sans-serif}
+.brand{font:700 26px Georgia,serif;letter-spacing:.06em}
+.small{font-size:10px;color:#4a2a10;max-width:60%}
+</style></head><body>
+<div class="ad">
+<div class="kick">Advertisement · from nothing to three hundred and sixty</div>
+<h1>Every atom you own<br><i>climbed to get here.</i></h1>
+<canvas id="c" width="1200" height="600" aria-label="a walker climbing a three-coloured ring from 0 to 360, drawn on load"></canvas>
+<div class="cols">
+<p>It starts with four hydrogens that weigh a little too much, and the Sun spends the difference. Three heliums leap a gap no single step can cross, and carbon is born. Eleven more rungs and the ladder stops at nickel-56, doubly magic, soon to be iron.</p>
+<p>At iron the wall goes up. Only the neutron, carrying no charge, walks on: past tin at one-nineteen-and-a-half, past barium, to lead, where the slow walk circles forever. Beyond it, plutonium-239 closes the second arc.</p>
+<p>The third arc is honest country. Our simple model, right from two to one twenty-six, fails above it, and we say so. An island at two ninety-eight, predicted and unreached. And at three-sixty, the drop is ninety-four per cent of the way to flying apart.</p>
+<p>On page fourteen, eight atoms climb from iron with three plain rules and stop, all eight, at lead. Fifteen planted errors. Fifteen caught.</p>
+</div>
+<div class="eli5"><b>Like you're five:</b> Atoms are built by climbing: stars squash small ones into bigger ones up to iron, then neutrons sneak in to build the rest up to lead and beyond. We followed the climb around your circle from 0 to 360, and watched atoms climb by themselves until they all got stuck at lead.</div>
+<div class="foot"><div><div class="brand">MAYHEM</div>keeper ERIS · 0 → 119.5 → 239.5 → 360 · 15 of 15 caught · ledger 852 / 816 / 0</div><div class="small">Illustration drawn on load: the three arcs and a climbing walker. Ornament is ornament.</div></div>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height; const ARC=[[0,119.5,'#ffb03a'],[119.5,239.5,'#ff5a1a'],[239.5,360,'#6a8aff']]; const MK=[[4,'He'],[12,'C'],[56,'Fe'],[119.5,'119.5'],[208,'Pb'],[239.5,'239.5'],[298,'island'],[360,'edge']];
+  (function f(){ const t=performance.now()/1000; const gr=g.createRadialGradient(W/2,H/2,20,W/2,H/2,W*.7); gr.addColorStop(0,'#5a1a0a'); gr.addColorStop(1,'#1a0604'); g.fillStyle=gr; g.fillRect(0,0,W,H);
+    const cx=W/2, cy=H*.56, R=H*.36, tilt=.55; const P=(d,r,z)=>{ const a=d/360*6.2832-1.5708+t*.1; return [cx+r*Math.cos(a), cy+r*Math.sin(a)*tilt-z]; };
+    for(const [a,b,col] of ARC){ g.strokeStyle=col; g.lineWidth=28; g.beginPath(); for(let d=a;d<=b;d+=1){ const p=P(d,R,0); d===a?g.moveTo(p[0],p[1]):g.lineTo(p[0],p[1]); } g.stroke(); }
+    g.font='700 20px Georgia,serif'; g.fillStyle='#fff0e0'; for(const [d,l] of MK){ const p=P(d,R*1.18,10); g.fillText(l,p[0]-14,p[1]); }
+    const w=(t*30)%360, p=P(w,R,24); g.shadowColor='#fff'; g.shadowBlur=30; g.fillStyle='#ffffff'; g.beginPath(); g.arc(p[0],p[1],14,0,7); g.fill(); g.shadowBlur=0;
+    g.fillStyle='rgba(26,6,4,.9)'; g.fillRect(0,0,W,64); g.font='700 30px Georgia,serif'; g.fillStyle='#fff0e0'; g.fillText('A = '+w.toFixed(0)+' · fusion, then neutrons, then the edge',W*.04,44); requestAnimationFrame(f); })();
+})();
+</script>
+</body></html>

@@ -1,0 +1,1 @@
+{"slug": "critic-of-lightning", "seal": "c4b6660c0ee7863bfc33e464e579c06daf45c4a3d0ce2a0fb114a6946630fec5", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

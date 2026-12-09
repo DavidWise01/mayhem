@@ -1,0 +1,1 @@
+{"slug": "stepped-leader", "seal": "7166f454b940ff7c45e705bd146324344eb6a4d85efc6ddd1fc80f560bb120d3", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

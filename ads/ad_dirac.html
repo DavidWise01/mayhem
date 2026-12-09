@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>DIRAC · two for the price of one equation</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{margin:0;background:radial-gradient(ellipse at 50% 30%,#f85a4a 0,#6a1a3a 45%,#140a30 100%);color:#fff3d6;font-family:Georgia,"Times New Roman",serif;min-height:100vh;display:flex;justify-content:center}
+.ad{max-width:820px;margin:34px 18px;padding:34px 40px;border:6px double #ffd06a;background:rgba(30,10,40,.55);box-shadow:0 0 60px rgba(255,180,60,.35)}
+.kick{font:700 13px "Courier New",monospace;letter-spacing:.35em;color:#ffb03a;text-align:center}
+h1{font-size:54px;line-height:1.02;text-align:center;margin:10px 0 6px;color:#fff;text-shadow:0 0 18px #ffb03a}
+h1 em{color:#ffd06a;font-style:italic}
+canvas{display:block;margin:18px auto;width:100%;max-width:640px;height:300px;border-radius:4px;background:radial-gradient(circle at 50% 50%,#4a2a7a,#140a30)}
+.cap{font:12px "Courier New",monospace;color:#d8c8ff;text-align:center;margin-top:-8px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:20px;font-size:17px;line-height:1.5}
+.eli5{margin:22px 0 6px;padding:16px 20px;background:#fff3d6;color:#2a0c5a;border:3px solid #ffb03a;font-size:18px;line-height:1.5}
+.eli5 b{color:#9a2a6a}
+.stamp{display:inline-block;font:700 12px "Courier New",monospace;padding:1px 6px;margin:0 2px;border:2px solid}
+.lit{color:#7aff9a;border-color:#7aff9a}.amb{color:#ffb03a;border-color:#ffb03a}
+.foot{margin-top:22px;text-align:center;font:700 15px "Courier New",monospace;letter-spacing:.15em;color:#ffd06a}
+.orn{font:11px "Courier New",monospace;color:#b8a8e8;text-align:center;margin-top:10px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}h1{font-size:38px}}
+</style></head><body><div class="ad">
+<div class="kick">CELLULAR WARFARE XV · MAYHEM · {{ 6 × 1 × 6 }} + 1</div>
+<h1>He asked for one equation.<br>It gave him spin.<br><em>And then it gave him antimatter.</em></h1>
+<canvas id="c" width="1280" height="600"></canvas>
+<div class="cap">the Dirac energy cones: two spins above, their antimatter twins below · drawn live, nothing baked</div>
+<div class="eli5"><b>Like you're five:</b> Paul Dirac wanted one equation for the electron that worked for tiny things and for things moving near the speed of light. It needed grids of numbers, 4 by 4, and when he solved it, out came two things nobody had asked for: the electron's spin, and a mirror-image twin with the opposite charge, antimatter. Four years later someone photographed the twin. Fourteen pages, every number on them worked out by the code, and a grumpy judge checks every one.</div>
+<div class="cols">
+<div>Gentlemen, in 1928 an Englishman ordered a single equation and received a free gift with purchase: <i>the other half of the universe</i>.<br><br>Square his 4×4 matrix: <b>+E, +E, −E, −E</b>. Two spins, two signs. The positron, photographed in <b>1932</b>. Its light: <b>511 keV</b>, in every PET scanner. Antihydrogen's glow: <b>2.4660 PHz</b>, the same as ours.</div>
+<div><span class="stamp lit">10 LIT</span><span class="stamp amb">3 AMBER</span><span class="stamp lit">0 DEAD</span><br><br>New this season: <b>every number comes from the code</b>. The blurbs are the checks' own printed words; a new gate refuses any typed result. It turned away six of ours before shipping.<br><br>And on the Schrödinger shelf, a new <b>orbital picker</b>: 1s to 3d in 3D, with every node drawn.</div>
+</div>
+<div class="foot">992 CLAIMS RE-PROVED · 966 FAULTS CAUGHT · 0 UNRESOLVED</div>
+<div class="orn">ornament: this page is an advertisement; the proofs live on the fourteen pages in spheres/dirac</div>
+</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d'),W=c.width,H=c.height;
+const N=[['+E ↑','#ffd06a'],['+E ↓','#ffd06a'],['−E ↑','#5a9aff'],['−E ↓','#5a9aff'],['g = 2','#7aff9a'],['511 keV','#ffffff']];
+const st=[];for(let i=0;i<220;i++)st.push([Math.random()*W,Math.random()*H,Math.random()]);
+let f=0;(function d(){f++;g.clearRect(0,0,W,H);for(const s of st){g.fillStyle='rgba(255,240,210,'+(.3+.5*Math.abs(Math.sin(f*.01+s[2]*9)))+')';g.fillRect(s[0],s[1],2,2);}
+const t=f*.012,cx=W/2,cy=H/2;
+for(const sg of [1,-1]){for(let k=0;k<14;k++){const a0=k/14*6.283+t*.3;g.strokeStyle=sg>0?'rgba(255,208,106,.6)':'rgba(90,154,255,.6)';g.lineWidth=2;g.beginPath();for(let p=0;p<=1;p+=.05){const X=cx+p*150*Math.cos(a0),Y=cy-sg*(30+120*Math.sqrt(p*p+.06))+p*40*Math.sin(a0);p?g.lineTo(X,Y):g.moveTo(X,Y);}g.stroke();}}g.fillStyle='#fff';g.beginPath();g.arc(cx,cy,5,0,7);g.fill();
+N.forEach(([l,col],i)=>{const a=t*1.1+i*1.047,x=cx+260*Math.cos(a),y=cy+110*Math.sin(a);g.strokeStyle='rgba(200,180,255,.25)';g.beginPath();g.moveTo(cx,cy);g.lineTo(x,y);g.stroke();g.shadowColor=col;g.shadowBlur=18;g.fillStyle=col;g.beginPath();g.arc(x,y,12,0,7);g.fill();g.shadowBlur=0;g.font='bold 26px "Courier New",monospace';g.fillText(l,x+16,y-12);});
+requestAnimationFrame(d);})();
+</script></body></html>

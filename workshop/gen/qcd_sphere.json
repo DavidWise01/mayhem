@@ -1,0 +1,8 @@
+{
+ "name": "The Jacobi Sphere",
+ "slug": "jacobi-sphere",
+ "path": "spheres/qcd/jacobi-sphere.html",
+ "blurb": "A random symmetric matrix squeezes a sphere into a tilted ellipsoid; Jacobi rotations turn the view, one plane at a time, until it sits square in its own principal axes.",
+ "seal": "5400ad51ddcc78fde0ba2af35567cf632bcee0153a7826ec1ac8513c69558e1c",
+ "claim": "LIT"
+}

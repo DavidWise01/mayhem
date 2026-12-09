@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advertisement · Cellular Warfare II, chemical interactions</title>
+<style>
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#0f3a6a,#3a9ae0 55%,#d86aa8);display:flex;align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;color:#2a1a0e}
+.ad{width:min(760px,94vw);margin:5vh 0;background:#f3dca0;background-image:repeating-linear-gradient(0deg,rgba(140,100,40,.10) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,rgba(140,100,40,.08) 0 1px,transparent 1px 8px);border:4px solid #b5321a;box-shadow:0 0 0 6px #d9a21b,0 0 0 10px #2a1a0e,0 30px 70px rgba(0,0,0,.45);padding:38px 46px 30px}
+.kick{font:700 12px Arial,Helvetica,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#b5321a;text-align:center}
+h1{font:700 clamp(30px,6vw,54px)/1.04 Georgia,serif;text-align:center;margin:.25em 0 .2em;letter-spacing:-.01em}
+h1 i{color:#b5321a}
+canvas{display:block;width:100%;aspect-ratio:2/1;margin:14px 0 8px;border:3px solid #2a1a0e;background:#e7b07c}
+.cols{columns:2;column-gap:30px;font-size:16px;line-height:1.55;text-align:justify}
+.cols p{margin:0 0 .8em}
+.cols p:first-child::first-letter{float:left;font:700 54px/0.85 Georgia,serif;color:#b5321a;padding:4px 6px 0 0}
+.eli5{margin:16px 0;padding:14px 18px;background:#fffaf0;border:3px solid #1f3fa0;font-size:17px;line-height:1.5}
+.eli5 b{color:#b5321a}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #2a1a0e;margin-top:14px;padding-top:10px;font:12px Arial,Helvetica,sans-serif}
+.brand{font:700 26px Georgia,serif;letter-spacing:.06em}
+.small{font-size:10px;color:#4a2a10;max-width:60%}
+</style></head><body>
+<div class="ad">
+<div class="kick">Advertisement · ten soldiers, one war, no ceasefire</div>
+<h1>Every atom wants<br><i>a full house.</i></h1>
+<canvas id="c" width="1200" height="600" aria-label="hydrogen, oxygen, carbon and nitrogen atoms drifting and snapping into molecules, drawn on load"></canvas>
+<div class="cols">
+<p>Hydrogen shares. Lithium surrenders its one. Fluorine takes from anyone it meets. Carbon builds eighteen different octanes out of eight bricks. Nitrogen locks itself in a triple grip and, given the chance, returns to it with a bang.</p>
+<p>Two do not fight at all. Helium and neon have closed their shells; they are the neutral countries of the table.</p>
+<p>Behind the battle stand three laws we checked like ledgers: atoms are never made (two TNT, balanced to the atom), the spoils do not depend on the route (Hess), and ten degrees doubles the fighting (Arrhenius).</p>
+<p>And on page fourteen, atoms wander and bond only while they have a free hand. Three in four finish as molecules. Bond blindly and none do. Fifteen planted errors. Fifteen caught.</p>
+</div>
+<div class="eli5"><b>Like you're five:</b> Every atom wants a full shell of electrons. Some share, some give, some grab. Helium and neon are already full, so they stay out of it. We checked all ten, plus three rules every reaction obeys, and watched atoms snap together into water all by themselves.</div>
+<div class="foot"><div><div class="brand">MAYHEM</div>keeper ERIS · (1)[2](3|4)(5|6)(7)[8](9)[1|0] · 15 of 15 caught · ledger 810 / 771 / 0</div><div class="small">Illustration drawn on load: atoms bonding by valence, finished molecules glowing. Ornament is ornament.</div></div>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height; let s=7; const r=()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296;
+  const V={H:1,O:2,N:3,C:4}, COL={H:'#f4f4f4',O:'#e8302a',N:'#3a6ae8',C:'#404048'}; const A=[]; 'HHHHHHHHHHHHHHHHHHHHHHOOOOOONNCC'.split('').forEach(e=>A.push({e,x:r()*W,y:80+r()*(H-100),vx:r()*2-1,vy:r()*2-1,b:[],g:A.length}));
+  const fg=i=>A[i].g===i?i:(A[i].g=fg(A[i].g));
+  (function f(){ const gr=g.createLinearGradient(0,0,W,H); gr.addColorStop(0,'#3a9ae0'); gr.addColorStop(1,'#0f3a6a'); g.fillStyle=gr; g.fillRect(0,0,W,H);
+    for(const a of A){ const root=A[fg(A.indexOf(a))]; if(root===a){ a.x+=a.vx; a.y+=a.vy; if(a.x<20||a.x>W-20) a.vx*=-1; if(a.y<80||a.y>H-20) a.vy*=-1; } }
+    A.forEach((a,i)=>{ const root=A[fg(i)]; if(root!==a){ const k=a.off; a.x=root.x+k[0]; a.y=root.y+k[1]; } });
+    for(let i=0;i<A.length;i++) for(let j=i+1;j<A.length;j++){ const a=A[i], b=A[j]; if(fg(i)===fg(j)||a.b.length>=V[a.e]||b.b.length>=V[b.e]) continue; if(Math.hypot(a.x-b.x,a.y-b.y)<26){ a.b.push(j); b.b.push(i); const ri=fg(i), rj=fg(j); A.forEach((c,k)=>{ if(fg(k)===rj){ c.off=[c.x-A[ri].x,c.y-A[ri].y]; } }); A[rj].g=ri; A.forEach((c,k)=>{ if(fg(k)===ri&&!c.off&&k!==ri) c.off=[c.x-A[ri].x,c.y-A[ri].y]; }); A[ri].off=null; } }
+    for(let i=0;i<A.length;i++) for(const j of A[i].b) if(j>i){ g.strokeStyle='#eaf6ff'; g.lineWidth=5; g.beginPath(); g.moveTo(A[i].x,A[i].y); g.lineTo(A[j].x,A[j].y); g.stroke(); }
+    const done=new Map(); A.forEach((a,i)=>{ const f=fg(i); if(!done.has(f)) done.set(f,true); if(a.b.length!==V[a.e]) done.set(f,false); });
+    A.forEach((a,i)=>{ const rr=a.e==='H'?9:14; if(done.get(fg(i))){ g.shadowColor='#ffd06a'; g.shadowBlur=20; } const q=g.createRadialGradient(a.x-rr*.3,a.y-rr*.4,1,a.x,a.y,rr); q.addColorStop(0,'#fff'); q.addColorStop(.4,COL[a.e]); q.addColorStop(1,'#101018'); g.fillStyle=q; g.beginPath(); g.arc(a.x,a.y,rr,0,7); g.fill(); g.shadowBlur=0; });
+    g.fillStyle='rgba(6,24,42,.9)'; g.fillRect(0,0,W,64); g.font='700 30px Georgia,serif'; g.fillStyle='#eaf6ff'; g.fillText('atoms bond only while they have a free hand · glowing: shells closed',W*.04,44); requestAnimationFrame(f); })();
+})();
+</script>
+</body></html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nobody drew this pattern.</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#e3241b;background-image:linear-gradient(90deg,transparent 0 70%,#0047bb 70%),linear-gradient(0deg,transparent 0 86%,#ffd400 86%);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.ad{width:min(760px,94vw);background:#fff;padding:40px 46px 30px;box-shadow:16px 16px 0 #111}
+.over{font:700 12px "Helvetica Neue",Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#e3241b}
+h1{margin:.15em 0 .3em;font:700 clamp(40px,7.5vw,76px)/.92 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.04em;color:#111;border-top:10px solid #111;padding-top:.12em}
+canvas{display:block;width:100%;aspect-ratio:16/9;background:#e3241b;box-shadow:8px 8px 0 #111}
+.cap{font:700 11px "Helvetica Neue",Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#555;margin:12px 0 18px}
+.cols{columns:2;column-gap:28px;font-size:15.5px;line-height:1.55;color:#111}
+.cols p{margin:0 0 .8em}.cols p:first-child::first-letter{float:left;font:700 56px/.85 "Helvetica Neue",Arial,sans-serif;color:#0047bb;margin:4px 6px 0 0}
+.five{margin:18px 0;padding:12px 16px;background:#ffd400;border-left:12px solid #e3241b;font-size:15px;line-height:1.5}
+.five b{color:#e3241b}
+.sig{display:flex;justify-content:space-between;align-items:flex-end;margin-top:16px;border-top:4px solid #111;padding-top:10px}
+.sig .brand{font:700 28px "Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em}.sig .brand span{color:#e3241b}
+.sig small{font:700 10px "Helvetica Neue",Arial,sans-serif;color:#555;letter-spacing:.15em;text-transform:uppercase;text-align:right}
+.orn{font:10px Arial,sans-serif;color:#777;margin-top:8px}
+</style></head><body>
+<div class="ad">
+ <div class="over">A paper tape, a head, a table of rules</div>
+ <h1>Nobody drew<br>this pattern.</h1>
+ <canvas id="c" width="960" height="540" aria-label="two simulated chemicals reacting and spreading, a pattern growing out of an even mix"></canvas>
+ <div class="cap">Two chemicals, evenly mixed, a pinch of noise. Watch. Every visit grows a different pattern.</div>
+ <div class="cols">
+  <p>In 1936 a young Cambridge fellow named Alan Turing described the simplest machine that could compute anything computable. A tape. A head. A table. Every computer you have ever owned is that idea with the lid on.</p>
+  <p>In the war he helped read Enigma. We rebuilt one from its wiring. Type AAAAA and it answers BDZGO, exactly as the textbooks say, and in twenty thousand letters it never once gave a letter back as itself. That flaw is how they got in.</p>
+  <p>In 1952 he asked how a leopard gets its spots, and answered with two chemicals and a little arithmetic. The pattern above is his: spots, stripes or coral, depending on the visit. Nobody painted it.</p>
+  <p>And the fourteenth page? It re-runs every page we have ever built and plants every mistake we know of. Three hundred forty-eight claims re-proved. Two hundred seventy-six faults caught. Zero left standing.</p>
+ </div>
+ <div class="five"><b>Like you're five:</b> Alan Turing imagined a tiny machine with a paper strip and a rule card, and every computer today works the same way. He also cracked secret codes in the war, and found out how spots and stripes can make themselves. Our pages show his ideas working, and the last page checks every page we ever made.</div>
+ <div class="sig"><div class="brand">MAYHEM <span>· TURING</span></div><small>Fourteen sheets<br>All of them checked</small></div>
+ <div class="orn">Ornament: the pattern, the colours and the copy are decoration. The numbers in the copy are the pages' own checked results.</div>
+</div>
+<script>
+(()=>{ const cv=document.getElementById('c'), g=cv.getContext('2d'), w=192, h=108; let A=new Float32Array(w*h).fill(1), B=new Float32Array(w*h), A2=new Float32Array(w*h), B2=new Float32Array(w*h);
+  const kinds=[[.0367,.0649],[.022,.051],[.0545,.062]], P=kinds[(Math.random()*3)|0], f=P[0], k=P[1];
+  for(let s=0;s<30;s++){ const cx=(Math.random()*w)|0, cy=(Math.random()*h)|0; for(let y=-2;y<=2;y++) for(let x=-2;x<=2;x++){ const i=((cy+y+h)%h)*w+(cx+x+w)%w; B[i]=1; A[i]=.5; } }
+  const off=document.createElement('canvas'); off.width=w; off.height=h; const og=off.getContext('2d'), im=og.createImageData(w,h); let steps=0;
+  function frame(){ for(let it=0;it<12&&steps<9000;it++,steps++){ for(let y=0;y<h;y++){ const ym=((y+h-1)%h)*w, yp=((y+1)%h)*w, y0=y*w; for(let x=0;x<w;x++){ const xm=(x+w-1)%w, xp=(x+1)%w, i=y0+x;
+      const La=.2*(A[y0+xm]+A[y0+xp]+A[ym+x]+A[yp+x])+.05*(A[ym+xm]+A[ym+xp]+A[yp+xm]+A[yp+xp])-A[i], Lb=.2*(B[y0+xm]+B[y0+xp]+B[ym+x]+B[yp+x])+.05*(B[ym+xm]+B[ym+xp]+B[yp+xm]+B[yp+xp])-B[i], abb=A[i]*B[i]*B[i];
+      A2[i]=A[i]+(La-abb+f*(1-A[i])); B2[i]=B[i]+(.5*Lb+abb-(k+f)*B[i]); } } [A,A2]=[A2,A]; [B,B2]=[B2,B]; }
+    const d=im.data; for(let i=0;i<w*h;i++){ const v=Math.max(0,Math.min(1,(B[i]-.08)*4)); const c=v>.75?[255,212,0]:v>.3?[255,255,255]:[227,36,27]; d[4*i]=c[0]; d[4*i+1]=c[1]; d[4*i+2]=c[2]; d[4*i+3]=255; }
+    og.putImageData(im,0,0); g.imageSmoothingEnabled=true; g.drawImage(off,0,0,cv.width,cv.height);
+    g.fillStyle='#111'; g.font='700 18px "Helvetica Neue",Arial,sans-serif'; g.fillText('step '+steps.toLocaleString('en'),20,cv.height-20);
+    requestAnimationFrame(frame); }
+  requestAnimationFrame(frame); })();
+</script>
+</body></html>

@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "The Equation With Two Answers",
+  "slug": "dirac-negative-energy",
+  "path": "spheres/antimatter/dirac-negative-energy.html",
+  "blurb": "Dirac’s equation (1928) gives E = ±√(p²c² + m²c⁴): for every electron state a negative-energy partner, which by 1931 he read as an antielectron of the same mass and opposite charge; making a pair from light costs 2mₑc² = 1.021998 MeV.",
+  "seal": "163ea44a3b3434ea1ff7eb901e1048527e72a468032deab9c4a9b8f03ad900d0",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "A Track That Bent the Wrong Way",
+  "slug": "anderson-positron-track",
+  "path": "spheres/antimatter/anderson-positron-track.html",
+  "blurb": "Anderson (1932) photographed a cosmic-ray track crossing a 6 mm lead plate in a cloud chamber in a magnetic field: its bend radius grew tighter below the plate (63 → 23 MeV/c: 0.1401 m → 0.0511 m at about 1.5 T, illustrative), so it moved upward and was positive; a proton that bent so would carry only 281.9 keV and stop within millimetres, yet the track ran on: a positive electron, the positron.",
+  "seal": "049dd42a344cbe77b932dfa561fc6916d68380aa10106d8fd7e8747f1fc1b4c5",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Two Flashes, Back to Back",
+  "slug": "annihilation-511-kev",
+  "path": "spheres/antimatter/annihilation-511-kev.html",
+  "blurb": "An electron and a positron at rest annihilate into two photons of 511.00 keV each, flying apart back to back, because one photon could not carry away zero momentum.",
+  "seal": "77182a5f2a5f85281674e6416af6c4163c3519e68546fc994a95ac270faf9199",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "The Atom That Eats Itself",
+  "slug": "positronium-atom",
+  "path": "spheres/antimatter/positronium-atom.html",
+  "blurb": "An electron and a positron can orbit each other as positronium (1951): with reduced mass mₑ/2 its binding energy is half hydrogen’s, 6.8028 eV; the spin-0 form lives 125 ps, the spin-1 form 142 ns before annihilating.",
+  "seal": "741abb2137cb0d4ea3ac174c0a0123b4f2da19a61040014ed68cb8209d8a248c",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "A Machine Built for One Particle",
+  "slug": "bevatron-antiproton",
+  "path": "spheres/antimatter/bevatron-antiproton.html",
+  "blurb": "A proton hitting a proton at rest makes p + p → p + p + p + p̄ only above kinetic energy 6mₚc² = 5629.6 MeV, which is why Berkeley’s Bevatron was built for 6.2 GeV; Chamberlain and Segrè found the antiproton there in 1955 (Nobel 1959).",
+  "seal": "337bb47d2c225d49694ad5535f400d451141d5cc50c24a9eb3cdc55b54c375ec",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Perfect Twins",
+  "slug": "base-antiproton-twins",
+  "path": "spheres/antimatter/base-antiproton-twins.html",
+  "blurb": "Twins: BASE at CERN compared antiproton and proton charge-to-mass ratios in one Penning trap and found them equal to 16 parts per trillion (2022), as CPT symmetry requires.",
+  "seal": "ab14c5ce107a2767476ea1960ec7ebea6956382dbcad052ee264a7e2c38cbff8",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: All of the Mass",
+  "slug": "annihilation-energy-2mc2",
+  "path": "spheres/antimatter/annihilation-energy-2mc2.html",
+  "blurb": "One gram of antimatter meeting one gram of matter turns both grams into energy: E = 2mc² = 1.7975e+14 J, 42.96 kilotons of TNT; uranium fission releases about 200 MeV per 235 nucleons, 0.091% of the mass: annihilation is the only reaction that converts all of it.",
+  "seal": "e90f17c636a2fc2f8fbc78bb6f1be5c59bcb2077df7dc950e8ef8629e96276f5",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Antimatter in the Hospital",
+  "slug": "pet-scan-annihilation",
+  "path": "spheres/antimatter/pet-scan-annihilation.html",
+  "blurb": "A PET scan gives the patient a positron-emitting tracer; each annihilation sends two 511 keV photons back to back, and the ring of detectors draws a line between the hits; a timing difference Δt places the point at cΔt/2 from the centre, 7.49 cm for 500 ps.",
+  "seal": "149546b8ade1ad4a114215bd42297eb63077430ffa546afc4fcddde314c025e1",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Does Antimatter Fall Up?",
+  "slug": "alpha-g-antimatter-falls",
+  "path": "spheres/antimatter/alpha-g-antimatter-falls.html",
+  "blurb": "ALPHA-g (2023) released antihydrogen in a 3 m vertical trap: it fell, at (0.75 ± 0.13 ± 0.16) g, 1.21σ from 1 g and 8.49σ from antigravity: antimatter falls down.",
+  "seal": "3d28e1baa58ac6d6bb9ae3906a928ac6f636d9bef356f10ff8f5645f92a40b73",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "A Billion and One",
+  "slug": "baryon-to-photon-ratio",
+  "path": "spheres/antimatter/baryon-to-photon-ratio.html",
+  "blurb": "The cosmic background gives 6.12×10⁻¹⁰ baryons per photon and primordial nucleosynthesis gives 6.143×10⁻¹⁰, 0.12σ apart: one surviving baryon per 1.634e+9 photons, so in the hot early universe about a billion and one quarks met every billion antiquarks.",
+  "seal": "5e65c1bee997ec20c719dbf904497f767c6fcd0e48817ee63e67e1e615fc2700",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Three Ingredients",
+  "slug": "sakharov-cp-violation",
+  "path": "spheres/antimatter/sakharov-cp-violation.html",
+  "blurb": "Sakharov (1967): to make more matter than antimatter, nature needs processes that change baryon number, C and CP violation, and a departure from equilibrium; CP violation was seen in neutral kaons in 1964 (Cronin and Fitch), |ε| = 0.002228, but the Standard Model’s amount is commonly estimated far too small to make η.",
+  "seal": "a156bfc3a6955af570a012c6b925d0fb0d9c4478e8323865509ea36e515243df",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Do Neutrinos Take Sides?",
+  "slug": "neutrino-cp-t2k-nova",
+  "path": "spheres/antimatter/neutrino-cp-t2k-nova.html",
+  "blurb": "T2K and NOvA combined (2025): in the normal mass ordering the 3σ interval for δ_CP is [-1.38π, 0.3π], which includes CP conservation; in the inverted ordering it is [−0.92π, −0.04π], which would be evidence of CP violation; the ordering is unknown.",
+  "seal": "44e8f5af784d9e7e1e58a5147fd59a6387fcba6d048dea160af0436d0fd5eafd",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Why Is There Anything?",
+  "slug": "why-matter-won",
+  "path": "spheres/antimatter/why-matter-won.html",
+  "blurb": "Η is measured to about 1%, but what made it is not known: candidates include leptogenesis (heavy neutrinos decaying unevenly) and electroweak baryogenesis, and no experiment has confirmed one (AMBER).",
+  "seal": "04a0c273cdc8caadd89d7904f32b9c995ac94e7715f7319e29536a3c33d8af0f",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-antimatter",
+  "path": "spheres/antimatter/critic-of-antimatter.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 12 LIT, 1 AMBER, 0 DEAD; strongest: E = 2mc²; weakest: why matter won; of five claims it accepts 2 and rejects 3: \"antimatter falls up\" (8.49σ against), \"equal matter and antimatter\" (η = 6.12×10⁻¹⁰), \"we know why matter won\" (no mechanism confirmed); then a blind colony is rejected, and the ledger of every shelf runs below.",
+  "seal": "d08470f119e4f6be8b495305fb62c1baa2946bcb634c14471fad524553ff9a7b",
+  "claim": "LIT"
+ }
+]

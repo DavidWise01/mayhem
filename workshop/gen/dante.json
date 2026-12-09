@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Terza Rima",
+  "slug": "terza-rima",
+  "path": "spheres/dante/terza-rima.html",
+  "blurb": "Dante invented a rhyme that never stops: ABA BCB CDC. Each tercet's middle line sets the rhyme of the next, so the poem pulls itself forward. Checked on all 3,124 rhyme pairs of the Inferno.",
+  "seal": "75c9ed214c9b5a6f650636fa7871683d622ba9412ce96adfb83e4be4c39c5bb8",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "The Eleven-Syllable Line",
+  "slug": "the-eleven-syllable-line",
+  "path": "spheres/dante/the-eleven-syllable-line.html",
+  "blurb": "Every line of the Commedia is an endecasillabo, a line of eleven syllables, counted the Italian way: a vowel ending one word merges with a vowel starting the next. A rule of thumb finds eleven in three lines out of four, and ten to twelve in 96%.",
+  "seal": "c1d67fa7b1a4ae7c13d5b7c0587dc47dd40b03cdfcce23c2961839c584e3fa04",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "The Numbers of Three",
+  "slug": "the-numbers-of-three",
+  "path": "spheres/dante/the-numbers-of-three.html",
+  "blurb": "Three canticles, 33 cantos each plus one to open: 100. Lines in threes, rhymes in threes. Every one of the Inferno's 34 cantos is a run of tercets closed by one line, from 115 to 157 lines long.",
+  "seal": "50e90bd5c9ac5e9b7f14ae8565b8760620fed81fdabbf3d9f6352c9e53de4c3c",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Zipf’s Law",
+  "slug": "zipfs-law",
+  "path": "spheres/dante/zipfs-law.html",
+  "blurb": "Count every word of the Inferno and rank them: the second commonest appears about half as often as the first, the tenth about a tenth as often. Across 1,000 ranks the count falls as rank to the power −1.04.",
+  "seal": "7b068ec39930eac15653fd2118e28268393fd3fdfbd16720d8a77b717d04190f",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Heaps’ Law",
+  "slug": "heaps-law",
+  "path": "spheres/dante/heaps-law.html",
+  "blurb": "Read the Inferno from the first line and keep a list of every new word you meet. The list keeps growing to the end, but ever more slowly: as the number of words read to the power 0.73.",
+  "seal": "f7b342b8c7b5e43801f530f6e9a92323f12b7fe8a82b1f1636acefe1dcfea637",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Chance Writes Tuscan",
+  "slug": "chance-writes-tuscan",
+  "path": "spheres/dante/chance-writes-tuscan.html",
+  "blurb": "Guess the next letter of the Inferno. Alone, each letter carries 3.93 bits of surprise; knowing the three before it, only 2.20. A dice-thrower that copies those chances writes words that look Tuscan and mean nothing.",
+  "seal": "07b0aada038f73f6276dfe0a0b5d080e05513736608292f19aed431619f0e8a2",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "Fire and Ice",
+  "slug": "fire-and-ice",
+  "path": "spheres/dante/fire-and-ice.html",
+  "blurb": "Hell burns in the middle, rains fire on the violent, wraps false counsellors in flames; but at the very bottom, where traitors lie, it freezes. Counting the words alone finds it: 21 of 27 ice words in the last four cantos.",
+  "seal": "7f6269920aaa116d0cf4f034a611f921c799ec7c318aeeb554c7767fd41f41e0",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Virgil’s Many Names",
+  "slug": "virgils-many-names",
+  "path": "spheres/dante/virgils-many-names.html",
+  "blurb": "Dante calls his guide duca (leader) and maestro (master), and the text never says they are the same word. Built only from which words stand near which, duca's closest word is maestro.",
+  "seal": "0742104cff4c670168b2695414867816c47a40896c61e1ee490234e6d57d056b",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "The Counterfeit Florin",
+  "slug": "the-counterfeit-florin",
+  "path": "spheres/dante/the-counterfeit-florin.html",
+  "blurb": "Among the falsifiers in the tenth pit, Master Adam lies swollen with dropsy for striking Florence's gold florins with three carats of base metal in twenty-four. Archimedes' test, weighing in water, finds such coins every time.",
+  "seal": "ed7ad585038a1e1adc37950d704f0533bf728446bea28f4c7fc42d4d4827019a",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Congelation",
+  "slug": "congelation",
+  "path": "spheres/dante/congelation.html",
+  "blurb": "Congelation, freezing, was one of the alchemists' operations. At the bottom of Hell Lucifer's six wings beat a wind that freezes Cocytus. Ice grows by the square root of time, because each new layer must pass its heat out through all the ice above.",
+  "seal": "269bb913f60ee3bf6a29ae6d05c4d9108c4ec1c171ad79e0935e13271c05a793",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "The Cone of Hell",
+  "slug": "the-cone-of-hell",
+  "path": "spheres/dante/the-cone-of-hell.html",
+  "blurb": "In 1588 the young Galileo lectured in Florence on the shape, site and size of Dante's Hell, a funnel reaching from beneath Jerusalem to the centre of the Earth. Opening 60°, with its cap of ground, it would take one part in 14.9 of the Earth.",
+  "seal": "1f5a6e28f8e567cbeaed8943a0a556128929d21058189df959ccdf604bf9a7e2",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Lucifer and the Square–Cube Law",
+  "slug": "lucifer-and-the-square-cube-law",
+  "path": "spheres/dante/lucifer-and-the-square-cube-law.html",
+  "blurb": "Dante says he is closer in size to a giant than a giant is to Lucifer's arm. Make a body k times taller and its weight grows k³ times while its bones' cross-section grows only k²: the stress grows k times. Giants can barely walk; Lucifer would be crushed standing.",
+  "seal": "10e7ad9c6057ed5e406c0cca66dbc949f1485f2e9722077d34e51c96c14ff3a2",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Through the Centre",
+  "slug": "through-the-centre",
+  "path": "spheres/dante/through-the-centre.html",
+  "blurb": "Dante and Virgil climb down Lucifer's shaggy side, and at his hip Virgil turns head over heels: they have passed the centre of the Earth, where up and down swap. Inside a uniform Earth, the pull shrinks to nothing at the centre and reverses beyond it.",
+  "seal": "bd39cce67a1075e6bc5f17f77714979689b999e575540817494502babfa36036",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Starlings, and the Ledger",
+  "slug": "the-starlings",
+  "path": "spheres/dante/the-starlings.html",
+  "blurb": "In Canto V the lustful are swept along by a storm like starlings in winter, wing to wing in a great flock. Three hundred simulated birds, each only steering toward its near neighbours' heading, come to fly as one; the same birds not looking stay scattered. Then a blind colony is rejected, and the ledger of every earlier batch.",
+  "seal": "443b6c159b7994cf01077d5cb7fced4e815df4a0792510ede39d944c04272205",
+  "claim": "LIT"
+ }
+]

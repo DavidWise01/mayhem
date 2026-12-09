@@ -1,0 +1,1 @@
+{"slug": "thunder-shock", "seal": "29d75b7297d7fa16ce647df5614320b4f3aede12ad74add85b02f52625bc8350", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

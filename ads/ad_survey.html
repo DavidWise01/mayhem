@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advertisement · the survey</title>
+<style>
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#2a5fd0,#1a3f9a 55%,#1fa39a);display:flex;align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;color:#2a1a0e}
+.ad{width:min(760px,94vw);margin:5vh 0;background:#f3dca0;background-image:repeating-linear-gradient(0deg,rgba(140,100,40,.10) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,rgba(140,100,40,.08) 0 1px,transparent 1px 8px);border:4px solid #b5321a;box-shadow:0 0 0 6px #d9a21b,0 0 0 10px #2a1a0e,0 30px 70px rgba(0,0,0,.45);padding:38px 46px 30px}
+.kick{font:700 12px Arial,Helvetica,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#b5321a;text-align:center}
+h1{font:700 clamp(30px,6vw,54px)/1.04 Georgia,serif;text-align:center;margin:.25em 0 .2em;letter-spacing:-.01em}
+h1 i{color:#b5321a}
+canvas{display:block;width:100%;aspect-ratio:2/1;margin:14px 0 8px;border:3px solid #2a1a0e;background:#e7b07c}
+.cols{columns:2;column-gap:30px;font-size:16px;line-height:1.55;text-align:justify}
+.cols p{margin:0 0 .8em}
+.cols p:first-child::first-letter{float:left;font:700 54px/0.85 Georgia,serif;color:#b5321a;padding:4px 6px 0 0}
+.eli5{margin:16px 0;padding:14px 18px;background:#fffaf0;border:3px solid #1f3fa0;font-size:17px;line-height:1.5}
+.eli5 b{color:#b5321a}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #2a1a0e;margin-top:14px;padding-top:10px;font:12px Arial,Helvetica,sans-serif}
+.brand{font:700 26px Georgia,serif;letter-spacing:.06em}
+.small{font-size:10px;color:#4a2a10;max-width:60%}
+</style></head><body>
+<div class="ad">
+<div class="kick">Advertisement · the first maths department in history</div>
+<h1>We walked into all 103 rooms<br>with a camera.<br><i>Some of them were nearly empty.</i></h1>
+<canvas id="c" width="1200" height="600" aria-label="a space-time diagram of a ring road, run on load, with phantom traffic jams drifting backward"></canvas>
+<div class="cols">
+<p>A world this size hides its weak rooms. So we opened one page in every collection, waited four seconds, found the biggest picture and took its photograph. One hundred and three photographs, hung on one wall.</p>
+<p>Fifty-four rooms look good. Twenty have a picture that is thin or flat. Fifteen are dark rooms where all you see at first is writing. Fourteen have almost nothing drawn in them at all: one line, one ellipse, one blob on an empty page.</p>
+<p>We put the worst first, because that is where the work is. One of the fourteen is ours.</p>
+</div>
+<div class="eli5"><b>Like you're five:</b> We took one photo in each of the 103 rooms of our world and stuck them all on one wall, the worst ones first. Now we know which rooms need new pictures painted.</div>
+<div class="foot"><div><div class="brand">MAYHEM</div>keeper ERIS · 103 collections photographed · 14 worst · 15 dark · 20 weak · 54 good</div><div class="small">Illustration drawn on load: one tile per collection, coloured by tier. Ornament is ornament. Ornament is ornament.</div></div>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height, T=[['#c0392b',14],['#6c3483',15],['#d68910',20],['#1e8449',54]];
+  g.fillStyle='#f4fbf0'; g.fillRect(0,0,W,H); const cols=13, rows=8, cw=(W*.9)/cols, ch=(H-110)/rows; let k=0, t0=performance.now();
+  (function f(){ const n=Math.min(103,Math.floor((performance.now()-t0)/40)); g.fillStyle='#f4fbf0'; g.fillRect(0,64,W,H); k=0;
+    for(const [col,m] of T) for(let i=0;i<m;i++,k++){ if(k>=n) break; const x=W*.05+(k%cols)*cw, y=84+Math.floor(k/cols)*ch; g.fillStyle=col; g.fillRect(x+2,y+2,cw-4,ch-4); }
+    g.fillStyle='rgba(244,251,240,.92)'; g.fillRect(0,0,W,64); g.font='700 30px Georgia,serif'; g.fillStyle='#2a1a0e'; g.fillText('103 rooms, worst first',W*.04,44); if(n<103) requestAnimationFrame(f); })();
+})();
+</script>
+</body></html>

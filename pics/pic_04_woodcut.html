@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Beekeeper Who Counted Snow · woodcut</title>
+<style>
+body{margin:0;background:#2a2520;display:flex;flex-direction:column;align-items:center;padding:24px 12px;font-family:Georgia,serif;color:#efe6d2}
+canvas{width:min(92vw,820px);aspect-ratio:4/5;background:#efe6d2;box-shadow:0 0 0 10px #efe6d2,0 0 0 11px #1a1612,0 20px 60px rgba(0,0,0,.6)}
+h1{font:400 28px/1.2 Georgia,serif;letter-spacing:.08em;margin:34px 0 4px;text-align:center}
+.st{max-width:760px;font-size:17px;line-height:1.65;margin-top:10px}
+.st p{margin:0 0 14px}
+.eli5{max-width:760px;border:2px solid #efe6d2;padding:12px 16px;margin:14px 0;font-size:17px;line-height:1.55}
+.eli5 b{display:block;letter-spacing:.2em;font-size:12px;text-transform:uppercase;color:#d24a2a;margin-bottom:4px}
+.orn{font:italic 12px Georgia;color:#9a8f7a;margin-top:8px}
+</style></head><body>
+<canvas id="c"></canvas>
+<h1>The Beekeeper Who Counted Snow</h1>
+<div class="st">
+<p>In the high valley, where the road gave up in November, there lived a beekeeper named Orla. She had nine hives and one stubborn goat. Every winter, when the bees went quiet and clustered into a single warm ball inside each box, she did something the village thought was foolish: she counted the snowflakes that landed on the roof of the ninth hive.</p>
+<p>Not all of them. Only the ones that fell between the first bell of the morning and the second. She wrote the number on a slate and hung the slate on a nail.</p>
+<p>The village laughed for eleven winters. In the twelfth, the river froze early and the miller came to her door, because his grandmother’s rhyme said a winter would be long if the snow fell fine and many. Orla took down her eleven slates. The count that morning was higher than any of them. “Long,” she said. “Keep your grain.”</p>
+<p>The miller kept his grain. The winter ran into April. In May, when the passes opened and every other valley was hungry, the high valley ate bread, and the bees came out into a meadow nobody had mowed, because nobody had had the strength.</p>
+<p>She never claimed the snow told her anything. She only said that a slate on a nail remembers better than a rhyme does. The red sun in the print is the only colour she would allow the carver: the one warm thing in a white winter, which is also what a hive is.</p>
+</div>
+<div class="eli5"><b>Like you’re five</b>A lady who kept bees counted snowflakes every winter morning and wrote the numbers down. Everyone thought it was silly, until one year the numbers were the biggest ever and she warned the miller to save his flour. The winter was very long, and her valley had food when others didn’t. Writing things down helped her remember better than old sayings did. The picture is a woodcut: an artist carves lines into a block of wood, paints it with ink, and presses it onto paper, so everything is bold black lines and one bright colour.</div>
+<div class="orn">ornament: the snow, the hive grain and the carving strokes are cut fresh at runtime on every load; no two prints match</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d');const W=c.width=1000,H=c.height=1250;let s=Math.floor(Math.random()*1e9);const R=()=>(s=(s*1664525+1013904223)>>>0)/4294967296;
+const INK='#1a1612',PAP='#efe6d2',RED='#d24a2a';
+g.fillStyle=PAP;g.fillRect(0,0,W,H);
+// sky: carved horizontal gouges, denser toward the top
+g.fillStyle=INK;g.fillRect(0,0,W,H*.55);g.strokeStyle=PAP;
+for(let y=10;y<H*.55;y+=7+y*.02){g.lineWidth=1+R()*2.5*(y/(H*.55));g.beginPath();let x=0;g.moveTo(x,y);while(x<W){x+=20+R()*40;g.lineTo(x,y+(R()-.5)*3);}g.stroke();}
+// red sun
+g.fillStyle=RED;g.beginPath();g.arc(W*.74,H*.18,86,0,6.283);g.fill();g.strokeStyle=PAP;g.lineWidth=3;for(let k=0;k<5;k++){g.beginPath();g.moveTo(W*.74-80,H*.18-40+k*20);g.lineTo(W*.74+80,H*.18-40+k*20+(R()-.5)*4);g.stroke();}
+// mountains
+g.fillStyle=INK;g.beginPath();g.moveTo(0,H*.55);let x=0;while(x<=W){g.lineTo(x,H*.33+Math.sin(x*.006)*80+R()*30);x+=30;}g.lineTo(W,H*.55);g.fill();
+g.strokeStyle=PAP;g.lineWidth=2;for(let k=0;k<40;k++){const mx=R()*W,my=H*.38+R()*H*.12;g.beginPath();g.moveTo(mx,my);g.lineTo(mx+18+R()*30,my+30+R()*20);g.stroke();}
+// snowfield with gouged ripples
+g.fillStyle=PAP;g.fillRect(0,H*.55,W,H*.45);g.strokeStyle=INK;for(let y=H*.58;y<H;y+=14+R()*10){g.lineWidth=1+R()*1.5;g.beginPath();g.moveTo(0,y);for(let xx=0;xx<=W;xx+=40)g.lineTo(xx,y+Math.sin(xx*.01+y)*4);g.stroke();}
+// hives
+for(let i=0;i<9;i++){const hx=90+i*95+(R()-.5)*10,hy=H*.72+(i%2)*40,w=70,h=90;g.fillStyle=INK;g.fillRect(hx,hy,w,h);g.strokeStyle=PAP;g.lineWidth=2;for(let k=0;k<5;k++){g.beginPath();g.moveTo(hx+4,hy+12+k*16);g.lineTo(hx+w-4,hy+12+k*16+(R()-.5)*2);g.stroke();}
+ g.fillStyle=PAP;g.beginPath();g.moveTo(hx-8,hy);g.lineTo(hx+w/2,hy-22);g.lineTo(hx+w+8,hy);g.fill();g.strokeStyle=INK;g.lineWidth=3;g.stroke();if(i===8){g.fillStyle=RED;g.fillRect(hx+w/2-6,hy+h-16,12,8);}}
+// beekeeper figure with slate
+const fx=W*.5,fy=H*.6;g.fillStyle=INK;g.beginPath();g.moveTo(fx-40,fy+120);g.lineTo(fx-20,fy);g.lineTo(fx+20,fy);g.lineTo(fx+40,fy+120);g.fill();g.beginPath();g.arc(fx,fy-20,22,0,6.283);g.fill();
+g.fillStyle=PAP;g.fillRect(fx+28,fy+20,40,30);g.strokeStyle=INK;g.lineWidth=2;g.strokeRect(fx+28,fy+20,40,30);for(let k=0;k<4;k++){g.beginPath();g.moveTo(fx+33,fy+27+k*6);g.lineTo(fx+33+10+R()*20,fy+27+k*6);g.stroke();}
+g.strokeStyle=PAP;g.lineWidth=2;for(let k=0;k<6;k++){g.beginPath();g.moveTo(fx-15+k*5,fy+10);g.lineTo(fx-25+k*9,fy+110);g.stroke();}
+// snow: white chips on black, black chips on white
+for(let k=0;k<420;k++){const sx=R()*W,sy=R()*H,r=1.5+R()*3.5;g.fillStyle=sy<H*.55?PAP:INK;g.beginPath();g.ellipse(sx,sy,r,r*(.6+R()*.6),R()*3,0,6.283);g.fill();}
+// border gouge
+g.strokeStyle=INK;g.lineWidth=14;g.strokeRect(7,7,W-14,H-14);
+</script></body></html>

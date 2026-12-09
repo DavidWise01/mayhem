@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advertisement · the Eternals</title>
+<style>
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#2a5fd0,#1a3f9a 55%,#1fa39a);display:flex;align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;color:#2a1a0e}
+.ad{width:min(760px,94vw);margin:5vh 0;background:#f3dca0;background-image:repeating-linear-gradient(0deg,rgba(140,100,40,.10) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,rgba(140,100,40,.08) 0 1px,transparent 1px 8px);border:4px solid #b5321a;box-shadow:0 0 0 6px #d9a21b,0 0 0 10px #2a1a0e,0 30px 70px rgba(0,0,0,.45);padding:38px 46px 30px}
+.kick{font:700 12px Arial,Helvetica,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#b5321a;text-align:center}
+h1{font:700 clamp(30px,6vw,54px)/1.04 Georgia,serif;text-align:center;margin:.25em 0 .2em;letter-spacing:-.01em}
+h1 i{color:#b5321a}
+canvas{display:block;width:100%;aspect-ratio:2/1;margin:14px 0 8px;border:3px solid #2a1a0e;background:#e7b07c}
+.cols{columns:2;column-gap:30px;font-size:16px;line-height:1.55;text-align:justify}
+.cols p{margin:0 0 .8em}
+.cols p:first-child::first-letter{float:left;font:700 54px/0.85 Georgia,serif;color:#b5321a;padding:4px 6px 0 0}
+.eli5{margin:16px 0;padding:14px 18px;background:#fffaf0;border:3px solid #1f3fa0;font-size:17px;line-height:1.5}
+.eli5 b{color:#b5321a}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #2a1a0e;margin-top:14px;padding-top:10px;font:12px Arial,Helvetica,sans-serif}
+.brand{font:700 26px Georgia,serif;letter-spacing:.06em}
+.small{font-size:10px;color:#4a2a10;max-width:60%}
+</style></head><body>
+<div class="ad">
+<div class="kick">Advertisement · the first maths department in history</div>
+<h1>Empires fall. Fashions fade.<br>One over a hundred and thirty-seven<br><i>does not.</i></h1>
+<canvas id="c" width="1200" height="600" aria-label="a space-time diagram of a ring road, run on load, with phantom traffic jams drifting backward"></canvas>
+<div class="cols">
+<p>Some things were true before the first star and will be true after the last. We picked thirteen of them and built each a room in lapis and gold, or in veined marble, the materials people have always reached for when they meant forever.</p>
+<p>Pi, found by averaging, its digits doubling every step. A tiny arrow that walks half a circle and lands on minus one. A game of chance whose average is always e. A calculator button that always ends on 0.739. A bell curve hiding pi. A secret average inside almost every number. A sequence that grows by exactly the same 1.3036. A number every number falls into: 6174.</p>
+<p>And from physics: one over 137, the speed of light made of coils and plates, the exact red of glowing hydrogen, the one length every fast traveller agrees on, and a little universe that can always run backwards.</p>
+<p>Each room proves its eternal again every time you open the door. Fifteen planted errors. Fifteen caught.</p>
+</div>
+<div class="eli5"><b>Like you're five:</b> Some numbers are the same everywhere, for everyone, forever. An alien on a faraway planet would find exactly the same ones. We made a page for thirteen of them, and each page works its number out again every time you look.</div>
+<div class="foot"><div><div class="brand">MAYHEM</div>keeper ERIS · 13 + 1 eternals · 15 of 15 planted errors caught · ledger 768 / 726 / 0</div><div class="small">Illustration drawn on load: the thirteen eternals set in gold on lapis. Ornament is ornament. "Eternals" here means constants, not comic-book characters. Ornament is ornament.</div></div>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height;
+  const L=[['π','3.14159265358979'],['e^iπ','−1'],['e','2.71828182845905'],['cos x = x','0.73908513321516'],['∫e^(−x²)','1.77245385090552'],['Khinchin','2.68545200106531'],['Conway λ','1.30357726903430'],['Kaprekar','6174'],['1/α','137.035999'],['c','299 792 458 m/s'],['R∞','10 973 731.568 /m'],['t² − x²','the same for all'],['reversible','0 bits lost']];
+  const t0=performance.now();
+  (function f(){ const t=(performance.now()-t0)/1000; const gr=g.createRadialGradient(W/2,H*.45,10,W/2,H/2,W*.7); gr.addColorStop(0,'#3566c8'); gr.addColorStop(1,'#122a66'); g.fillStyle=gr; g.fillRect(0,0,W,H);
+    for(let i=0;i<140;i++){ g.fillStyle=i%3?'#f3c64a':'#fff3c0'; g.globalAlpha=.5+.5*Math.sin(t*2+i); g.fillRect((i*137.5)%W,(i*89.3)%H,2,2); } g.globalAlpha=1;
+    const n=Math.min(L.length,Math.floor(t*2.5)); g.font='700 22px Georgia,serif';
+    for(let i=0;i<n;i++){ const y=95+i*(H-120)/L.length; g.fillStyle='#f3c64a'; g.shadowColor='#f3c64a'; g.shadowBlur=8; g.fillText(L[i][0],W*.08,y); g.shadowBlur=0; g.fillStyle='#eaf0ff'; g.font='700 20px "Courier New",monospace'; g.fillText(L[i][1],W*.42,y); g.font='700 22px Georgia,serif'; }
+    g.fillStyle='rgba(18,42,102,.9)'; g.fillRect(0,0,W,64); g.font='700 30px Georgia,serif'; g.fillStyle='#f3c64a'; g.fillText('thirteen things that never change',W*.04,44); requestAnimationFrame(f); })();
+})();
+</script>
+</body></html>

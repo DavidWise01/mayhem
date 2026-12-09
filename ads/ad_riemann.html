@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The primes have a sound. We played it.</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background-color:#5b46c8;background-image:radial-gradient(circle,#ffd84d 2px,transparent 3px),radial-gradient(circle,#ff6fa8 2px,transparent 3px),radial-gradient(circle,#3fbf7a 2px,transparent 3px),linear-gradient(150deg,#4f6dff,#5b46c8 45%,#ff8a3d);background-size:17px 17px,23px 23px,29px 29px,100% 100%;background-position:0 0,7px 11px,13px 5px,0 0;font-family:"Bodoni Moda","Didot",Georgia,serif;color:#1f1640}
+.ad{width:min(780px,94vw);margin:5vh 0;background:#fffaf0;border:3px solid #3b2a8a;box-shadow:0 0 0 12px #fff8ea,0 0 0 16px #3b2a8a,0 30px 70px rgba(0,0,0,.4);padding:32px 42px 28px}
+.kick{font:italic 600 13px Georgia,serif;letter-spacing:.28em;text-transform:uppercase;color:#c4561c;text-align:center}
+h1{margin:.15em 0 .1em;font:700 clamp(34px,6vw,60px)/1.04 "Bodoni Moda","Didot",Georgia,serif;color:#3b2a8a;text-align:center}
+h1 i{color:#ff6fa8}
+canvas{display:block;width:100%;aspect-ratio:3/2;margin:18px 0;border:3px solid #3b2a8a;background:#3b2a8a}
+p{font-size:18px;line-height:1.55;margin:.6em 0}.cols{columns:2;column-gap:28px;font-size:16px}
+.eli5{background:#fff;border:3px dotted #ff8a3d;border-radius:18px;box-shadow:inset 0 0 0 6px #fff3d6;padding:14px 18px;font-size:18px}
+.sig{margin-top:18px;display:flex;justify-content:space-between;align-items:end;border-top:2px dotted #3b2a8a;padding-top:10px;font:italic 15px Georgia,serif}
+.sig b{font:700 22px "Bodoni Moda",Georgia,serif;color:#ff6fa8}
+small{display:block;font-size:12px;color:#4a3f6b;margin-top:10px}
+</style></head><body><div class="ad">
+<div class="kick">canvas 25 · Riemann</div>
+<h1>The primes have a sound. <i>We played it.</i></h1>
+<canvas id="c" width="900" height="600" aria-label="the prime staircase rebuilt from zeros of the zeta function, adding one zero at a time"></canvas>
+<p>Every prime is a step on a staircase. In 1859 Riemann showed the staircase is a chord: smooth waves, one for each zero of his zeta function, adding up to the steps. We found 108 of those zeros and played them together. The steps came out where the primes are.</p>
+<div class="eli5"><b>Like you're five:</b> Riemann was a mathematician whose ideas are everywhere: areas made of strips, a ball that turns infinity into a point, curvature you can feel from the inside, and the zeta function, whose special zeros spell out the prime numbers. We made fourteen pages about him, and every page checks its own sums while you watch.</div>
+<div class="cols">
+<p><b>Thirteen ideas, all tested.</b> The first zero: 14.134725. Ten zeros below 50, every one on the line. Riemann's prime count is off by 29 at a million, where Gauss's guess is off by 6,116. One series, shuffled, adds to π, to −1, to ½.</p>
+<p><b>And one surprise.</b> Nobody placed the zeros, yet they keep their distance like energy levels in an atom: none of 107 gaps is under a quarter of the average, where random points crowd one time in four. Fifteen planted mistakes, fifteen caught; the whole world re-checked: 530 claims, 471 faults, 0 left over.</p>
+</div>
+<div class="sig"><span>Mayhem · the salon wing<br>open to anyone with a browser</span><b>Proved? Not yet. Checked? Every time.</b></div>
+<small>Ornament: the dotted style is decoration. The picture is computed in your browser from the first 40 zeros of ζ, each to 10 digits (from the published table), rebuilding the prime staircase ψ(x); the full 108-zero check is on canvas 13. The Riemann hypothesis itself is unproved.</small>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height;
+ const Z=[14.134725142,21.022039639,25.010857580,30.424876126,32.935061588,37.586178159,40.918719012,43.327073281,48.005150881,49.773832478,52.970321478,56.446247697,59.347044003,60.831778525,65.112544048,67.079810529,69.546401711,72.067157674,75.704690699,77.144840069,79.337375020,82.910380854,84.735492981,87.425274613,88.809111208,92.491899271,94.651344041,95.870634228,98.831194218,101.317851006,103.725538040,105.446623052,107.168611184,111.029535543,111.874659177,114.320220915,116.226680321,118.790782866,121.370125002,122.946829294];
+ const psi=x=>{ let s=0; for(let p=2;p<=x;p++){ let pr=true; for(let d=2;d*d<=p;d++) if(p%d===0){ pr=false; break; } if(!pr) continue; let q=p; while(q<=x){ s+=Math.log(p); q*=p; } } return s; };
+ const rebuilt=(x,k)=>{ let s=x-Math.log(2*Math.PI)-.5*Math.log(1-1/(x*x)); const sx=Math.sqrt(x), lx=Math.log(x); for(let i=0;i<k;i++){ const gm=Z[i]; s-=2*sx*((Math.cos(gm*lx)*.5+Math.sin(gm*lx)*gm)/(.25+gm*gm)); } return s; };
+ const xs=[]; for(let x=2;x<=50;x+=.05) xs.push(x); const tr=xs.map(psi); let fr=0, rnd=Math.random;
+ const bg=[]; for(let i=0;i<900;i++) bg.push([rnd()*W,rnd()*H,1+rnd()*2.5,['#5b46c8','#4f6dff','#ff6fa8','#24185e'][Math.floor(rnd()*4)]]);
+ function draw(){ fr++; const k=Math.min(40,Math.floor(fr/20)%52); g.fillStyle='#3b2a8a'; g.fillRect(0,0,W,H); g.globalAlpha=.5; for(const [x,y,s,col] of bg){ g.fillStyle=col; g.beginPath(); g.arc(x,y,s,0,7); g.fill(); } g.globalAlpha=1;
+  const X=x=>60+(x-2)/48*(W-100), Y=v=>H-50-v/52*(H-110);
+  for(let i=0;i<xs.length;i+=3){ g.fillStyle='#fff8ea'; g.beginPath(); g.arc(X(xs[i]),Y(tr[i]),2.4,0,7); g.fill(); }
+  for(let i=0;i<xs.length;i+=2){ const v=rebuilt(xs[i],k); g.fillStyle='#ffd84d'; g.beginPath(); g.arc(X(xs[i]),Y(v),2.8,0,7); g.fill(); }
+  g.fillStyle='#ffd84d'; g.font='700 30px "Bodoni Moda",Georgia,serif'; g.fillText(k+' zeros of ζ',30,46); g.fillStyle='#fff8ea'; g.font='italic 18px Georgia,serif'; g.fillText('white: the prime staircase',30,74); requestAnimationFrame(draw); }
+ draw();
+})();
+</script></body></html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advertisement · The Ancients · 1962</title>
+<style>
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#2a5fd0,#1a3f9a 55%,#1fa39a);display:flex;align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;color:#2a1a0e}
+.ad{width:min(760px,94vw);margin:5vh 0;background:#f3dca0;background-image:repeating-linear-gradient(0deg,rgba(140,100,40,.10) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,rgba(140,100,40,.08) 0 1px,transparent 1px 8px);border:4px solid #b5321a;box-shadow:0 0 0 6px #d9a21b,0 0 0 10px #2a1a0e,0 30px 70px rgba(0,0,0,.45);padding:38px 46px 30px}
+.kick{font:700 12px Arial,Helvetica,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#b5321a;text-align:center}
+h1{font:700 clamp(30px,6vw,54px)/1.04 Georgia,serif;text-align:center;margin:.25em 0 .2em;letter-spacing:-.01em}
+h1 i{color:#b5321a}
+canvas{display:block;width:100%;aspect-ratio:2/1;margin:14px 0 8px;border:3px solid #2a1a0e;background:#e7b07c}
+.cols{columns:2;column-gap:30px;font-size:16px;line-height:1.55;text-align:justify}
+.cols p{margin:0 0 .8em}
+.cols p:first-child::first-letter{float:left;font:700 54px/0.85 Georgia,serif;color:#b5321a;padding:4px 6px 0 0}
+.eli5{margin:16px 0;padding:14px 18px;background:#fffaf0;border:3px solid #1f3fa0;font-size:17px;line-height:1.5}
+.eli5 b{color:#b5321a}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #2a1a0e;margin-top:14px;padding-top:10px;font:12px Arial,Helvetica,sans-serif}
+.brand{font:700 26px Georgia,serif;letter-spacing:.06em}
+.small{font-size:10px;color:#4a2a10;max-width:60%}
+</style></head><body>
+<div class="ad">
+<div class="kick">Advertisement · the first maths department in history</div>
+<h1>They had no zero.<br>They had no names.<br><i>They had it right.</i></h1>
+<canvas id="c" width="1200" height="600" aria-label="a round clay tablet, drawn fresh on each load, with a square, its diagonals and the root of two pressed in wedges"></canvas>
+<div class="cols">
+<p>Forty-seven centuries ago a man stacked six slabs of stone and called it a staircase to the sky. A little later a builder chose a slope of five and a half palms, and a circle's number fell out of the cubit without anybody putting it there.</p>
+<p>A scribe in Shuruppak shared a granary among 164,571 men, with three sila left over, in base sixty. A Babylonian student wrote the square root of two to six places on a tablet now at Yale. The scribe of a papyrus now in Moscow found the exact volume of a pyramid with its top cut off, and nobody matched him for a thousand years.</p>
+<p>Thirteen of them, one every ninety years, from 2700 to 1620 BCE. Each page re-does their sums when you open it, on papyrus or on clay. Fifteen deliberately wrong versions are planted. All fifteen are caught.</p>
+<p>And when the thirteen are done, a crowd with nobody in charge agrees on a single word. That is how an empire gets a cubit.</p>
+</div>
+<div class="eli5"><b>Like you're five:</b> Long, long ago, before anyone had a zero, people still did amazing maths: building pyramids, sharing bread, counting moons. We visited thirteen of them, one every 90 years, and the computer re-checked every one of their answers. They were right.</div>
+<div class="foot"><div><div class="brand">MAYHEM</div>keeper ERIS · 642 claims re-proved · 591 faults caught · 0 unresolved</div><div class="small">Illustration drawn on load in the manner of a clay school tablet; wedges are generated, not copied. Ornament is ornament.</div></div>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height;
+  const bg=g.createRadialGradient(W/2,H/2,20,W/2,H/2,W*.6); bg.addColorStop(0,'#f3c08a'); bg.addColorStop(1,'#b8653a'); g.fillStyle=bg; g.fillRect(0,0,W,H);
+  g.fillStyle='rgba(122,58,26,.2)'; for(let i=0;i<1500;i++) g.fillRect(Math.random()*W,Math.random()*H,2,2);
+  const cx=W*.5, cy=H*.52, R=H*.42; g.fillStyle='#e7b07c'; g.beginPath(); g.ellipse(cx,cy,R*1.05,R,0,0,7); g.fill(); g.strokeStyle='#5a2810'; g.lineWidth=5; g.stroke();
+  const s=R*.62, a=(Math.random()-.5)*.3; g.save(); g.translate(cx,cy); g.rotate(a); g.strokeStyle='#2a1a0e'; g.lineWidth=5; g.strokeRect(-s,-s,2*s,2*s); g.beginPath(); g.moveTo(-s,-s); g.lineTo(s,s); g.moveTo(s,-s); g.lineTo(-s,s); g.stroke();
+  const wedgeNum=(n,x,y,sz,col)=>{ const t=Math.floor(n/10), o=n%10; g.fillStyle=col; for(let i=0;i<t;i++){ g.beginPath(); g.moveTo(x+sz,y-sz*.6); g.lineTo(x,y); g.lineTo(x+sz,y+sz*.6); g.fill(); x+=sz*.8; } for(let i=0;i<o;i++){ const yy=y+((i%3)-1)*sz*.75; if(i%3===0) x+=sz*.8; g.beginPath(); g.moveTo(x,yy-sz*.35); g.lineTo(x+sz*.7,yy-sz*.35); g.lineTo(x+sz*.35,yy+sz*.35); g.fill(); } return x+sz*1.4; };
+  g.rotate(Math.PI/4); let x=-s*1.05; for(const n of [1,24,51,10]) x=wedgeNum(n,x,-14,15,'#b5321a'); x=-s*.6; for(const n of [42,25,35]) x=wedgeNum(n,x,30,15,'#2a1a0e'); g.restore();
+  wedgeNum(30,cx-s-60,cy-s*.2,15,'#2a1a0e');
+  g.font='700 30px Georgia,serif'; g.fillStyle='#2a1a0e'; g.fillText('1;24,51,10 = √2, wrong by 6 × 10⁻⁷',W*.04,H*.1);
+})();
+</script>
+</body></html>

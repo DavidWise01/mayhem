@@ -1,0 +1,137 @@
+[
+ {
+  "n": "01",
+  "name": "The Van der Pol Heart",
+  "slug": "van-der-pol",
+  "path": "spheres/bauhaus/van-der-pol.html",
+  "blurb": "An oscillator that pumps itself when small and brakes itself when large: start it tiny or huge and it settles onto the same loop, amplitude 2. Hearts and valve radios beat this way.",
+  "seal": "18b64186d64a293874353b88c44b71077950cf31f06c13ce4cdf6614f9ea727a",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "The Hénon Attractor",
+  "slug": "henon-map",
+  "path": "spheres/bauhaus/henon-map.html",
+  "blurb": "Two lines of arithmetic, repeated: points scatter into a thin curved fan that folds into itself forever. Nearby points drift apart at 0.42 per step while the fan's area shrinks exactly by 0.3.",
+  "seal": "a21a33246635f4877fc04aa88302c07d9c6d6cf43a7b20f2a3cf6afb5bea8731",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Arnold's Cat Map",
+  "slug": "cat-map",
+  "path": "spheres/bauhaus/cat-map.html",
+  "blurb": "Stretch a picture into a slanted strip and wrap it round onto itself: it turns to noise in a few steps, yet comes back exactly. A 101-pixel square returns after 25 steps, a 64-pixel one after 48.",
+  "seal": "2ba7595d065c6a3dac0cd000ae88b933a58d959a99a268f6c4c5105cee1a17ec",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Boltzmann's Exchange",
+  "slug": "boltzmann-exchange",
+  "path": "spheres/bauhaus/boltzmann-exchange.html",
+  "blurb": "Give every particle the same energy and let random pairs pool and split theirs at random. Energy is never lost, yet equality vanishes: the shares settle into Boltzmann's exponential law.",
+  "seal": "7d81a4b13260ca8468d3de987583ca33004856ba76b0a93ffe2cb07fe4d5184b",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Foucault's Pendulum",
+  "slug": "foucault-pendulum",
+  "path": "spheres/bauhaus/foucault-pendulum.html",
+  "blurb": "A heavy pendulum swings in a fixed plane while the Earth turns beneath it, so the plane seems to rotate: in Paris, once every 31.8 hours. The page integrates the swing on a turning floor and measures the turn.",
+  "seal": "7124ac26f6f2328d7c81603c7144d997fcbdc92ed8d77084ee0b860f5ea8b2e3",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "The Third Polarizer",
+  "slug": "three-polarizers",
+  "path": "spheres/bauhaus/three-polarizers.html",
+  "blurb": "Two crossed polarizing filters block all light. Slip a third between them at 45° and one eighth of the light comes back. Adding a filter lets more through, photon by photon.",
+  "seal": "89afdc0678a4f7ad76ea0591c00567dce36eb1615639b348c97055f095504411",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "Rutherford Scattering",
+  "slug": "rutherford-scattering",
+  "path": "spheres/bauhaus/rutherford-scattering.html",
+  "blurb": "Fire α particles past a tiny charged nucleus: most fly almost straight, a few bounce right back. Each bends exactly as tan(θ/2) = k/(2Eb), and that is how we know atoms have a nucleus.",
+  "seal": "de06a5320dc084d856d38603f17840aadc817c93e57e96777ed40bc6b8ebc095",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Grover's Search",
+  "slug": "grover-search",
+  "path": "spheres/bauhaus/grover-search.html",
+  "blurb": "A quantum search through 64 unmarked drawers: flip the sign of the right one, reflect everything about the average, and repeat. After 6 rounds the right drawer comes up 99.7% of the time.",
+  "seal": "1995edda96339830d31fdaa3aa4f5a786770a5c621c02ee15908e9258857331c",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "The Hundred Prisoners",
+  "slug": "prisoners-boxes",
+  "path": "spheres/bauhaus/prisoners-boxes.html",
+  "blurb": "A hundred prisoners must each find their own number among 100 boxes, opening only 50. Guessing, they are doomed; following the loop that starts at their own box, all go free 31% of the time.",
+  "seal": "8477210d455367eac28a49b4f4411e59c42e1f42e4a26f49a83e21bb261adc9d",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "The Golomb Ruler",
+  "slug": "golomb-ruler",
+  "path": "spheres/bauhaus/golomb-ruler.html",
+  "blurb": "A ruler with only a few marks where no two pairs of marks are the same distance apart. With 4 marks the shortest is 6 long: 0, 1, 4, 6 measures every length from 1 to 6 exactly once.",
+  "seal": "ba446d3761154dfe62de740bc7067456db288472fc90c3d4f9f8c4defa35d4e7",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "The ISBN Check Digit",
+  "slug": "isbn-check",
+  "path": "spheres/bauhaus/isbn-check.html",
+  "blurb": "An old book number's last digit is chosen so that the digits, weighted 10 down to 1, add up to a multiple of 11. That catches every single mistyped digit and every swap of two neighbours.",
+  "seal": "b5073e2d9336b8c617c9359ee46940b55fd4ec2b5c2c386b92d6ed1b04e0cad9",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "The Fast Fourier Transform",
+  "slug": "fast-fourier",
+  "path": "spheres/bauhaus/fast-fourier.html",
+  "blurb": "Split a signal into the pure tones it is made of, a thousand times faster than the textbook sum: the FFT halves the problem again and again. The page checks it against the slow way to 10⁻¹¹.",
+  "seal": "7d4a6e6902166eee157ca42370ede7848a45996592269beb0ae286e1de3da64f",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Stern–Gerlach Magnets",
+  "slug": "stern-gerlach",
+  "path": "spheres/bauhaus/stern-gerlach.html",
+  "blurb": "Silver atoms through a magnet split cleanly into up and down. Measure up twice and it stays up; slip a sideways magnet between and the third answer is a coin toss: measuring erased the first answer.",
+  "seal": "21c19c1d6c3f1db4b177b76068242135871e51f3a754ae982872094df0b8eed5",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "Fermat's Two Squares",
+  "slug": "two-squares",
+  "path": "spheres/bauhaus/two-squares.html",
+  "blurb": "Every prime that leaves remainder 1 when divided by 4 is a sum of two squares in exactly one way, like 13 = 4 + 9; no prime that leaves 3 ever is. The page checks every prime below 10,000.",
+  "seal": "0529348f5044c4ed8023e79aedac163c173b798e6d7834aab2be20cb7585da69",
+  "claim": "LIT"
+ },
+ {
+  "n": "15",
+  "name": "The Naming Game",
+  "slug": "the-naming-game",
+  "path": "spheres/bauhaus/the-naming-game.html",
+  "blurb": "The fifteenth plate assembles the other fourteen: each re-proved, two hundred agents who invent words at random and agree on a single one with no dictionary and no leader, and a blind colony posing as emergent, rejected.",
+  "seal": "fba52db163fec163f79053f99432205eefec949f87315011318f41804914ebd3",
+  "claim": "LIT"
+ }
+]

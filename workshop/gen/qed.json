@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "One Number for All of Electricity",
+  "slug": "alpha-one-number",
+  "path": "spheres/qed/alpha-one-number.html",
+  "blurb": "The strength of every electric and magnetic interaction is one pure number, α = e²/(4πε₀ħc) = 1/137.036: no units, the same in any system of measurement; quantum electrodynamics is a series of corrections, each a power of α smaller than the last.",
+  "seal": "62722ce01e34cc0bd86d4bc2b17c63ef23a7e87b2ff71190a2b6aa30f81249bf",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "A Force Is a Photon Being Swapped",
+  "slug": "photon-exchange",
+  "path": "spheres/qed/photon-exchange.html",
+  "blurb": "Feynman's picture of a force: the two charges swap a photon; its propagator is 1/q², and adding up every momentum it can carry, (1/2π²r)∫sin(qr)/q dq, gives 0.994, 0.997, 0.999 × π/2 at r = 1, 2 and 5: the potential is exactly 1/(4πr) at every distance, Coulomb's law out of exchange; give the photon a mass and the force dies off exponentially instead.",
+  "seal": "2adb21f9d96d88557c90819d79bb69e2d41f40aeb5ef9260dc3370c216803339",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "How Light Gets Through the Sun",
+  "slug": "thomson-scattering",
+  "path": "spheres/qed/thomson-scattering.html",
+  "blurb": "The gentlest thing light can do to an electron is shake it and be re-radiated: the Thomson cross-section (8π/3)r_e² = 6.6525e-29 m² sets how far light gets through the Sun's interior and through the early universe before it cleared.",
+  "seal": "7a238af74176955e23f5ee2b32221067da266b047d54cc6bac334152f14d82fd",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Light Hits Like a Ball",
+  "slug": "compton-kick",
+  "path": "spheres/qed/compton-kick.html",
+  "blurb": "An X-ray bouncing off an electron at 90° comes out longer by h/(mc)(1 − cos θ) = 2.4263 pm, whatever its starting wavelength: light hits like a particle with momentum (Compton, 1923), the first diagram of all.",
+  "seal": "72b569c4c78e4e34261af86e2637d2b4231a405b7a7b83cbd9a0ac625d24e3d6",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Annihilate, and Make Something New",
+  "slug": "muon-pair",
+  "path": "spheres/qed/muon-pair.html",
+  "blurb": "The simplest collider diagram, an electron and positron annihilating into a muon pair through one photon, gives σ = 4πα²(ħc)²/(3s) = 0.869 nb at a collision energy of 10 GeV, falling as 1/s: the yardstick every collider measures against.",
+  "seal": "cb81c19e156366639ef6966462bd56d5549af39d6c3a798a4ad14ae0f44850ca",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Where the Old Physics Breaks",
+  "slug": "classical-radius",
+  "path": "spheres/qed/classical-radius.html",
+  "blurb": "The size at which an electron's own field energy would equal its mass, r_e = αħ/(mc) = 2.818 fm, is α times its quantum size ħ/mc = 386.2 fm, a ratio of 1 to 137: classical electromagnetism fails long before it, which is why QED is needed at all.",
+  "seal": "68880375265c103ecb2b673263020927110db648604eb1a7a4d259bfccc4fc62",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: The Best-Tested Number in Science",
+  "slug": "g-minus-two",
+  "path": "spheres/qed/g-minus-two.html",
+  "blurb": "Sum the Feynman diagrams for the electron's extra magnetism: a = ½(α/π) − 0.328(α/π)² + 1.181(α/π)³ − 1.912(α/π)⁴ + 6.737(α/π)⁵, plus loops with a muon or tau pair inside (2.8e-12) and 1.7×10⁻¹² from hadrons and the weak force; the main terms are 1.2e-3, -1.8e-6, 1.5e-8, -5.6e-11, 4.6e-13: total 0.00115965218032 against the measured 0.00115965218059, apart by 2.7e-13, 0.2 parts in a billion: the most precisely tested prediction in science.",
+  "seal": "3e97cd2b1713c04707972dea3988f76c95cdb6b760ffb1882e359aa2bf207728",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Two Roads to the Same Number",
+  "slug": "alpha-two-ways",
+  "path": "spheres/qed/alpha-two-ways.html",
+  "blurb": "Run the centre backwards: solve the series for the α that reproduces the measured a_e: 1/α = 137.035999174; an atom-recoil experiment with rubidium gives 137.035999206; two completely different measurements agree to 0.2 parts in a billion.",
+  "seal": "c632b55081fc1ea7d3a81281f023a5261e9a4547db0894ffde1c97e1244003f4",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "The Line That Maps the Galaxy",
+  "slug": "hydrogen-21cm",
+  "path": "spheres/qed/hydrogen-21cm.html",
+  "blurb": "The electron's and proton's magnets flip relative to each other in hydrogen's ground state: Fermi's formula gives 1.4212 GHz; correct the electron's magnet by QED's a_e and the proton's recoil and it is 1.4205 GHz, against the measured 1.420405751768 GHz (0.0056%): the 21 cm line that maps every galaxy's hydrogen.",
+  "seal": "1973b2ced10bbd6ba4eacba6dfae0e3970fa86e630a3967bf2bfcbb476cb2f67",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "How Long Matter and Antimatter Can Dance",
+  "slug": "positronium-decay",
+  "path": "spheres/qed/positronium-decay.html",
+  "blurb": "An electron and positron with opposite spins annihilate at a rate α⁵mc²/(2ħ): lifetime 0.1245 ns, against the measured 0.1252 ns; the 0.6% gap is the next order of diagrams.",
+  "seal": "dc3c755e2e898fbb4c9ba18c53201e809b2c16f3ca4f9061202909274b9f0026",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Electricity Gets Stronger Up Close",
+  "slug": "alpha-runs",
+  "path": "spheres/qed/alpha-runs.html",
+  "blurb": "The vacuum around a charge fills with fleeting electron–positron pairs that screen it; probe closer and less is screened, so α grows with energy: counting only the three charged leptons, 1/α at the Z mass (91.19 GeV) falls from 137.04 to 132.2; with the quarks added the measured value is 128.9 (AMBER: leading-log, leptons only).",
+  "seal": "e9cd2eff00e147c70e9daad79874ac3e9e3ae7679e2370e2c8d07d1e71977785",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Tearing Matter Out of Nothing",
+  "slug": "schwinger-field",
+  "path": "spheres/qed/schwinger-field.html",
+  "blurb": "An electric field strong enough to pull electron–positron pairs out of empty space over one electron wavelength, m²c³/(eħ) = 1.323e+18 V/m (Sauter, Heisenberg and Euler, Schwinger): above it the vacuum itself breaks down and light can scatter off light; the most intense laser yet (1.1×10²³ W/cm², 2021) reaches 9.1e+14 V/m, still 1454 times short.",
+  "seal": "232ede824858af665d0a2b2467de3d5dba9e71d005059d5c60b6e690ab9e613d",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Light Too Bright to Cross the Universe",
+  "slug": "gamma-horizon",
+  "path": "spheres/qed/gamma-horizon.html",
+  "blurb": "Two photons can make a pair if E₁E₂(1 − cos θ) ≥ 2(mc²)²; against a typical Big Bang microwave photon (0.634 meV) head-on, a gamma ray above (mc²)²/E = 412 TeV turns into matter: the universe is opaque to the highest-energy light over intergalactic distances (AMBER: a typical photon and a head-on angle).",
+  "seal": "a51b7ecf40b33793a5a27a534bcb2e5348b1539c632710f63cdb92e6204bf3a4",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-qed",
+  "path": "spheres/qed/critic-of-qed.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 11 LIT, 2 AMBER, 0 DEAD; strongest: the centre and its inverse (a_e to parts per billion, and α two ways); weakest: the running of α (leptons only) and the gamma-ray horizon; of five claims it accepts 2 and rejects 3: \"the series stops after the first term\" (it would miss by 1.8e-6), \"α is the same at every distance\" (page 11), and \"diagrams are photographs of paths\" (they are terms in a sum); then a blind colony is rejected, and the ledger of every shelf runs below.",
+  "seal": "45a43207eca952051fb6c4f15d1fea9c0856c5a8ad23d6945467d41a32ba15b3",
+  "claim": "LIT"
+ }
+]

@@ -1,0 +1,137 @@
+[
+ {
+  "n": "1",
+  "name": "The Orchard of Coprimes",
+  "slug": "coprime-lattice",
+  "path": "spheres/prints-ukiyo/coprime-lattice.html",
+  "blurb": "Stand at a corner of an endless orchard and look out: you can see exactly the trees whose two coordinates share no factor, and that is 6/π² of them, about 61%.",
+  "seal": "919fef2d6b56bcb586a60edd0613e9313722004940d98d3a9dafd0bad70eecdb",
+  "claim": "LIT"
+ },
+ {
+  "n": "2",
+  "name": "The Magic Squares",
+  "slug": "magic-squares",
+  "path": "spheres/prints-ukiyo/magic-squares.html",
+  "blurb": "Fill an n by n grid with 1 to n² so that every row, column and diagonal adds to the same number; there are recipes for every odd size and every multiple of four.",
+  "seal": "1c012251bd0c2600694388204f957bf4f6d535350c78412a8dcdfe21c87d642f",
+  "claim": "LIT"
+ },
+ {
+  "n": "3",
+  "name": "The Sorting Race",
+  "slug": "sorting-race",
+  "path": "spheres/prints-ukiyo/sorting-race.html",
+  "blurb": "Two ways to put a crowd in height order: swap neighbours until nobody is out of place, or split, sort the halves and zip them together. One takes about n²/4 swaps, the other about n log n comparisons.",
+  "seal": "34e6ab5b0d46de354b148ac6196c4a993dae324c93129042c393395072d918a4",
+  "claim": "LIT"
+ },
+ {
+  "n": "4",
+  "name": "The Pendulum Wave",
+  "slug": "pendulum-wave",
+  "path": "spheres/prints-ukiyo/pendulum-wave.html",
+  "blurb": "Fifteen pendulums of carefully chosen lengths swing 51, 52 … 65 times a minute: they snake, braid, split into two rows at 30 seconds, and all line up again at 60.",
+  "seal": "e5d528c47373b2f7f8e16936c489a5f7877b2294e3cc6537634824609ad7419e",
+  "claim": "LIT"
+ },
+ {
+  "n": "5",
+  "name": "Newton's Three Rivers",
+  "slug": "newton-basins",
+  "path": "spheres/prints-ukiyo/newton-basins.html",
+  "blurb": "Ask Newton's method to solve z³ = 1 from every starting point: each start drains to one of three answers, and the borders between their basins are infinitely tangled.",
+  "seal": "90dbde1ea77f22fb2a3e6771287c3ee1b4f9adcfff7e0ad1010b7c90ec48b1e6",
+  "claim": "LIT"
+ },
+ {
+  "n": "6",
+  "name": "The Perfect Maze",
+  "slug": "perfect-maze",
+  "path": "spheres/prints-ukiyo/perfect-maze.html",
+  "blurb": "Carve passages by wandering at random and backing up at dead ends: the result connects every room, and between any two rooms there is exactly one path.",
+  "seal": "be7147e967425fa524cd753fd8db9543dfdc9e77ab59861790d19f89f575e907",
+  "claim": "LIT"
+ },
+ {
+  "n": "7",
+  "name": "The Round Drum",
+  "slug": "drum-modes",
+  "path": "spheres/prints-ukiyo/drum-modes.html",
+  "blurb": "A drumskin vibrates in rings and wedges; its pitches are set by the zeros of Bessel functions, 1 : 1.59 : 2.14 : 2.30, not whole-number harmonics, which is why a drum thuds rather than sings.",
+  "seal": "069cff6ba97ffa3977d4ba0f4b2c9b6e831dcc201a54ac76b05f88b9729b87d6",
+  "claim": "LIT"
+ },
+ {
+  "n": "8",
+  "name": "The Figure-Eight Dance",
+  "slug": "figure-eight",
+  "path": "spheres/prints-ukiyo/figure-eight.html",
+  "blurb": "Three equal suns, no fourth body, no table: they chase each other round a single figure-eight forever. Found by computer in 1993, proved to exist in 2000.",
+  "seal": "acbff0be5bd22832bae6164fec5dfca92ebb083cee3f0995ef2587a8731cbc8e",
+  "claim": "LIT"
+ },
+ {
+  "n": "9",
+  "name": "The Two-Key Lock",
+  "slug": "rsa-locks",
+  "path": "spheres/prints-ukiyo/rsa-locks.html",
+  "blurb": "A lock anyone can close and only one key opens: raise the message to the power 17 mod 3,233 to lock it, to the power 2,753 to unlock. The secret is that 3,233 is 61 × 53.",
+  "seal": "acaf4a3bd0a1c720c601e246555c0b473b9e6ab7a73e4f29606ff751f65b9f28",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Huffman's Tree",
+  "slug": "huffman-code",
+  "path": "spheres/prints-ukiyo/huffman-code.html",
+  "blurb": "Give the commonest letters the shortest codes: join the two rarest symbols again and again, and the tree you build is the best possible prefix code.",
+  "seal": "0d42142be3bb7a63a4e2539085d491a63ba6c88422d35c54c210074d75b3ca17",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "The Epidemic Curve",
+  "slug": "epidemic-curve",
+  "path": "spheres/prints-ukiyo/epidemic-curve.html",
+  "blurb": "Susceptible, infected, recovered: the outbreak rises and falls, and how many are ever touched depends on one number, R₀, through z = 1 − e^(−R₀z).",
+  "seal": "f0a07dd9715d78a894dfe296b3d369657e1b4c186f3c19d551ced4bda2af666a",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "The Catalan Mountains",
+  "slug": "catalan-mountains",
+  "path": "spheres/prints-ukiyo/catalan-mountains.html",
+  "blurb": "Draw a mountain range of n up-strokes and n down-strokes that never dips below the ground: the number of ways is the n-th Catalan number, here drawn as ranges fading into mist.",
+  "seal": "d6c1dc1bd1c4af82867acdbffb7ba5bd5cdfe3c61d0af55fd043abf70244997a",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Passing Horn",
+  "slug": "doppler-crests",
+  "path": "spheres/prints-ukiyo/doppler-crests.html",
+  "blurb": "A horn moving toward you crowds its wave crests together and sounds higher; moving away it stretches them and sounds lower: f·c/(c ∓ v), seen here as rings bunching ahead of the boat.",
+  "seal": "05c1df9e4d569bb9c43e88a262c906e7ebdc2a3ef0c8fae2ff1f98bb364b807b",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "Reiter's Snowflake",
+  "slug": "reiter-snowflake",
+  "path": "spheres/prints-ukiyo/reiter-snowflake.html",
+  "blurb": "Water vapour diffuses across a hexagonal grid and freezes where ice already touches: a six-armed crystal grows, perfectly symmetric because the rules are, with no symmetry painted on.",
+  "seal": "a9a568943a9f3c6f020cb4f141ea576aff91bcad9380c4cff73e5891fae972e5",
+  "claim": "LIT"
+ },
+ {
+  "n": "15",
+  "name": "The Colony",
+  "slug": "the-colony",
+  "path": "spheres/prints-ukiyo/the-colony.html",
+  "blurb": "The fifteenth print is made of the other fourteen: every subject re-proved in turn, a colony choosing the short bridge by its own trails, and a swarm of blind agents posing as emergent, rejected.",
+  "seal": "c79b1644dfa5406ad2d3fa7b324429ff9c76f01ebe3be254062dd169a1a614f3",
+  "claim": "LIT"
+ }
+]

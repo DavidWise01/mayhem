@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Three and a half protons.</title>
+<style>
+body{margin:0;background:#d9d2c0;display:flex;justify-content:center;padding:30px 12px;font-family:Georgia,"Times New Roman",serif;color:#1a1a1a}
+.ad{max-width:760px;background:#f4eedd;padding:40px 46px 30px;box-shadow:0 0 0 1px #1a1a1a,0 18px 50px rgba(0,0,0,.35)}
+.kicker{font:700 12px/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#1f5a50;text-align:center}
+h1{font:900 64px/0.95 "Bodoni 72",Didot,Georgia,serif;margin:14px 0 6px;text-align:center;letter-spacing:-.02em}
+h1 em{font-style:italic;color:#1f5a50}
+canvas{display:block;width:100%;height:330px;margin:20px 0;background:#030a0a}
+.cols{columns:2;column-gap:30px;font-size:15px;line-height:1.6;text-align:justify}
+.cols p{margin:0 0 12px}
+.cols p:first-child::first-letter{float:left;font:900 54px/0.8 "Bodoni 72",Didot,Georgia,serif;padding:6px 6px 0 0;color:#1f5a50}
+.eli5{border:2px solid #1a1a1a;padding:12px 16px;margin:18px 0;background:#fffaf0;font-size:16px;line-height:1.55}
+.eli5 b{font:700 12px "Helvetica Neue",Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#1f5a50;display:block;margin-bottom:4px}
+.foot{display:flex;justify-content:space-between;align-items:end;border-top:2px solid #1a1a1a;margin-top:18px;padding-top:12px;font:700 11px "Helvetica Neue",Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.stamp{border:3px solid #2a7a3a;color:#2a7a3a;padding:4px 10px;transform:rotate(-4deg)}
+.stamp.a{border-color:#b07a1a;color:#b07a1a;margin-left:8px}
+.orn{font:italic 11px Georgia,serif;color:#777;text-align:center;margin-top:10px}
+</style></head><body><div class="ad">
+<div class="kicker">Cellular Warfare · Shelf Thirty-Eight</div>
+<h1>Everything is speeding away.<br><em>Nobody knows who’s pushing.</em></h1>
+<canvas id="c"></canvas>
+<div class="cols">
+<p>In 1929 a man in California noticed the galaxies were leaving, and the farther ones were leaving faster. For seventy years the only question was how fast gravity would slow them down. Every sensible man expected the brakes.</p>
+<p>In 1998 two rival teams aimed their telescopes at exploding stars halfway across the universe and found them too dim. They checked for months. The brakes were off. The universe is putting its foot down.</p>
+<p>The centrepiece is a cubic metre of empty space. It holds the mass of three and a half protons in pure push, and it never thins. Add it up over everything, and it is more than two-thirds of the bill.</p>
+<p>And because we are honest men, page thirteen is stamped AMBER. Our best theory guessed the push wrong by a number with 123 digits, and a 2025 survey hints it may be weakening. We can measure it to a few percent. We cannot say what it is. (Several of these pages revisit an earlier shelf, with fresher figures.)</p>
+</div>
+<div class="eli5"><b>Like you’re five</b>The whole universe is growing, like a balloon being blown up, and the galaxies are like dots on it moving apart. Everyone thought the growing would slow down. Instead it’s speeding up! Something invisible, called dark energy, is pushing. There’s a tiny bit of it in every bit of empty space, but there’s so much empty space that it’s most of the universe. Nobody knows what it is yet. This advert is for fourteen pages about the push.</div>
+<div class="foot"><span>Mayhem · Keeper Eris · 1314 re-proved · 1331 faults · 0 unresolved</span><span><span class="stamp">12 LIT</span><span class="stamp a">1 AMBER</span></span></div>
+<div class="orn">ornament: where each galaxy sits and how fast the grid stretches are seeded at runtime</div>
+</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d');let W,H;function rs(){W=c.width=c.clientWidth*devicePixelRatio;H=c.height=c.clientHeight*devicePixelRatio;}rs();addEventListener('resize',rs);
+const R=Math.random, G=[]; for(let i=0;i<70;i++) G.push({x:(R()-.5),y:(R()-.5)}); let a=1;
+function f(t){const d=devicePixelRatio; g.fillStyle='rgba(3,10,10,.4)'; g.fillRect(0,0,W,H); a*=1.0012; if(a>3){ a=1; }
+ const cx=W/2, cy=H/2, sc=Math.min(W,H)*.9*a; g.strokeStyle='rgba(122,255,208,.12)'; g.lineWidth=1*d; const step=sc/10; for(let k=-8;k<=8;k++){ g.beginPath(); g.moveTo(cx+k*step,0); g.lineTo(cx+k*step,H); g.stroke(); g.beginPath(); g.moveTo(0,cy+k*step); g.lineTo(W,cy+k*step); g.stroke(); }
+ for(const p of G){ const x=cx+p.x*sc, y=cy+p.y*sc; g.fillStyle='#ffd27a'; g.beginPath(); g.arc(x,y,2*d,0,6.283); g.fill(); }
+ g.fillStyle='#ffffff'; g.beginPath(); g.arc(cx,cy,3.5*d,0,6.283); g.fill();
+ g.fillStyle='#f4eedd'; g.font=(15*d)+'px Georgia'; g.textAlign='center'; g.fillText('q₀ = −0.528 · every gap growing, faster and faster',W*.5,H*.95);
+ requestAnimationFrame(()=>f(t+.016));}f(0);
+</script></body></html>

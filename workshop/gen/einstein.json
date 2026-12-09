@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Light Comes in Packets",
+  "slug": "einstein-photoelectric",
+  "path": "spheres/einstein/einstein-photoelectric.html",
+  "blurb": "Shine light on metal and electrons fly out, but only if each packet of light, hf, carries enough energy. Brighter red light frees none; faint violet light frees some. Einstein's 1905 explanation won him the Nobel Prize.",
+  "seal": "c4f8709d019a823d68d35ef709802d6c6a1b17b2fa85a133471ce696a8dc4ff0",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Brownian Motion",
+  "slug": "einstein-brownian",
+  "path": "spheres/einstein/einstein-brownian.html",
+  "blurb": "A pollen grain in water jitters for ever. Einstein showed in 1905 that it is being kicked by molecules, and that its average squared wander grows in step with time. Perrin measured it and weighed the atom.",
+  "seal": "a183cc2888d1f2e9b0dca949d5d0ec31f92bc741f71e65602f1dec36af9533c8",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Clocks That Run Slow",
+  "slug": "einstein-muons",
+  "path": "spheres/einstein/einstein-muons.html",
+  "blurb": "Muons made high in the air live only 2.2 µs and should never reach the ground. But they fly so fast their clocks slow down 31-fold, and about half arrive. Special relativity, measured by cosmic rays every second.",
+  "seal": "300833b2ba74ad6863cf2cfbd088c03722955a55800b01889fa7c563ded1e334",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Nothing Passes Light",
+  "slug": "einstein-velocity-addition",
+  "path": "spheres/einstein/einstein-velocity-addition.html",
+  "blurb": "Fire a rocket at 0.6c from a ship moving at 0.7c and it goes 0.9155c, not 1.3c. Relativistic speeds don't add; their 'rapidities' do, and no sum ever reaches light speed.",
+  "seal": "d23ba5fff8616d7974a54b8590ec959f4c2016c64694ce9897d0fb9f242bd6e4",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "E = mc²",
+  "slug": "einstein-emc2",
+  "path": "spheres/einstein/einstein-emc2.html",
+  "blurb": "A helium nucleus weighs less than the two protons and two neutrons it is made of. The missing 0.03 u is its binding energy, 28.3 MeV, through E = mc². The same arithmetic runs the sun.",
+  "seal": "33f2062fcb7b7e0e833640f63702b992d35c9bceca66bf98004742729ae97798",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "The Twins and the Interval",
+  "slug": "einstein-twins",
+  "path": "spheres/einstein/einstein-twins.html",
+  "blurb": "Observers moving apart disagree about times and distances but always agree on t² − x². The twin who travels takes a shorter path through spacetime and comes home younger: 12 years against 20.",
+  "seal": "f55fdafb9a0835f430309b65b3d0d3ff3bb2cd8b05f014f79028419351f4d629",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "Mercury's Turning Orbit",
+  "slug": "einstein-mercury",
+  "path": "spheres/einstein/einstein-mercury.html",
+  "blurb": "Mercury's orbit doesn't close: its nearest point to the sun creeps round by 43 arcseconds a century more than Newton allows. General relativity's extra pull gives exactly that. Einstein found it in November 1915.",
+  "seal": "235f98d6106fdd33c7ea02d7b6a8f1d6d10644bce387cc9895a5bf42f816e71b",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Starlight Bends",
+  "slug": "einstein-light-bending",
+  "path": "spheres/einstein/einstein-light-bending.html",
+  "blurb": "Light passing the sun is bent by 1.75 arcseconds, twice what Newton's gravity would give. Eddington's 1919 eclipse photographs found it and made Einstein famous overnight.",
+  "seal": "e53a6e830bcfde54dd7157aaf9e118b3c21920a34f1aa3f7b2a1c6c5cd5f447b",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Relativity in Your Phone",
+  "slug": "einstein-gps",
+  "path": "spheres/einstein/einstein-gps.html",
+  "blurb": "GPS satellite clocks gain 45.7 µs a day from weaker gravity and lose 7.2 µs from their speed: net 38.5 µs. Left uncorrected, your position would drift by about 11 km every day.",
+  "seal": "dc8107bad5ce42e0fbd083df3e0cc0a3f8e579507a6e6408e96ee6a7b1bb6b69",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "The Quantum Solid",
+  "slug": "einstein-solid",
+  "path": "spheres/einstein/einstein-solid.html",
+  "blurb": "Why does diamond need so little heat to warm up when it is cold? In 1907 Einstein let its atoms vibrate only in whole quanta, and the puzzle fell apart: the first quantum theory of solids.",
+  "seal": "0b6997ca570457d1eb1ecc0134835c4051b32649a2aefe5cbc080663705f380a",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Stimulated Emission",
+  "slug": "einstein-lasers",
+  "path": "spheres/einstein/einstein-lasers.html",
+  "blurb": "In 1916 Einstein showed atoms must not only absorb and emit light but also be pushed to emit by light already there. Only then does Planck's law come out. That third process is the 'stimulated emission' in laser.",
+  "seal": "4d26820b5b760083ab72c9e1460c09e058500efc47e69989073bef473be3ba28",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Gravitational Waves",
+  "slug": "einstein-gravitational-waves",
+  "path": "spheres/einstein/einstein-gravitational-waves.html",
+  "blurb": "Two neutron stars circling each other lose energy to ripples in spacetime, so their orbit shrinks. Einstein's formula predicts the Hulse–Taylor pulsar's period shortens by 2.40 × 10⁻¹² seconds every second; that is what it does.",
+  "seal": "f6142f7b9ac7ea4e15ef07f437f281a6fe1c68d41c4849637836f4329b83c51a",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Spooky Action",
+  "slug": "einstein-epr-bell",
+  "path": "spheres/einstein/einstein-epr-bell.html",
+  "blurb": "Einstein doubted that quantum mechanics told the whole story. Bell turned the doubt into a test: any local hidden instructions give S ≤ 2. Entangled pairs give 2.83. The experiments sided with quantum mechanics.",
+  "seal": "90f9d5357b9007e3d199643670539a6c02b281fa2dd709f3c8246a84baacdb06",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Condensate, and the Ledger",
+  "slug": "the-einstein-condensate",
+  "path": "spheres/einstein/the-einstein-condensate.html",
+  "blurb": "The fourteenth page answers the other thirteen and everything before them: Bose–Einstein condensation from one crowd-loving rule, a blind colony rejected, and a ledger that re-runs every earlier batch and re-plants every known-bad fault.",
+  "seal": "d6c2574c0663df3691a66ae3c377b5d41321a02b99cc9fad8b9847be86879e78",
+  "claim": "LIT"
+ }
+]

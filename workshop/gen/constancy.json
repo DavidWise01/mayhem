@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "A Suspicious Coincidence",
+  "slug": "dirac-large-numbers",
+  "path": "spheres/constancy/dirac-large-numbers.html",
+  "blurb": "Between a proton and an electron, electric attraction beats gravity by 2.2687e+39, close to the age of the universe in atomic time units; Dirac (1937) guessed the match was no accident and that G must shrink as the universe ages, by about 1/t₀ = 7.246e-11 per year: a prediction anyone could test.",
+  "seal": "aeb9a498768d06f92f5b145f7c9bcfc94a682f4a474d489b1d37412447e4d8a8",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "The Number Hidden in Every Atom",
+  "slug": "alpha-fine-structure",
+  "path": "spheres/constancy/alpha-fine-structure.html",
+  "blurb": "Α sets the fine structure of every atom: hydrogen’s 2P levels split by α²Ry/16 = 10.949 GHz (measured 10.969 GHz with the small QED shifts), so a change in α moves spectral lines, and lines that depend on α differently move by different amounts.",
+  "seal": "1b2e9deae5814608259de1371a54881fae394bcb6e9ad6fd7177f423fa8af1b4",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "The Reactor Nobody Built",
+  "slug": "oklo-natural-reactor",
+  "path": "spheres/constancy/oklo-natural-reactor.html",
+  "blurb": "Uranium-235 decays faster than uranium-238, so 2 billion years ago natural uranium was 3.67% uranium-235, like modern reactor fuel; at Oklo in Gabon groundwater moderated it and natural reactors ran; the samarium they burned shows a neutron resonance that has not moved, bounding |Δα/α| below 1.1×10⁻⁸ over 1.8 billion years, 6.111e-18 per year.",
+  "seal": "c0f2e20fc37a25c72ec92ea6cde8a2281d51bc84d70d52134c3d9d46e6b95019",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Two Clocks in One Atom",
+  "slug": "atomic-clock-alpha-drift",
+  "path": "spheres/constancy/atomic-clock-alpha-drift.html",
+  "blurb": "Two optical clocks in one ytterbium ion, whose frequencies depend on α differently, compared for years: α̇/α = (1.0 ± 1.1)×10⁻¹⁸ per year (PTB, 2021); even at two standard deviations that is 5.760e-9 over Oklo’s 1.8 billion years, inside Oklo’s bound: two methods, a billion years apart, agree.",
+  "seal": "cb760cfa760a3b09a58aeb748e65635cb77d59b88b3a55f21c972af3dd1091f3",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Mirrors on the Moon",
+  "slug": "lunar-laser-ranging-g",
+  "path": "spheres/constancy/lunar-laser-ranging-g.html",
+  "blurb": "Laser pulses fired at reflectors left on the Moon time its distance to millimetres; fifty years of ranging give Ġ/G = (7.1 ± 7.6)×10⁻¹⁴ per year, consistent with zero, and Dirac’s 1/t₀ = 7.246e-11 per year is excluded by 953 standard deviations.",
+  "seal": "39b1e96d37e0c730b5af13dc1e9ef81d6a2b67e7a8388282c2c751a9f1424934",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "The First Three Minutes",
+  "slug": "first-minutes-helium",
+  "path": "spheres/constancy/first-minutes-helium.html",
+  "blurb": "In the first minutes neutrons and protons froze out at n/p ≈ e^(−1.293 MeV/0.8 MeV) = 0.1986, fell to about 1/7 by the time deuterium could survive, and nearly every neutron ended in helium: Y = 2(n/p)/(1+n/p) = 0.2500 by mass, against about 0.245 measured in the oldest gas; a different G or α then would change the expansion or the freeze-out, and the helium.",
+  "seal": "ad707f1a4d7f45a32a8d1cb0d52298784fe1c8d4587677546afe8a6e0efe0692",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: A Number With No Units",
+  "slug": "alpha-pure-number",
+  "path": "spheres/constancy/alpha-pure-number.html",
+  "blurb": "Α = e²/(4πε₀ħc) = μ₀ce²/2h has no units, so no choice of units can hide a change in it: 1/α = 137.035999; since 2019 e, h and c are exact, so μ₀ is measured, 4π×10⁻⁷ × (1 + 5.44e-10), and every test of changing constants is a test of pure numbers like α or the proton–electron mass ratio.",
+  "seal": "22cbc8e671c4b3e3dd6ba8f95260863b792424859dc2aa5e2ad742a58ecdbee5",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "α When the Universe Was Young",
+  "slug": "cmb-alpha-recombination",
+  "path": "spheres/constancy/cmb-alpha-recombination.html",
+  "blurb": "Hydrogen recombined 380000 years after the Big Bang at a temperature set by α²; Planck’s maps give α then as 0.9934 ± 0.0042 of today’s, within about 1.1%; a ratio of 0.9934 would move recombination by Δz = 14.3 in 1090.",
+  "seal": "79489bde567d87e5f8d9f3a470312963c1575275a3df38151e104c834dd742e1",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Fingerprints in Quasar Light",
+  "slug": "many-multiplet-method",
+  "path": "spheres/constancy/many-multiplet-method.html",
+  "blurb": "Light from a distant quasar passes gas clouds that print absorption lines; a change in α shifts each line by 2c(q/ω)Δα/α, and lines with different q shift by different amounts, so the pattern can’t be faked by the cloud’s motion; an iron line with q/ω = 0.0359 moves 0.215 km/s for Δα/α = 10⁻⁵, about half an ESPRESSO pixel (illustrative q).",
+  "seal": "0cdfaa7e6c3fdf516d4c01a213e2c4128e30e6eeb7edfec9751a2a4f51e309da",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "The Most Careful Look",
+  "slug": "espresso-quasar-alpha",
+  "path": "spheres/constancy/espresso-quasar-alpha.html",
+  "blurb": "ESPRESSO on the Very Large Telescope, calibrated with a laser frequency comb, looked 16.1 hours at quasar HE 0515−4414 through a cloud at redshift 1.15: Δα/α = 1.3 ± 1.3 (statistical) ± 0.4 (systematic) parts per million, total ± 1.36, within one standard deviation of no change.",
+  "seal": "a3b69d027752579178843269f1fb70428d17cd2aa872d449eeff3e7fe63add13",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Why There Is Carbon",
+  "slug": "hoyle-state-carbon",
+  "path": "spheres/constancy/hoyle-state-carbon.html",
+  "blurb": "Stars make carbon from three helium nuclei, which together sit 7.2747 MeV above carbon-12; Hoyle (1953) argued carbon must have an excited level just above that, and it was found at 7.6542 MeV, 0.3795 MeV above threshold; small shifts in α or the strong force would move it and starve the universe of carbon.",
+  "seal": "e931d65aaeabc09da669ed1ebea3d8e6ba53bdeaa41d9f74f1482ecdfa32d151",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "A Clock Made of a Nucleus",
+  "slug": "thorium-229-alpha-sensitivity",
+  "path": "spheres/constancy/thorium-229-alpha-sensitivity.html",
+  "blurb": "Thorium-229 has a nuclear transition low enough for a laser: 8.355734 eV, 148.382 nm in the vacuum ultraviolet, its frequency counted in 2024 against an optical clock; because it balances nuclear and electric energies it is expected to be far more sensitive to α than atomic clocks, the next test.",
+  "seal": "dadc253051856df75474b90e6f832e039c837ec107d1ef0b8ffdb531cac72f4e",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Does α Change Across the Sky?",
+  "slug": "quasar-alpha-dipole",
+  "path": "spheres/constancy/quasar-alpha-dipole.html",
+  "blurb": "Combining Keck and VLT quasar spectra, King, Webb and colleagues (2012) found α varying across the sky as a dipole of amplitude 0.97×10⁻⁵ toward RA 17.3 h, dec −61°, at 4.1σ; slit spectrographs of that era had calibration problems, and ESPRESSO’s ± 1.36 ppm on one sightline, 7.13 times finer than the amplitude, saw no change; AMBER: claimed, disputed, not confirmed.",
+  "seal": "10cf859caff1198cf42af744089bb7cc545207d098f4bb769a133196a08fe38d",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-the-constants",
+  "path": "spheres/constancy/critic-of-the-constants.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 12 LIT, 1 AMBER, 0 DEAD; strongest: α itself; weakest: the quasar dipole; of five claims it accepts 2 and rejects 3: \"fixed in 2019, so they cannot change\" (fixing c, h and e defines units; a pure number like α is still free to vary and is tested), \"the dipole is established\" (4.1σ, unconfirmed), and \"G has been shrinking\" (953σ against it); then a blind colony is rejected, and the ledger of every shelf runs below.",
+  "seal": "f5830f6251c5491ecbe1c00af5b22572bc55c4b4edf5ba922307abc986153a1a",
+  "claim": "LIT"
+ }
+]

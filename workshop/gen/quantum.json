@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "A Bit That Points Anywhere",
+  "slug": "qubit-bloch-sphere",
+  "path": "spheres/quantum/qubit-bloch-sphere.html",
+  "blurb": "A qubit is a point on a sphere: |ψ⟩ = cos(θ/2)|0⟩ + e^{iφ} sin(θ/2)|1⟩; measuring gives 0 with probability cos²(θ/2), so a qubit tilted 60° from the pole reads 0 with probability 0.7500 and 1 with 0.2500, and the measurement leaves it at whichever it gave.",
+  "seal": "54f02ea91040ec366688ca8ece196a758c922f9e4ad38dafd88371d6ce6b86dd",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Two Paths That Cancel",
+  "slug": "hadamard-interference",
+  "path": "spheres/quantum/hadamard-interference.html",
+  "blurb": "A Hadamard gate turns |0⟩ into an even mix (|0⟩ + |1⟩)/√2, a 50:50 coin; a second Hadamard does not mix it further: the two paths to |1⟩ arrive with amplitudes +½ and −½ and cancel, leaving |0⟩ with amplitude 1.000: amplitudes add with signs, probabilities never do, and every quantum algorithm is built on that cancelling.",
+  "seal": "c00826d92688483f49f7cc4f335fdf5c48c7189913ec6d2d6fdc60b0a088d922",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Fifty Qubits, Eighteen Petabytes",
+  "slug": "exponential-state-space",
+  "path": "spheres/quantum/exponential-state-space.html",
+  "blurb": "N qubits need 2ⁿ complex amplitudes to describe; at 16 bytes each, 50 qubits take 18.01 petabytes to write down, and every added qubit doubles it; but a measurement returns only n bits, so the trick is to make the wrong answers cancel before reading.",
+  "seal": "07a6b0406724020775d471dd70a88f90dbb0685949d0c9e7d47429b7333a9934",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "One Question Instead of Five",
+  "slug": "deutsch-jozsa-one-query",
+  "path": "spheres/quantum/deutsch-jozsa-one-query.html",
+  "blurb": "A hidden function on 3 bits is either constant or balanced; classically you may need 5 of its 8 inputs to be sure; quantum, one query on an even superposition, then Hadamards: all-zeros comes out with probability 1 if constant and 0 if balanced (simulated on a 8-amplitude state; Deutsch and Jozsa, 1992).",
+  "seal": "30f6199af242bd146e286b641c4bf81e96456525a42d893c7d8d8f8548df3732",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Twenty-Five Steps for a Thousand Doors",
+  "slug": "grover-square-root",
+  "path": "spheres/quantum/grover-square-root.html",
+  "blurb": "To find one marked item among 1024, a classical search checks 512 on average; Grover's algorithm rotates the state toward the answer by 2arcsin(1/√N) per step, and after ⌊(π/4)√N⌋ = 25 steps finds it with probability 0.9995 (Grover, 1996): a square-root speed-up, proven optimal for unstructured search.",
+  "seal": "d1dc824ba4cc9e552dafa1f5e7f6b5ccf80dd4243b6885994c7fe55471712aeb",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "The Copier That Cannot Exist",
+  "slug": "no-cloning-theorem",
+  "path": "spheres/quantum/no-cloning-theorem.html",
+  "blurb": "A copier U|ψ⟩|0⟩ = |ψ⟩|ψ⟩ must keep overlaps (it is unitary), but copying squares them: |0⟩ and |+⟩ overlap 0.7071 before and would overlap 0.5000 after; the two can only agree at 0 or 1, so no machine copies an unknown qubit (Wootters and Zurek, 1982): why quantum keys cannot be cloned, and why errors cannot be fixed by keeping backups.",
+  "seal": "6270f7957f8b2e976866f45d6479291746b4277eb7c39331759b0550ccf57a9e",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: Fifteen Becomes Three Times Five",
+  "slug": "shor-factors-fifteen",
+  "path": "spheres/quantum/shor-factors-fifteen.html",
+  "blurb": "To factor 15, pick a = 7 and find the period of 7^x mod 15: an 8-qubit register in superposition, the function computed into a second register, then a quantum Fourier transform; simulated on all 256 values, the register reads only 0, 64, 128, 192, each with probability 0.2500: multiples of 256/4, so the period is 4; then gcd(7² − 1, 15) = 3 and gcd(7² + 1, 15) = 5 (Shor, 1994; 15 first factored on real qubits in 2001).",
+  "seal": "884dabbc3397093ff62717eae864c07361e3a62db238153156404eea161c4fa3",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Errors Shrink If You’re Good Enough",
+  "slug": "threshold-theorem",
+  "path": "spheres/quantum/threshold-theorem.html",
+  "blurb": "If each physical operation fails less often than a threshold (about 10⁻² for the surface code), spreading one logical qubit over more physical ones drives its error down exponentially: p_L ≈ 0.1(p/p_th)^{(d+1)/2}; at p = 10⁻³ and code distance 25, p_L = 1e-14, using about 2d² = 1250 physical qubits per logical one.",
+  "seal": "8c69e784047872e92972414482729859016526614e280c518448db3e321afa65",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Four Thousand Steps Before the Blur",
+  "slug": "coherence-gate-budget",
+  "path": "spheres/quantum/coherence-gate-budget.html",
+  "blurb": "A superconducting qubit keeps its phase for a coherence time of about 100 μs, and a two-qubit gate takes about 25 ns: 4000 gate times before the state blurs, far short of the millions of steps useful algorithms need, which is the whole case for error correction.",
+  "seal": "93583750200bd8ca57457d57bb588d4669a92d1a46c1f3f784a5afe2c606ab6c",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Ninety-Nine Point Nine Isn’t Enough",
+  "slug": "error-pileup",
+  "path": "spheres/quantum/error-pileup.html",
+  "blurb": "At 0.999 fidelity per gate, a 1000-gate circuit runs clean with probability 0.999¹⁰⁰⁰ = 0.3677; at 0.99, 4.3e-5: without correction, depth is the enemy.",
+  "seal": "da758148d1d4430aa48dc09eb2ce4b8230b3fb77815b488febae83eab8393850",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Some Locks Stay Locked",
+  "slug": "grover-against-aes",
+  "path": "spheres/quantum/grover-against-aes.html",
+  "blurb": "Grover would cut a 128-bit key search from 2¹²⁸ to about 2⁶⁴ = 1.84e+19 sequential steps; even at a million logical steps a second that is 5.85e+5 years, and the steps cannot be split freely across machines: doubling key length undoes it, so symmetric ciphers survive.",
+  "seal": "24fe4c1b4a6f511b2700518538e6b1b25eeac03d776ca1d5f16e6ccf9e1b5123",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "More Numbers Than Atoms",
+  "slug": "hilbert-space-atoms",
+  "path": "spheres/quantum/hilbert-space-atoms.html",
+  "blurb": "300 qubits have 2³⁰⁰ = 10^90.31 amplitudes, more numbers than there are atoms in the observable universe (about 10⁸⁰), by a factor of 10^10: no classical computer could even store the state of a few hundred perfect qubits.",
+  "seal": "ef93d3d2bef9e4b21a3e00232c5bc6042c660ed5323f5aacf41b313eec6c3a37",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Ten Thousand Years, or Fifteen Hours?",
+  "slug": "supremacy-2019",
+  "path": "spheres/quantum/supremacy-2019.html",
+  "blurb": "In 2019 Google's 53-qubit Sycamore sampled random circuits in 200 s and claimed a classical supercomputer would need 10000 years, a ratio of 1.58e+9; tensor-network methods then did the same task in about 15 hours on 512 GPUs (2022), 270 times slower than the chip rather than 1.6e+9: a moving target (AMBER: classical methods keep improving, and the task has no use beyond the test).",
+  "seal": "22b3b1e6caba1a4f232823be2d0f8254e5d8d87956dbc21ca94d39cee1a4964f",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-quantum-computing",
+  "path": "spheres/quantum/critic-of-quantum-computing.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 12 LIT, 1 AMBER, 0 DEAD; strongest: Shor on 15; weakest: the supremacy race; of five claims it accepts 2 and rejects 3: \"it tries every answer and reads the right one\" (reading an even superposition of 1024 gives the right one with probability 9.77e-4; the cancelling is the work), \"it breaks all encryption\" (AES-128 needs 5.85e+5 years even at Grover speed), and \"you can copy a qubit\" (overlaps 0.7071 against 0.5); then a blind colony is rejected, and the ledger of every shelf runs below.",
+  "seal": "8a5861e229a9821e6d08eaa3a8a3669c7b799a134f7d3283bec98ed0d0bab5e8",
+  "claim": "LIT"
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Balanced Ternary",
+  "slug": "setun-balanced-ternary",
+  "path": "spheres/setun/setun-balanced-ternary.html",
+  "blurb": "Count with three digits, −, 0 and +, worth −1, 0 and +1 times powers of 3. Every whole number, positive or negative, has exactly one spelling, and there is no minus sign at all. Setun counted this way in 1958.",
+  "seal": "3270d25e891fa148768455081314b06067903d83b24e093e37191c44aedbd2bb",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "No Minus Sign Needed",
+  "slug": "setun-negation",
+  "path": "spheres/setun/setun-negation.html",
+  "blurb": "To make a number negative in balanced ternary, swap every + for − and every − for +. There is no sign bit, no 'minus zero', and no special case: one reason Setun's builders chose three digits over two.",
+  "seal": "5c3ce2f583bc90db3a84a5224291cc3d5863ae28a0d9c24c30e31bb70f30555c",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Chopping Is Rounding",
+  "slug": "setun-rounding",
+  "path": "spheres/setun/setun-rounding.html",
+  "blurb": "In balanced ternary, cutting off digits rounds to the nearest value automatically, because the remaining digits are always worth less than half a step either way. Binary truncation always rounds down.",
+  "seal": "c2c06915d9dc82fd494d3553e1d40df351838b2bee9333791cc6e61102f029fe",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Why Three?",
+  "slug": "radix-economy",
+  "path": "spheres/setun/radix-economy.html",
+  "blurb": "How many digit values should a machine use? Cost grows with the number of values times the number of digits needed. That product is smallest at e = 2.718…, and 3 is the closest whole number to it.",
+  "seal": "0813354271dba5264c714cb9db757361923b24329eab211cc5c86c6e752a57e5",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "The Trit Adder",
+  "slug": "setun-adder",
+  "path": "spheres/setun/setun-adder.html",
+  "blurb": "Add two trits and a carry: the total runs from −3 to +3, so the result is always one trit plus a carry of at most one. Setun added 18-trit words this way; 100,000 random sums all check out.",
+  "seal": "9a2e8c3f772e379398e61e643efeb813c2cf2f08eab5d52346251e6b3287e946",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Multiplication Without Signs",
+  "slug": "setun-multiply",
+  "path": "spheres/setun/setun-multiply.html",
+  "blurb": "To multiply in balanced ternary, each digit of the multiplier says: add the number, skip it, or subtract it, shifted into place. Negative numbers need no special handling at all.",
+  "seal": "b5e8d370d46824c607d90aced92fb791713d76e722da256d1046141dad130d39",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The 18-Trit Word",
+  "slug": "setun-word",
+  "path": "spheres/setun/setun-word.html",
+  "blurb": "Setun's word was 18 trits: every number from −193,710,244 to +193,710,244, as much information as 28.5 bits. A trit carries log₂3 = 1.585 bits.",
+  "seal": "086b682ec13407ef8c7b56a84f0db94ff77c219961325d6677929deb8f7af61a",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "True, False and Unknown",
+  "slug": "ternary-logic",
+  "path": "spheres/setun/ternary-logic.html",
+  "blurb": "Setun's makers built logic with three values: false, unknown, true. AND is the smaller, OR the larger, NOT flips the sign. De Morgan's laws survive; 'A or not A' doesn't, when A is unknown.",
+  "seal": "69141f962b89eb34d9615cdd173bde66b1eb91fe9161fe35422b9096194a1624",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "The Ternary Gray Code",
+  "slug": "ternary-gray-code",
+  "path": "spheres/setun/ternary-gray-code.html",
+  "blurb": "List all 2,187 seven-trit words so that each next one changes exactly one trit by one step. Built by reflecting the middle third, it is the order a ternary encoder would count in, so a misread is off by one at most.",
+  "seal": "667855f097265e8387b858beb70c919c7914dcf65108090bebdb07e0bce07c7b",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "The Twelve Coins",
+  "slug": "twelve-coins",
+  "path": "spheres/setun/twelve-coins.html",
+  "blurb": "Twelve coins, one heavier or lighter. Three weighings, planned in advance, find it and say which: give each coin a 3-trit code, and each weighing reads one trit. Twenty-four cases, twenty-seven outcomes.",
+  "seal": "01fda6a0830c898b95ee234535b14f7d874f1cb55513ed71114e54ffcc0ef4c4",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Comparing Without Signs",
+  "slug": "ternary-comparison",
+  "path": "spheres/setun/ternary-comparison.html",
+  "blurb": "Which of two balanced-ternary numbers is bigger? Read from the top: the first place they differ decides, with − below 0 below +. The sign of any number is just its leading nonzero trit.",
+  "seal": "eca7b8ffa482a765290ef25ef7b8411efe89bc3db1c2ef8907b54c7f19e010db",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Trits in Bytes",
+  "slug": "trits-in-bytes",
+  "path": "spheres/setun/trits-in-bytes.html",
+  "blurb": "Five trits have 243 patterns and fit in one byte's 256, so ternary data packs onto binary machines at 99.1% efficiency. That is how Setun programs and emulators live on today's computers.",
+  "seal": "7ea870de27eabe236b8f8ee0328712ed671e861528b8f661832970fd9968a4dd",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Two Ways to Write a Half",
+  "slug": "two-ways-to-write-a-half",
+  "path": "spheres/setun/two-ways-to-write-a-half.html",
+  "blurb": "Whole numbers have one balanced-ternary spelling, but ½ has two: 0.++++… and 1.−−−−…, the ternary cousin of 0.999… = 1. Those twin spellings sit exactly at the points where rounding must choose.",
+  "seal": "2ede1c7a26f6b6b8e311957f32f1e27f1c873379c44b0c203142a0a6b0e2f7b7",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Trit War, and the Ledger",
+  "slug": "the-trit-war",
+  "path": "spheres/setun/the-trit-war.html",
+  "blurb": "The fourteenth page answers the other thirteen and everything before them: three trit species in a circle of dominance, coexisting in spirals on a grid and collapsing when mixed; a blind colony rejected; and the ledger of every earlier batch.",
+  "seal": "92eb903ca34fabc19571cb5d515b62bfcc21113eb6f83e0f0a499b0ab3ab273d",
+  "claim": "LIT"
+ }
+]

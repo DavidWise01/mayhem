@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>No atom knows when. Every crowd knows how fast.</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background-color:#11866e;background-image:repeating-conic-gradient(from 0deg at 50% 110%,#e9b949 0 3deg,#11866e 3deg 9deg),linear-gradient(180deg,#1fae8c,#0b6a55);background-blend-mode:soft-light;font-family:"Josefin Sans",Futura,Arial,sans-serif}
+.ad{width:min(760px,94vw);background:#f6ecd6;padding:40px 46px 30px;border:3px solid #1d2340;box-shadow:0 0 0 6px #e9b949,0 0 0 10px #1d2340,0 0 0 14px #e8604c,0 24px 60px rgba(0,0,0,.45)}
+.over{font:600 12px Futura,Arial,sans-serif;letter-spacing:.5em;text-transform:uppercase;color:#e8604c;text-align:center}
+h1{margin:.2em 0 .3em;text-align:center;font:400 clamp(34px,6vw,58px)/1.05 "Poiret One",Futura,Arial,sans-serif;letter-spacing:.05em;color:#11866e;text-shadow:2px 2px 0 #e9b949}
+h1 span{color:#e8604c}
+canvas{display:block;width:100%;aspect-ratio:16/9;background:#11866e;border:3px solid #1d2340;box-shadow:0 0 0 5px #e9b949,0 0 0 8px #1d2340}
+.cap{font:600 12px Futura,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#3a4060;margin:12px 0 18px;text-align:center}
+.cols{columns:2;column-gap:28px;font:16.5px/1.52 Georgia,serif;color:#1d2340}
+.cols p{margin:0 0 .8em}.cols p:first-child::first-letter{float:left;font:400 60px/.85 "Poiret One",Futura,sans-serif;color:#e8604c;margin:4px 6px 0 0}
+.five{margin:18px 0;padding:12px 16px;background:#fffaf0;border:3px solid #1d2340;box-shadow:inset 0 0 0 4px #e9b949;font:16px/1.5 Georgia,serif}
+.five b{color:#e8604c}
+.sig{display:flex;justify-content:space-between;align-items:flex-end;margin-top:16px;border-top:3px solid #1d2340;padding-top:10px}
+.sig .brand{font:400 30px "Poiret One",Futura,sans-serif;letter-spacing:.1em}.sig .brand span{color:#e8604c}
+.sig small{font:600 11px Futura,Arial,sans-serif;color:#3a4060;letter-spacing:.15em;text-transform:uppercase;text-align:right}
+.orn{font:10px Arial,sans-serif;color:#777;margin-top:8px}
+</style></head><body>
+<div class="ad">
+ <div class="over">Paris · 1898 · a shed on the rue Lhomond</div>
+ <h1>No atom knows when.<br><span>Every crowd knows how fast.</span></h1>
+ <canvas id="c" width="1280" height="720" aria-label="a field of atoms winking out one at a time at random, while the count halves on schedule, on an Art Deco sunburst"></canvas>
+ <div class="cap">Each light goes out at a moment no one can predict. Watch the counter halve on time anyway.</div>
+ <div class="cols">
+  <p>She boiled tonnes of black ore in a leaking shed until two new elements came out of it. She named the first for Poland, the country she had left, and gave a word to the whole phenomenon: radioactivity.</p>
+  <p>Marie Curie won two Nobel Prizes, in two different sciences, and is still the only person ever to do so.</p>
+  <p>We ran her science on fourteen panels. A gram of radium makes 36.6 billion atoms decay every second. Sealed, it fills with radon for a month and then holds steady. And it stays warm, about 130 calories an hour, for centuries.</p>
+  <p>And the fourteenth? It re-runs every page we have ever built and plants every mistake we know of. Four hundred eighteen claims re-proved. Three hundred fifty-one faults caught. Zero left standing.</p>
+ </div>
+ <div class="five"><b>Like you're five:</b> Marie Curie found new elements whose atoms pop at random, yet a crowd of them always fades by half in the same time. Our pages show it working, and the last page checks every page we ever made.</div>
+ <div class="sig"><div class="brand">MAYHEM <span>· CURIE</span></div><small>Fourteen panels<br>Nothing glows but the maths</small></div>
+ <div class="orn">Ornament: the panel, the colours and the copy are decoration. Radium is dangerous; nothing here is a product, and the 1920s fashion for radium goods harmed many people. The numbers in the copy are the pages' own checked results.</div>
+</div>
+<script>
+(()=>{ const cv=document.getElementById('c'), g=cv.getContext('2d'), W=cv.width, H=cv.height, n=36, m=20, N=n*m; let alive, born; const half=6; const lam=Math.log(2)/half;
+  const reset=now=>{ alive=new Array(N).fill(0).map(()=>-Math.log(Math.random()||1e-9)/lam); born=now; }; let t0=performance.now(); reset(0);
+  function frame(now){ const t=Math.max(0,(now-t0)/1000); if(t-born>40) reset(t); const age=t-born;
+    const gr=g.createLinearGradient(0,0,0,H); gr.addColorStop(0,'#1fae8c'); gr.addColorStop(1,'#0b6a55'); g.fillStyle=gr; g.fillRect(0,0,W,H); const cx=W/2, cy=H*1.1;
+    for(let i=0;i<30;i++){ g.fillStyle=i%2?'#e9b949':'#f6ecd6'; g.globalAlpha=i%2?.35:.12; g.beginPath(); g.moveTo(cx,cy); g.arc(cx,cy,W*1.2,Math.PI+i*Math.PI/30,Math.PI+(i+.5)*Math.PI/30); g.closePath(); g.fill(); } g.globalAlpha=1;
+    let k=0; for(let i=0;i<N;i++){ const x=120+(i%n)*29, y=90+Math.floor(i/n)*22; if(alive[i]>age){ k++; const r=g.createRadialGradient(x,y,0,x,y,10); r.addColorStop(0,'#fffbe0'); r.addColorStop(.35,'#f2c24f'); r.addColorStop(1,'rgba(242,194,79,0)'); g.fillStyle=r; g.beginPath(); g.arc(x,y,10,0,7); g.fill(); } else { g.fillStyle='rgba(29,35,64,.35)'; g.fillRect(x-2,y-2,4,4); } }
+    g.fillStyle='#1d2340'; g.fillRect(0,H-90,W,90); g.fillStyle='#e9b949'; g.font='400 40px "Poiret One",Futura,sans-serif'; g.fillText(k+' of '+N+' left · '+age.toFixed(1)+' s · half-life '+half+' s',40,H-34);
+    const expect=N*Math.exp(-lam*age); g.fillStyle='#f6ecd6'; g.font='600 22px Futura,Arial,sans-serif'; g.fillText('the law says '+expect.toFixed(0),W-330,H-38);
+    requestAnimationFrame(frame); }
+  requestAnimationFrame(frame); })();
+</script>
+</body></html>

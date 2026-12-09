@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Ununennium: One, One, Nine",
+  "slug": "ununennium",
+  "path": "spheres/uue/ununennium.html",
+  "blurb": "The name is built from its digits (IUPAC, 1979): 1-1-9 → un-un-enn + ium = ununennium, symbol Uue. The same rules give unbinilium (120) and gave ununoctium (118, now oganesson) and ununbium (112, now copernicium): a placeholder until the element is made and confirmed.",
+  "seal": "7bf461ad234edc5db68dd8c596c7a9bec4e4b0818dfc97d66eb6be62470c0e55",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Eka-Francium: The First of Row 8",
+  "slug": "eka-francium",
+  "path": "spheres/uue/eka-francium.html",
+  "blurb": "Filling by the n + l rule, 118 closes 7p and the 119th electron starts a new shell alone: 8s¹, the same shape as francium's 7s¹ above it. So 119 is the seventh alkali metal (eka-francium), the first element of period 8, and the lightest element not yet made.",
+  "seal": "e3f9a903ce201740760d43054f2fe9fcd4d9118f09ea89a166e84ff5f7c5189f",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "The Recipe: Curium Plus Vanadium",
+  "slug": "fusion-recipe",
+  "path": "spheres/uue/fusion-recipe.html",
+  "blurb": "Fusion recipes that sum to 119: Cm-248 + V-51 (96 + 23), Bk-249 + Ti-50 (97 + 22), Es-254 + Ca-48 (99 + 20). The compound nucleus is hot and must boil off 3 or 4 neutrons to survive, leaving 119 at A ≈ 295–296; curium + vanadium has been running at RIKEN since 2018.",
+  "seal": "3ca9dc2bc7776a2021019b7d5acdbeb97e008752748c90136b2beff8185ba52e",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "The Wall Between Them: About 227 MeV",
+  "slug": "coulomb-barrier",
+  "path": "spheres/uue/coulomb-barrier.html",
+  "blurb": "Vanadium (23 protons) and curium (96) repel with 1.44·Z₁Z₂/R MeV. At touching distance (R ≈ 14.0 fm) the barrier is 227 MeV in the centre-of-mass frame, 274 MeV for the beam in the lab (AMBER: a touching-sphere estimate).",
+  "seal": "e5e1003873c130d3e097dbcf2d8259a2552fdd1d3520e31e31ff2ec98de089be",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "One Atom Every 153 Days",
+  "slug": "one-atom-in-153-days",
+  "path": "spheres/uue/one-atom-in-153-days.html",
+  "blurb": "With a cross-section of 10 femtobarns, a beam of 1 particle-microampere (6.24×10¹² ions/s) on 0.5 mg/cm² of curium (1.21×10¹⁸ atoms/cm²) makes one atom of 119 every 153 days of beam, about two a year if everything works (AMBER: the cross-section is predicted).",
+  "seal": "53d580d59d18de404064ab44a15a2f204892204ac39dc2228bff681623772a65",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "The Target Fades: Berkelium Turns to Californium",
+  "slug": "berkelium-clock",
+  "path": "spheres/uue/berkelium-clock.html",
+  "blurb": "The berkelium-249 route has a clock running against it: half-life 327.2 days, so after a year of beam only 46.2% of the target is still berkelium; the rest has become californium (element 98), which with titanium-50 makes 120 instead: one target, two searches.",
+  "seal": "4a9eb5876167c7e6119e7ef598bc69e702201a6b2298c6b4ea6732fb79647f2d",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: Relativity Squeezes 119",
+  "slug": "relativity-squeeze",
+  "path": "spheres/uue/relativity-squeeze.html",
+  "blurb": "In a 119-proton atom the innermost electron moves at about 0.868 of light speed, so its mass grows by γ = 2.02 (francium 1.29, caesium 1.09) and its orbit shrinks by about half, pulling every s-orbital in. That is why the alkali trend already reverses at francium (4.07 eV vs caesium 3.89, measured) and why 119 is predicted to hold its outer electron harder still (about 4.8 eV, AMBER): heavier, but less reactive.",
+  "seal": "2dc6b6a2eb7bb0177c930ca107040715931e6820e2fee45ecd3a6ee3b46c1b64",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Proved by Its Descendants",
+  "slug": "alpha-chain",
+  "path": "spheres/uue/alpha-chain.html",
+  "blurb": "One atom is seen by its descendants: 295-119 → α → 291-Ts → α → 287-Mc → α → 283-Nh → α → 279-Rg → α → 275-Mt, each step −4 in mass and −2 in charge, timed in microseconds to seconds. When the chain lands on nuclei already known, the parent is proved.",
+  "seal": "755d5845a5cc784251f6b8cd8deb72662fc96acd06be4b6a95cf9b4129f3849f",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "One More: Element 120",
+  "slug": "unbinilium",
+  "path": "spheres/uue/unbinilium.html",
+  "blurb": "Past the centre, 120 (unbinilium) adds the second 8s electron, 8s², an alkaline-earth metal under radium. Its recipes Cf-249 + Ti-50 and Cm-248 + Cr-54 also sum to 120, and Berkeley's titanium-50 beam was tuned for it after making livermorium with a titanium beam in 2024.",
+  "seal": "a24e40687750c6ff3a108873ab882250bc8e3cb39d91a76e13f6627578ff3d8b",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Period 8: Fifty Elements and the g-Block",
+  "slug": "fifty-elements",
+  "path": "spheres/uue/fifty-elements.html",
+  "blurb": "Period 8 by the n + l rule: 8s (2) + 5g (18, the first g-block, never seen) + 6f (14) + 7d (10) + 8p (6) = 50 elements, 119 to 168. Relativity is expected to scramble this order past 120 (AMBER), so nobody yet knows what the bottom of the table looks like.",
+  "seal": "8aadd871647c0ff87a96402fafcbdf50b40b514c53b36acae790fbbb0a910290",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Where the Electron Runs Out of Room: 137",
+  "slug": "dirac-limit",
+  "path": "spheres/uue/dirac-limit.html",
+  "blurb": "The innermost electron of 119 is bound by mc²(1 − √(1 − (Zα)²)) = 257.6 keV (Dirac), a third more than the non-relativistic 192.7 keV. The square root turns imaginary at Z = 1/α = 137.036; with a finite nucleus the 1s level dives into negative energy near Z ≈ 173: the electrons' own end of the table.",
+  "seal": "8290a7b1a785e9bf11beff0a2c281bfdea000af26d534a3070b3b064cc8d698b",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "As a Drop, 96% of the Way to Splitting",
+  "slug": "drop-at-96",
+  "path": "spheres/uue/drop-at-96.html",
+  "blurb": "As a liquid drop, 295-119 sits at x = (Z²/A)/(2a_S/a_C) = 0.959: 96% of the way to having no fission barrier at all. Whatever lets it live microseconds or more is its closed shells, not the drop.",
+  "seal": "16f6af08e51c5b3692ceb4ee55493c6d3080f1390c2272a61f5ebd88869525e2",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Eight Neutrons Short of the Island",
+  "slug": "eight-short",
+  "path": "spheres/uue/eight-short.html",
+  "blurb": "The reachable isotope 295-119 has 176 neutrons, the same as oganesson-294, the heaviest nucleus ever made. The island of stability is predicted at 184, so 119 lands 8 neutrons short: every fusion recipe with today's stable beams and targets is too neutron-poor to reach the island.",
+  "seal": "733e923da002474d3f232c8a3445efe4bfd6df21d7084e27881c6e59280104ca",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-all",
+  "path": "spheres/uue/critic-of-all.html",
+  "blurb": "The critic re-proves all 13, then stamps them: 9 LIT, 4 AMBER, 0 DEAD. The weakest link is page 5 (everything rests on a predicted cross-section), the strongest page 11 (exact Dirac arithmetic). Given five claims, it accepts the 2 the pages prove and rejects 3: \"119 has been made\", \"119 is a noble gas\", \"295-119 is doubly magic\". Then a blind colony, and the ledger.",
+  "seal": "e5df94d4cd4ed0e6f46e6823db15811ba5edb23d0f20227a4ca06b2931fbc2c2",
+  "claim": "LIT"
+ }
+]

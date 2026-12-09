@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nothing pushes harder than you think.</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background-color:#f4f1ea;background-image:linear-gradient(#111,#111),linear-gradient(#111,#111),linear-gradient(#111,#111),linear-gradient(#d7261e,#d7261e),linear-gradient(#1f3fae,#1f3fae),linear-gradient(#f2c300,#f2c300);background-size:14px 100%,100% 14px,14px 100%,24% 40%,32% 28%,20% 24%;background-position:12% 0,0 70%,90% 0,0 0,100% 100%,100% 0;background-repeat:no-repeat;font-family:"Futura","Helvetica Neue",Arial,sans-serif;color:#111}
+.ad{width:min(780px,94vw);margin:5vh 0;background:#f4f1ea;border:12px solid #111;box-shadow:18px 18px 0 #d7261e,-18px -18px 0 #1f3fae,0 30px 70px rgba(0,0,0,.35);padding:34px 44px 26px}
+.kick{font:700 13px Futura,Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#1f3fae;border-left:12px solid #d7261e;padding-left:12px}
+h1{margin:.2em 0 .15em;font:800 clamp(34px,5.6vw,58px)/1.02 Futura,"Helvetica Neue",Arial,sans-serif;text-transform:uppercase;letter-spacing:-.01em;border-bottom:12px solid #111;padding-bottom:.12em}
+h1 i{color:#d7261e;font-style:normal}
+canvas{display:block;width:100%;aspect-ratio:3/2;margin:18px 0;border:10px solid #111;background:#1f3fae}
+p{font-size:18px;line-height:1.55;margin:.6em 0}.cols{columns:2;column-gap:28px;font-size:16px}
+.eli5{background:#fff;border:8px solid #111;box-shadow:inset 16px 0 0 #f2c300;padding:16px 20px 16px 36px;font-size:19px}
+.eli5 b{color:#d7261e}
+.sig{margin-top:18px;display:flex;justify-content:space-between;align-items:end;border-top:8px solid #111;padding-top:10px;font:italic 15px Georgia,serif}
+.sig b{font:800 24px Futura,Arial,sans-serif;color:#d7261e}
+small{display:block;font-size:12px;color:#333;margin-top:10px}
+</style></head><body><div class="ad">
+<div class="kick">page 14 of 14 · Casimir: as above, so below</div>
+<h1>Nothing pushes harder <i>than you think.</i></h1>
+<canvas id="c" width="900" height="600" aria-label="two disks among random walkers, pushed together though nothing pulls them, beside the same disks with walkers that pass through, drawn live"></canvas>
+<p>Empty space jiggles. Put two mirrors close and fewer jiggles fit between them, so the outside pushes them together: 1.3 atmospheres at ten nanometres, from nothing. Here is its everyday cousin: two disks in a crowd of random walkers, held together though no force between them was ever written.</p>
+<div class="eli5"><b>Like you’re five:</b> Even empty space is full of tiny jiggles. Put two mirrors super close and fewer jiggles fit between them, so the jiggles outside push the mirrors together. We made thirteen pages that check that push, and also check an old idea: as above, so below. An atom really is a bit like a tiny solar system, with the same orbit rule as the planets, but a pretend atom would crash in a blink while Earth would take forever. Every page checks itself, and every page has traps built in that must get caught. They all did.</div>
+<div class="cols"><p><b>Thirteen paintings, Dutch like Casimir.</b> Black bars, red, blue and yellow: two plates and a gap are already De Stijl. Each page draws its own composition, and a bar under the title shows where on the ladder from the Planck length to the universe it lives.</p><p><b>600 claims. 546 traps. 0 left over.</b> The last page re-runs every library this world has ever built. The mirror holds for orbits. It cracks for collapse. We checked both.</p></div>
+<div class="sig"><span>Mayhem · the Casimir compositions · in real Chrome, every page LIT</span><b>600 · 546 · 0</b></div>
+<small>Ornament: the De Stijl style, the scale bars and this advertisement. The engine: the checks. Page 14’s force is classical (depletion), a cousin of the quantum Casimir force, not the same thing.</small>
+</div>
+<script>
+// CASIMIR_LIB: thirteen checks on the Casimir effect and on the mirror between the orbit and the atom ("as above, so below"): the zero-point energy, the Casimir energy from counting modes, the Casimir pressure, the self-similar power law and where it breaks, the vacuum catastrophe, hydrogen's degenerate levels as the mirror of closed orbits, the correspondence principle, where the mirror cracks, the fractal quantum path, van der Waals turning into Casimir–Polder, stiction in a micro-machine, the sphere and the plate, and Kepler's third law inside the atom.
+// The fourteenth: two large disks in a bath of small random walkers draw together though no force between them was written (a depletion force, a classical cousin of the Casimir force), against a control whose walkers pass through them; a blind colony rejected; the cumulative ledger.
+const CASIMIR_LIB=(function(){
+  'use strict';
+  const lcg=seed=>{ let s=seed>>>0; return ()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; };
+  const gauss=r=>{ const u=Math.max(1e-12,r()), v=r(); return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v); };
+  const fit=(X,Y)=>{ const n=X.length; let sx=0,sy=0,sxx=0,sxy=0; for(let i=0;i<n;i++){ sx+=X[i]; sy+=Y[i]; sxx+=X[i]*X[i]; sxy+=X[i]*Y[i]; } const b=(n*sxy-sx*sy)/(n*sxx-sx*sx); return {b,a:(sy-b*sx)/n}; };
+  const c=299792458, h=6.62607015e-34, hb=h/(2*Math.PI), G=6.67430e-11, kB=1.380649e-23, e=1.602176634e-19, me=9.1093837015e-31, a0=5.29177210903e-11, re=2.8179403262e-15, alpha=7.2973525693e-3, ke=8.9875517923e9, ZETA3=1.2020569031595942;
+  const CP=Math.PI*Math.PI*hb*c/240; // pressure coefficient: P = CP / a⁴ (perfect mirrors, electromagnetic field)
+  // tridiagonal eigenvalues by Sturm-sequence bisection: diagonal d[i], off-diagonal o (constant)
+  function sturm(d,o,k,lo,hi){ const N=d.length, count=E=>{ let q=d[0]-E, n=q<0?1:0; for(let i=1;i<N;i++){ q=d[i]-E-o*o/(q===0?1e-300:q); if(q<0) n++; } return n; }; const out=[]; for(let j=1;j<=k;j++){ let a=lo, b=hi; for(let it=0;it<100;it++){ const m=(a+b)/2; if(count(m)>=j) b=m; else a=m; } out.push((a+b)/2); } return out; }
+
+  // 1 the zero-point energy: a quantum oscillator can never be still; its lowest energy is ½ħω
+  function oscLevels(N=3000,L=8,k=4){ const dx=2*L/(N+1), d=[]; for(let i=0;i<N;i++){ const x=-L+(i+1)*dx; d.push(1/(dx*dx)+x*x/2); } return sturm(d,-1/(2*dx*dx),k,0,50); }
+  function checkZeroPoint(quantum=true){ const E=quantum?oscLevels():[0,1,2,3]; const worst=Math.max(...E.map((v,i)=>Math.abs(v-(i+0.5)))); if(!(worst<1e-3)) throw Error('the lowest energies are '+E.map(v=>v.toFixed(3)).join(', ')+' ħω, not ½, 3⁄2, 5⁄2 …: '+(quantum?'':'a classical oscillator can sit still at the bottom'));
+    return 'the zero-point energy: Schrödinger’s equation for an oscillator, solved on 3,000 points, gives lowest energies '+E.map(v=>v.toFixed(5)).join(', ')+' ħω: evenly spaced, but starting at ½ħω, never at 0; a classical oscillator could rest at the bottom, a quantum one always trembles, and every mode of the electromagnetic field carries that ½ħω'; }
+
+  // 2 the Casimir energy from counting modes: sum the zero-point energies of the modes between two mirrors, subtract the same space without mirrors, and a finite remainder survives
+  function modeSum(Lam,subtract=true){ const F=x=>Lam*Math.exp(-x/Lam)*(x*x+2*x*Lam+2*Lam*Lam); let s=F(0)/2; for(let n=1;n<80*Lam;n++) s+=F(n*Math.PI); return subtract?s-6*Math.pow(Lam,4)/Math.PI:s; }
+  function checkModes(subtract=true){ const L=[4,8,16,32,64], S=L.map(l=>modeSum(l,subtract)), want=-Math.pow(Math.PI,3)/360, X=(4*S[4]-S[3])/3; if(!(Math.abs(X-want)<1e-6&&Math.abs(S[4]-want)<1e-4)) throw Error('the mode sum does not settle: '+S.map(v=>v.toExponential(3)).join(', ')+' as the cut-off grows');
+    return 'the Casimir energy from counting modes: summing the zero-point energies of the standing waves between two perfect mirrors and subtracting the same space with no mirrors, with the highest frequencies softened at a cut-off Λ, the remainder is '+S.map(v=>v.toFixed(6)).join(', ')+' for Λ = 4, 8, 16, 32, 64 (in units of 1/gap), closing in as 1/Λ² (extrapolated: '+X.toFixed(9)+') on −π³/360 = '+want.toFixed(9)+'; so the energy per area is '+(2*X/(4*Math.PI)).toFixed(7)+' ħc/a³ = −π²/720 ħc/a³ for light’s two polarisations: the cut-off drops out, and only the gap a is left'; }
+
+  // 3 the Casimir pressure: P = π²ħc/240a⁴, from the energy by differentiation
+  function energyPerArea(a){ return -Math.PI*Math.PI*hb*c/(720*a*a*a); }
+  function checkPressure(power=4){ const A=[1e-8,1e-7,1e-6], P=A.map(a=>{ const d=a*1e-5; return -(energyPerArea(a+d)-energyPerArea(a-d))/(2*d); }); const pred=A.map(a=>CP/Math.pow(a,power)); const worst=Math.max(...P.map((p,i)=>Math.abs(Math.abs(p)/pred[i]-1))); if(!(worst<1e-6)) throw Error('the pressure falls off differently from 1/a^'+power+' (off by up to '+worst.toExponential(1)+')');
+    return 'the Casimir pressure: differentiating the energy, two perfect mirrors are pressed together with '+(Math.abs(P[2])*1e3).toFixed(3)+' mPa at 1 µm apart, '+Math.abs(P[1]).toFixed(1)+' Pa at 100 nm and '+(Math.abs(P[0])/101325).toFixed(2)+' atmospheres at 10 nm, as π²ħc/240a⁴: no charge, no mass, no G, only ħ and c'; }
+
+  // 4 as above, so below, and where it stops: the ideal law is a pure power, the same shape at every zoom, until temperature brings in a length of its own
+  function pTotal(a,T=300){ return CP/Math.pow(a,4)+ZETA3*kB*T/(4*Math.PI*a*a*a); }
+  function checkScale(everywhere=false){ const sl=(a1,a2,T)=>{ const X=[],Y=[]; for(let a=a1;a<=a2;a*=1.2){ X.push(Math.log(a)); Y.push(Math.log(T===0?CP/Math.pow(a,4):pTotal(a,T))); } return fit(X,Y).b; }; const s0=sl(1e-9,1e-3,0), s1=sl(1e-9,1e-8,300), s2=sl(1e-4,1e-3,300); const ast=Math.pow(Math.PI,3)*hb*c/(60*ZETA3*kB*300);
+    if(!(Math.abs(s0+4)<1e-9)) throw Error('ideal slope '+s0); if(everywhere&&!(Math.abs(s2+4)<0.05)) throw Error('at room temperature the law is not self-similar at large gaps: slope '+s2.toFixed(2)+', not −4'); if(!(Math.abs(s1+4)<0.01&&Math.abs(s2+3)<0.02)) throw Error('crossover');
+    return 'as above, so below, and where it stops: for perfect mirrors at absolute zero the pressure is a pure power, slope '+s0.toFixed(4)+' on a log–log plot from 1 nm to 1 mm, the same shape at every zoom, because ħc sets no length; at room temperature heat brings in its own length, ħc/kT = 7.6 µm, and beyond about '+(ast*1e6).toFixed(2)+' µm the thermal part (∝ kT/a³) wins: slope '+s1.toFixed(2)+' at 1–10 nm, '+s2.toFixed(2)+' at 0.1–1 mm (model: the sum of the two limits)'; }
+
+  // 5 the vacuum catastrophe: count zero-point energy up to the Planck scale and it outweighs the measured dark energy by 10¹²³
+  function checkCatastrophe(claimMatch=false){ const rhoP=Math.pow(c,7)/(hb*G*G), H0=67.7e3/3.0857e22, rhoL=3*H0*H0*c*c*0.69/(8*Math.PI*G), gap=Math.log10(rhoP/rhoL), cas=Math.PI*Math.PI*hb*c/(720*Math.pow(1e-6,4)); if(claimMatch&&!(gap<1)) throw Error('a Planck-scale cut-off predicts '+rhoP.toExponential(2)+' J/m³ of vacuum energy, 10^'+gap.toFixed(0)+' times the measured '+rhoL.toExponential(2));
+    if(!(gap>120&&gap<125)) throw Error('gap '+gap);
+    return 'the vacuum catastrophe: zero-point energy counted up to the Planck scale would fill space with c⁷/ħG² = '+rhoP.toExponential(2)+' J/m³; the dark energy measured in the universe’s expansion is '+rhoL.toExponential(2)+' J/m³: 10^'+gap.toFixed(0)+' times less, the worst prediction in physics; Casimir plates measure only differences, '+cas.toExponential(2)+' J/m³ between mirrors 1 µm apart, which is why they can work while the total is not understood'; }
+
+  // 6 the mirror: Kepler's orbits close because of a hidden symmetry of 1/r; the same symmetry makes hydrogen's levels with different shapes share an energy
+  function hydrogen(l,k,pert=0,N=7000,R=140){ const dr=R/(N+1), d=[]; for(let i=0;i<N;i++){ const r=(i+1)*dr; d.push(1/(dr*dr)+l*(l+1)/(2*r*r)-1/r-pert/(r*r)); } return sturm(d,-1/(2*dr*dr),k,-1,1); }
+  function checkDegeneracy(pert=0){ const L=[0,1,2].map(l=>hydrogen(l,4-l,pert)); let worst=0, split=0, n=0; L.forEach((E,l)=>E.forEach((v,j)=>{ const nn=l+j+1; worst=Math.max(worst,Math.abs(v/(-0.5/(nn*nn))-1)); n++; })); for(let nn=3;nn<=4;nn++){ const vs=[0,1,2].filter(l=>l<nn).map(l=>L[l][nn-l-1]); split=Math.max(split,(Math.max(...vs)-Math.min(...vs))/Math.abs(-0.5/(nn*nn))); }
+    if(n!==9) throw Error('tested '+n); if(!(split<0.01)) throw Error('levels of the same n but different shape differ by '+(split*100).toFixed(1)+'%: the hidden symmetry is gone (as an orbit that precesses)'); if(!(worst<0.01)) throw Error('levels off by '+(worst*100).toFixed(1)+'%');
+    return 'the mirror: in hydrogen, solving Schrödinger’s equation for round (l = 0), dumbbell (l = 1) and cloverleaf (l = 2) states on 7,000 points, the energies are −1/2n² hartree whatever the shape (9 levels within '+(worst*100).toFixed(2)+'%, same-n levels within '+(split*100).toFixed(2)+'%): the same hidden symmetry of the 1/r pull that makes a planet’s ellipse close on itself; spoil the 1/r law slightly and the orbit precesses and the levels split'; }
+
+  // 7 the correspondence principle: for large orbits, the light an atom emits has the frequency of the classical orbit
+  function checkCorrespond(jump=1){ const N=[2,10,100,1000,10000], r=N.map(n=>(1/Math.pow(n-jump,2)-1/(n*n))/(2/Math.pow(n,3))); if(!(Math.abs(r[4]-1)<1e-3&&r.every((v,i)=>i===0||v<r[i-1]))) throw Error('the ratio of light to orbit frequency tends to '+r[4].toFixed(3)+', not 1');
+    return 'the correspondence principle: an electron falling from orbit n to n − 1 emits light whose frequency, divided by the frequency of its classical orbit, is '+r.map((v,i)=>v.toFixed(4)+' (n = '+N[i]+')').join(', ')+': for big orbits the quantum atom and the little solar system agree'; }
+
+  // 8 where the mirror cracks: a classical atom radiates and spirals in within 16 picoseconds; the Earth, radiating gravitational waves, would take 10²³ years
+  function spiral(power=2,steps=200000){ const k=4*re*re*c/3; let r=a0, t=0; const dr=a0/steps; for(let i=0;i<steps;i++){ const rm=r-dr/2; t+=dr/(k/Math.pow(rm,power)*(power===2?1:Math.pow(a0,power-2))); r-=dr; } return t; }
+  function checkCrack(power=2){ const t=spiral(power), ana=Math.pow(a0,3)/(4*re*re*c); if(!(Math.abs(t/ana-1)<1e-6)) throw Error('the spiral time '+t.toExponential(3)+' s does not match the Larmor law’s '+ana.toExponential(3));
+    const Ms=1.98847e30, Me=5.9722e24, AU=1.495978707e11, tE=5/256*Math.pow(c,5)*Math.pow(AU,4)/(Math.pow(G,3)*Ms*Me*(Ms+Me)); return 'where the mirror cracks: a classical electron circling a proton radiates (Larmor) and spirals into it in a₀³/4r_e²c = '+(t*1e12).toFixed(1)+' picoseconds (integrated: '+(t*1e12).toFixed(2)+'); the Earth, radiating gravitational waves, would spiral into the Sun in '+(tE/3.156e7).toExponential(2)+' years; atoms survive only because the lowest quantum state has nowhere lower to go'; }
+
+  // 9 the fractal quantum path: Feynman's paths are jagged at every scale, dimension 2; a classical path is smooth, dimension 1
+  function path(N=65536,seed=3,smooth=false){ const r=lcg(seed), X=new Float64Array(N+1), Y=new Float64Array(N+1); for(let i=1;i<=N;i++){ if(smooth){ const t=i/N*6.2832; X[i]=Math.cos(t)*50; Y[i]=Math.sin(t)*50; } else { X[i]=X[i-1]+gauss(r); Y[i]=Y[i-1]+gauss(r); } } return {X,Y}; }
+  function dimension(P){ const X=[],Y=[]; for(let s=1;s<=1024;s*=2){ let L=0, cnt=0, eps=0; for(let i=0;i+s<P.X.length;i+=s){ const d=Math.hypot(P.X[i+s]-P.X[i],P.Y[i+s]-P.Y[i]); L+=d; eps+=d; cnt++; } X.push(Math.log(eps/cnt)); Y.push(Math.log(L)); } return 1-fit(X,Y).b; }
+  function checkFractal(smooth=false){ const D=dimension(path(65536,3,smooth)); if(!(Math.abs(D-2)<0.1)) throw Error('the path has dimension '+D.toFixed(2)+', not 2');
+    return 'the fractal quantum path: the paths that add up to a quantum particle’s motion (a 65,536-step random path, the imaginary-time picture) look the same at every magnification: measured with rulers from 1 to 1,024 steps long, its length grows as ruler^(1 − D) with D = '+D.toFixed(3)+' (2 for Feynman’s paths, 1 for a smooth classical orbit): self-similar below, smooth above'; }
+
+  // 10 the force changes its law: two hydrogen atoms attract as 1/r⁶ up close (van der Waals, London) and 1/r⁷ far apart (Casimir–Polder), because light takes time to cross
+  function vdW(r){ const C6=6.499, al=4.5, cc=1/alpha; const UL=C6/Math.pow(r,6), UC=23*cc*al*al/(4*Math.PI*Math.pow(r,7)); return Math.min(UL,UC); }
+  function checkPolder(retard=true){ const C6=6.499, al=4.5, cc=1/alpha, rs=23*cc*al*al/(4*Math.PI*C6); const sl=(r1,r2)=>{ const X=[],Y=[]; for(let r=r1;r<=r2;r*=1.2){ X.push(Math.log(r)); Y.push(Math.log(retard?vdW(r):C6/Math.pow(r,6))); } return fit(X,Y).b; }; const s1=sl(20,200), s2=sl(1e4,1e5); if(!(Math.abs(s1+6)<0.01&&Math.abs(s2+7)<0.01)) throw Error('far apart the pull falls as r^'+s2.toFixed(2)+', not r⁻⁷');
+    return 'the force changes its law: two hydrogen atoms attract as 1/r⁶ when close (slope '+s1.toFixed(2)+') and as 1/r⁷ when far (slope '+s2.toFixed(2)+', Casimir and Polder 1948), switching near '+rs.toFixed(0)+' Bohr radii = '+(rs*a0*1e9).toFixed(0)+' nm, because the fluctuating fields take time to travel between them: another place where one power law, the same at every zoom, gives way to another'; }
+
+  // 11 stiction: a micro-machine's spring against the Casimir pull; below a critical stiffness the plate snaps shut
+  function pullIn(d0=1e-6,A=1e-8,law=4){ const F=d=>A*CP/Math.pow(d,law); const stable=k=>{ for(let d=d0*0.999;d>d0*0.05;d*=0.999){ if(k*(d0-d)>=F(d)) return true; } return false; }; let lo=1e-8, hi=1; for(let i=0;i<200;i++){ const m=Math.sqrt(lo*hi); if(stable(m)) hi=m; else lo=m; } return Math.sqrt(lo*hi); }
+  function checkStiction(law=4){ const d0=1e-6, A=1e-8, k=pullIn(d0,A,law), dc=4*d0/5, kc=4*A*CP/Math.pow(dc,5); if(!(Math.abs(k/kc-1)<0.01)) throw Error('the plate snaps at stiffness '+k.toExponential(3)+' N/m, but the Casimir law predicts '+kc.toExponential(3));
+    return 'stiction: a 100 µm square plate on a spring, 1 µm above a surface, is pulled by Casimir pressure; a spring softer than '+k.toExponential(3)+' N/m (search) cannot hold it and it snaps shut, matching the condition that pull-in happens at 4⁄5 of the gap, k = 4A·π²ħc/240d⁵ = '+kc.toExponential(3)+' N/m: why tiny machines stick'; }
+
+  // 12 the sphere and the plate: experiments use a ball near a flat; adding up the plate pressure over the ball's surface gives the force
+  function sphereForce(a,R=1e-4,mode='integrate'){ if(mode==='disk') return CP/Math.pow(a,4)*Math.PI*R*R; let F=0; const N=200000, rmax=Math.min(R,40*Math.sqrt(2*R*a)); for(let i=0;i<N;i++){ const rho=(i+.5)/N*rmax, hgt=a+R-Math.sqrt(R*R-rho*rho); F+=CP/Math.pow(hgt,4)*2*Math.PI*rho*(rmax/N); } return F; }
+  function checkSphere(mode='integrate'){ const R=1e-4, A=[1e-7,3e-7,1e-6], F=A.map(a=>sphereForce(a,R,mode)), P=A.map(a=>Math.pow(Math.PI,3)*hb*c*R/(360*a*a*a)); const worst=Math.max(...F.map((f,i)=>Math.abs(f/P[i]-1))); if(!(worst<0.01)) throw Error('the force on the ball misses 2πR·E(a) by up to '+(worst*100).toFixed(0)+'%');
+    return 'the sphere and the plate: a gold-coated ball of radius 100 µm near a flat; summing the parallel-plate pressure ring by ring over the ball gives '+F.map((f,i)=>(f*1e12).toFixed(1)+' pN at '+(A[i]*1e9).toFixed(0)+' nm').join(', ')+', matching 2πR × the plate energy = π³ħcR/360a³ within '+(worst*100).toFixed(2)+'% (perfect mirrors; real metals give less below about 1 µm)'; }
+
+  // 13 Kepler's third law inside the atom: in Bohr's atom the period squared grows as the radius cubed, as for planets
+  function checkThird(power=3){ const N=[1,2,3,5,8,13,21], r=N.map(n=>n*n*a0), T=N.map(n=>2*Math.PI*Math.pow(n,power)*a0/(alpha*c)); const f=fit(r.map(Math.log),T.map(Math.log)); if(!(Math.abs(f.b-1.5)<1e-9)) throw Error('the period grows as radius^'+f.b.toFixed(2)+', not radius^1.5');
+    const atom=T[0]*T[0]/Math.pow(r[0],3), atomPred=4*Math.PI*Math.PI*me/(ke*e*e), Te=365.256363004*86400, AU=1.495978707e11, GM=1.32712440018e20, earth=Te*Te/Math.pow(AU,3), sun=4*Math.PI*Math.PI/GM;
+    if(!(Math.abs(atom/atomPred-1)<1e-6&&Math.abs(earth/sun-1)<1e-4)) throw Error('constants');
+    return 'Kepler’s third law inside the atom: in Bohr’s atom orbit n has radius n²a₀ and period 2πn³a₀/αc, so period² ∝ radius³ (fitted power '+f.b.toFixed(6)+'), with T²/r³ = 4π²m/ke² = '+atom.toExponential(4)+' s²/m³; for the Earth T²/a³ = '+earth.toExponential(4)+' = 4π²/GM☉ ('+sun.toExponential(4)+'): the same law above and below, with ke²/m standing in for GM'; }
+
+  // 14 a force from nothing but jostling: two large disks in a bath of small random walkers stick together (the depletion force), though no force between them is written
+  function depletion({seed=1,sweeps=2000,transparent=false,N=400,Lb=40,Rb=4,rs=1,keep=false}={}){ const r=lcg(seed), X=new Float64Array(N), Y=new Float64Array(N); const B=[[Lb/2-Rb-0.25,Lb/2],[Lb/2+Rb+0.25,Lb/2]]; const pd=(ax,ay,bx,by)=>{ let dx=ax-bx, dy=ay-by; dx-=Lb*Math.round(dx/Lb); dy-=Lb*Math.round(dy/Lb); return Math.hypot(dx,dy); };
+    for(let i=0;i<N;i++){ do{ X[i]=r()*Lb; Y[i]=r()*Lb; } while(!transparent&&B.some(b=>pd(X[i],Y[i],b[0],b[1])<Rb+rs)); }
+    let near=0, tot=0; const fr=[]; const contact=2*Rb+2*rs;
+    for(let s=0;s<sweeps;s++){ for(let i=0;i<N;i++){ const nx=(X[i]+(r()-.5)*1.2+Lb)%Lb, ny=(Y[i]+(r()-.5)*1.2+Lb)%Lb; if(transparent||!B.some(b=>pd(nx,ny,b[0],b[1])<Rb+rs)){ X[i]=nx; Y[i]=ny; } }
+      for(let att=0;att<10;att++){ const k=att&1; const nx=(B[k][0]+(r()-.5)*1.2+Lb)%Lb, ny=(B[k][1]+(r()-.5)*1.2+Lb)%Lb; const o=B[1-k]; if(pd(nx,ny,o[0],o[1])<2*Rb) continue; let ok=true; if(!transparent) for(let i=0;i<N;i++){ if(pd(nx,ny,X[i],Y[i])<Rb+rs){ ok=false; break; } } if(ok){ B[k][0]=nx; B[k][1]=ny; } }
+      if(s>=100){ tot++; if(pd(B[0][0],B[0][1],B[1][0],B[1][1])<contact) near++; } if(keep&&s%10===0) fr.push([Array.from(X),Array.from(Y),B.map(b=>b.slice())]); }
+    return {frac:near/tot,fr,Lb,Rb,rs,geo:Math.PI*(contact*contact-4*Rb*Rb)/(Lb*Lb)}; }
+  function checkGather(blind=false){ const out=[1,2,3].map(s=>[depletion({seed:s,transparent:blind}).frac,depletion({seed:s,transparent:true}).frac]); const mg=out.reduce((t,o)=>t+o[0],0)/3, mc=out.reduce((t,o)=>t+o[1],0)/3, each=Math.min(...out.map(o=>o[0]/Math.max(o[1],1e-9))); const geo=depletion({sweeps:1}).geo;
+    if(!(each>2&&mg>3*mc)) throw Error('the disks were not held together: in contact '+(mg*100).toFixed(0)+'% of the time on average, against '+(mc*100).toFixed(0)+'% when the walkers pass through'); if(!(mc<0.3)) throw Error('control');
+    return 'a force from nothing but jostling: two large disks, started touching, among 400 small random walkers, with no force written between the disks; in 3 runs they spend '+out.map(o=>(o[0]*100).toFixed(0)+'%').join(', ')+' of the time within one walker’s width of touching, because walkers cannot get between them and push from outside only; when the walkers pass through the disks (control) they drift apart and touch only '+out.map(o=>(o[1]*100).toFixed(0)+'%').join(', ')+' of the time (chance placement anywhere in the box would give '+(geo*100).toFixed(0)+'%): the depletion force, the classical cousin of the Casimir force'; }
+
+  const CHECKS=[['1','checkZeroPoint'],['2','checkModes'],['3','checkPressure'],['4','checkScale'],['5','checkCatastrophe'],['6','checkDegeneracy'],['7','checkCorrespond'],['8','checkCrack'],['9','checkFractal'],['10','checkPolder'],['11','checkStiction'],['12','checkSphere'],['13','checkThird']];
+  const API={lcg,gauss,fit,c,h,hb,G,kB,e,me,a0,re,alpha,ke,ZETA3,CP,sturm,oscLevels,checkZeroPoint,modeSum,checkModes,energyPerArea,checkPressure,pTotal,checkScale,checkCatastrophe,hydrogen,checkDegeneracy,checkCorrespond,spiral,checkCrack,path,dimension,checkFractal,vdW,checkPolder,pullIn,checkStiction,sphereForce,checkSphere,checkThird,depletion,checkGather,CHECKS};
+  API.checkAll=function(U){ const res=CHECKS.map(([n,k])=>{ const t0=Date.now(); try{ API[k](); return {n,k,ok:true,ms:Date.now()-t0}; }catch(e){ return {n,k,ok:false,err:e.message}; } });
+    const bad=res.filter(r=>!r.ok); if(bad.length) throw Error(bad.length+' of 13 failed: '+bad.map(r=>r.n+' '+r.err).join('; ')); const s=checkGather();
+    let caught=false; try{ U.checkEmergence(o=>U.colony(Object.assign({},o,{sense:false}))); }catch(e){ caught=true; } if(!caught) throw Error('a blind colony was passed as emergent');
+    API.lastAll=res; return 'all 13 re-proved here ('+res.reduce((a,r)=>a+r.ms,0)+' ms); '+s+'; and a blind colony posing as emergent was rejected (the ledger of every earlier batch runs below)'; };
+  return API;
+})();
+
+
+// The ad replays page 14's own depletion run (CASIMIR_LIB.depletion), a fresh seed each loop: left, walkers that cannot pass; right, walkers that pass through.
+(function(){ const R=CASIMIR_LIB, c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height; let D,C,k;
+  const reset=()=>{ const sd=(Math.random()*1e6)|0; D=R.depletion({seed:sd,sweeps:900,keep:true}); C=R.depletion({seed:sd+1,sweeps:900,keep:true,transparent:true}); k=0; }; reset();
+  const draw=(F,ox,lab,col)=>{ const [X,Y,B]=F, s=H*.66/D.Lb, oy=H*.2; g.fillStyle='rgba(244,241,234,.14)'; g.fillRect(ox,oy,D.Lb*s,D.Lb*s); g.fillStyle='#f4f1ea'; for(let i=0;i<X.length;i++){ g.beginPath(); g.arc(ox+X[i]*s,oy+Y[i]*s,D.rs*s*.85,0,7); g.fill(); } B.forEach(b=>{ g.fillStyle=col; g.beginPath(); g.arc(ox+b[0]*s,oy+b[1]*s,D.Rb*s,0,7); g.fill(); g.strokeStyle='#111'; g.lineWidth=4; g.stroke(); }); g.fillStyle=col; g.font='800 20px Futura,Arial,sans-serif'; g.fillText(lab,ox,oy-14); };
+  function frame(){ k++; const i=Math.min(D.fr.length-1,Math.floor(k/2)); g.fillStyle='#1f3fae'; g.fillRect(0,0,W,H); g.fillStyle='#111'; g.fillRect(W/2-6,0,12,H);
+    draw(D.fr[i],W*.03,'CROWD PUSHES: STUCK','#f2c300'); draw(C.fr[Math.min(i,C.fr.length-1)],W*.535,'CROWD PASSES: APART','#d7261e');
+    if(k>D.fr.length*2+120) reset(); requestAnimationFrame(frame); }
+  frame(); })();
+</script>
+</body></html>

@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Why the Sun Burns Slowly",
+  "slug": "solar-gamow-peak",
+  "path": "spheres/starlife/solar-gamow-peak.html",
+  "blurb": "At the Sun's centre, 1.57×10⁷ K (15.7 million K), kT is only 1.353 keV, while two protons face a Gamow energy of 493.1 keV; the protons that fuse come from the peak at 6.088 keV, 4.5 times kT: deep in the tail, which is why the Sun burns slowly enough to last billions of years.",
+  "seal": "a604e3db2db573967c61a179cc609f93ded030280ddd7b221c17e3a674833d74",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "A Gentle Engine and a Fierce One",
+  "slug": "pp-against-cno",
+  "path": "spheres/starlife/pp-against-cno.html",
+  "blurb": "Near the Gamow peak a reaction rate goes as T^ν with ν = (3(E_G/4kT)^⅓ − 2)/3; at the Sun's kT = 1.353 keV, for proton + proton ν = 3.83, for proton + nitrogen-14 (reduced mass 875.3 MeV), the slow step of the CNO cycle, ν = 19.61; so the Sun runs mostly on the pp chain, and stars a little hotter switch to carbon–nitrogen–oxygen catalysis (Bethe, 1939).",
+  "seal": "c7caae5cf5de5f9dd1cf7a280ccccc3e29e8efc4e37b3c8497270d0d06db020b",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "The Bigger They Are",
+  "slug": "mass-lifetime",
+  "path": "spheres/starlife/mass-lifetime.html",
+  "blurb": "A star's fuel grows as its mass M but its brightness as about M^3.5, so its life goes as M^−2.5; the Sun gets 10 billion years, a star of 10 suns only 31.62 million: the massive stars that make the heavy elements live and die while the small ones barely start.",
+  "seal": "8e7bd0c5603712213756554abac55e88cdf5e7cccf22f673f5b5f2c5a6e50925",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Light That Pushes Back",
+  "slug": "eddington-limit",
+  "path": "spheres/starlife/eddington-limit.html",
+  "blurb": "Light pushes on the electrons of a star's gas; when that push matches gravity, L = 4πGMcm_p/σ_T = 32847 times the Sun's luminosity per solar mass; with brightness rising as M^3.5 the two meet near 64 solar masses: heavier stars blow off their own outer layers, which is roughly where the most massive stars are found.",
+  "seal": "c07e6b389655c06b310ceeb09a06d869b929424174239508c02863de6d27269d",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "The Stepping Stone That Crumbles",
+  "slug": "beryllium-gap",
+  "path": "spheres/starlife/beryllium-gap.html",
+  "blurb": "After hydrogen, a star must fuse helium, but two helium-4 nuclei make beryllium-8, which weighs 91.85 keV more than the two apart: it falls back in about 10⁻¹⁶ s; there is no stable nucleus of mass 5 or 8, the gap that stopped Big Bang fusion at lithium.",
+  "seal": "6afbfa679a025dd5c4cbb175f38b047f34767890af918710da7b2b1d057efd79",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "The Level That Lets Carbon Exist",
+  "slug": "hoyle-resonance",
+  "path": "spheres/starlife/hoyle-resonance.html",
+  "blurb": "The brief beryllium-8 can still catch a third helium if carbon-12 has an energy level right at their combined mass, 7.367 MeV up; it does, at 7.654 MeV, just 287.4 keV above, where hot helium can reach it: Hoyle predicted the level in 1953 from the fact that carbon exists, and it was found that year (his 7.68).",
+  "seal": "ed275d82b9f382689c1244c83ea617a8c25e5c3449441aaf3db4c6b993b2b482",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: Each Fuel Pays Less",
+  "slug": "stellar-onion",
+  "path": "spheres/starlife/stellar-onion.html",
+  "blurb": "A massive star burns in shells, each stage paying less per nucleon: hydrogen to helium 6.683 MeV, helium to carbon 0.606, carbon to magnesium 0.581, oxygen to sulphur 0.517, silicon to nickel-56 0.195; all the way from hydrogen to nickel-56 is 8.252 MeV per nucleon, so hydrogen alone is 81.0% of everything a star can ever get from fusion, and each later stage, burning as bright or brighter on a smaller purse, is far shorter.",
+  "seal": "1771ff29f8d73d69ab1dac2060a0440a1e7c80e10267c73a787efc12df80c29d",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "How Heavy a Dead Star Can Be",
+  "slug": "chandrasekhar-mass",
+  "path": "spheres/starlife/chandrasekhar-mass.html",
+  "blurb": "When the fuel is gone, electrons squeezed together resist by quantum pressure, but once they move near light speed that pressure can only hold up M_Ch = ω₃(√3π/2)(ħc/G)^{3/2}/(μ_e m_H)² = 1.433 suns with 2 nucleons per electron (Chandrasekhar, 1930); an iron core heavier than that must collapse.",
+  "seal": "5587427d8a31ceb691d3c0d65ac25c369b0735ab6ab179b0dd5d0f7380b94765",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "A Second Brighter Than a Galaxy",
+  "slug": "core-collapse-energy",
+  "path": "spheres/starlife/core-collapse-energy.html",
+  "blurb": "A 1.4 solar-mass core falling to a ball 12 km across releases (3/5)GM²/R = 2.587e+46 J in about a second, 214 times all the light the Sun will give off in 10 billion years; about 99% leaves as neutrinos, and the 1% that blows the star apart still outshines a galaxy.",
+  "seal": "37dddc2d5ae2307f96dd92f27e6e5c9a6467c1dcd36ac7fcd5e6d60083ffd1cb",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "A Nucleus Twelve Kilometres Wide",
+  "slug": "neutron-star-density",
+  "path": "spheres/starlife/neutron-star-density.html",
+  "blurb": "The leftover is a neutron star: 1.4 suns in a ball 12 km in radius averages 3.85e+17 kg/m³, 1.66 times the density inside an atomic nucleus (shelf XIX page 1): one giant nucleus held together by gravity instead of the strong force.",
+  "seal": "3b8146cdbb78955f5349b8b634132bdcbd985fd0c3939cb9c1917847bccc47ff",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Spinning Hundreds of Times a Second",
+  "slug": "pulsar-spin",
+  "path": "spheres/starlife/pulsar-spin.html",
+  "blurb": "Spin is kept as a star shrinks, so the period falls as the radius squared: a Sun turning once in 25 days, squeezed from 6.957×10⁸ m to 12 km, would turn in 0.643 ms; real collapsing cores spin slower to begin with, and young pulsars like the Crab turn in 33 ms (found by Jocelyn Bell Burnell, 1967).",
+  "seal": "bf118f213e3ac890af4f33ba983b27590e7c44c284ece7786f0a171b3598520b",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "The Neutrinos That Came First",
+  "slug": "sn1987a-neutrinos",
+  "path": "spheres/starlife/sn1987a-neutrinos.html",
+  "blurb": "In February 1987 a star blew up in the Large Magellanic Cloud, 51.4 kpc away; its 1.35e+58 neutrinos (12 MeV on average) spread over a sphere that size gave 4.26e+14 per m² at Earth, about 4.3e+10 through every square centimetre of every person; detectors in Japan and the US caught a couple of dozen, three hours before the light.",
+  "seal": "f0401878a564e5c9cf7a890c284e20f9daaac5df0ef088a7b45a0ac70d4f0f26",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Where Gold Comes From",
+  "slug": "r-process-gold",
+  "path": "spheres/starlife/r-process-gold.html",
+  "blurb": "Nuclei heavier than iron need neutrons added faster than they can beta-decay: in a flood of 10²⁴ neutrons per cm³, with ⟨σv⟩ ≈ 10⁻¹⁷ cm³/s, a nucleus catches one every 1e-7 s against beta decays of about 0.1 s, 1e+6 captures per decay, racing out past the valley to make gold, platinum and uranium; the 2017 neutron-star merger glowed with them (AMBER: the density and rates are model values, and how much comes from mergers against supernovae is still argued).",
+  "seal": "f903f798bfbb6f0720be21606b3b29a19a7425303fea7c37e26c7dd8f5b01ff9",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-the-stars",
+  "path": "spheres/starlife/critic-of-the-stars.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 12 LIT, 1 AMBER, 0 DEAD; strongest: the onion, a star's whole life from measured masses; weakest: the r-process, resting on model densities; of five claims it accepts 2 and rejects 3: \"helium fuses to beryllium and stays\" (beryllium-8 is 91.85 keV unbound), \"a supernova shines mostly in light\" (about 99% leaves as neutrinos), and \"any dead star can be a white dwarf\" (not above 1.433 suns); then a blind colony is rejected, and the ledger of every shelf runs below.",
+  "seal": "89bcbf2e89ad5567ba28ab42d835537ab54c9dcbf8ce9e0265ecad65a65f5301",
+  "claim": "LIT"
+ }
+]

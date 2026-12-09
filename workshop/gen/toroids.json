@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "(( The Ring That Cannot Hold a Charge ))",
+  "slug": "the-ring-that-cannot-hold-a-charge",
+  "path": "spheres/toroids/the-ring-that-cannot-hold-a-charge.html",
+  "blurb": "Spread charge around a ring and put a like charge at its centre. In the ring's plane it is pushed back to the middle; along the axis it is pushed out. A saddle, never a bowl: charges alone cannot trap a charge.",
+  "seal": "01a1af9f0dd50f32a44c01cd577b491cae7470f6f2ea036059f9b1951326f802",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "(( The Smoke Ring’s Push ))",
+  "slug": "the-smoke-rings-push",
+  "path": "spheres/toroids/the-smoke-rings-push.html",
+  "blurb": "Slice a smoke ring through its middle and you see two whirls spinning opposite ways. Each one's swirl carries the other forward, so the pair glides at Γ/(2πd) with no wind behind it.",
+  "seal": "bed651d27eb0b815ee54347984308b79d15024d927bf22210a88998708eb8d01",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "(( The Hopf Circles ))",
+  "slug": "the-hopf-circles",
+  "path": "spheres/toroids/the-hopf-circles.html",
+  "blurb": "The three-dimensional sphere in four dimensions can be filled entirely by circles, one for each point of an ordinary sphere, nested on tori. Seen in our space, every two of them link exactly once.",
+  "seal": "836fdbef81c56325ab100d7f8505afdd6cd1c5a3a7b9f095ac510f438ca843ec",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "(( The Safety Factor ))",
+  "slug": "the-safety-factor",
+  "path": "spheres/toroids/the-safety-factor.html",
+  "blurb": "In a fusion ring each magnetic field line spirals around the ring the long way and the short way at once. The number of long turns per short turn is the safety factor q; tracing one line gives 1.00376, the exact value, where the straight-tube rule says 1.",
+  "seal": "4d34b446a5016e595f68d3b08610a9b2efe00fa88fffd4f6ee0e2d81f81594b1",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "(( Clairaut’s Straight Lines ))",
+  "slug": "clairauts-straight-lines",
+  "path": "spheres/toroids/clairauts-straight-lines.html",
+  "blurb": "Walk as straight as you can on the surface of a ring and you wander, yet one number never changes: your distance from the axis times the cosine of your heading against the circles round the hole. So a straight walk that starts outside at a shallow angle can never reach the hole.",
+  "seal": "0155724cb17331036e5ae69335b6150285f7410b4509d292e0ecde386f2581c3",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "(( The Roundest Ring ))",
+  "slug": "the-roundest-ring",
+  "path": "spheres/toroids/the-roundest-ring.html",
+  "blurb": "How much must a ring bend? Add up its mean curvature squared over the surface: a fat ring bends tightly round its tube, a thin ring round its hole. The least is 2π², exactly at a hole-to-tube ratio of √2, a conjecture of 1965 proved in 2012.",
+  "seal": "67265950274fbef71876a7d080f00bb78404476b3465548cb83d44f6a1084814",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "(( The Swinging Hoop ))",
+  "slug": "the-swinging-hoop",
+  "path": "spheres/toroids/the-swinging-hoop.html",
+  "blurb": "Hang a ring on a nail by its rim and let it swing. It keeps time with a simple pendulum as long as the ring is wide, not as long as its radius: 2π√(2R/g), 2.837 s for a 1 m ring.",
+  "seal": "9ead10095bfa7ca91ad803dd3940ec59d6c26ac7976309ff320f033a9b4f4684",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "(( The Ring’s Holes Counted ))",
+  "slug": "the-rings-holes-counted",
+  "path": "spheres/toroids/the-rings-holes-counted.html",
+  "blurb": "How many holes does a doughnut have? Count them properly and the answer is 1, 2, 1: one piece, two different loops that cannot be shrunk away, one hollow inside. A ball is 1, 0, 1. The page computes it with nothing but bits.",
+  "seal": "cc702ed81aa71fa3e4e48d372f8ba6214c42a1050cfb5f6ce09cb2d2e0d7681e",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "(( Rings in Phase Space ))",
+  "slug": "rings-in-phase-space",
+  "path": "spheres/toroids/rings-in-phase-space.html",
+  "blurb": "A rotor kicked again and again moves on rings in its space of positions and speeds. Kick gently and unbroken rings fence every motion in; kick past 0.9716 and the last ring breaks, and the motion wanders without limit.",
+  "seal": "49302969168a43e4faf4f2bbe59c9c816c2b9793b73233d743152c8e2c8bfd73",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "(( Why Doughnuts Have Holes ))",
+  "slug": "why-doughnuts-have-holes",
+  "path": "spheres/toroids/why-doughnuts-have-holes.html",
+  "blurb": "A ring of dough and a ball of the same volume: heat crawls into the ball's centre slowly, but no part of the ring is far from the oil. Solving heat flow in each, the ring's middle cooks 3.3 times faster.",
+  "seal": "47a49befa7f1156db12184f3602ac34fe2106ca3b2e717c767e35250e851edd9",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "(( The Plasmid’s Twist and Writhe ))",
+  "slug": "the-plasmids-twist-and-writhe",
+  "path": "spheres/toroids/the-plasmids-twist-and-writhe.html",
+  "blurb": "A closed ribbon's two edges link a whole number of times, and that number splits into twist (the ribbon turning about its own line) plus writhe (the line coiling in space): 6 = 2.743 + 3.257 on a trefoil. Rings of DNA trade one for the other.",
+  "seal": "e8ae53804a5befc2a05c43647773f9c6846a4b9c1e23380aebb4d0deee2287b2",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "(( The Ripple Between Coils ))",
+  "slug": "the-ripple-between-coils",
+  "path": "spheres/toroids/the-ripple-between-coils.html",
+  "blurb": "A fusion ring's field is made by separate coils, so it bumps at each coil and dips between. Adding coils smooths it fast: each 4 more divide the ripple by about 2.8, from 39% with 8 coils to 0.6% with 24.",
+  "seal": "ca0acf3abc6a5ee346e0c879f4a891451827ae72eaddd5c7a6d9edf2985e9f94",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "(( The Glider That Comes Home ))",
+  "slug": "the-glider-that-comes-home",
+  "path": "spheres/toroids/the-glider-that-comes-home.html",
+  "blurb": "In Conway's Game of Life on a board whose edges are glued, a ring, a glider crawls off one side and back on the other. On a 12 × 12 ring it returns to exactly where it started after 48 generations, and not once before.",
+  "seal": "9070e1d6c35218b30190f4f8b5f95dcd6916b05c4bbedc34e15a98b7b274b7dd",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "(( Patricia Confines the Ring )), and the Ledger",
+  "slug": "patricia-confines-the-ring",
+  "path": "spheres/toroids/patricia-confines-the-ring.html",
+  "blurb": "Patricia is in charge of the toroids. Eight hot ions in a ring of magnetic field with no twist all drift into the wall. Patricia adds twist a little at a time, measures how many ions stay in for each, and stops at the least twist that keeps all eight. Then a blind colony is rejected, and the ledger of every earlier batch.",
+  "seal": "b03a5aedcdff52b38b65e4e8d6a721c612d8acba68b33d9560ef8135a71e67fb",
+  "claim": "LIT"
+ }
+]

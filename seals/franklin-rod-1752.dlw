@@ -1,0 +1,1 @@
+{"slug": "franklin-rod-1752", "seal": "b8b6f9a30dc39b93fb849ba4abb914578ad645af52670aea5b561902178d5d2b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

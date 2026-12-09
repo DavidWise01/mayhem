@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Sun reaches the ground.</title>
+<style>
+body{margin:0;background:#d9d2c0;display:flex;justify-content:center;padding:30px 12px;font-family:Georgia,"Times New Roman",serif;color:#1a1a1a}
+.ad{max-width:760px;background:#f4eedd;padding:40px 46px 30px;box-shadow:0 0 0 1px #1a1a1a,0 18px 50px rgba(0,0,0,.35)}
+.kicker{font:700 12px/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#1a4a5a;text-align:center}
+h1{font:900 64px/0.95 "Bodoni 72",Didot,Georgia,serif;margin:14px 0 6px;text-align:center;letter-spacing:-.02em}
+h1 em{font-style:italic;color:#1a4a5a}
+canvas{display:block;width:100%;height:330px;margin:20px 0;background:#02060a}
+.cols{columns:2;column-gap:30px;font-size:15px;line-height:1.6;text-align:justify}
+.cols p{margin:0 0 12px}
+.cols p:first-child::first-letter{float:left;font:900 54px/0.8 "Bodoni 72",Didot,Georgia,serif;padding:6px 6px 0 0;color:#1a4a5a}
+.eli5{border:2px solid #1a1a1a;padding:12px 16px;margin:18px 0;background:#fffaf0;font-size:16px;line-height:1.55}
+.eli5 b{font:700 12px "Helvetica Neue",Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#1a4a5a;display:block;margin-bottom:4px}
+.foot{display:flex;justify-content:space-between;align-items:end;border-top:2px solid #1a1a1a;margin-top:18px;padding-top:12px;font:700 11px "Helvetica Neue",Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.stamp{border:3px solid #2a7a3a;color:#2a7a3a;padding:4px 10px;transform:rotate(-4deg)}
+.stamp.a{border-color:#b07a1a;color:#b07a1a;margin-left:8px}
+.orn{font:italic 11px Georgia,serif;color:#777;text-align:center;margin-top:10px}
+</style></head><body><div class="ad">
+<div class="kicker">Cellular Warfare · Shelf Forty</div>
+<h1>The Sun is a million miles an hour away.<br><em>It still gets in.</em></h1>
+<canvas id="c"></canvas>
+<div class="cols">
+<p>Every second, the Sun breathes out a wind. Four hundred kilometres a second, four and a third days to our door. Earth answers with a magnet, and holds the wind ten Earth-widths off the porch. Most days, that settles it.</p>
+<p>Some days it doesn’t. In 1859 a cloud crossed in seventeen hours and set telegraph paper alight. In 1989 Quebec went dark in ninety seconds. In 2022 a storm the forecasters called minor took thirty-eight brand-new satellites out of forty-nine.</p>
+<p>The centrepiece is a ruler: four magnetometers near the equator, averaged. Every storm in the record, 1859 to last spring, read on the same scale. May 2024 lit up the sky over Florida. On the ruler, it came in under half of 1859.</p>
+<p>And because we are honest men, page thirteen is stamped AMBER. A cloud as big as Carrington’s crossed our orbit in 2012 and missed by nine days. The trees remember a bigger one in 774. When is the next? The estimates disagree by a factor of ten. We will not pretend otherwise.</p>
+</div>
+<div class="eli5"><b>Like you’re five</b>The Sun blows out a wind of tiny charged bits, all day, every day. Earth has a magnet inside that pushes most of it away, like an umbrella. But sometimes the Sun throws a giant cloud, and the umbrella shakes. Then the sky glows green and red, power lines can trip, and satellites can fall. A long time ago one storm made telegraph wires spark! Scientists measure every storm with the same ruler, so they can compare them. Nobody knows when the next really big one will come. This advert is for fourteen pages about the Sun’s weather.</div>
+<div class="foot"><span>Mayhem · Keeper Eris · 1342 re-proved · 1363 faults · 0 unresolved</span><span><span class="stamp">12 LIT</span><span class="stamp a">1 AMBER</span></span></div>
+<div class="orn">ornament: the wind’s particles and the aurora’s ripple are seeded at runtime</div>
+</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d');let W,H;function rs(){W=c.width=c.clientWidth*devicePixelRatio;H=c.height=c.clientHeight*devicePixelRatio;}rs();addEventListener('resize',rs);
+const R=Math.random; const P=[]; for(let i=0;i<160;i++) P.push({x:R(),y:R(),v:.002+.002*R()});
+function f(t){ t=(t||0)/1000; const d=devicePixelRatio, ex=W*.72, ey=H*.48, er=H*.07, rb=H*.3; g.fillStyle='rgba(2,6,10,.35)'; g.fillRect(0,0,W,H);
+ g.fillStyle='#ffd27a'; g.beginPath(); g.arc(-H*.2,ey,H*.45,0,6.283); g.fill();
+ for(const p of P){ p.x+=p.v; if(p.x>1){ p.x=H*.25/W; p.y=R(); } let x=p.x*W, y=p.y*H; const dx=x-ex, dy=y-ey, r=Math.hypot(dx,dy); if(dx>-rb&&r<rb*1.05){ const k=rb*1.05/r; x=ex+dx*k; y=ey+dy*k; } g.fillStyle='rgba(255,210,122,.8)'; g.fillRect(x,y,2*d,2*d); }
+ g.strokeStyle='rgba(90,255,154,.8)'; g.lineWidth=2*d; g.beginPath(); for(let a=-1.4;a<=1.4;a+=.05){ const x=ex-rb*Math.cos(a)*(1+.02*Math.sin(t*2)), y=ey+rb*Math.sin(a)*1.1; a>-1.4?g.lineTo(x,y):g.moveTo(x,y);} g.stroke();
+ g.fillStyle='#4a9ad0'; g.beginPath(); g.arc(ex,ey,er,0,6.283); g.fill();
+ for(const s of [-1,1]) for(let k=0;k<14;k++){ const a=-.6+k*.09, x=ex+er*1.05*Math.sin(a), y=ey+s*er*1.05*Math.cos(a); g.strokeStyle=k%3?'rgba(90,255,154,.7)':'rgba(255,106,90,.6)'; g.lineWidth=2*d; g.beginPath(); g.moveTo(x,y); g.lineTo(x+3*d*Math.sin(t*3+k),y+s*(8+6*Math.sin(t*2+k))*d); g.stroke(); }
+ g.fillStyle='#e8f4f0'; g.font=(15*d)+'px Georgia'; g.textAlign='center'; g.fillText('400 km/s outside · 10.2 Earth radii of shelter',W*.45,H*.95);
+ requestAnimationFrame(f);} f();
+</script></body></html>

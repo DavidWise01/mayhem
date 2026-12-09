@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The noise always gets in. So does the message.</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#075a2b,#13994c);font-family:Georgia,"Times New Roman",serif}
+.ad{width:min(760px,94vw);background:#f4f4ec;padding:38px 46px 30px;border:3px solid #f2c14e;border-radius:10px;box-shadow:0 0 0 10px #0b7a3b,0 0 0 13px #f2c14e,0 24px 60px rgba(0,0,0,.45)}
+.over{font:700 12px "JetBrains Mono",Menlo,monospace;letter-spacing:.3em;text-transform:uppercase;color:#0b7a3b}
+h1{margin:.2em 0 .25em;font:800 clamp(34px,6vw,58px)/1 Futura,"Avenir Next",Arial,sans-serif;letter-spacing:-.02em;color:#141414}
+h1 span{color:#b3202a}
+canvas{display:block;width:100%;aspect-ratio:16/9;background:#0b7a3b;border:3px solid #f2c14e;border-radius:8px}
+.cap{font:italic 13px Georgia,serif;color:#3b5a46;margin:8px 0 18px}
+.cols{columns:2;column-gap:28px;font-size:15.5px;line-height:1.55;color:#141414}
+.cols p{margin:0 0 .8em}.cols p:first-child::first-letter{float:left;font:800 54px/.9 Futura,Arial,sans-serif;color:#0b7a3b;margin:4px 6px 0 0}
+.five{margin:18px 0;padding:12px 16px;background:#fffbe9;border:3px solid #f2c14e;border-left:12px solid #ff3b30;border-radius:8px;font-size:15px;line-height:1.5}
+.five b{color:#b3202a}
+.sig{display:flex;justify-content:space-between;align-items:flex-end;margin-top:16px;border-top:2px solid #141414;padding-top:10px}
+.sig .brand{font:800 26px Futura,Arial,sans-serif;letter-spacing:.06em}.sig .brand span{color:#0b7a3b}
+.sig small{font:11px "JetBrains Mono",Menlo,monospace;color:#3b5a46;letter-spacing:.1em;text-transform:uppercase;text-align:right}
+.orn{font:10px Arial,sans-serif;color:#777;margin-top:8px}
+</style></head><body>
+<div class="ad">
+ <div class="over">Information, delivered</div>
+ <h1>The noise always gets in.<br><span>So does the message.</span></h1>
+ <canvas id="c" width="1280" height="720" aria-label="a message sent as bits through a noisy line, errors in red, each fixed by a Hamming code before the letters appear"></canvas>
+ <div class="cap">Live: every flipped bit above is chosen at random, and every one is caught. Watch the red.</div>
+ <div class="cols">
+  <p>In 1948 a quiet man at Bell Telephone Laboratories published a paper that measured information in bits, put a number on how much any wire can carry, and promised that the static could be beaten.</p>
+  <p>His name was Claude Shannon. He also built a mouse that learned a maze, a machine that juggled, and he rode a unicycle down the hallways.</p>
+  <p>We built fourteen boards in his honor. One squeezes English into 4.2 bits a letter. One fixes every single flipped bit, all 112 ways. One shows a secret code that cannot be broken, and exactly how to ruin it.</p>
+  <p>And the fourteenth? It re-runs every page we have ever built and plants every mistake we know of. Three hundred sixty-two claims re-proved. Two hundred ninety-one faults caught. Zero left standing.</p>
+ </div>
+ <div class="five"><b>Like you're five:</b> Claude Shannon showed that every message can be written in yes-or-no answers called bits, and that clever codes can fix the mistakes a crackly line makes. Our pages show his ideas working, and the last page checks every page we ever made.</div>
+ <div class="sig"><div class="brand">MAYHEM <span>· 2</span></div><small>Fourteen boards<br>Every bit checked</small></div>
+ <div class="orn">Ornament: the board, the colours and the copy are decoration. The numbers in the copy are the pages' own checked results.</div>
+</div>
+<script>
+(()=>{ const cv=document.getElementById('c'), g=cv.getContext('2d'), W=cv.width, H=cv.height, MSG='INFORMATION DELIVERED  ';
+  const G=[[1,1,0,1],[1,0,1,1],[1,0,0,0],[0,1,1,1],[0,1,0,0],[0,0,1,0],[0,0,0,1]], Hm=[[1,0,1,0,1,0,1],[0,1,1,0,0,1,1],[0,0,0,1,1,1,1]];
+  const enc=d=>G.map(r=>r.reduce((a,x,i)=>a^(x&d[i]),0)), dec=c=>{ const s=Hm.map(r=>r.reduce((a,h,i)=>a^(h&c[i]),0)), p=s[0]+2*s[1]+4*s[2], x=c.slice(); if(p) x[p-1]^=1; return {d:[x[2],x[4],x[5],x[6]],p}; };
+  const words=[]; for(const ch of MSG){ const b=ch.charCodeAt(0); for(const nib of [b>>4,b&15]){ const d=[0,1,2,3].map(i=>(nib>>(3-i))&1), c=enc(d), r=c.slice(), e=Math.random()<.7?1+((Math.random()*7)|0):0; if(e) r[e-1]^=1; words.push({c,r,e}); } }
+  let out='', t0=performance.now();
+  function frame(now){ const t=Math.max(0,(now-t0)/1000), k=Math.floor(t*2.5)%(words.length+12);
+    const gr=g.createLinearGradient(0,0,W,H); gr.addColorStop(0,'#075a2b'); gr.addColorStop(1,'#13994c'); g.fillStyle=gr; g.fillRect(0,0,W,H);
+    g.strokeStyle='rgba(242,193,78,.25)'; g.lineWidth=3; for(let i=0;i<6;i++){ g.beginPath(); g.moveTo(0,120+i*90); g.lineTo(W,120+i*90); g.stroke(); }
+    const rows=6, per=Math.ceil(words.length/rows); let text='';
+    for(let i=0;i<Math.min(k,words.length);i++){ const w=words[i], x=60+(i%per)*((W-120)/per), y=110+Math.floor(i/per)*90; const fixed=dec(w.r);
+      w.r.forEach((b,j)=>{ const bad=w.e===j+1; g.fillStyle=bad?'#ff3b30':b?'#f2c14e':'rgba(0,0,0,.35)'; g.beginPath(); g.arc(x+j*7,y,bad?4.5:3,0,7); g.fill(); });
+      if(fixed.p){ g.strokeStyle='#7dff9a'; g.lineWidth=2; g.beginPath(); g.arc(x+(fixed.p-1)*7,y,7,0,7); g.stroke(); } }
+    for(let i=0;i+1<Math.min(k,words.length);i+=2){ const a=dec(words[i].r).d, b=dec(words[i+1].r).d; text+=String.fromCharCode(parseInt(a.join('')+b.join(''),2)); }
+    g.fillStyle='#f4f4ec'; g.font='800 54px Futura,Arial,sans-serif'; g.fillText(text,60,H-70);
+    g.font='600 18px Menlo,monospace'; g.fillStyle='#fffbe9'; g.fillText('red: flipped by noise · green ring: found and fixed by the Hamming code',60,H-28);
+    requestAnimationFrame(frame); }
+  requestAnimationFrame(frame); })();
+</script>
+</body></html>

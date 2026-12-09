@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "The Weak Force, Read Off a Clock",
+  "slug": "muon-clock",
+  "path": "spheres/weak/muon-clock.html",
+  "blurb": "A muon decays only through the weak force, at a rate G_F²m_μ⁵/(192π³); with the Fermi constant G_F = 1.1664e-5 GeV⁻² that is a lifetime of 2.1873 µs against the measured 2.1969811 µs (-0.44%, the rest is radiative corrections): the weak force's strength is read off a clock.",
+  "seal": "47afd37bd39e6927ad93526cf1d46990ad4d2b3b01faf685007d0847276b40d5",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Predicting the W Before Anyone Saw It",
+  "slug": "w-boson-mass",
+  "path": "spheres/weak/w-boson-mass.html",
+  "blurb": "The Standard Model ties the W's mass to the weak strength and the electromagnetic one: M_W = √(πα/√2G_F)/sin θ_W = 38.58 GeV/sin θ_W; with α at the W scale (1/127.95) and sin²θ_W = 0.2312 that is 80.24 GeV, against the measured 80.377 GeV: predicted before the W was found in 1983.",
+  "seal": "84de3c09bae9a2c7df625f3f986c8cc9568d01d2365fdc91aedd78408016c6cf",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "One Force Seen at an Angle",
+  "slug": "weinberg-angle",
+  "path": "spheres/weak/weinberg-angle.html",
+  "blurb": "The W and the Z are the same force seen at two angles: cos θ_W = M_W/M_Z = 0.8814, so sin²θ_W = 0.2231 in this mass-based definition (the 0.2312 used on page 2 is the same angle in another standard scheme; the difference is quantum corrections): the photon is the mixture that stays massless.",
+  "seal": "9d0434d803e475cbfb7cc619348817a27136309863c2fb915d83c570658dd76a",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Counting Neutrinos by Weighing What Is Missing",
+  "slug": "three-neutrinos",
+  "path": "spheres/weak/three-neutrinos.html",
+  "blurb": "Each kind of light neutrino adds G_FM_Z³/(12√2π) = 165.9 MeV to the Z's invisible decay width; the measured invisible width, 499.0 MeV, divided by that is N = 3.008: exactly three kinds of light neutrino (LEP, 1989 onwards), so three generations of matter.",
+  "seal": "a30e13c4198f9da2688bb820473df2f88ec8efe472274454216963434d70246c",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "The Missing Energy That Meant a Neutrino",
+  "slug": "neutron-decay",
+  "path": "spheres/weak/neutron-decay.html",
+  "blurb": "A free neutron turns into a proton, an electron and an antineutrino, sharing Q = (m_n − m_p − m_e)c² = 0.7823 MeV; the electron's energies are spread out, not fixed, which is how Pauli (1930) knew an unseen neutrino was carrying the rest.",
+  "seal": "24966b69d1255c75115b839705ac3e2a7d3d98c95071664f4c89c3a0f4284c7e",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "A Force That Can Tell Left From Right",
+  "slug": "left-handed-force",
+  "path": "spheres/weak/left-handed-force.html",
+  "blurb": "A charged pion decays to a muon almost always and to an electron only 1.283e-4 of the time at leading order (measured 1.2327×10⁻⁴, the rest radiative), though the electron route has far more energy: the weak force acts only on left-handed particles, and a light electron is forced the wrong way round: the force has a handedness (parity violation: Lee and Yang, 1956; Wu, 1957).",
+  "seal": "95a747ec3b0e1c5fd0b98b36373bd26d4ef410535122073ae77d81b12f2b7970",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: The Value That Gives Things Weight",
+  "slug": "higgs-value",
+  "path": "spheres/weak/higgs-value.html",
+  "blurb": "The same muon clock fixes the value the Higgs field holds everywhere in space, v = (√2 G_F)^(−1/2) = 246.22 GeV; every mass is a coupling times v: the W's 2M_W/v = 0.653, the top quark's √2m_t/v = 0.992 (almost exactly 1), the bottom quark's 0.024, the electron's 2.94e-6, and the Higgs's own self-coupling m_H²/2v² = 0.129 from its 125.25 GeV mass (found 2012).",
+  "seal": "8c39b20a82bfc263ffb58f2b4f8af4cd85527eb72a7de8fa41264ba767285e14",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Neutrinos That Change Their Kind",
+  "slug": "neutrino-oscillation",
+  "path": "spheres/weak/neutrino-oscillation.html",
+  "blurb": "A neutrino born as one kind turns into another with probability sin²2θ·sin²(1.267Δm²L/E); with the atmospheric Δm² = 2.5×10⁻³ eV² the first full swing comes at L/E = 496 km per GeV, so a 1 GeV neutrino made in the sky above the far side of the Earth (12,742 km away, 26 times the first-swing distance) has swung many times (Super-Kamiokande, 1998).",
+  "seal": "24ef0d92a25a98f9132edd4a68f7fb9c39ab77071b7d530bbd26ebb9921a6f8b",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "So Neutrinos Weigh Something",
+  "slug": "neutrino-mass",
+  "path": "spheres/weak/neutrino-mass.html",
+  "blurb": "Oscillation needs mass differences, so neutrinos are not massless: the heaviest weighs at least √(2.5×10⁻³ eV²) = 50.0 meV and the next at least √(7.4×10⁻⁵ eV²) = 8.6 meV, about 1.0e+7 times lighter than an electron; the Standard Model as first written had them massless.",
+  "seal": "113de863150d10ed52a2b4cb1fd7f6a3b515f850eb13e7f2e10a44b1a309f514",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Sixty Billion Through Your Thumbnail",
+  "slug": "solar-neutrinos",
+  "path": "spheres/weak/solar-neutrinos.html",
+  "blurb": "Every helium nucleus the Sun builds from four protons releases 26.73 MeV and two neutrinos; the Sun's 3.828×10²⁶ W therefore sends 6.36e+10 neutrinos through each square centimetre at Earth every second, day and night, almost all passing straight through us.",
+  "seal": "3c2050b6c04a232ac0773eb85c445fef9152a205f519339d4d77c7c95edb3604",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Counting Colours by How Fast the W Dies",
+  "slug": "w-width",
+  "path": "spheres/weak/w-width.html",
+  "blurb": "The W decays to any left-handed pair light enough: three lepton pairs and two quark pairs in three colours each, every channel worth G_FM_W³/(6√2π) = 227 MeV (quark channels raised by 1 + α_s/π); total 2.096 GeV against the measured 2.085 GeV: counting the width counts the colours of quarks again (AMBER: the leading correction only).",
+  "seal": "bf2589f94fb1a9e9d8907054572342b2719b10dd36f1f2dd803630e4ba64b8f3",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "The Weak Force Is Not Weak",
+  "slug": "why-weak-is-weak",
+  "path": "spheres/weak/why-weak-is-weak.html",
+  "blurb": "The weak coupling g = e/sin θ_W = 0.652 is actually stronger than the electric one, e = 0.313; it looks weak at everyday energies only because the W is heavy: in a proton's mass units G_Fm_p² = 1.027e-5, and at energies above the W's own mass, 80 GeV, the two forces are equals.",
+  "seal": "b69889441c6b3d80fa0b00118bdf050af31fddd5feed18b545f21abbb68defcd",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "A Neutrino Through the Whole Earth",
+  "slug": "neutrino-through-earth",
+  "path": "spheres/weak/neutrino-through-earth.html",
+  "blurb": "A 1 GeV neutrino meets about 0.67×10⁻³⁸ cm² of target per nucleon; the Earth's diameter at an average 5.51 g/cm³ holds 4.23e+33 nucleons per cm², so the chance it stops anywhere inside is 2.83e-5: it nearly always comes out the other side (AMBER: an average cross-section and density).",
+  "seal": "8aa8a977a215ca5e10f18d5f56b583e441018de10b5fb091265e9dd71cf5d495",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-the-weak-force",
+  "path": "spheres/weak/critic-of-the-weak-force.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 11 LIT, 2 AMBER, 0 DEAD; strongest: the centre (one muon clock fixes the Higgs value) and page 4 (three neutrinos); weakest: the W width and the Earth crossing, both averaged; of five claims it accepts 2 and rejects 3: \"neutrinos have no mass\" (page 9), \"the weak force has a tiny coupling\" (page 12: it is stronger than electricity), and \"the Higgs gives the proton its mass\" (its three quarks' Higgs masses are 1.0% of it; the rest is the energy of the strong force); then a blind colony is rejected, and the ledger of every shelf runs below.",
+  "seal": "86a768320e7f0e683531bea2a61c343228e13e3a2490c49a0b30aa4aa081bf53",
+  "claim": "LIT"
+ }
+]

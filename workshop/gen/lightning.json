@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "The Key and the Point",
+  "slug": "franklin-rod-1752",
+  "path": "spheres/lightning/franklin-rod-1752.html",
+  "blurb": "Franklin (1752) flew a kite into a storm and drew sparks from a key: lightning is electricity; under a storm the field at the ground reaches about 10 kV/m, 300 times short of the 3 MV/m that breaks air down; a pointed rod 10 m tall with a 1 cm tip multiplies the field about h/r = 1000 times, to 10 MV/m at the tip: the air there breaks down first, and the rod catches the strike.",
+  "seal": "b8b6f9a30dc39b93fb849ba4abb914578ad645af52670aea5b561902178d5d2b",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Ice Rubbing Ice",
+  "slug": "charging-the-cloud",
+  "path": "spheres/lightning/charging-the-cloud.html",
+  "blurb": "Inside the cloud, ice pellets (graupel) and ice crystals collide in the updraft and trade charge: the light crystals carry positive charge up, the heavy pellets keep negative charge lower down; a typical stroke lowers about 5 C from a cloud at about 100 million volts, Q·V = 5.0e+8 J, about 139 kWh.",
+  "seal": "d7642235e16843e085ae04494086a4d637ed88b4db16c63f2e53f92de3ac2165",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Feeling the Way Down",
+  "slug": "stepped-leader",
+  "path": "spheres/lightning/stepped-leader.html",
+  "blurb": "The stepped leader: a faint channel of charge feels its way down in jumps of tens of metres, pausing between steps, branching as it goes; at an average of about 200 km/s it crosses 5 km in 25 ms; near the ground, sparks rise from trees and rods to meet it.",
+  "seal": "7166f454b940ff7c45e705bd146324344eb6a4d85efc6ddd1fc80f560bb120d3",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Five Times the Sun",
+  "slug": "return-stroke",
+  "path": "spheres/lightning/return-stroke.html",
+  "blurb": "The return stroke: when the leader touches a rising spark, the circuit closes and a pulse of current races back up the channel at about a third of light speed, 5 km in 50 µs; it peaks at about 30 kA (up to 300 kA) and heats a channel a centimetre or two wide to about 30000 K, 5.2 times the Sun’s 5800 K surface.",
+  "seal": "7344c3e94b9b099f49ce4a63da258db66f2b8bc9062e8bb97daa5d26b840ee51",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Count to Three",
+  "slug": "thunder-shock",
+  "path": "spheres/lightning/thunder-shock.html",
+  "blurb": "Thunder: the channel’s air is heated so fast that its pressure jumps past 10 atmospheres and it bursts outward faster than sound, a shock that relaxes into the rumble; sound covers a kilometre in 2.92 s, so count seconds from flash to bang and divide by 3 for kilometres; thunder is rarely heard beyond about 15 km (44 s).",
+  "seal": "29d75b7297d7fa16ce647df5614320b4f3aede12ad74add85b02f52625bc8350",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Why It Flickers",
+  "slug": "dart-leader-flicker",
+  "path": "spheres/lightning/dart-leader-flicker.html",
+  "blurb": "The flicker: after the first stroke the channel stays warm, and after a pause of about 20–50 ms a dart leader runs down it again; a flash of 4 strokes 40 ms apart lasts about 120 ms, long enough for the eye to see it flicker.",
+  "seal": "fe47ea8c2215b111b30d919f6c7ddda73da93dbf6893857fdc4357cc7b2e62d7",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: The Air Gets Easier to Break",
+  "slug": "breakdown-threshold",
+  "path": "spheres/lightning/breakdown-threshold.html",
+  "blurb": "The centre: air breaks down at about 3 MV/m at the ground, and the threshold falls in step with the air’s density, which halves about every 5.0 km (scale height 7.2 km); at 15 km it is 374 kV/m, at 75 km only 90 V/m (3.0e-5 of the ground value), at 90 km 11 V/m; this one curve says why rods need sharp points, why leaders creep, and why sprites light up so high.",
+  "seal": "242073d8291db11918aa4bda6be68d969e88e23013b172ac0daae7cdb69ca4a9",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Red Above the Storm",
+  "slug": "red-sprites-1989",
+  "path": "spheres/lightning/red-sprites-1989.html",
+  "blurb": "Sprites: when a strong positive stroke suddenly removes charge from the cloud top, the field above the storm jumps for a few milliseconds; above about 50 km the air is thin enough that this field exceeds the breakdown threshold (2892 V/m at 50 km, 11 V/m at 90 km), and nitrogen glows red in columns and tendrils between 50 and 90 km; first caught on video in 1989, by accident, by a University of Minnesota team.",
+  "seal": "da2dbea3a72b56d5f1c0264bee915c11ae9a5f7856434f4f25e4dab0234e4d48",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "A Ring Faster Than a Camera",
+  "slug": "elves-ring",
+  "path": "spheres/lightning/elves-ring.html",
+  "blurb": "Elves: a stroke’s radio pulse travels outward at light speed and hits the bottom of the ionosphere, about 90 km up, where it heats electrons and makes them glow; the glowing ring widens as the pulse spreads: 1 ms after the stroke the pulse has gone 300 km and the ring is 572 km across, faster than any camera frame.",
+  "seal": "c6e93ea35f74c5f29f4a678d385b5e92051639debe4d6543e3998fc4f0a244d2",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Gamma Rays From Thunderstorms",
+  "slug": "terrestrial-gamma-flashes",
+  "path": "spheres/lightning/terrestrial-gamma-flashes.html",
+  "blurb": "Gamma-ray flashes: in 1994 a satellite built to watch distant gamma-ray bursts (BATSE) saw millisecond flashes of gamma rays coming from Earth, above thunderstorms; fast electrons in a strong field gain more from the field than they lose to the air, run away and multiply, and their braking light (bremsstrahlung) reaches MeV energies, later measured up to about 20 MeV; the runaway threshold is about 0.28 MV/m at the ground, 11 times below breakdown, and only 35 kV/m at 15 km.",
+  "seal": "de45172151a18d8cb61d2e4d2c8d46a52616c803fd17e6d4812b87e0d493173c",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Eight Hundred Twenty-Nine Kilometres",
+  "slug": "megaflash-829-km",
+  "path": "spheres/lightning/megaflash-829-km.html",
+  "blurb": "The megaflash: on 22 October 2017 one flash ran 829 km (±8) from eastern Texas to near Kansas City in 7.4 s, an average of 112 km/s; found later in satellite data and certified by the WMO in 2025, it beat the 768 km flash of 2020 by 61 km; most flashes are under 10 km long.",
+  "seal": "35d4907814eccc81c8969e6654f0c883f3df0be11b74926b8659fadb31a00fb9",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "If You Can Hear It",
+  "slug": "bolt-from-the-blue",
+  "path": "spheres/lightning/bolt-from-the-blue.html",
+  "blurb": "The bolt from the blue: a flash can leave the side of a storm and come down 10 km or more away, under clear sky; thunder from that far takes 29 s to arrive and is heard out to about 15 km, so if you can hear thunder you are close enough to be struck: go indoors.",
+  "seal": "eadbe515c0aacf5e990f3ea4b3d9862e0ec36857ff7e0c3f727d2b30fc0e7a85",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Glowing Ball",
+  "slug": "ball-lightning-2012",
+  "path": "spheres/lightning/ball-lightning-2012.html",
+  "blurb": "Ball lightning? thousands of people report glowing balls that drift for seconds after a strike; in July 2012 a team filming ordinary lightning in Qinghai, China, caught one by chance for 1.64 s, and its spectrum showed silicon, iron and calcium, the main elements of soil, supporting the idea that a strike vaporises soil into a burning ball; but one event is not a theory, laboratory balls are much smaller, and how a ball can float, last and pass through windows is still not explained (AMBER).",
+  "seal": "8b7fabbe7067832ba591de792cfe0ba12502171c8e13fb4947fd0f449d659aee",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-lightning",
+  "path": "spheres/lightning/critic-of-lightning.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 12 LIT, 1 AMBER, 0 DEAD; strongest: the breakdown curve; weakest: ball lightning; of five claims it accepts 2 and rejects 3: \"the storm’s own field breaks air\" (300 times short), \"thunder is as fast as the flash\" (a kilometre takes 2.92 s), \"we understand ball lightning\" (one spectrum); then a blind colony is rejected, and the ledger of every shelf runs below.",
+  "seal": "c4b6660c0ee7863bfc33e464e579c06daf45c4a3d0ce2a0fb114a6946630fec5",
+  "claim": "LIT"
+ }
+]

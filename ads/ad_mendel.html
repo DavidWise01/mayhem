@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>He was right. His peas were too perfect.</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background-color:#d42a2a;background-image:linear-gradient(45deg,rgba(251,243,223,.25) 25%,transparent 25%,transparent 75%,rgba(251,243,223,.25) 75%),linear-gradient(45deg,rgba(251,243,223,.25) 25%,transparent 25%,transparent 75%,rgba(251,243,223,.25) 75%),radial-gradient(circle at 50% 50%,#f4b400 0 7px,transparent 8px);background-size:28px 28px,28px 28px,56px 56px;background-position:0 0,14px 14px,0 0;font-family:"Alegreya",Georgia,serif}
+.ad{width:min(760px,94vw);background:#fbf3df;padding:40px 46px 30px;border:4px solid #2a1a1a;border-radius:8px;box-shadow:0 0 0 8px #1f4fbf,0 0 0 12px #f4b400,0 0 0 16px #2e9e44,0 24px 60px rgba(0,0,0,.45)}
+.over{font:700 12px "Gill Sans",Arial,sans-serif;letter-spacing:.4em;text-transform:uppercase;color:#d42a2a;text-align:center}
+h1{margin:.2em 0 .3em;text-align:center;font:800 clamp(34px,6vw,58px)/1.04 "Alegreya",Georgia,serif;color:#1f4fbf;text-shadow:3px 3px 0 #f4b400}
+h1 span{color:#d42a2a;text-shadow:3px 3px 0 #f4b400}
+canvas{display:block;width:100%;aspect-ratio:16/9;background:#2e9e44;border:4px solid #2a1a1a;border-radius:6px;box-shadow:0 0 0 4px #f4b400}
+.cap{font:italic 14px Georgia,serif;color:#5a3a2a;margin:10px 0 18px;text-align:center}
+.cols{columns:2;column-gap:28px;font-size:17px;line-height:1.5;color:#2a1a1a}
+.cols p{margin:0 0 .8em}.cols p:first-child::first-letter{float:left;font:800 60px/.85 "Alegreya",Georgia,serif;color:#d42a2a;margin:4px 6px 0 0}
+.five{margin:18px 0;padding:12px 16px;background:#fffaf0;border:4px dashed #d42a2a;outline:3px solid #1f4fbf;outline-offset:3px;font-size:16.5px;line-height:1.5}
+.five b{color:#d42a2a}
+.sig{display:flex;justify-content:space-between;align-items:flex-end;margin-top:16px;border-top:3px solid #2a1a1a;padding-top:10px}
+.sig .brand{font:800 28px "Alegreya",Georgia,serif;letter-spacing:.06em}.sig .brand span{color:#d42a2a}
+.sig small{font:700 11px "Gill Sans",Arial,sans-serif;color:#5a3a2a;letter-spacing:.15em;text-transform:uppercase;text-align:right}
+.orn{font:10px Arial,sans-serif;color:#777;margin-top:8px}
+</style></head><body>
+<div class="ad">
+ <div class="over">Brno · the abbey garden · 1856 to 1863</div>
+ <h1>He was right.<br><span>His peas were too perfect.</span></h1>
+ <canvas id="c" width="1280" height="720" aria-label="peas from random crosses dropping into round and wrinkled bins, with honest scatter shown beside Mendel's tidy counts"></canvas>
+ <div class="cap">Honest peas wobble around 3 : 1. Watch how much. Then look at the gold line: Mendel's own counts, wobbling barely at all.</div>
+ <div class="cols">
+  <p>A friar in a Moravian abbey grew twenty-eight thousand pea plants and found the rules of heredity: two factors per trait, one from each parent, chosen at random. He was ignored for thirty-four years.</p>
+  <p>Then, in 1936, the greatest statistician of the age added up his numbers and found them too good. Honest counts that close turn up about three times in a hundred thousand.</p>
+  <p>We built fourteen embroidered pages and checked both: the science, which stands, and the arithmetic, which does not quite. We even checked the checker: Fisher's printed odds were a hair off, too.</p>
+  <p>And the fourteenth? It re-runs every page we have ever built and plants every mistake we know of. Four hundred thirty-two claims re-proved. Three hundred sixty-six faults caught. Zero left standing.</p>
+ </div>
+ <div class="five"><b>Like you're five:</b> Mendel figured out how plants pass traits to their babies, and he was right, but his pea counts were a little too neat to be real. Our pages check his ideas and his numbers, and the last page checks every page we ever made.</div>
+ <div class="sig"><div class="brand">MAYHEM <span>· MENDEL</span></div><small>Fourteen pages<br>Right theory, tidy data</small></div>
+ <div class="orn">Ornament: the embroidery, the colours and the copy are decoration. The numbers in the copy are the pages' own checked results; who tidied Mendel's counts, if anyone, is still argued.</div>
+</div>
+<script>
+(()=>{ const cv=document.getElementById('c'), g=cv.getContext('2d'), W=cv.width, H=cv.height; let runs=[], cur={r:0,w:0}, drops=[]; const N=200; const t0=performance.now(); let last=t0;
+  function frame(now){ const dt=Math.min(.05,(now-last)/1000); last=now; for(let k=0;k<Math.round(dt*240);k++){ const r=Math.random()<.5||Math.random()<.5; r?cur.r++:cur.w++; drops.push([r,Math.random()*.9+.05,0]); if(cur.r+cur.w>=N){ runs.push((cur.r/N-.75)/Math.sqrt(.1875/N)); if(runs.length>40) runs.shift(); cur={r:0,w:0}; } }
+    for(const d of drops) d[2]+=dt*1.6; drops=drops.filter(d=>d[2]<1);
+    g.fillStyle='#2e9e44'; g.fillRect(0,0,W,H); g.globalAlpha=.18; g.fillStyle='#1f7a33'; for(let y=0;y<H;y+=10) for(let x=((y/10)%2)*5;x<W;x+=10) g.fillRect(x,y,5,5); g.globalAlpha=1;
+    for(const [r,x,y] of drops){ g.fillStyle=r?'#f7bd1c':'#9be38f'; g.beginPath(); g.arc(60+x*420,40+y*300,7,0,7); g.fill(); }
+    g.fillStyle='#fbf3df'; g.font='800 34px Alegreya,Georgia,serif'; g.fillText('this run: '+cur.r+' round · '+cur.w+' wrinkled',50,H-60);
+    const X=z=>780+z*110, base=560; g.strokeStyle='#fbf3df'; g.lineWidth=3; g.beginPath(); g.moveTo(560,base); g.lineTo(1240,base); g.stroke(); g.beginPath(); for(let z=-3;z<=3;z+=.05){ const y=base-Math.exp(-z*z/2)*300; z===-3?g.moveTo(X(z),y):g.lineTo(X(z),y); } g.stroke();
+    runs.forEach((z,i)=>{ g.fillStyle='#fbf3df'; g.beginPath(); g.arc(X(Math.max(-3,Math.min(3,z))),base-12-((i*37)%7)*14,7,0,7); g.fill(); });
+    const M=[-.51,.12,.63,-.25,-.67,.59,-.78]; M.forEach((z,i)=>{ g.fillStyle='#f7bd1c'; g.strokeStyle='#2a1a1a'; g.lineWidth=2; g.beginPath(); g.arc(X(z),base+26+(i%2)*18,9,0,7); g.fill(); g.stroke(); });
+    g.fillStyle='#fbf3df'; g.font='700 22px Gill Sans,Arial,sans-serif'; g.fillText('white: honest runs of 200 peas · gold: Mendel’s seven traits',580,60); g.fillText('(in standard deviations from 3 : 1)',580,90);
+    requestAnimationFrame(frame); }
+  requestAnimationFrame(frame); })();
+</script>
+</body></html>

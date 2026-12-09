@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Euclid's First Proposition",
+  "slug": "euclid-first-proposition",
+  "path": "spheres/euclid-plato/euclid-first-proposition.html",
+  "blurb": "The Elements opens with two circles: one about each end of a line, each passing through the other end. Where they cross is the third corner of an equilateral triangle. Everything after is built on moves like this.",
+  "seal": "8289635bfc12c6979efc46caf4c089a37a4b59b7e65eeb93fc715a9f781e8f67",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "The Meno's Doubled Square",
+  "slug": "meno-doubling-the-square",
+  "path": "spheres/euclid-plato/meno-doubling-the-square.html",
+  "blurb": "In Plato's Meno, Socrates draws in the sand and leads an untaught boy to double a square. Doubling the side quadruples it; the answer is the square on the diagonal, a length no fraction can name.",
+  "seal": "49cb76d095ad4f7c3256899a4d7a7551ab44b46ea62fc70da3be82fb409a338e",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Pythagoras and Euclid's Recipe",
+  "slug": "euclid-pythagoras-recipe",
+  "path": "spheres/euclid-plato/euclid-pythagoras-recipe.html",
+  "blurb": "Elements I.47: the square on the long side equals the other two squares together. And Euclid gives a recipe, m² − n², 2mn, m² + n², that makes every whole-number right triangle there is.",
+  "seal": "abae1d0b4867900ea56970411362ffa6251a4bc53eb92a43f3f579ad7c342d40",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Euclid's Algorithm",
+  "slug": "euclid-algorithm",
+  "path": "spheres/euclid-plato/euclid-algorithm.html",
+  "blurb": "Elements VII.2: to find the greatest common measure of two numbers, keep taking the smaller from the larger. It is the oldest algorithm still in daily use, and it never needs more than five steps per digit.",
+  "seal": "92fa5c5ef3562cc490bc5e1b121058da6109a29b3b3abd18af132e311eea826b",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "More Primes Than Any Multitude",
+  "slug": "euclid-infinite-primes",
+  "path": "spheres/euclid-plato/euclid-infinite-primes.html",
+  "blurb": "Elements IX.20: give me any list of primes, and I will find one that is not on it. Multiply them all and add 1; the answer's prime factors are all new. So the primes never run out.",
+  "seal": "5b6ba775924f7221f1b5a741eb7d408c154aee83386e6c11a7cbadad3cbbd3b0",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "The Extreme and Mean Ratio",
+  "slug": "extreme-and-mean-ratio",
+  "path": "spheres/euclid-plato/extreme-and-mean-ratio.html",
+  "blurb": "Cut a line so the whole is to the larger part as the larger is to the smaller: Euclid's 'extreme and mean ratio', the golden section. Two diagonals of a regular pentagon cut each other exactly this way.",
+  "seal": "67ce203de1ac301d8321dfecd324560156ae674e89691c6d13c3d2601fbc1947",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "Why Only Five",
+  "slug": "only-five-solids",
+  "path": "spheres/euclid-plato/only-five-solids.html",
+  "blurb": "Make a solid from identical regular faces, the same number at every corner. The angles at a corner must add to less than a full turn, and that allows exactly five: Plato's solids, which close Euclid's Elements.",
+  "seal": "e588466436a487e0a9aa9298eec41d420e4c8cb5ba05fc98b5f3f39f0c740cfe",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "The Timaeus Elements",
+  "slug": "timaeus-elements",
+  "path": "spheres/euclid-plato/timaeus-elements.html",
+  "blurb": "Plato gave each element a solid: fire the tetrahedron, air the octahedron, water the icosahedron, earth the cube. They change into each other by trading triangle faces: one water makes one fire and two air.",
+  "seal": "ac0ac4a9572f75cce3ed8ad7ad5848fc71338963e5565835909d6ddfcc5d2974",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "The Two Most Beautiful Triangles",
+  "slug": "timaeus-triangles",
+  "path": "spheres/euclid-plato/timaeus-triangles.html",
+  "blurb": "Plato built every element from two right triangles: half an equilateral and half a square. Every angle they can make is a multiple of 15°, so the pentagon's 108° is out of reach, and the dodecahedron was left for the cosmos.",
+  "seal": "6e3854610de59e992b621e84ef2a8e25fbb30e9531cf5588507b334e26793563",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Euclid's Last Proposition",
+  "slug": "euclid-xiii-18",
+  "path": "spheres/euclid-plato/euclid-xiii-18.html",
+  "blurb": "The Elements ends at XIII.18: set all five solids in the same sphere and compare their edges. Tetrahedron longest, then octahedron, cube, icosahedron, and the dodecahedron shortest.",
+  "seal": "1b2fe42b440c37e3b5f6208153d909d7df65e46e308fbf6be82b2e68b3b55786",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "The Platonic Partners",
+  "slug": "platonic-duals",
+  "path": "spheres/euclid-plato/platonic-duals.html",
+  "blurb": "Put a point at the centre of every face of a regular solid and join them: you get another regular solid, corners and faces swapped. Cube and octahedron are partners, dodecahedron and icosahedron, and the tetrahedron is its own.",
+  "seal": "1e738d40dfc85418fea79a9dfdee72dd8e367cd7b9c26518bbd6cbf1ac0500cf",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Plato's Divided Line",
+  "slug": "the-divided-line",
+  "path": "spheres/euclid-plato/the-divided-line.html",
+  "blurb": "In the Republic, Plato cuts a line unequally, then cuts both parts in the same ratio: images, things, mathematics, the forms. Whatever ratio you pick, the two middle pieces come out exactly equal.",
+  "seal": "794f959a9b23d3684e17456dd74403acf3b524aa138eb492f118fa3f0c515ebc",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The World Soul's Scale",
+  "slug": "world-soul-scale",
+  "path": "spheres/euclid-plato/world-soul-scale.html",
+  "blurb": "In the Timaeus, the maker of the world divides a strip of soul-stuff by 1, 2, 3, 4, 8, 9, 27 and fills the gaps with means. The result is the Pythagorean scale: tones of 9/8 and a leftover of 256/243.",
+  "seal": "1b78cac00007f9f83bff8ef8d8bb1a9b72573ec360e72ea1b08dcb1c15ffaacc",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Thomson Solids",
+  "slug": "the-thomson-solids",
+  "path": "spheres/euclid-plato/the-thomson-solids.html",
+  "blurb": "The fourteenth page answers the other thirteen: each re-proved, then charges scattered on a sphere that only push each other away, finding the tetrahedron, octahedron and icosahedron by themselves, and a blind colony rejected.",
+  "seal": "a0f9421be925558a1a8ba1995e02e2e91f05688cb8ddac4a2b94fe9c06a6aed7",
+  "claim": "LIT"
+ }
+]

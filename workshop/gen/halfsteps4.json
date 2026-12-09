@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Sneferu: The Pyramid That Changed Its Mind",
+  "slug": "sneferu-bent-pyramid",
+  "path": "spheres/halfsteps4/sneferu-bent-pyramid.html",
+  "blurb": "2565 BCE half-slot · Sneferu's Bent Pyramid at Dahshur (c. 2590); a king, his builders' work. The faces rise at seked 5 palms (54.46°) to 49 m, then bend to 43.36°: that predicts a summit of 105.4 m (surveyed 104.7), where the steep slope would have reached 132.6 m.",
+  "seal": "70b32925f3acf06320e7768075aabeb43ffa0d4b561dbb98a8af7b6146f0f76c",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "The Stonehenge Builders: Facing Midsummer",
+  "slug": "stonehenge-midsummer-sunrise",
+  "path": "spheres/halfsteps4/stonehenge-midsummer-sunrise.html",
+  "blurb": "2475 BCE half-slot · the builders of the sarsen circle at Stonehenge (c. 2500); nobody's name survives, and they were builders, not mathematicians. At 51.18° with the Earth's tilt then 23.93°, midsummer sunrise is at azimuth arccos(sin ε / cos φ) = 49.7°, along the monument's axis.",
+  "seal": "84cb3b46319605c2d72735051bed1912ab9b52fbd626351ec9a14689c38b3458",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "The Ebla Scribes: The Price of No Zero",
+  "slug": "ebla-additive-numbers",
+  "path": "spheres/halfsteps4/ebla-additive-numbers.html",
+  "blurb": "2385 BCE half-slot · the scribes of Ebla (Tell Mardikh archive, c. 2350), with number signs up to 10,000. Repeating a sign for each power of ten costs 18.0 marks on average for 1 … 9,999, against 3.89 digits in place value: four and a half times the clay.",
+  "seal": "404b5f8723dbeeb039106fd0e076099a96df3abcd8c60b1d185042923731f2d8",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Weni: A Barge in Seventeen Days",
+  "slug": "weni-barge",
+  "path": "spheres/halfsteps4/weni-barge.html",
+  "blurb": "2295 BCE half-slot · Weni, official of Pepi I and Merenre (c. 2300; his tomb autobiography is the source; no mathematician). A barge 60 cubits by 30, built in 17 days for an alabaster altar from Hatnub: as a box hull, each cubit of draft carries 258 tonnes (a model, AMBER).",
+  "seal": "931430fab9433a6494bb3371ee252bb78694ed0b7bc55d1eafb183174bc8afa7",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Pepi II: Counting Cattle, Counting Years",
+  "slug": "pepi-ii-cattle-counts",
+  "path": "spheres/halfsteps4/pepi-ii-cattle-counts.html",
+  "blurb": "2205 BCE half-slot · Pepi II (reigned from c. 2278; a king). Years were named by cattle counts, held every second year at first; his highest attested date, about 'the year after the 31st count', is year 62 if biennial, against Manetho's 94: one assumption moves a reign by thirty years.",
+  "seal": "ecf7e810cce18e73cf530b737bbad8e8e92efda1273088e5a8e44a45e39013a1",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "The Harappan Weigh-Masters: Binary in Stone",
+  "slug": "harappan-binary-weights",
+  "path": "spheres/halfsteps4/harappan-binary-weights.html",
+  "blurb": "2115 BCE half-slot (by convenience; the Indus cities' mature phase is c. 2600–1900, and no name or deciphered text survives). Chert cubes of 1, 2, 4 … 64 units (about 0.871 g), then 160, 200, 320 …: every load from 1 to 127 balances with each weight used at most once. Inputs approximate (AMBER).",
+  "seal": "1afb7ae0d47665c0c600bd2b5a1df569e6a9d7cf682d7c710afb057e547c2fe5",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Asyut Coffin Makers: Diagonal Star Clocks",
+  "slug": "asyut-diagonal-star-clocks",
+  "path": "spheres/halfsteps4/asyut-diagonal-star-clocks.html",
+  "blurb": "2025 BCE half-slot · the makers of coffins at Asyut with diagonal star clocks inside the lids (c. 2100–2000). 36 decans, each column good for 10 days: a star rises 3.93 minutes earlier each night, 39.3 minutes in ten days, almost exactly a 36th of a day (40 minutes), so each decan steps up one row per column.",
+  "seal": "9484474220c557483381ccb18aa6ceceb9f0fb7726621f300b10618c7b9992c7",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Hekanakht: Grain in Halves of Halves",
+  "slug": "hekanakht-hekat-fractions",
+  "path": "spheres/halfsteps4/hekanakht-hekat-fractions.html",
+  "blurb": "1935 BCE half-slot · Hekanakht, a landowning priest whose letters and accounts (c. 1960) survived at Deir el-Bahari. Grain in hekat with fractions ½ … 1/64 and the rest in ro (1/320 hekat): since 320 = 5 × 64, every amount writes exactly; 3,000 random amounts round-trip.",
+  "seal": "613ffbe615c192dc27372825bb027e2f3af050cc66e54bb27192de18f53256d6",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "The Susa Scribe: π as 3⅛",
+  "slug": "susa-pi-three-and-an-eighth",
+  "path": "spheres/halfsteps4/susa-pi-three-and-an-eighth.html",
+  "blurb": "1845 BCE half-slot · the scribe of an Old Babylonian tablet from Susa (c. 1800). A regular hexagon's perimeter is 0;57,36 of its circle, so π = 3/0.96 = 3;7,30 = 3⅛, 0.53% low: better than the everyday 3.",
+  "seal": "8e37ea8db975aa5bc85789c5847d727f3a00cab8b7e58bb610240e1989ee0721",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "The Plimpton 322 Scribe: Fifteen Right Triangles",
+  "slug": "plimpton-322-triples",
+  "path": "spheres/halfsteps4/plimpton-322-triples.html",
+  "blurb": "1755 BCE half-slot · the scribe of Plimpton 322 (Larsa, c. 1760). Fifteen rows of short side and diagonal; with the four usual corrections every row is a whole-number right triangle whose long side is a regular number (120, 3,456, 4,800 …), and the angles fall steadily from 44.8° to 31.9°.",
+  "seal": "3f853e36bfeb83c16f9d222461bb1832a4726793def26106f43a66a2a0efa23c",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Ammisaduqa: Venus Every Eight Years",
+  "slug": "ammisaduqa-venus-tablet",
+  "path": "spheres/halfsteps4/ammisaduqa-venus-tablet.html",
+  "blurb": "1665 BCE half-slot · the Venus tablet of Ammisaduqa (king of Babylon c. 1646–1626; a king, his astronomers' record). Venus returns to the same place relative to the sun every 583.92 days; five returns take 2,919.6 days and eight years 2,921.9: Venus repeats its pattern every 8 years, short by 2.3 days.",
+  "seal": "f2aa5dec8fae45821e0324d205d4d63206ea415b9c782187fe0000234c20de05",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "The Leather Roll Scribe: A Ready Reckoner",
+  "slug": "leather-roll-unit-fractions",
+  "path": "spheres/halfsteps4/leather-roll-unit-fractions.html",
+  "blurb": "1575 BCE half-slot · the scribe of the Egyptian Mathematical Leather Roll (bought with the Rhind papyrus, c. 1600): 26 sums of unit fractions. Eight lines checked in exact arithmetic, 1/10 + 1/40 = 1/8 … 1/25 + 1/15 + 1/75 + 1/200 = 1/8: all exact.",
+  "seal": "fcf628185267b5452257baaa129208de529cdc34feb88244af909e553ad0c476",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Thutmose III: Hours From a Shadow",
+  "slug": "thutmose-iii-shadow-clock",
+  "path": "spheres/halfsteps4/thutmose-iii-shadow-clock.html",
+  "blurb": "1485 BCE half-slot · the L-shaped shadow clock inscribed with Thutmose III's name (c. 1450; a king's instrument). At Thebes at the equinox, a crossbar's shadow is 4.17, 1.98, 1.21, 0.80, 0.57 long at hours 1–5: the gaps shrink 9.3 times, so the hour marks must crowd toward noon.",
+  "seal": "7815517cda40b8346039023beee2b0171f7582242c2a4f0e9bae96d3ea47b3ac",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "Order for Free, and the Ledger",
+  "slug": "boolean-network-order",
+  "path": "spheres/halfsteps4/boolean-network-order.html",
+  "blurb": "Sixty switches, each set by a random rule of K others. With K = 2, all 30 random networks fall into short repeating cycles (median 6) and one flipped switch disturbs 3%: order nobody designed. With K = 4, none settle within 2,000 steps and a flip spreads to 39%. Then a blind colony, and the ledger.",
+  "seal": "db5d2ce42ca244e232c9ed6948f3da85639a145a240253773251ce47fbf8e96d",
+  "claim": "LIT"
+ }
+]

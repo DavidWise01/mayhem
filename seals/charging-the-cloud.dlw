@@ -1,0 +1,1 @@
+{"slug": "charging-the-cloud", "seal": "d7642235e16843e085ae04494086a4d637ed88b4db16c63f2e53f92de3ac2165", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

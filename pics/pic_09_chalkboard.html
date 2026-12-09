@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Substitute Who Drew the Whale · chalk</title>
+<style>
+body{margin:0;background:#2a2218;display:flex;flex-direction:column;align-items:center;padding:24px 12px;font-family:Georgia,serif;color:#efe8da}
+canvas{width:min(92vw,900px);aspect-ratio:3/2;border:18px solid #6a4a2a;border-bottom-width:28px;box-shadow:0 14px 40px rgba(0,0,0,.6)}
+h1{font:italic 400 30px/1.2 Georgia,serif;margin:28px 0 4px;text-align:center}
+.st{max-width:780px;font-size:17px;line-height:1.7;margin-top:10px}.st p{margin:0 0 14px}
+.eli5{max-width:780px;border:2px dashed #efe8da;padding:12px 18px;margin:14px 0;font-size:17px;line-height:1.6}
+.eli5 b{display:block;letter-spacing:.2em;font-size:12px;text-transform:uppercase;margin-bottom:4px}
+.orn{font:italic 12px Georgia;color:#a89a80;margin-top:8px}
+</style></head><body>
+<canvas id="c"></canvas>
+<h1>The Substitute Who Drew the Whale</h1>
+<div class="st">
+<p>Mr. Okafor was a substitute teacher, which meant he never knew what he would find: sometimes lesson plans, sometimes nothing at all. On the Thursday in question, Room 14 had nothing at all, a class of thirty bored nine-year-olds, and a blackboard as long as a bus.</p>
+<p>So he drew a blue whale on it, life size as far as the board would allow, which was the front third of the whale. He made the children measure it with a metre stick: eleven metres of board, and the whale went on past the door, down the corridor, past the drinking fountain. They took the stick out into the hall and kept measuring until they reached twenty-nine metres, at the gym doors.</p>
+<p>Then he asked them how much it weighed, and how much it ate, and how long it could hold its breath, and they spent the rest of the day doing arithmetic without noticing it was arithmetic.</p>
+<p>The regular teacher came back on Monday to find the whale still on the board, and chalk marks along the corridor floor every metre, numbered, out to the gym. She left them there until June.</p>
+</div>
+<div class="eli5"><b>Like you’re five</b>A substitute teacher had no lesson plan, so he drew a giant whale on the blackboard. It was so big it didn’t fit, so the class measured how far it would really stretch, all the way down the hallway, and spent the day doing maths about the whale without even noticing. The picture is chalk on a blackboard: dusty white and coloured lines on dark green, smudgy and soft.</div>
+<div class="orn">ornament: the chalk grain, smudges and the whale’s spout are drawn fresh at runtime, and the board is repainted every frame</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d');const W=c.width=1500,H=c.height=1000;let s=Math.floor(Math.random()*1e9);const R=()=>(s=(s*1664525+1013904223)>>>0)/4294967296;
+const smudge=[...Array(40)].map(()=>[R()*W,R()*H,60+R()*160]); const grainPts=[...Array(2400)].map(()=>[R(),R()]);
+function chalk(pts,col,w){ g.strokeStyle=col; g.lineCap='round'; for(let pass=0;pass<3;pass++){ g.lineWidth=w*(1-pass*.25); g.globalAlpha=.35+pass*.15; g.beginPath(); pts.forEach(([x,y],i)=>{ const jx=(Math.sin(x*.7+pass*3+y*.3))*1.4, jy=(Math.cos(y*.6+pass*2+x*.2))*1.4; i?g.lineTo(x+jx,y+jy):g.moveTo(x+jx,y+jy); }); g.stroke(); } g.globalAlpha=1; }
+function curve(f,a,b,n){ const P=[]; for(let i=0;i<=n;i++){ const t=a+(b-a)*i/n; P.push(f(t)); } return P; }
+function draw(t){
+ g.fillStyle='#1f3a2c'; g.fillRect(0,0,W,H); smudge.forEach(([x,y,r])=>{ const gr=g.createRadialGradient(x,y,0,x,y,r); gr.addColorStop(0,'rgba(220,230,220,.06)'); gr.addColorStop(1,'rgba(220,230,220,0)'); g.fillStyle=gr; g.fillRect(x-r,y-r,2*r,2*r); });
+ chalk(curve(u=>[120+u*1420,520-200*Math.sin(Math.min(u*2.2,Math.PI/2))],0,1,120),'#9ac8ff',9);
+ chalk(curve(u=>[120+u*1420,520+110*Math.sin(Math.min(u*2.2,Math.PI/2))],0,1,120),'#9ac8ff',9);
+ chalk(curve(u=>[120+u*40,520-40*Math.sin(u*3.14)],0,1,20),'#9ac8ff',8);
+ for(let k=0;k<9;k++) chalk([[260+k*45,600],[300+k*45,640]],'#d8e8ff',3);
+ chalk(curve(u=>[330+16*Math.cos(u*6.283),440+16*Math.sin(u*6.283)],0,1,30),'#ffffff',4);
+ chalk(curve(u=>[200+150*u,560+10*Math.sin(u*4)],0,1,20),'#d8e8ff',4);
+ const sp=Math.sin(t*1.6)*.5+.5; for(let k=-2;k<=2;k++) chalk(curve(u=>[520+k*12*u*(1+sp),330-u*(90+40*sp)-6*Math.abs(k)*u],0,1,12),'#ffffff',4);
+ chalk([[60,900],[1440,900]],'#ffffff',5); for(let m=0;m<=11;m++){ const x=60+m*125; chalk([[x,880],[x,920]],'#ffffff',4); g.fillStyle='rgba(255,255,255,.85)'; g.font='28px "Comic Sans MS","Chalkboard SE",cursive'; g.fillText(m+' m',x-14,960); }
+ g.fillStyle='rgba(255,240,180,.9)'; g.font='40px "Comic Sans MS","Chalkboard SE",cursive'; g.fillText('BLUE WHALE → keeps going to 29 m!',560,120);
+ g.fillStyle='rgba(255,255,255,.08)'; grainPts.forEach(([u,v])=>g.fillRect(u*W,v*H,2,2));
+}
+let t=0;(function loop(){ draw(t); t+=.016; requestAnimationFrame(loop); })();
+</script></body></html>

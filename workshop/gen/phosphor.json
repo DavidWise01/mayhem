@@ -1,0 +1,137 @@
+[
+ {
+  "n": "00",
+  "name": "The Coupon Collector",
+  "slug": "coupon-collector",
+  "path": "spheres/phosphor/coupon-collector.html",
+  "blurb": "Fifty different stickers, one random sticker per packet: you need about 225 packets to complete the album, and the last missing sticker alone costs about fifty.",
+  "seal": "f24a8a2e9f66cb89445c427d6d9d4a48a3b7d514cbd8d8870b8b03363aebe7eb",
+  "claim": "LIT"
+ },
+ {
+  "n": "01",
+  "name": "Nobody Gets Their Own Hat",
+  "slug": "derangements",
+  "path": "spheres/phosphor/derangements.html",
+  "blurb": "Hand back hats at random: the chance nobody gets their own is about 37%, almost exactly 1/e, whether there are 8 guests or 8 million.",
+  "seal": "cb2f8a34480f9880bad11fbb290209daea1a16fadce307945fb4b7e894e39c1a",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "The Chaos Game",
+  "slug": "chaos-game",
+  "path": "spheres/phosphor/chaos-game.html",
+  "blurb": "Pick a triangle corner at random and jump halfway to it, again and again: the dots never land in the holes, and Sierpiński's triangle appears out of pure chance.",
+  "seal": "453aef8a61e62c5e8fa2b71b0723f9bed9d6b6b00bb6ebb8327092a17a9b86d9",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "The Dragon Curve",
+  "slug": "dragon-curve",
+  "path": "spheres/phosphor/dragon-curve.html",
+  "blurb": "Fold a strip of paper in half over and over, unfold it so every crease is a right angle, and a dragon appears: it never crosses its own path, and the creases follow a one-line rule.",
+  "seal": "ec80453f5c95f3bbc21fbad438128b39973ecef37eb7c7a3b8353440c19602a5",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Newton's Cradle",
+  "slug": "newton-cradle",
+  "path": "spheres/phosphor/newton-cradle.html",
+  "blurb": "Lift one ball and one flies off the far end; lift two and exactly two fly. Momentum and energy together leave the row no other choice, and a heavier ball in the middle spoils it.",
+  "seal": "a7260a95b4333df6c49d37fdf4098de66cc2a5ef9733faf993f232525b77d186",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Pólya's Way Home",
+  "slug": "polya-return",
+  "path": "spheres/phosphor/polya-return.html",
+  "blurb": "A drunk walking at random on a line or a city grid always finds the way home eventually; a lost bird flying at random in three dimensions makes it only about a third of the time.",
+  "seal": "36923038515c07bf862ffbed54bc1f3382d9485e77040012c7b738bcf864ca8c",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "The Secretary Problem",
+  "slug": "secretary-problem",
+  "path": "spheres/phosphor/secretary-problem.html",
+  "blurb": "One hundred applicants in random order, one chance each: watch the first 37, then hire the first who beats them all. You land the very best 37% of the time, and no rule does better.",
+  "seal": "45eec20272f0109e85fbe53c078cd359a2133f90f31d87c0f0304acc152ca216",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "Eight Perfect Shuffles",
+  "slug": "perfect-shuffle",
+  "path": "spheres/phosphor/perfect-shuffle.html",
+  "blurb": "Cut a deck exactly in half and interleave it perfectly, keeping the top card on top: after eight such shuffles all 52 cards are back in their starting order.",
+  "seal": "3f6ff4521019cc39c9f1af2e863bb7e4c92750dadd2143cee3f60a466b0ce732",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Braess's Paradox",
+  "slug": "braess-paradox",
+  "path": "spheres/phosphor/braess-paradox.html",
+  "blurb": "Four thousand drivers, two routes, 65 minutes each. Open a free shortcut and everyone takes it, and now everyone's trip takes 80. Adding a road made traffic worse.",
+  "seal": "edb220db7ae5b2c9999848edeff2607bc5e858955653c9f73ca4bae8f26b38f5",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Parrondo's Paradox",
+  "slug": "parrondo-paradox",
+  "path": "spheres/phosphor/parrondo-paradox.html",
+  "blurb": "Two coin games that each slowly lose your money win money when you switch between them at random. The trick is that game B's odds depend on your money, and A shakes it loose.",
+  "seal": "7e8f2cd6cc5ff545f5d6507ad04b263d6ad99c35fa388c9837248da46e36ee4d",
+  "claim": "LIT"
+ },
+ {
+  "n": "0A",
+  "name": "Lights Out",
+  "slug": "lights-out",
+  "path": "spheres/phosphor/lights-out.html",
+  "blurb": "Press a light and it flips along with its four neighbours. On the 5 × 5 board exactly a quarter of all patterns can be switched off, and algebra with only 0s and 1s says which.",
+  "seal": "2e469e6862804151dc222338485331aac08b2bc5ad6ffdf81c795172c47b3e75",
+  "claim": "LIT"
+ },
+ {
+  "n": "0B",
+  "name": "The Ballot Count",
+  "slug": "ballot-problem",
+  "path": "spheres/phosphor/ballot-problem.html",
+  "blurb": "Candidate A wins 60 votes to 40. Counted one by one in random order, the chance A led the whole way is exactly (60 − 40)/(60 + 40): one in five.",
+  "seal": "2fb5731e04156c7c067208927f57346d0f798bcde406380bbf3c2536ccb5c062",
+  "claim": "LIT"
+ },
+ {
+  "n": "0C",
+  "name": "Two Eggs, a Hundred Floors",
+  "slug": "egg-drop",
+  "path": "spheres/phosphor/egg-drop.html",
+  "blurb": "Find the highest floor an egg survives with only two eggs: 14 drops always suffice. Start at 14, then 27, 39 and so on, each jump one floor shorter.",
+  "seal": "db04da563865f63fafd44074dc754b32c507d3c0a82a5bef190cf6e701292be7",
+  "claim": "LIT"
+ },
+ {
+  "n": "0D",
+  "name": "The Kruskal Count",
+  "slug": "kruskal-count",
+  "path": "spheres/phosphor/kruskal-count.html",
+  "blurb": "Two people secretly pick any of the first ten cards and hop forward by each card's value. About 84% of the time they land on the same last card: their paths almost always merge.",
+  "seal": "6c2a846877708521bb05aa4a796adb392da3a966fd3eeffe78654773c498bbc2",
+  "claim": "LIT"
+ },
+ {
+  "n": "0E",
+  "name": "The Termites",
+  "slug": "the-termites",
+  "path": "spheres/phosphor/the-termites.html",
+  "blurb": "The fifteenth screen runs the other fourteen: each re-proved in turn, sixty termites gathering scattered wood chips into piles with one rule and no plan, and a blind colony posing as emergent, rejected.",
+  "seal": "8e4ef7025c4a113deebe001ab799834d29f58efc7a068c09caa86bf985f893cc",
+  "claim": "LIT"
+ }
+]

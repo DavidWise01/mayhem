@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Everything Is Moving Apart",
+  "slug": "hubble-law-expansion",
+  "path": "spheres/darkenergy/hubble-law-expansion.html",
+  "blurb": "Hubble (1929): galaxies recede at speeds proportional to their distance, v = H₀d; today H₀ ≈ 67.4 km/s per megaparsec, and running the expansion backward at that speed gives a Hubble time 1/H₀ = 14.51 billion years.",
+  "seal": "b7a9c1f03faed20fb6455b7f585f2667c48810f353d1c353f27e99132e09b946",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "It Should Be Slowing Down",
+  "slug": "expected-deceleration",
+  "path": "spheres/darkenergy/expected-deceleration.html",
+  "blurb": "Gravity should slow the expansion: with matter only (Ω_m = 1) the deceleration parameter is q₀ = Ω_m/2 = 0.50, and the universe would be only 9.67 billion years old, younger than the oldest stars (about 12 billion): an age problem.",
+  "seal": "aa950bdca57346b55336b593ffb7ae839343f3d75e584e36af6d3b7e1c1570f1",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "The Candles Were Too Dim",
+  "slug": "supernovae-accelerating",
+  "path": "spheres/darkenergy/supernovae-accelerating.html",
+  "blurb": "The supernova teams (1998) used exploding white dwarfs as standard candles: at redshift 0.5, today’s accelerating model sends 70.0% of the light a matter-only universe would (0.388 magnitudes fainter) and 82.8% of an Ω_m = 0.3 universe with no dark energy; they reported the distant supernovae about 25% fainter than expected: the expansion is speeding up.",
+  "seal": "b7de5a7a235f9a424743c316c3ca90ef8f9d6a9766435fa5c1ea14d73be871bd",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Flat, With Something Missing",
+  "slug": "flat-universe-missing-energy",
+  "path": "spheres/darkenergy/flat-universe-missing-energy.html",
+  "blurb": "The background’s first acoustic peak sits at multipole ℓ ≈ 220, the size that spots have in a flat universe, so the total density is the critical density; matter supplies 0.315, leaving 0.685 to something that is not matter.",
+  "seal": "830807cc0c856c7935ef203416a4b6cb33779a935f6f1bfcea1a11a1c7d9dd16",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "A Ruler Written by Sound",
+  "slug": "bao-standard-ruler",
+  "path": "spheres/darkenergy/bao-standard-ruler.html",
+  "blurb": "Baryon acoustic oscillations: the early sound waves froze a preferred separation of about 147 megaparsecs between galaxies; measuring that ruler at many distances maps the expansion history; DESI’s second release (2025) used more than 14 million galaxies and quasars.",
+  "seal": "bcf8cad1ee12d897178ca88ee047d2830b42adfa9d135068c3ae6efc097f9942",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "When the Braking Stopped",
+  "slug": "acceleration-turnover",
+  "path": "spheres/darkenergy/acceleration-turnover.html",
+  "blurb": "Matter thins as the universe grows, dark energy (a cosmological constant) does not: the slowing turned to speeding up at redshift 0.632, where Ω_m(1+z)³ = 2Ω_Λ, and dark energy overtook matter at redshift 0.296; we live after both.",
+  "seal": "abfa2aec3146750aa9ae8d3b15029a3eaea1244f813fbccdd4c16248c3fdafad",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: Three and a Half Protons per Cubic Metre",
+  "slug": "cosmological-constant-density",
+  "path": "spheres/darkenergy/cosmological-constant-density.html",
+  "blurb": "The cosmological constant: an energy density of 5.845e-27 kg/m³, the mass of 3.49 protons in every cubic metre, the same everywhere and always; it is 68.5% of everything, and it makes q₀ = Ω_m/2 − Ω_Λ = -0.528: the expansion speeds up.",
+  "seal": "e20dd376909f5f1da7d3bc6850109a792cf69cab23ffeef2238f03c8ebb1ece6",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "The Worst Prediction in Physics",
+  "slug": "vacuum-energy-mismatch",
+  "path": "spheres/darkenergy/vacuum-energy-mismatch.html",
+  "blurb": "Quantum theory says empty space boils with energy; cut off at the Planck scale, that estimate is 5.16e+96 kg/m³, 10^122.9 times the measured value: the worst prediction in physics, and nobody knows what cancels it.",
+  "seal": "362112b38be39a092748deccd40d22c934a34e8aa129a7900656f6926d6ca969",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Old Enough for Its Stars",
+  "slug": "age-of-universe",
+  "path": "spheres/darkenergy/age-of-universe.html",
+  "blurb": "With dark energy the age comes out 13.79 billion years, older than the oldest stars; with matter alone it would be 9.67: the acceleration also solved the age problem.",
+  "seal": "83e1dc2c5335d5f042c49ef630e81c67920d1ff27f1c1bd7bd971590695dde1e",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Two Speedometers Disagree",
+  "slug": "h0-two-speedometers",
+  "path": "spheres/darkenergy/h0-two-speedometers.html",
+  "blurb": "The expansion rate today, measured two ways: the local distance ladder (SH0ES, Cepheids and supernovae) gives 73.17 ± 0.86, the background with the standard model gives 67.4 ± 0.5 km/s/Mpc, 5.80σ apart; the CCHP ladder with red giants gives 70.39 (± 1.22 ± 1.33 ± 0.70), 1.50σ from the background: the Hubble tension is real or a calibration problem, and not settled.",
+  "seal": "f3a8a098f6761365ba99e67a46f5b209392e71e701889b821e08bd43f28b8c5a",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Is It Weakening?",
+  "slug": "desi-evolving-dark-energy",
+  "path": "spheres/darkenergy/desi-evolving-dark-energy.html",
+  "blurb": "Is dark energy constant? DESI’s 2025 data with the background prefer a dark energy that weakens with time (w₀ > −1, w_a < 0) at 3.1σ, and 2.8 to 4.2σ adding supernovae, depending on the sample: suggestive, below the 5σ of a discovery, and disputed.",
+  "seal": "c163bd6f7d0afa82b48d99d396e32cd59858f217a513b8a12d26b7e9a3c9cf02",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "A Lonely Future",
+  "slug": "far-future-lonely-galaxy",
+  "path": "spheres/darkenergy/far-future-lonely-galaxy.html",
+  "blurb": "If the constant stays constant, distances eventually grow by a factor e every 17.53 billion years; galaxies beyond our local group will slip over the horizon, and astronomers in a hundred billion years will see one lonely galaxy and no evidence of the Big Bang.",
+  "seal": "6dd21406898814d78cef71878b118b3f80e3e379b52f2ebaad9354e9b09bb542",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "What Is It?",
+  "slug": "what-is-dark-energy",
+  "path": "spheres/darkenergy/what-is-dark-energy.html",
+  "blurb": "What is it? Einstein’s constant (but why so small?), a slowly rolling field that weakens over time (DESI’s hint, 2.8–4.2σ), or a sign that gravity itself changes on the largest scales; it is measured to a few percent and explained not at all (AMBER).",
+  "seal": "d94837a59e8c3428fedefdcb8a5b5f8f96e1a1f34734b9a323f85d0c5fbda8fa",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-dark-energy",
+  "path": "spheres/darkenergy/critic-of-dark-energy.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 12 LIT, 1 AMBER, 0 DEAD; strongest: the constant; weakest: what it is; of five claims it accepts 2 and rejects 3: \"slowing down\" (q₀ = −0.528), \"particle physics predicts it\" (off by 10^122.9), \"we know what it is\" (no theory gives the value); then a blind colony is rejected, and the ledger of every shelf runs below.",
+  "seal": "567ace1676bb17b622158a972d1557734d966eeded15e506de8d6ced42fda25e",
+  "claim": "LIT"
+ }
+]

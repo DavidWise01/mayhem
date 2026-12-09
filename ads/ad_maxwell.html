@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>MAXWELL · light, made in a workshop</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{margin:0;background:radial-gradient(ellipse at 50% 30%,#3a8aff 0,#14408a 45%,#0a2050 100%);color:#fff3d6;font-family:Georgia,"Times New Roman",serif;min-height:100vh;display:flex;justify-content:center}
+.ad{max-width:820px;margin:34px 18px;padding:34px 40px;border:6px double #ffd06a;background:rgba(10,30,80,.55);box-shadow:0 0 60px rgba(255,180,60,.35)}
+.kick{font:700 13px "Courier New",monospace;letter-spacing:.35em;color:#ffb03a;text-align:center}
+h1{font-size:54px;line-height:1.02;text-align:center;margin:10px 0 6px;color:#fff;text-shadow:0 0 18px #ffb03a}
+h1 em{color:#ffd06a;font-style:italic}
+canvas{display:block;margin:18px auto;width:100%;max-width:640px;height:300px;border-radius:4px;background:radial-gradient(circle at 50% 50%,#2a6ac8,#0a2a6a)}
+.cap{font:12px "Courier New",monospace;color:#d8c8ff;text-align:center;margin-top:-8px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:20px;font-size:17px;line-height:1.5}
+.eli5{margin:22px 0 6px;padding:16px 20px;background:#fff3d6;color:#2a0c5a;border:3px solid #ffb03a;font-size:18px;line-height:1.5}
+.eli5 b{color:#9a2a6a}
+.stamp{display:inline-block;font:700 12px "Courier New",monospace;padding:1px 6px;margin:0 2px;border:2px solid}
+.lit{color:#7aff9a;border-color:#7aff9a}.amb{color:#ffb03a;border-color:#ffb03a}
+.foot{margin-top:22px;text-align:center;font:700 15px "Courier New",monospace;letter-spacing:.15em;color:#ffd06a}
+.orn{font:11px "Courier New",monospace;color:#b8a8e8;text-align:center;margin-top:10px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}h1{font-size:38px}}
+</style></head><body><div class="ad">
+<div class="kick">CELLULAR WARFARE XI · MAYHEM · {{ 6 × 1 × 6 }} + 1</div>
+<h1>Two numbers off a workbench.<br>A battery. A coil. A magnet.<br><em>Out comes the speed of light.</em></h1>
+<canvas id="c" width="1280" height="600"></canvas>
+<div class="cap">a light wave in its two colours, electric and magnetic, with the laws in orbit · drawn live, nothing baked</div>
+<div class="eli5"><b>Like you're five:</b> James Clerk Maxwell took everything people knew about electricity and magnets, added one idea of his own, and found that a wave of electricity and magnetism would race through space at 300,000 km every second, exactly the speed of light. So light is electricity and magnetism, waving. Fourteen pages show the pieces and what follows, from why the sky is blue to a demon that can't cheat, and a grumpy judge checks every one.</div>
+<div class="cols">
+<div>Gentlemen, in 1865 a Scotsman sold the world the biggest bargain in physics: <i>buy electricity and magnetism, get light free</i>.<br><br>Two wires, one ampere: <b>2×10⁻⁷ N</b>. A spinning coil: <b>157 V</b>. Empty space: <b>376.73 Ω</b>. Sunshine: <b>1013 volts per metre</b>, and it pushes. And from two workbench numbers, <b>299,792,458 m/s</b>.</div>
+<div><span class="stamp lit">11 LIT</span><span class="stamp amb">2 AMBER</span><span class="stamp lit">0 DEAD</span><br><br>Gauss's laws aren't assumed here, they're <i>computed</i>, patch by patch over a box, and a planted magnetic pole is caught at once. The critic threw out <i>"water's refractive index is √ε_r"</i>: that gives <b>8.95</b>, and the truth is <b>1.333</b>.<br><br>The demon? It pays <b>2.87×10⁻²¹ J</b> for every bit it forgets.</div>
+</div>
+<div class="foot">936 CLAIMS RE-PROVED · 906 FAULTS CAUGHT · 0 UNRESOLVED</div>
+<div class="orn">ornament: this page is an advertisement; the proofs live on the fourteen pages in spheres/maxwell</div>
+</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d'),W=c.width,H=c.height;
+const N=[['Coulomb','#ffb03a'],['Ampère','#7ad8ff'],['Faraday','#7aff9a'],['Gauss','#ff7aa8'],['c = 1/√(ε₀μ₀)','#ffd06a'],['376.73 Ω','#c89aff']];
+const st=[];for(let i=0;i<220;i++)st.push([Math.random()*W,Math.random()*H,Math.random()]);
+let f=0;(function d(){f++;g.clearRect(0,0,W,H);for(const s of st){g.fillStyle='rgba(255,240,210,'+(.3+.5*Math.abs(Math.sin(f*.01+s[2]*9)))+')';g.fillRect(s[0],s[1],2,2);}
+const t=f*.012,cx=W/2,cy=H/2;
+g.lineWidth=5;['#ffb03a','#7ad8ff'].forEach((col,m)=>{g.beginPath();for(let x=0;x<=W;x+=4){const ph=x*.018-t*4,A=90*Math.sin(ph),y=cy+(m?A*.35:A),xx=x+(m?A*.5:0);x?g.lineTo(xx,y):g.moveTo(xx,y);}g.strokeStyle=col;g.shadowColor=col;g.shadowBlur=16;g.stroke();g.shadowBlur=0;});g.strokeStyle='rgba(255,255,255,.5)';g.lineWidth=1.5;g.beginPath();g.moveTo(0,cy);g.lineTo(W,cy);g.stroke();
+N.forEach(([l,col],i)=>{const a=t*1.1+i*1.047,x=cx+260*Math.cos(a),y=cy+110*Math.sin(a);g.strokeStyle='rgba(200,180,255,.25)';g.beginPath();g.moveTo(cx,cy);g.lineTo(x,y);g.stroke();g.shadowColor=col;g.shadowBlur=18;g.fillStyle=col;g.beginPath();g.arc(x,y,12,0,7);g.fill();g.shadowBlur=0;g.font='bold 26px "Courier New",monospace';g.fillText(l,x+16,y-12);});
+requestAnimationFrame(d);})();
+</script></body></html>

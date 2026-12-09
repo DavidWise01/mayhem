@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advertisement · Cellular Warfare VIII, Planck foundations</title>
+<style>
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#3a0a04,#e8601a 55%,#6a4ae8);display:flex;align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;color:#2a1a0e}
+.ad{width:min(760px,94vw);margin:5vh 0;background:#f3dca0;background-image:repeating-linear-gradient(0deg,rgba(140,100,40,.10) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,rgba(140,100,40,.08) 0 1px,transparent 1px 8px);border:4px solid #b5321a;box-shadow:0 0 0 6px #d9a21b,0 0 0 10px #2a1a0e,0 30px 70px rgba(0,0,0,.45);padding:38px 46px 30px}
+.kick{font:700 12px Arial,Helvetica,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#b5321a;text-align:center}
+h1{font:700 clamp(30px,6vw,54px)/1.04 Georgia,serif;text-align:center;margin:.25em 0 .2em;letter-spacing:-.01em}
+h1 i{color:#b5321a}
+canvas{display:block;width:100%;aspect-ratio:2/1;margin:14px 0 8px;border:3px solid #2a1a0e;background:#e7b07c}
+.cols{columns:2;column-gap:30px;font-size:16px;line-height:1.55;text-align:justify}
+.cols p{margin:0 0 .8em}
+.cols p:first-child::first-letter{float:left;font:700 54px/0.85 Georgia,serif;color:#b5321a;padding:4px 6px 0 0}
+.eli5{margin:16px 0;padding:14px 18px;background:#fffaf0;border:3px solid #1f3fa0;font-size:17px;line-height:1.5}
+.eli5 b{color:#b5321a}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #2a1a0e;margin-top:14px;padding-top:10px;font:12px Arial,Helvetica,sans-serif}
+.brand{font:700 26px Georgia,serif;letter-spacing:.06em}
+.small{font-size:10px;color:#4a2a10;max-width:60%}
+</style></head><body>
+<div class="ad">
+<div class="kick">Advertisement · since 1900, everything comes in lumps</div>
+<h1>The smallest idea<br><i>with the biggest reach.</i></h1>
+<canvas id="c" width="1200" height="600" aria-label="a black-body curve glowing as it heats, with photons streaming off it, drawn on load"></canvas>
+<div class="cols">
+<p>An oven should have burned the world with ultraviolet light. It did not, and one man worked out why: energy is paid in lumps, h times the frequency, and the short waves are too dear to afford.</p>
+<p>From that single number we recovered the Sun's blue-green peak, the sixteen-fold glow of doubling heat, the reason red light cannot free an electron from zinc, and the thirteen-point-six volts that give every atom its size.</p>
+<p>Mix it with the speed of light and gravity and nature hands you its own ruler: a length so short a proton holds ten-to-the-twenty of them, a black hole exactly as big as its own fuzz, and a mystery number, one over one-thirty-seven.</p>
+<p>And one critic who believes none of the legends. "The Planck length is the smallest length there is"? Not proven, it says, and throws it out. Fifteen planted errors. Fifteen caught.</p>
+</div>
+<div class="eli5"><b>Like you're five:</b> Max Planck found that light comes in tiny lumps. That one idea explains why hot things glow the colours they do, why atoms have a size, and gives nature its own tiny ruler. A grumpy judge checks every page and throws out a famous myth.</div>
+<div class="foot"><div><div class="brand">MAYHEM</div>keeper ERIS · h = 6.62607015×10⁻³⁴ J·s · 15 of 15 caught · ledger 894 / 861 / 0</div><div class="small">Illustration drawn on load: a heating black body. Ornament is ornament.</div></div>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height; let s=23; const r=()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296; let P=[];
+  const BB=(l,T)=>2*6.626e-34*9e16/Math.pow(l,5)/(Math.exp(6.626e-34*3e8/(l*1.381e-23*T))-1);
+  const col=T=>{ const t=T/100; const rr=t<=66?255:Math.min(255,329.7*Math.pow(t-60,-.1332)); const gg=t<=66?Math.max(0,99.47*Math.log(t)-161.1):288.1*Math.pow(t-60,-.0755); const bb=t>=66?255:(t<=19?0:138.5*Math.log(t-10)-305); return 'rgb('+[rr,gg,bb].map(v=>Math.max(0,Math.min(255,v|0))).join(',')+')'; };
+  (function f(){ const tt=performance.now()/1000, T=3000+3000*(.5+.5*Math.sin(tt*.6)); g.fillStyle='#1a0402'; g.fillRect(0,0,W,H); const gr=g.createRadialGradient(W*.5,H*.75,10,W*.5,H*.75,W*.6); gr.addColorStop(0,col(T)); gr.addColorStop(1,'rgba(26,4,2,0)'); g.globalAlpha=.35; g.fillStyle=gr; g.fillRect(0,0,W,H); g.globalAlpha=1;
+    const mx=BB(2.898e-3/6000,6000); g.beginPath(); for(let i=0;i<=200;i++){ const l=100e-9+i*14e-9, x=W*.08+i/200*W*.84, y=H*.9-BB(l,T)/mx*H*.6; i?g.lineTo(x,y):g.moveTo(x,y); } g.lineTo(W*.92,H*.9); g.lineTo(W*.08,H*.9); g.fillStyle=col(T); g.globalAlpha=.8; g.fill(); g.globalAlpha=1;
+    if(r()<.4) P.push({x:W*.08+r()*W*.4,y:H*.85,vx:(r()-.3)*3,vy:-2-r()*3,c:['#c06aff','#3a7aff','#3aff6a','#ff3a3a'][Math.floor(r()*4)]}); P=P.filter(p=>{ p.x+=p.vx; p.y+=p.vy; return p.y>70; }); for(const p of P){ g.fillStyle=p.c; g.beginPath(); g.arc(p.x,p.y,4,0,7); g.fill(); }
+    g.fillStyle='rgba(26,4,2,.9)'; g.fillRect(0,0,W,64); g.font='700 30px Georgia,serif'; g.fillStyle='#fff2e0'; g.fillText('T = '+(T|0)+' K · peak '+(2.898e6/T|0)+' nm · E = hν',W*.04,44); requestAnimationFrame(f); })();
+})();
+</script>
+</body></html>

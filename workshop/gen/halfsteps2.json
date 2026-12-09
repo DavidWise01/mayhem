@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Apollonius: Light Between Two Foci",
+  "slug": "apollonius-foci",
+  "path": "spheres/halfsteps2/apollonius-foci.html",
+  "blurb": "−225 half-slot · Apollonius of Perga (Conics, c. 225 BCE). Light from one focus of an ellipse, bounced off the curve anywhere, passes through the other focus: 3,000 random ellipses and points, to 10⁻¹⁴. He named the ellipse, parabola and hyperbola.",
+  "seal": "62fd690b4468714fc099ec0c01a259ebfce8be8196983f6e30ef101751865b09",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Hypsicles: Numbers With Shapes",
+  "slug": "hypsicles-polygonal-numbers",
+  "path": "spheres/halfsteps2/hypsicles-polygonal-numbers.html",
+  "blurb": "−135 half-slot · Hypsicles of Alexandria (c. 150 BCE; quoted by Diophantus). The nth s-sided number is ((s − 2)n² − (s − 4)n)/2: formula and pebble count agree for s = 3 … 12, n = 1 … 40. He is also the first Greek known to split the circle into 360 degrees.",
+  "seal": "00c6d5b325f56999bc54c9f213d7692e4a6da2e6a2f59f16085d986fe3e21105",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Sosigenes: A Quarter Day Too Many",
+  "slug": "sosigenes-julian-year",
+  "path": "spheres/halfsteps2/sosigenes-julian-year.html",
+  "blurb": "−45 half-slot (beside the missing year 0) · Sosigenes of Alexandria, who advised Caesar on the calendar of 46 BCE. 365¼ days is 11.2 minutes too long, a day every 128 years: from Nicaea (325) to 1582 that is 9.8 days, why the Gregorian reform dropped 10.",
+  "seal": "e3649a55a83800fc1f59e966af1dc5a51fe6bb082d79300d91b1cd4f6be91cdc",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Heron: Area From Three Sides",
+  "slug": "heron-formula",
+  "path": "spheres/halfsteps2/heron-formula.html",
+  "blurb": "45 half-slot (beside the missing year 0) · Heron of Alexandria (Metrica; observed the eclipse of 62). A triangle's area from its sides alone: √(s(s − a)(s − b)(s − c)); his 13-14-15 triangle gives 84, and 5,000 random triangles agree with coordinates to 10⁻⁹.",
+  "seal": "7be857a9ecff650cd53340aedde86437c8f4bba9d0e14b0fc85516920a3e11ef",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Zhang Heng: π as the Root of Ten",
+  "slug": "zhang-heng-root-ten",
+  "path": "spheres/halfsteps2/zhang-heng-root-ten.html",
+  "blurb": "135 half-slot · Zhang Heng (78–139), astronomer and builder of the seismoscope of 132. From (circle round)² : (square round)² = 5 : 8 he took π² = 10, π = √10 = 3.1623, 0.66% high; he also gave 730/232 = 3.1466.",
+  "seal": "e1bf5802c69883e2212c11b5c728297bc4ad52f5b7043eaf12d8c15521269df7",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Diophantus: Sixteen as Two Squares",
+  "slug": "diophantus-two-squares",
+  "path": "spheres/halfsteps2/diophantus-two-squares.html",
+  "blurb": "225 half-slot · Diophantus of Alexandria (Arithmetica, c. 250), problem II.8: divide 16 into two squares. A line of rational slope through (0, −4) meets x² + y² = 16 again at a rational point; slope 2 gives 16/5 and 12/5. Fermat wrote his margin note beside this problem.",
+  "seal": "6114097d7967ec6e757490ad56ab147d6c5321a97e86c6340a9daf6ecd397c9b",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "Pappus: The Torus by Its Centre",
+  "slug": "pappus-torus",
+  "path": "spheres/halfsteps2/pappus-torus.html",
+  "blurb": "315 half-slot · Pappus of Alexandria (Collection, c. 320). A figure turned about an axis sweeps a volume equal to its area times the path of its centroid: a disc of radius a at distance R makes a torus of 2π²Ra²; 200 random tori summed in shells agree to 3 × 10⁻⁶.",
+  "seal": "93d204861144c5e75ff386e2443025aeea58316b8148c98ed26d556235d1b8c2",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Sunzi: Counted by Threes, Fives and Sevens",
+  "slug": "sunzi-remainders",
+  "path": "spheres/halfsteps2/sunzi-remainders.html",
+  "blurb": "405 half-slot · Sunzi (Sunzi Suanjing, 3rd–5th century; date uncertain). A number leaves 2 by threes, 3 by fives, 2 by sevens: 2·70 + 3·21 + 2·15 = 233, less 105 twice, is 23, the only answer below 105. 500 random systems solved: the Chinese remainder theorem.",
+  "seal": "bf58028601f04cae48499349e59ce7968e4c0023e659565e4f3cac6be80ae6ba",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Zu Chongzhi: The Close Ratio 355/113",
+  "slug": "zu-chongzhi-355-113",
+  "path": "spheres/halfsteps2/zu-chongzhi-355-113.html",
+  "blurb": "495 half-slot · Zu Chongzhi (429–500). π between 3.1415926 and 3.1415927, and the close ratio 355/113, off by 2.7 × 10⁻⁷: no fraction with a smaller denominator comes nearer, none until 52,163/16,604. A convergent of π's continued fraction.",
+  "seal": "91d3b5bf2b643150659598f7c16e5266bd0458269ce908d74f864bdebebef0f5",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Varahamihira: Sixteen Perfumes, Four at a Time",
+  "slug": "varahamihira-perfumes",
+  "path": "spheres/halfsteps2/varahamihira-perfumes.html",
+  "blurb": "585 half-slot · Varahamihira (Brhat Samhita, c. 575). Perfumes mixed from 4 of 16 ingredients: C(16, 4) = 1,820, matching a full listing, from the table where each number is the sum of two above. Counting orders as different would give 43,680.",
+  "seal": "6b9029582c2f05c5562f7cb0d36336368dc072c6f942dfc3ad4c817201d2f5f1",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Li Chunfeng: The Sphere in the Box-Lid",
+  "slug": "li-chunfeng-zu-geng-sphere",
+  "path": "spheres/halfsteps2/li-chunfeng-zu-geng-sphere.html",
+  "blurb": "675 half-slot · Li Chunfeng (602–670), whose commentary (656) preserves Zu Geng's sphere. Two crossing cylinders make a double box-lid with square slices; the sphere's slices are the inscribed circles, π/4 as big. Lid 16r³/3, so sphere 4πr³/3: a thousand years before Cavalieri.",
+  "seal": "5b9ef283d484712e50655681884e49ae8904102536190fe36e6c487ff222c4f1",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Alcuin: The Wolf, the Goat and the Cabbages",
+  "slug": "alcuin-river-crossing",
+  "path": "spheres/halfsteps2/alcuin-river-crossing.html",
+  "blurb": "765 half-slot · Alcuin of York (Propositiones ad acuendos iuvenes, c. 800), Charlemagne's schoolmaster. Ferry a wolf, a goat and cabbages in a boat for one: a search of all 16 states finds 7 crossings shortest. And 100 measures for 100 people has 7 whole-number answers.",
+  "seal": "768421ca921eb40c409e469e256f801506b01580d7a47eddad34fecd38313741",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "al-Kindi: Breaking Codes by Counting",
+  "slug": "al-kindi-frequency-analysis",
+  "path": "spheres/halfsteps2/al-kindi-frequency-analysis.html",
+  "blurb": "855 half-slot · al-Kindi (Risala fi istikhraj al-mu'amma, Baghdad, c. 850), the oldest known text on code-breaking. Count the letters of a secret message and match them to ordinary text: a message under each of the 25 Caesar shifts is broken by letter counts alone, 25 of 25.",
+  "seal": "232b111e1fe407ee094042e2be25da9c9b19048afbcccc58df53e6fc13abd384",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "Rock, Paper, Scissors, and the Ledger",
+  "slug": "rock-paper-scissors-grid",
+  "path": "spheres/halfsteps2/rock-paper-scissors-grid.html",
+  "blurb": "Three species, each beating one other, on a 48 × 48 grid where only neighbours meet: all three survive in 3 of 3 runs, in patches that chase each other round. The same rule in a well-mixed pot ends with one species every time. Then a blind colony, and the ledger.",
+  "seal": "fc459750089b2ce2579ae5703c07ad320a74fc268e0f1f31700c4922052cefc2",
+  "claim": "LIT"
+ }
+]

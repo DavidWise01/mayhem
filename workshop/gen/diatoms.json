@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "The Shrinking Glass Box",
+  "slug": "the-shrinking-glass-box",
+  "path": "spheres/diatoms/the-shrinking-glass-box.html",
+  "blurb": "A diatom lives in a glass box of two halves, one fitting inside the other. Each daughter keeps one half as its lid and builds a new bottom inside it, so one daughter is always smaller. After twelve divisions the sizes fall exactly into the binomial counts.",
+  "seal": "aac44a77c5e7d1b9b69370ee55e736732e8d92ab1a93bf0e5b6ad6397747e605",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "The Sexual Clock",
+  "slug": "the-sexual-clock",
+  "path": "spheres/diatoms/the-sexual-clock.html",
+  "blurb": "Shrinking cannot go on for ever. Below a threshold size a diatom reproduces sexually, and the zygote swells into a balloon-like auxospore that builds a full-size cell. Followed down one line, the shrinking is a clock of about 280 generations.",
+  "seal": "2399a5c7bb126bf2445ecd1cad600a76ff32cc91890dcd28875701a9c4496c18",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "A Bloom",
+  "slug": "a-bloom",
+  "path": "spheres/diatoms/a-bloom.html",
+  "blurb": "With light and nitrate, diatoms double about every 17 hours: a million-fold in a fortnight. Then the nitrate runs out and the bloom stops exactly where the nutrient says it must.",
+  "seal": "e2cf52b3bf0df426363a5cc41f7c26ebb0c0401d5def3c3bf70a8235fe5aa2f1",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Every Fifth Breath",
+  "slug": "every-fifth-breath",
+  "path": "spheres/diatoms/every-fifth-breath.html",
+  "blurb": "Of the roughly 105 billion tonnes of carbon fixed by photosynthesis each year, about 49 are fixed at sea, and diatoms fix about 40% of that: some 19 billion tonnes, nearly a fifth of the planet's total.",
+  "seal": "e1722d063e1986820c8bf2d0def100a93c36c0be1488d5d578cdf17657da920b",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Sinking",
+  "slug": "sinking",
+  "path": "spheres/diatoms/sinking.html",
+  "blurb": "Glass is heavy, so diatoms sink. Drag holds them to Stokes's speed, which grows as the square of the radius: a 10 µm cell sinks a quarter of a metre a day, an 80 µm cell fifteen. Big diatoms need stirring, chains or oil to stay in the light.",
+  "seal": "0414b3a0d9168464e1468bfffb1900b8eb339a64e3c24ed5cf8c3f78abbc2cd6",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Colour from Pores",
+  "slug": "colour-from-pores",
+  "path": "spheres/diatoms/colour-from-pores.html",
+  "blurb": "A diatom's glass is pierced by rows of pores a few hundred nanometres apart, a diffraction grating. Blue light bends to 64° through pores 0.5 µm apart; red light, longer than the spacing, cannot form a first-order beam at all.",
+  "seal": "27e44585f971da62f9a6351a42e7400ed8e2a507a403adbd6c912380a38627ca",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "Gliding",
+  "slug": "gliding",
+  "path": "spheres/diatoms/gliding.html",
+  "blurb": "Pennate diatoms glide along a slit in their glass, the raphe, by secreting sticky mucilage, at a few micrometres a second, reversing now and then. With random reversals their spreading is diffusion with D = v²/2λ.",
+  "seal": "40ba513af2570c0eed324df87f44f233ac3705c225a1fa916e56e4f8104def93",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Small Cells Feed Better",
+  "slug": "small-cells-feed-better",
+  "path": "spheres/diatoms/small-cells-feed-better.html",
+  "blurb": "Food reaches a cell by diffusion at a rate proportional to its radius, but it must feed a volume that grows as the cube. Per unit volume, supply falls as 1/radius²: a 4 µm cell gets 625 times more food per volume than a 100 µm one.",
+  "seal": "690605c081836483e400f1f26fda0daa4edd87f2ededa7296940a34df0dba4c7",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Light with Depth",
+  "slug": "light-with-depth",
+  "path": "spheres/diatoms/light-with-depth.html",
+  "blurb": "Each photon travels a random distance before the water stops it, so light fades exponentially with depth. With attenuation 0.1 per metre, 1% is left at 46 m: the floor of the sunlit layer where diatoms can just pay their way.",
+  "seal": "8ba0b05507f943f212774a5c86c92057a4a79bfe539ef67352c8d46f920f2847",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "The Critical Depth",
+  "slug": "the-critical-depth",
+  "path": "spheres/diatoms/the-critical-depth.html",
+  "blurb": "Wind stirs diatoms through a mixed layer; they grow only if the layer's average light beats their break-even. Sverdrup's 1953 critical depth: with light 100, break-even 10 and attenuation 0.1 per metre, mixing deeper than 100 m stops the bloom.",
+  "seal": "31819faf907a9aecfbf3e952e3d2b38a2296dfc35e9783416337da5e8bc7e0d4",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Uptake Kinetics",
+  "slug": "uptake-kinetics",
+  "path": "spheres/diatoms/uptake-kinetics.html",
+  "blurb": "Diatoms take up silicate faster in richer water, levelling off at a maximum: V = V_max·S/(K + S). Fit the curve directly and K comes out within 7%; the old straight-line trick of plotting reciprocals misses by about 40%.",
+  "seal": "a682c4d18b17b64c45e8adc88e888a543808ad6ecd7e5e7128a03d9bbb1d0469",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Grazers",
+  "slug": "grazers",
+  "path": "spheres/diatoms/grazers.html",
+  "blurb": "Copepods eat diatoms; diatoms feed copepods. In the Lotka–Volterra model the two rise and crash in turn for ever, held on a closed loop by a hidden conserved quantity.",
+  "seal": "d812912b85bacf3ed74a7b5c015af77cb5dec8050ebe4601b1934656605e6da2",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Life Without Coasting",
+  "slug": "life-without-coasting",
+  "path": "spheres/diatoms/life-without-coasting.html",
+  "blurb": "For a diatom, viscosity beats inertia ten thousand to one. Stop pushing and it coasts a quarter of a nanometre in 25 microseconds. To a diatom, water is syrup; every movement must be driven all the way.",
+  "seal": "30e355cbf9e3fc6759ff2650cf8751a5bbaf9620db5316d7b890cf9e0658032f",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "A Pore Lattice Nobody Draws, and the Ledger",
+  "slug": "a-pore-lattice-nobody-draws",
+  "path": "spheres/diatoms/a-pore-lattice-nobody-draws.html",
+  "blurb": "The fourteenth page answers the other thirteen and everything before them: a smooth layer with a little noise and one preferred spacing breaks up, unaided, into a hexagonal lattice of separate spots, like the pores of diatom glass, while without its up–down asymmetry it makes stripes; a blind colony rejected; and the ledger of every earlier batch.",
+  "seal": "a42439f85c15231c512bc7509ea600baa4aeb8c9fd3caab7e205b89bcfd63b8f",
+  "claim": "LIT"
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Nothing Gets Below Half",
+  "slug": "the-half-floor",
+  "path": "spheres/heisenberg/the-half-floor.html",
+  "blurb": "Measure how spread a wave is in place (Δx) and in momentum (Δp, from how steeply it changes): computed on a grid, a Gaussian gives Δx·Δp = 0.5000 ħ, the floor ħ/2; a wave in a box gives 0.567 ħ, a Lorentzian more; nothing goes below ½ (Heisenberg 1927; Kennard 1927).",
+  "seal": "09cc9fab5284d65f7bda8fb527313c1fe0dc58f0597b0e945d4497eb501c2608",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Why Atoms Do Not Collapse",
+  "slug": "why-atoms-have-a-size",
+  "path": "spheres/heisenberg/why-atoms-have-a-size.html",
+  "blurb": "Squeeze an electron to radius r and its momentum must be at least ħ/r, costing ħ²/(2mr²); the proton pulls with −ke²/r. The cheapest total is at r = 52.92 pm with E = −13.606 eV: the Bohr radius and hydrogen's binding energy, exactly. Uncertainty is why atoms do not collapse.",
+  "seal": "2fa6a176fc85bebf57343fc55f77022b724fe0a88976ac905e8aa756fa783ff2",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Nothing Can Sit Perfectly Still",
+  "slug": "never-still",
+  "path": "spheres/heisenberg/never-still.html",
+  "blurb": "A spring can never sit perfectly still: its lowest energy is ½ħω, not 0; the H₂ molecule's bond (4401 cm⁻¹) keeps 0.2728 eV of shaking at absolute zero, 6% of the bond itself. Zero-point motion is also why helium stays liquid down to 0 K unless squeezed to 25 atmospheres.",
+  "seal": "efa40cb7a8bab82c4cdc2de79ebaee4daca81d79d4547ac9d20e8be4febd8d23",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Electrons Fan Out Like Light",
+  "slug": "electrons-fan-out",
+  "path": "spheres/heisenberg/electrons-fan-out.html",
+  "blurb": "An electron of 50 eV has a wavelength h/p = 0.1734 nm, the spacing of atoms in a crystal, so a beam of them fans out off a nickel crystal (Davisson and Germer, 1927): pinch the beam through a narrow slit and it spreads by about λ/slit width, the uncertainty principle on a screen.",
+  "seal": "c71cf3bebcb4e78fe0f1f53b6f61d9fa3f9f7cc44975a3774e00a2007aeb73c1",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Short Lives, Fuzzy Energies",
+  "slug": "fuzzy-energy",
+  "path": "spheres/heisenberg/fuzzy-energy.html",
+  "blurb": "A state that lasts only τ has an energy blurred by about ħ/τ: hydrogen's 2p level lives 1.596 ns, so its Lyman-α line is 4.12×10⁻⁷ eV wide, 99.7 MHz: short-lived states have fuzzy energies, a measured fact of every spectrum.",
+  "seal": "0182487186f167942d997947cdbce9821c43ff9e52554b8ec8cd1383d11c36ad",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "No Room for Electrons in the Nucleus",
+  "slug": "no-room-in-the-nucleus",
+  "path": "spheres/heisenberg/no-room-in-the-nucleus.html",
+  "blurb": "Pen an electron inside a 5 fm nucleus and its momentum is at least ħ/Δx, an energy of about ħc/Δx = 39.5 MeV, yet electrons leaving nuclei in beta decay carry about 1 MeV: they cannot have been living there; they are made at the moment of decay (Fermi, 1934).",
+  "seal": "c81310edd768b796eb29e9dfafb3a8662bb463d6b25803d28dacc4b4a6dfa110",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: The One-Line Rule That Needs Infinity",
+  "slug": "x-p-minus-p-x",
+  "path": "spheres/heisenberg/x-p-minus-p-x.html",
+  "blurb": "Heisenberg's rule in one line: x p − p x = iħ. Build x and p as 12×12 matrices (the quantum spring's ladder) and the commutator's diagonal reads iħ, iħ, iħ … then −11iħ in the last slot, because the trace of any commutator of finite matrices is 0 while iħ times the identity has trace 12iħ: position and momentum need infinitely many dimensions. The uncertainty principle is this one equation.",
+  "seal": "3e4f379460344fd0615b0c551fb2117f9371c8aeebea9414b49bdd6e4a664ff3",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "The Mass of the Nuclear Force",
+  "slug": "yukawa-pion",
+  "path": "spheres/heisenberg/yukawa-pion.html",
+  "blurb": "A force carried by a particle of mass m can only borrow that energy for about ħ/(mc²), so it reaches about ħ/(mc); the nuclear force reaches 1.41 fm, so its carrier should weigh ħc/r = 140 MeV (Yukawa, 1935); the pion, found in 1947, weighs 139.6 MeV.",
+  "seal": "90b6d9d30b23841b9753425c6e758609821c4495c46ce8e748d08cbf5c774b45",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Why the Weak Force Is Weak",
+  "slug": "weak-range",
+  "path": "spheres/heisenberg/weak-range.html",
+  "blurb": "Run it backwards for the weak force: its carrier, the W, weighs 80.37 GeV, so it reaches only ħc/(Mc²) = 2.46×10⁻³ fm, about a 700th of a proton's width: that is why the weak force is weak at everyday distances.",
+  "seal": "22ffdb37e136b9538e7a55e68327bc4c3d1da3ddaf9e6571c7952a7e371e0b1f",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Empty Space Pushes Two Mirrors Together",
+  "slug": "casimir-push",
+  "path": "spheres/heisenberg/casimir-push.html",
+  "blurb": "Empty space is never still: every mode of the field keeps its ½ħω; two mirrors 1 µm apart shut out some of those modes, and the vacuum outside pushes them together with π²ħc/(240d⁴) = 1.30 mPa (Casimir, 1948; measured by Lamoreaux, 1997); at 10 nm it is about an atmosphere.",
+  "seal": "11c0f73c3f754c369945566f9c1a498155c5f9db673bdcf7c2a7ca08ba1446c6",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Walking Through a Wall",
+  "slug": "through-the-wall",
+  "path": "spheres/heisenberg/through-the-wall.html",
+  "blurb": "An electron with too little energy to climb a 1 eV, 1 nm wall still gets through about e^(−2κd) = 3.55×10⁻⁵ of the time (κ = √(2mV)/ħ): the wave leaks into the wall. This is how scanning tunnelling microscopes see single atoms and how flash memory stores bits (AMBER: the simple exponential, ignoring the prefactor).",
+  "seal": "0781c9e0a68e4a83df3eb358d3c30bb78dfb921d7bfcca2e398d277997c56be5",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "How Still Can a Mirror Be Measured",
+  "slug": "quantum-limit-mirror",
+  "path": "spheres/heisenberg/quantum-limit-mirror.html",
+  "blurb": "Measure where a mirror is and the light you use kicks it: for LIGO's 40 kg mirrors at 100 Hz the balance of the two sets a floor near √(2ħ/(mω²)) = 3.65×10⁻²¹ m per √Hz, about a half-millionth of a proton's width; detectors now beat it with squeezed light, which moves the uncertainty, never removes it (AMBER: conventions for this limit differ by factors of order 1).",
+  "seal": "6293f0116274eb12ce0cca81dd661d8a3047384f3f087216ce0f97f8b16430fb",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Why a Baseball Has No Blur",
+  "slug": "why-baseballs-look-classical",
+  "path": "spheres/heisenberg/why-baseballs-look-classical.html",
+  "blurb": "Pin a 145 g baseball to within a micrometre and its speed is blurred by at least ħ/(2mΔx) = 3.64×10⁻²⁸ m/s: it would take far longer than the age of the universe to drift one atom's width; the rule holds for everything, but only bites when things are tiny.",
+  "seal": "e28059c7a7958642e9288fad9e9b0890efa17d8b196f5ac10cc6fd83f7a10b9c",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-heisenberg",
+  "path": "spheres/heisenberg/critic-of-heisenberg.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 11 LIT, 2 AMBER, 0 DEAD. Strongest: the centre (no finite matrices: a trace argument) and page 2 (the Bohr atom out of uncertainty alone). Weakest: tunnelling and the mirror limit, approximations both. Of five claims it accepts 2 and rejects 3. Then a blind colony, and the ledger.",
+  "seal": "aaced95b54f1431aadf62c7099a3cb2d5bdcb5ecb08adaf468c110b663c4d600",
+  "claim": "LIT"
+ }
+]

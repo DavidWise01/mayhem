@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The Ferrywoman's Lantern · pointillism</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{margin:0;background:#1a1410;color:#f4e6cc;font-family:Georgia,serif;display:flex;flex-direction:column;align-items:center}
+h1{font-weight:normal;letter-spacing:.08em;margin:22px 0 4px;font-size:28px}
+.sub{font:12px "Courier New",monospace;color:#c8a878;letter-spacing:.2em}
+canvas{margin:16px 0;max-width:96vw;border:10px solid #3a2a18;box-shadow:0 0 40px rgba(0,0,0,.6)}
+.story{max-width:760px;padding:0 20px 30px;font-size:18px;line-height:1.6}
+.story p:first-letter{font-size:1.3em}
+.orn{font:11px "Courier New",monospace;color:#8a7458;margin-bottom:24px}
+</style></head><body>
+<h1>The Ferrywoman's Lantern</h1><div class="sub">STYLE · POINTILLISM · painted from loose dots, new each time the page opens</div>
+<canvas id="c" width="960" height="600"></canvas>
+<div class="story">
+<p>Every evening, when the lake goes violet, Marit rows the last crossing. Nobody needs the ferry by then. The village on the far shore has a bridge now, three miles round, and the young people take it on bicycles. But Marit's grandmother rowed the last crossing, and her grandmother before her, and the lantern on the bow was lit every night for ninety-one years without a gap. Marit does not intend to be the gap.</p>
+<p>So she rows out empty. Halfway across, where the water is deepest, she ships her oars and lets the boat turn on its own. The heron that lives in the reeds by the old jetty follows her most nights, standing on one leg in the shallows, pretending not to watch. She has never named it; naming it would make it hers, and it is nobody's.</p>
+<p>Tonight the sky came down orange behind the hills and laid itself on the water in a long road of light, and the lantern laid a smaller road of its own, and for a minute the two roads crossed under the boat. Marit sat very still. She thought that if anyone asked her what the ferry was for now, she would say: for that. For the minute the roads cross. Then she picked up the oars and rowed home, and the heron, satisfied, went back to fishing.</p>
+</div>
+<div class="orn">ornament: the whole page is ornament; the dots are placed chaotically at runtime, so no two openings paint the same picture</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d'),W=c.width,H=c.height,R=Math.random;
+const sky=y=>{const t=y/(H*.55);return [255-70*t*t,175-60*t,90+60*t];};
+const mix=(a,b,k)=>a.map((v,i)=>v+(b[i]-v)*k);
+function colorAt(x,y){
+  const hz=H*.55;
+  if(y<hz){ let col=sky(y); const sx=W*.62,sy=hz-18,d=Math.hypot(x-sx,(y-sy)*1.3); if(d<46) col=[255,225,150]; else if(d<140) col=mix([255,200,120],col,(d-46)/94);
+    const hill=hz-60-40*Math.sin(x/140)-25*Math.sin(x/53+1); if(y>hill) col=mix([70,50,90],[110,70,100],(y-hill)/(hz-hill)); return col; }
+  let col=mix([150,90,140],[40,40,90],(y-hz)/(H-hz)); const road=Math.abs(x-W*.62)<(10+(y-hz)*.5)*(0.6+0.4*Math.sin(y*.3+x*.02)); if(road) col=mix([255,190,110],col,(y-hz)/(H-hz)*.7);
+  const lx=W*.36, lr=Math.abs(x-lx)<(4+(y-hz)*.18)*(0.5+0.5*Math.sin(y*.5)); if(lr&&y>H*.7) col=mix([255,230,140],col,.3);
+  return col; }
+const dots=[]; for(let i=0;i<26000;i++){ const x=R()*W,y=R()*H; const col=colorAt(x,y).map(v=>Math.max(0,Math.min(255,v+(R()-.5)*60))); dots.push([x,y,col,1.6+R()*2.2]); }
+// boat, lantern, heron as denser dot clusters
+const shape=(n,f)=>{ for(let i=0;i<n;i++){ const p=f(); if(p) dots.push(p); } };
+shape(2200,()=>{ const x=W*.28+R()*W*.17, y=H*.66+R()*24; const t=(x-W*.28)/(W*.17); if(y>H*.66+Math.sin(t*3.14)*4+6+18*Math.abs(t-.5)) return null; return [x,y,[70+R()*40,40+R()*20,30+R()*20],1.8+R()*1.6]; });
+shape(500,()=>{ const a=R()*6.283,r=Math.sqrt(R())*14; return [W*.36+r*Math.cos(a),H*.62+r*Math.sin(a),[255,220+R()*35,120+R()*60],1.6+R()*1.8]; });
+shape(300,()=>{ return [W*.315+R()*6,H*.58+R()*26,[245,230,210],1.5+R()]; });
+shape(900,()=>{ const a=R()*6.283,r=Math.sqrt(R()); return [W*.8+r*26*Math.cos(a),H*.6+r*14*Math.sin(a),[150+R()*40,160+R()*40,185+R()*40],1.6+R()*1.4]; });
+shape(500,()=>{ const t=R(); return [W*.8+18+Math.sin(t*3)*8+R()*4,H*.6-8-t*46,[160+R()*30,170+R()*30,190+R()*30],1.4+R()]; });
+shape(120,()=>[W*.8+22+R()*14,H*.6-58+R()*7,[170,175,195],1.5+R()]);
+shape(60,()=>[W*.8+36+R()*14,H*.6-55+R()*3,[230,180,60],1.3+R()*.6]);
+shape(300,()=>{ const t=R(); return [W*.8-4+(t<.5?-6:6)+R()*3,H*.6+12+t*60,[120,120,140],1.2+R()*.6]; });
+dots.sort(()=>R()-.5);
+let k=0;(function paint(){ for(let i=0;i<900&&k<dots.length;i++,k++){ const [x,y,col,r]=dots[k]; g.fillStyle='rgb('+col.map(v=>v|0).join(',')+')'; g.beginPath(); g.arc(x,y,r,0,6.283); g.fill(); } if(k<dots.length) requestAnimationFrame(paint); })();
+</script></body></html>

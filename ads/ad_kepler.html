@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>He was off by eight minutes. So he started again.</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 30% 20%,#3a6fd8 0,#1d3f9a 45%,#16307a 100%);font-family:"IM Fell English","Cormorant Garamond",Georgia,serif}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(circle,#f3e7c8 1.2px,transparent 1.6px),radial-gradient(circle,#e8c25a 2px,transparent 2.6px);background-size:47px 53px,131px 113px;background-position:0 0,23px 41px;opacity:.75}
+.ad{position:relative;width:min(760px,94vw);background:linear-gradient(180deg,#f6ecd2,#efe0bb);padding:40px 46px 30px;border:2px solid #8a6a2a;box-shadow:0 0 0 8px #e8c25a,0 0 0 10px #8a6a2a,0 24px 60px rgba(10,20,60,.6)}
+.over{font:italic 600 14px Georgia,serif;letter-spacing:.3em;text-transform:uppercase;color:#d8432b;text-align:center}
+h1{margin:.2em 0 .3em;text-align:center;font:400 clamp(34px,6vw,58px)/1.05 "IM Fell English",Georgia,serif;color:#1d3f9a}
+h1 em{color:#d8432b}
+canvas{display:block;width:100%;aspect-ratio:16/9;background:#1d3f9a;border:2px solid #8a6a2a;box-shadow:0 0 0 5px #e8c25a,0 0 0 7px #8a6a2a}
+.cap{font:italic 14px Georgia,serif;color:#5a4a2a;margin:10px 0 18px;text-align:center}
+.cols{columns:2;column-gap:28px;font-size:17px;line-height:1.5;color:#1a1a3a}
+.cols p{margin:0 0 .8em}.cols p:first-child::first-letter{float:left;font:400 62px/.85 "IM Fell English",Georgia,serif;color:#d8432b;margin:4px 6px 0 0}
+.five{margin:18px 0;padding:12px 16px;background:#fbf5e4;border:2px solid #8a6a2a;outline:4px double #e8c25a;outline-offset:3px;font-size:16.5px;line-height:1.5}
+.five b{color:#d8432b}
+.sig{display:flex;justify-content:space-between;align-items:flex-end;margin-top:16px;border-top:2px solid #1a1a3a;padding-top:10px}
+.sig .brand{font:400 28px "IM Fell English",Georgia,serif;letter-spacing:.06em}.sig .brand span{color:#d8432b}
+.sig small{font:italic 12px Georgia,serif;color:#5a4a2a;letter-spacing:.1em;text-transform:uppercase;text-align:right}
+.orn{font:10px Arial,sans-serif;color:#777;margin-top:8px}
+</style></head><body>
+<div class="ad">
+ <div class="over">Prague · Linz · the heavens · 1609</div>
+ <h1>He was off by eight minutes.<br><em>So he started again.</em></h1>
+ <canvas id="c" width="1280" height="720" aria-label="six planets running at their true relative speeds on a star chart, Jupiter and Saturn's meetings joined into a slowly turning triangle"></canvas>
+ <div class="cap">Six planets at their real relative speeds. Each time Jupiter laps Saturn, a star marks the spot, and the meetings trace Kepler's turning triangle.</div>
+ <div class="cols">
+  <p>Johannes Kepler had the finest observations in the world, Tycho Brahe's, and a theory of perfect circles that fitted them to within eight minutes of arc. A lesser astronomer would have called it close enough.</p>
+  <p>Kepler threw it out. Years later he had ellipses, equal areas, and a law linking every planet's year to its distance. Astronomy has run on them ever since.</p>
+  <p>We set his work on fourteen engraved star charts and ran every claim. Year squared equals distance cubed, from Mercury to Saturn, to eight parts in ten thousand. His best-loved idea, the nested solids, we measured too, and showed honestly where it fails.</p>
+  <p>And the fourteenth chart? It re-runs every page we have ever built and plants every mistake we know of. Four hundred four claims re-proved. Three hundred thirty-six faults caught. Zero left standing.</p>
+ </div>
+ <div class="five"><b>Like you're five:</b> Kepler found that planets go round in ovals, not circles, because he trusted careful measurements more than his favourite ideas. Our pages show his discoveries working, and the last page checks every page we ever made.</div>
+ <div class="sig"><div class="brand">MAYHEM <span>· KEPLER</span></div><small>Fourteen plates<br>Data over doctrine</small></div>
+ <div class="orn">Ornament: the chart, the colours and the copy are decoration. The numbers in the copy are the pages' own checked results; the eight arc-minutes are Kepler's own, from Astronomia Nova.</div>
+</div>
+<script>
+(()=>{ const cv=document.getElementById('c'), g=cv.getContext('2d'), W=cv.width, H=cv.height, PL=[['Mercury',.387,.2408],['Venus',.723,.6152],['Earth',1,1],['Mars',1.524,1.881],['Jupiter',5.203,11.862],['Saturn',9.537,29.457]];
+  const off=document.createElement('canvas'); off.width=W; off.height=H; const o=off.getContext('2d'); const gr=o.createRadialGradient(W/2,H/2,20,W/2,H/2,W*.7); gr.addColorStop(0,'#2f5cc4'); gr.addColorStop(1,'#122a6e'); o.fillStyle=gr; o.fillRect(0,0,W,H);
+  o.strokeStyle='rgba(240,204,98,.3)'; for(let r=60;r<W;r+=70){ o.beginPath(); o.arc(W/2,H/2,r,0,7); o.stroke(); } for(let a=0;a<24;a++){ o.beginPath(); o.moveTo(W/2,H/2); o.lineTo(W/2+W*Math.cos(a*Math.PI/12),H/2+W*Math.sin(a*Math.PI/12)); o.stroke(); }
+  for(let i=0;i<260;i++){ const x=Math.random()*W, y=Math.random()*H, m=Math.random()**3*6; o.fillStyle=m>2?'#f0cc62':'#f5ead0'; o.beginPath(); o.arc(x,y,.8+m*.6,0,7); o.fill(); }
+  const conj=[]; let prev=null; const t0=performance.now();
+  function frame(now){ const t=Math.max(0,(now-t0)/1000), yr=t*2.2, cx=W/2, cy=H/2; g.drawImage(off,0,0);
+    const R=a=>40+Math.log(1+a)*135; g.fillStyle='#f0cc62'; g.beginPath(); g.arc(cx,cy,16,0,7); g.fill();
+    PL.forEach(([n,a,T],i)=>{ const r=R(a), th=2*Math.PI*yr/T; g.strokeStyle='rgba(245,234,208,.35)'; g.lineWidth=1.5; g.beginPath(); g.arc(cx,cy,r,0,7); g.stroke(); const x=cx+r*Math.cos(th), y=cy+r*Math.sin(th); g.fillStyle=['#e2502f','#f0cc62','#4a7de0','#e2502f','#f0cc62','#f5ead0'][i]; g.beginPath(); g.arc(x,y,6+i,0,7); g.fill(); g.strokeStyle='#14163a'; g.stroke(); g.fillStyle='#f5ead0'; g.font='italic 20px Georgia,serif'; g.fillText(n,x+12,y-10); });
+    const aj=2*Math.PI*yr/11.862, as=2*Math.PI*yr/29.457, d=((aj-as)%(2*Math.PI)+2*Math.PI)%(2*Math.PI); if(prev!==null&&d<prev){ conj.push(as); if(conj.length>30) conj.length=0; } prev=d;
+    const rs=R(9.537); g.strokeStyle='#e2502f'; g.lineWidth=2.5; g.beginPath(); conj.forEach((a,k)=>{ const x=cx+rs*Math.cos(a), y=cy+rs*Math.sin(a); k?g.lineTo(x,y):g.moveTo(x,y); }); g.stroke(); conj.forEach(a=>{ const x=cx+rs*Math.cos(a), y=cy+rs*Math.sin(a); g.fillStyle='#f0cc62'; g.beginPath(); g.arc(x,y,12,0,7); g.fill(); g.strokeStyle='#e2502f'; g.lineWidth=4; g.stroke(); });
+    g.fillStyle='#f5ead0'; g.font='italic 26px Georgia,serif'; g.fillText(Math.floor(yr)+' years',30,H-30);
+    requestAnimationFrame(frame); }
+  requestAnimationFrame(frame); })();
+</script>
+</body></html>

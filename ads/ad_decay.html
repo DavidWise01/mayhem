@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>RADIOACTIVITY · fourteen steps to lead</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{margin:0;background:radial-gradient(ellipse at 50% 30%,#7ac81a 0,#1e3a06 45%,#060a02 100%);color:#fff3d6;font-family:Georgia,"Times New Roman",serif;min-height:100vh;display:flex;justify-content:center}
+.ad{max-width:820px;margin:34px 18px;padding:34px 40px;border:6px double #ffb03a;background:rgba(10,20,4,.6);box-shadow:0 0 60px rgba(184,255,58,.3)}
+.kick{font:700 13px "Courier New",monospace;letter-spacing:.35em;color:#ffb03a;text-align:center}
+h1{font-size:54px;line-height:1.02;text-align:center;margin:10px 0 6px;color:#fff;text-shadow:0 0 18px #b8ff3a}
+h1 em{color:#ffd06a;font-style:italic}
+canvas{display:block;margin:18px auto;width:100%;max-width:640px;height:300px;border-radius:4px;background:radial-gradient(circle at 50% 50%,#2a4a0c,#060a02)}
+.cap{font:12px "Courier New",monospace;color:#d8f8a8;text-align:center;margin-top:-8px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:20px;font-size:17px;line-height:1.5}
+.eli5{margin:22px 0 6px;padding:16px 20px;background:#fff3d6;color:#1a2a06;border:3px solid #ffb03a;font-size:18px;line-height:1.5}
+.eli5 b{color:#c8501a}
+.stamp{display:inline-block;font:700 12px "Courier New",monospace;padding:1px 6px;margin:0 2px;border:2px solid}
+.lit{color:#7aff9a;border-color:#7aff9a}.amb{color:#ffb03a;border-color:#ffb03a}
+.foot{margin-top:22px;text-align:center;font:700 15px "Courier New",monospace;letter-spacing:.15em;color:#ffd06a}
+.orn{font:11px "Courier New",monospace;color:#c8e8a8;text-align:center;margin-top:10px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}h1{font-size:38px}}
+</style></head><body><div class="ad">
+<div class="kick">CELLULAR WARFARE XX · MAYHEM · {{ 6 × 1 × 6 }} + 1</div>
+<h1>Fourteen steps.<br>Eight alphas, six betas.<br><em>Uranium always ends as lead.</em></h1>
+<canvas id="c" width="1280" height="600"></canvas>
+<div class="cap">the uranium-238 chain walking down to lead · gold alphas, green betas · drawn live, nothing baked</div>
+<div class="eli5"><b>Like you're five:</b> Some atoms are wobbly and fall apart all by themselves. Uranium doesn't fall apart just once: it tumbles down fourteen steps, turning into a new element each time, until it lands on lead and stops forever. You can even work out the steps by counting: eight times it throws out a chunk of four, six times a neutron turns into a proton. And you're a tiny bit radioactive too: about four thousand atoms in your body pop every second, all your life, and that's perfectly natural.</div>
+<div class="cols">
+<div>Gentlemen, consider a clock that <i>cannot be bribed</i>.<br><br>Not by heat, not by pressure, not by age. Every nucleus of radium faces the same odds each second it has ever lived; one gram of it decays <b>3.658×10¹⁰</b> times a second, and that gram became the curie. In a crystal <b>4.4 billion</b> years old, <b>0.979</b> lead atoms wait beside every uranium.</div>
+<div><span class="stamp lit">12 LIT</span><span class="stamp amb">1 AMBER</span><span class="stamp lit">0 DEAD</span><br><br>And the trick that makes it work: the alpha is stuck behind a wall <b>27.9 MeV</b> high with only <b>4.270</b>. It tunnels. One formula predicts half-lives <b>24.2</b> powers of ten apart. Measured: <b>23.7</b>.<br><br>Three gates held: <b>numbers from code</b>, <b>no name used twice</b>, <b>no fake faults</b>.</div>
+</div>
+<div class="foot">1062 CLAIMS RE-PROVED · 1043 FAULTS CAUGHT · 0 UNRESOLVED</div>
+<div class="orn">ornament: this page is an advertisement; the proofs live on the fourteen pages in spheres/decay</div>
+</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d'),W=c.width,H=c.height;
+const CH=[[238,92],[234,90],[234,91],[234,92],[230,90],[226,88],[222,86],[218,84],[214,82],[214,83],[214,84],[210,82],[210,83],[210,84],[206,82]];
+const NM=['U-238','Th-234','Pa-234','U-234','Th-230','Ra-226','Rn-222','Po-218','Pb-214','Bi-214','Po-214','Pb-210','Bi-210','Po-210','Pb-206'];
+const X=(a,z)=>140+(a-z-122)/26*(W-280),Y=z=>H-70-(z-81)/12*(H-150);
+const st=[];for(let i=0;i<200;i++)st.push([Math.random()*W,Math.random()*H,Math.random()]);
+let f=0;(function d(){f++;g.clearRect(0,0,W,H);for(const s of st){g.fillStyle='rgba(230,255,200,'+(.2+.5*Math.abs(Math.sin(f*.01+s[2]*9)))+')';g.fillRect(s[0],s[1],2,2);}
+const k=Math.min(14,Math.floor((f/45)%18));
+for(let i=0;i<14;i++){const[a1,z1]=CH[i],[a2,z2]=CH[i+1],al=a1!==a2;g.strokeStyle=i<k?(al?'#ffd06a':'#b8ff3a'):'rgba(255,255,255,.12)';g.lineWidth=i<k?5:2;g.shadowColor=g.strokeStyle;g.shadowBlur=i<k?12:0;g.beginPath();g.moveTo(X(a1,z1),Y(z1));g.lineTo(X(a2,z2),Y(z2));g.stroke();}
+g.shadowBlur=0;CH.forEach(([a,z],i)=>{g.fillStyle=i===k?'#ffffff':(i===14?'#9aa8b8':'#b8ff3a');g.beginPath();g.arc(X(a,z),Y(z),i===k?13:6,0,7);g.fill();});
+const[a,z]=CH[k];g.font='bold 30px "Courier New",monospace';g.fillStyle='#fff';g.fillText(NM[k],X(a,z)+18,Y(z)-14);
+g.font='bold 24px "Courier New",monospace';g.fillStyle='#ffd06a';g.fillText('alphas '+CH.slice(0,k+1).reduce((n,c,i)=>n+(i&&CH[i-1][0]!==c[0]?1:0),0)+' / 8',60,60);g.fillStyle='#b8ff3a';g.fillText('betas '+CH.slice(0,k+1).reduce((n,c,i)=>n+(i&&CH[i-1][0]===c[0]?1:0),0)+' / 6',60,96);
+requestAnimationFrame(d);})();
+</script></body></html>

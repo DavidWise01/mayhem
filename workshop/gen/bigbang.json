@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "A Billion Photons for Every Atom",
+  "slug": "photons-per-baryon",
+  "path": "spheres/bigbang/photons-per-baryon.html",
+  "blurb": "The leftover glow of the Big Bang at 2.7255 K holds n_γ = (2ζ(3)/π²)(kT/ħc)³ = 410.7 photons in every cm³ of space; the atoms, Ω_b h² = 0.02237 of the critical density, are 0.251 protons per m³; so there are 1.63e+9 photons for every nucleon, η = 6.117e-10, the one number that sets the whole recipe.",
+  "seal": "ed96ad99d59a0d71ed0741b03abe6e18401f7904e2fc5ca82f92f9ac5e15d656",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "A Clock Made of Heat",
+  "slug": "time-temperature-clock",
+  "path": "spheres/bigbang/time-temperature-clock.html",
+  "blurb": "In a universe filled with radiation the expansion ties time to temperature: t = 2.42 s / √g* × (1 MeV / kT)²; after electrons and positrons annihilate, g* = 3.36, so t = 1.320 s at 1 MeV, and 132 s at 0.1 MeV: the first three minutes cover everything from 1 MeV to the end of fusion.",
+  "seal": "7da8760fd5fecb70d10fc2edf10a6099a89e1c27e1fc8f76858108a12b7e94bb",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "One Neutron for Five Protons",
+  "slug": "neutron-freeze-out",
+  "path": "spheres/bigbang/neutron-freeze-out.html",
+  "blurb": "While weak reactions are fast, neutrons and protons swap back and forth and their ratio follows the 1.2933 MeV mass difference, n/p = e^(−Q/kT); when the universe cools to about kT = 0.8 MeV those reactions fall behind the expansion and the ratio freezes at 0.1986, about 1 neutron for every 5.04 protons.",
+  "seal": "4bbe07b8eb14ad60a56ec9ebe6b2ab73e631ba2f907b2ad426a920389cfb61df",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "The Stepping Stone That Kept Breaking",
+  "slug": "deuterium-bottleneck",
+  "path": "spheres/bigbang/deuterium-bottleneck.html",
+  "blurb": "The first step, n + p → deuterium, is bound by only 2.2246 MeV, and with 1.63e+9 photons per nucleon there are always enough energetic ones in the tail to split it; deuterium only survives (Saha balance reaching 1) at kT = 0.06604 MeV, 0.77 billion K, at t = 303 s: the bottleneck.",
+  "seal": "24925d877baad4ef4cfbfe3ad1870996ab3ef475f64674fdbe68045f8f9e9d4b",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "The Neutrons That Couldn’t Wait",
+  "slug": "neutrons-decay-waiting",
+  "path": "spheres/bigbang/neutrons-decay-waiting.html",
+  "blurb": "A free neutron lives 878.4 s on average, and nobody can use them until deuterium survives; waiting 303 s, only 70.85% are left, so the neutron share of all nucleons falls from 0.1657 to 0.1174; with a lifetime of 87.84 s instead, only 3.2% would have been left: a universe of almost pure hydrogen.",
+  "seal": "9120ff8fb6410b7f94d1bd0e2b76591b58dddc629187e060925c44db6826a146",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Why the Big Bang Stopped at Helium",
+  "slug": "why-it-stops-at-helium",
+  "path": "spheres/bigbang/why-it-stops-at-helium.html",
+  "blurb": "Once deuterium survives, it races on to helium-4, bound by 28.30 MeV, 7.07 per nucleon, a deep pit that swallows almost every neutron; to go further a nucleus must cross the gap at masses 5 and 8, where nothing is stable (shelf XXIII page 5), and the universe is too thin and cooling too fast: the Big Bang stops at helium, with traces of deuterium, helium-3 and lithium-7.",
+  "seal": "862d93789b8cb24a8e7edb77c783fc0ea68a8bc3b1a1827f6002d5a3e4c7a31e",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: A Quarter Born Helium",
+  "slug": "primordial-helium",
+  "path": "spheres/bigbang/primordial-helium.html",
+  "blurb": "Every surviving neutron ends in helium-4 with one proton for each neutron, so helium takes twice the neutron share by mass: Y = 2X_n = 2 × 0.1174 = 0.2347 (n/p frozen at 0.1986, X_n 0.1657, then a 303 s wait); measured in the oldest, least-processed gas, Y = 0.245, 4.2% more, the rest coming from neutrons that keep converting after a freeze-out that is not quite sudden: a quarter of all ordinary matter was made helium in the first few minutes.",
+  "seal": "46ab4a0779bc297e0e8c1265b7c1d8664e1bd5626fc3c2899d605c2f003e4ec7",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "When the Fog Cleared",
+  "slug": "recombination-saha",
+  "path": "spheres/bigbang/recombination-saha.html",
+  "blurb": "For 380000 years the glow kept atoms from forming; the Saha balance for hydrogen (13.6057 eV, with η photons per atom) reaches half-ionised at 3762 K, redshift 1379; full decoupling, slowed by trapped Lyman-α light, finishes nearer 3000 K, z ≈ 1100, and the universe turned transparent: the light we see as the microwave background.",
+  "seal": "17a2d7ad3d64c74ed9e81ad31a9049d5bbaf6eb906ee50b55e151f78a431ada2",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "The Hiss in the Horn",
+  "slug": "cmb-peak-today",
+  "path": "spheres/bigbang/cmb-peak-today.html",
+  "blurb": "That light has been stretched about a thousandfold since; at 2.7255 K a black body peaks at λ = b/T = 1.0632 mm, microwaves (its peak by frequency is about 160 GHz): Penzias and Wilson found it in 1965 as hiss in a radio horn, the same in every direction.",
+  "seal": "6229c106ecfad6197a49c97753172a4fa2d5069d2fc391760de577acfdfeaa81",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "The Sea Nobody Has Touched",
+  "slug": "cosmic-neutrino-sea",
+  "path": "spheres/bigbang/cosmic-neutrino-sea.html",
+  "blurb": "Neutrinos stopped interacting just before electrons and positrons annihilated, so they missed that heat: their temperature is (4/11)^⅓ of the photons', 1.9454 K, and with 3 families they fill space with 336.0 per cm³, nearly as many as the photons; they have never been detected directly.",
+  "seal": "b4e1b9870c74fb43ae565f4b9757f158d9ac96e2940a44d30c6ccbd182805afd",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Most Matter Is Not Atoms",
+  "slug": "baryon-share-of-matter",
+  "path": "spheres/bigbang/baryon-share-of-matter.html",
+  "blurb": "Η from helium and deuterium (and the CMB's own ripples) fixes ordinary matter at Ω_b h² = 0.02237, while galaxies and the CMB weigh all matter at Ω_m h² = 0.1430: atoms are only 15.6% of the matter; the other 84.4% is dark matter, which the Big Bang's fusion never touched.",
+  "seal": "68c9788f1ad171cf5be0dde9c1aabeb325060f7f4034387dd23465e7ab9b0452",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "The Helium That Counted Neutrinos",
+  "slug": "counting-neutrino-families",
+  "path": "spheres/bigbang/counting-neutrino-families.html",
+  "blurb": "Each extra kind of light neutrino would add energy, speed the expansion, freeze the neutrons out earlier and hotter, and leave more helium: a fourth family raises Y by 0.0132, far more than measurement allows; the helium says 3 families, as the Z boson's width at LEP later measured directly (2.984).",
+  "seal": "fb42e5eb4b8fe239b35ceed76e033c89e0b9323453823bad4475be4303f3e0fc",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Number That Doesn’t Fit",
+  "slug": "lithium-problem",
+  "path": "spheres/bigbang/lithium-problem.html",
+  "blurb": "The same recipe that gets helium and deuterium right predicts lithium-7 at Li/H ≈ 5.0×10⁻¹⁰, but the oldest stars show 1.6×10⁻¹⁰, 3.125 times less: the lithium problem, unsolved (AMBER: stars may have destroyed some, or nuclear rates or new physics may be off; this page does not compute lithium, it states the two measured values).",
+  "seal": "6e173d04c698c27fa3331329901291af5b23238bded8d62fb797dc2b8f2f2b3f",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-the-first-minutes",
+  "path": "spheres/bigbang/critic-of-the-first-minutes.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 12 LIT, 1 AMBER, 0 DEAD; strongest: the helium fraction; weakest: lithium, a measured disagreement nobody has explained; of five claims it accepts 2 and rejects 3: \"the Big Bang made your carbon\" (it stopped at the mass-5 and mass-8 gap; carbon is from stars), \"fusion started as soon as it was hot enough\" (deuterium could not survive until 303 s), and \"most matter is atoms\" (only 15.6%); then a blind colony is rejected, and the ledger of every shelf runs below.",
+  "seal": "1ff902412f5129311903d305f9894ada70a082d91ef5fe9b016893e226b07113",
+  "claim": "LIT"
+ }
+]

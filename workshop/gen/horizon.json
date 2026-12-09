@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "How Small to Squeeze the Sun",
+  "slug": "the-radius",
+  "path": "spheres/horizon/the-radius.html",
+  "blurb": "Squeeze a mass M inside r_s = 2GM/c² and not even light gets out (Schwarzschild, 1916): the Sun would have to fit in a ball 2.95 km in radius, the Earth in one of 8.87 mm, a marble.",
+  "seal": "2170c3b9adbfd5a763c6d31810dfe332ef1f355bfdcd3006dd1d3d11a5f223c4",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Dark Stars: Escape Speed Becomes Light Speed",
+  "slug": "dark-stars",
+  "path": "spheres/horizon/dark-stars.html",
+  "blurb": "The escape speed √(2GM/r) at r = r_s is exactly 1 c. Michell (1783) found the same radius with Newton's gravity, calling them 'dark stars'; Einstein's answer agrees on the size, though for a different reason (space itself flows inward at c).",
+  "seal": "51d3857939d861d9d2302def03877422e5e396bb9abe917859286ac90ee736ae",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Where the Quantum Smear Meets the Horizon",
+  "slug": "crossing-mass",
+  "path": "spheres/horizon/crossing-mass.html",
+  "blurb": "A body's quantum size ħ/(Mc) shrinks as M grows; its horizon 2GM/c² grows with M. They are equal at M = √(ħc/2G) = 0.7071 m_P = 1.539×10⁻⁸ kg. Below it the quantum smear is bigger than any horizon; above it the horizon swallows the smear. The Planck mass sits at the crossing, within √2.",
+  "seal": "eb786f80d9e0b1fdc266d2c636102397c48c21c5b57ac9f0f018b3e746bdc476",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "The Biggest Black Holes Are Thinner Than Water",
+  "slug": "thinner-than-water",
+  "path": "spheres/horizon/thinner-than-water.html",
+  "blurb": "Mass over the volume inside the horizon falls as 1/M²: a solar-mass hole averages 1.84×10¹⁹ kg/m³ (beyond a nucleus), the Milky Way's central hole (4.3 million suns) 9.96×10⁵ kg/m³, and a hole of 136 million suns averages the density of water.",
+  "seal": "73e8b94a8ca203b1951db6dc1d4189fee97d1cb3792f137c8c5d6127d1092e95",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "How Long a Black Hole Lives",
+  "slug": "evaporation-time",
+  "path": "spheres/horizon/evaporation-time.html",
+  "blurb": "Evaporating by its Hawking glow alone (photons only), a hole lives t = 5120πG²M³/(ħc⁴): a solar mass 10^67.3 years, a Planck mass 8.67×10⁻⁴⁰ s (5120π Planck times), and a hole of 1.73×10¹¹ kg made in the Big Bang would be finishing now (AMBER: more particle kinds shorten these).",
+  "seal": "d5dd994e8f89300f48f17f63b0b1f1f9d1a6d6844ece353c3b88d9489a77fe33",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Entropy Is Area",
+  "slug": "area-is-entropy",
+  "path": "spheres/horizon/area-is-entropy.html",
+  "blurb": "A black hole's entropy is its horizon area counted in Planck areas, divided by 4 (Bekenstein 1972, Hawking 1975): S/k = A/(4 l_P²) = 10^77.02 for a solar mass, more than all the stars' entropy in the galaxy; for a Planck mass exactly 4π: almost nothing.",
+  "seal": "f588791edca17f541386afae22538e373797f82604fb1ee8d0fa29eea5263ade",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: A Black Hole Made of Pure Numbers",
+  "slug": "planck-mass-hole",
+  "path": "spheres/horizon/planck-mass-hole.html",
+  "blurb": "A black hole of one Planck mass, measured in Planck units, is nothing but pure numbers: radius 2, quantum size 1, temperature 1/(8π) = 0.03979, lifetime 5120π = 16,085 Planck times (8.67×10⁻⁴⁰ s), entropy 4π, power 1/(15360π) of c⁵/G. No measured quantity is left, only geometry.",
+  "seal": "fc8b3f6ababa676421f3984b2ba1a6775dbad1f004386823d69e215a2bbcc7b0",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Eighteen Bits on the Smallest Horizon",
+  "slug": "bits-on-the-horizon",
+  "path": "spheres/horizon/bits-on-the-horizon.html",
+  "blurb": "Entropy over ln 2 counts bits: a Planck-mass hole stores 18.13 bits, a few letters; a solar-mass hole 10^77.18 bits, the most information any region of that size can hold (the holographic bound), growing with area, not volume.",
+  "seal": "93e897ffd00936e0c6b62f1b1c776fd2840a763bc3bd1bd820a3222183dc7221",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Every Black Hole Glows at 16 Times Its Own Size",
+  "slug": "glow-sixteen-times",
+  "path": "spheres/horizon/glow-sixteen-times.html",
+  "blurb": "The peak wavelength of a black hole's glow, b/T_H, divided by its radius r_s is 4πbk/(ħc) = 15.90 for every mass (checked at a Planck mass, a mountain and the Sun): a black hole always glows at a wavelength about 16 times its own size, so it can never be seen sharply by its own light.",
+  "seal": "6af4fdc9336708ce9c16f448dfda2082eecd9f2aced651ae44cf31db840a188b",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "The Power of a Black Hole’s Glow",
+  "slug": "hawking-power",
+  "path": "spheres/horizon/hawking-power.html",
+  "blurb": "Hawking power P = ħc⁶/(15360πG²M²): a solar-mass hole radiates 9.00×10⁻²⁹ W (a single bacterium gives off more), a Planck-mass hole 7.52×10⁴⁷ W, exactly c⁵/G ÷ 15360π, the Planck power cut by pure geometry.",
+  "seal": "589744b73a9c732d6909bc3fb883c16ba030fc283a49700e51f506c0f427de68",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Look Too Closely and You Make a Black Hole",
+  "slug": "look-closer",
+  "path": "spheres/horizon/look-closer.html",
+  "blurb": "To see something of size Δx you need a probe of energy ħc/Δx; that energy has its own horizon 2GE/c⁴; the two meet at Δx = √2 l_P = 1.414 l_P. Probe any finer and your probe becomes a black hole that hides what you were looking at (AMBER: a heuristic; it says where measurement fails, not that space is grainy).",
+  "seal": "1580b50934e55bdf38df566dbc63f9b831b59192164ea36175f0453890c05b5e",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "The Black Hole That Ends Today",
+  "slug": "dying-today",
+  "path": "spheres/horizon/dying-today.html",
+  "blurb": "A hole born at the Big Bang with 1.73×10¹¹ kg (a mountain) would be finishing now: its horizon 0.26 fm in radius (a third of a proton), glowing at 7.09×10¹¹ K (61 MeV gamma rays). None has been seen, which already limits how many such holes the early universe made (AMBER).",
+  "seal": "d9247b1a1f95766bd5eda5f835cef6057d93d564f488e69d6bade372032487b3",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Horizon, Photographed",
+  "slug": "the-shadow",
+  "path": "spheres/horizon/the-shadow.html",
+  "blurb": "Light skimming a black hole is bent into a dark shadow √27/2 = 2.598 times its radius: for the Milky Way's central hole (4.30 million suns, 8.28 kpc away) that is 53.3 micro-arcseconds across, and the ring the Event Horizon Telescope imaged in 2022 measured 51.8 ± 2.3: the horizon of page 1, photographed.",
+  "seal": "fa10f7ea3dfc975e25fdcf52a1e25cb567a1ed6e7a8be4b481801feab272f6ba",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-the-horizon",
+  "path": "spheres/horizon/critic-of-the-horizon.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 9 LIT, 4 AMBER, 0 DEAD. Strongest: page 9 (one constant, 15.9, for every mass) and page 13 (a photographed shadow). Weakest: the centre itself (semiclassical formulas are least trusted exactly there). Of five claims it accepts 2 and rejects 3. Then a blind colony, and the ledger.",
+  "seal": "810185caa02bc2b2bcf5738309bada99f1841d11c663176877239b28f4b99c1e",
+  "claim": "LIT"
+ }
+]

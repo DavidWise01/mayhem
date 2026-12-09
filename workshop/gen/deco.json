@@ -1,0 +1,137 @@
+[
+ {
+  "n": "A",
+  "name": "Pólya's Urn",
+  "slug": "polya-urn",
+  "path": "spheres/deco/polya-urn.html",
+  "blurb": "One red ball, one blue. Draw one, return it with a twin of its colour, repeat. The red share settles, but on a value nobody can predict: every final share is equally likely.",
+  "seal": "f1a2058bba9493bd21b8002047704825b7228d13fa4f0b0969b053a3264c7ca1",
+  "claim": "LIT"
+ },
+ {
+  "n": "B",
+  "name": "The Pancake Stack",
+  "slug": "pancake-sorting",
+  "path": "spheres/deco/pancake-sorting.html",
+  "blurb": "Sort a stack of pancakes by size using only a spatula that flips the top few. Seven pancakes never need more than eight flips; the page searches all 5,040 stacks to be sure.",
+  "seal": "d4bd7cfe6f951d823200075223acb8077036375a977b2ebdff54b3ca1d629ad8",
+  "claim": "LIT"
+ },
+ {
+  "n": "C",
+  "name": "The Nugget Number",
+  "slug": "frobenius-coins",
+  "path": "spheres/deco/frobenius-coins.html",
+  "blurb": "Nuggets come in boxes of 6, 9 and 20. You can order 44, 45, 46 and every number after, but never 43: the largest amount you cannot buy exactly.",
+  "seal": "7a7572b589b21d935fe6ef041049b5cae460459e9fca7a8c75dd2dbb5a4d9e6c",
+  "claim": "LIT"
+ },
+ {
+  "n": "D",
+  "name": "The Egyptian Fractions",
+  "slug": "egyptian-fractions",
+  "path": "spheres/deco/egyptian-fractions.html",
+  "blurb": "Ancient Egyptian scribes wrote every fraction as a sum of different unit fractions: 4/5 = 1/2 + 1/4 + 1/20. Always take the largest piece that fits, and it always works.",
+  "seal": "2f08bba2f05e6e70bd3d5159b1d0ed0d6f4537ebf6371119bc694d8e79c28dad",
+  "claim": "LIT"
+ },
+ {
+  "n": "E",
+  "name": "The Apollonian Gasket",
+  "slug": "apollonian-gasket",
+  "path": "spheres/deco/apollonian-gasket.html",
+  "blurb": "Fill every gap between touching circles with the largest circle that fits, forever. Start with curvatures −1, 2, 2, 3 and every circle that ever appears has a whole-number curvature.",
+  "seal": "123c2f9536c31733ad473871904a18e5c1748361c9ff9d39471a14e9c2b94d51",
+  "claim": "LIT"
+ },
+ {
+  "n": "F",
+  "name": "The Tautochrone",
+  "slug": "tautochrone",
+  "path": "spheres/deco/tautochrone.html",
+  "blurb": "Let beads slide down an upside-down cycloid from any height: they all arrive at the bottom at exactly the same moment. On a straight ramp, the higher one is always late.",
+  "seal": "e36ce47c33d0d5d044e605345acc7edf6d2cafbfe73f62df2a93b20d16e0ff46",
+  "claim": "LIT"
+ },
+ {
+  "n": "G",
+  "name": "The Seven Bridges",
+  "slug": "konigsberg-bridges",
+  "path": "spheres/deco/konigsberg-bridges.html",
+  "blurb": "Can you walk through Königsberg crossing each of its seven bridges exactly once? Euler proved you cannot: all four pieces of land touch an odd number of bridges, and a walk allows at most two.",
+  "seal": "162e1381c73cbe1ed1771295c3952bf222d42a9f3fcda56068147cd91ed3ec8e",
+  "claim": "LIT"
+ },
+ {
+  "n": "H",
+  "name": "The Amicable Pairs",
+  "slug": "amicable-pairs",
+  "path": "spheres/deco/amicable-pairs.html",
+  "blurb": "Add up the divisors of 220 and you get 284; add up the divisors of 284 and you get 220. Below 20,000 there are exactly eight such friendly pairs.",
+  "seal": "661a128ccf46a001401a3de38a65fadc0a7c18152b256336b05d0276fa38dc84",
+  "claim": "LIT"
+ },
+ {
+  "n": "I",
+  "name": "The Longest Fence",
+  "slug": "isoperimetric",
+  "path": "spheres/deco/isoperimetric.html",
+  "blurb": "Given a fence of fixed length, the circle encloses the most ground. The page tries 5,000 random fences and every regular polygon to 64 sides: none beats area = length²/4π.",
+  "seal": "d910ca966e955ad92cf8bbb0244f6d137a38b8df2db4927764ab059fd7edf997",
+  "claim": "LIT"
+ },
+ {
+  "n": "J",
+  "name": "The Soap Film Square",
+  "slug": "steiner-tree",
+  "path": "spheres/deco/steiner-tree.html",
+  "blurb": "Connect the four corners of a square with the least total road. Two extra junctions do it, with every junction a perfect 120°, just as a soap film between four pins would find.",
+  "seal": "89669b5e6bdf9862dfb88eef514858c157401cf48073ac81b7c502836910354e",
+  "claim": "LIT"
+ },
+ {
+  "n": "K",
+  "name": "The Lucas–Lehmer Test",
+  "slug": "lucas-lehmer",
+  "path": "spheres/deco/lucas-lehmer.html",
+  "blurb": "Start at 4, square, subtract 2, and keep only the remainder after dividing by 2^p − 1. If you hit zero after p − 2 steps, 2^p − 1 is prime. It finds all twelve Mersenne primes up to 2¹²⁷ − 1.",
+  "seal": "222baf82f11599037577df924203678e7a79011079fda12e6c0f9b75247f5302",
+  "claim": "LIT"
+ },
+ {
+  "n": "L",
+  "name": "Langford's Blocks",
+  "slug": "langford-pairs",
+  "path": "spheres/deco/langford-pairs.html",
+  "blurb": "Line up two blocks of each colour so the 1s have one block between them, the 2s two, and so on. Three colours have one way; seven have 26; five and six have none.",
+  "seal": "0556da606d66343957174f29b17cbfe268144d6f7af8bf1210654966a8e7e17a",
+  "claim": "LIT"
+ },
+ {
+  "n": "M",
+  "name": "The Bloom Filter",
+  "slug": "bloom-filter",
+  "path": "spheres/deco/bloom-filter.html",
+  "blurb": "A row of bits that remembers what it has seen without storing it: it never forgets a member, and with ten bits per item it cries wolf less than one time in a hundred.",
+  "seal": "f74172bd260b5bcd63c44731ec8117f807139285c574d6210ec02c031036ab2b",
+  "claim": "LIT"
+ },
+ {
+  "n": "N",
+  "name": "Rényi's Parking",
+  "slug": "renyi-parking",
+  "path": "spheres/deco/renyi-parking.html",
+  "blurb": "Cars park at random spots along a kerb until no gap is big enough for another. However long the kerb, they fill 74.76% of it: Rényi's parking constant.",
+  "seal": "423150deb713dbb2f7c6a9329935591f60c7a9547a7b86cee0b6c8af4eb182f7",
+  "claim": "LIT"
+ },
+ {
+  "n": "O",
+  "name": "The Lanes",
+  "slug": "the-lanes",
+  "path": "spheres/deco/the-lanes.html",
+  "blurb": "The fifteenth panel crowns the other fourteen: each re-proved, five hundred walkers crossing a hall in both directions who sort themselves into lanes nobody painted, and a blind colony posing as emergent, rejected.",
+  "seal": "781ebdd9970404ad54ae30e755d80eb1902bc550488b1e9edd4bd1f5c6a04a25",
+  "claim": "LIT"
+ }
+]

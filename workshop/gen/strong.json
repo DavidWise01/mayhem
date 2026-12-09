@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Three Colours, Eight Gluons",
+  "slug": "eight-gluons",
+  "path": "spheres/strong/eight-gluons.html",
+  "blurb": "Quarks carry one of 3 colours, and the force between them is carried by gluons that themselves carry a colour and an anticolour; of the 9 combinations one is colourless and does not exist as a gluon, leaving N² − 1 = 8: eight gluons, and because they are coloured themselves, gluons pull on each other (unlike photons).",
+  "seal": "a82ad0f7be76a0b023b8f4f2e5150a7fe08ab7e96edfc01e443171e8b6561a4c",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Counting Colours at a Collider",
+  "slug": "r-ratio",
+  "path": "spheres/strong/r-ratio.html",
+  "blurb": "At a collider the ratio R = σ(e⁺e⁻ → hadrons)/σ(e⁺e⁻ → μ⁺μ⁻) adds up the squared charges of every quark light enough to make, times the number of colours: with u, d, s it is 2.000, with c 3.333, with b 3.667; the measured steps match only if there are 3 colours.",
+  "seal": "def9f08f7be1363a9b1e857265e8c4eeb4e87c7c91a924bc3e6a9add780d3ae8",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "A Force That Weakens Up Close",
+  "slug": "asymptotic-freedom",
+  "path": "spheres/strong/asymptotic-freedom.html",
+  "blurb": "Gluons pull on each other, and that turns screening into anti-screening: the strong coupling falls as energy rises, α_s(Q) = α_s(M_Z)/(1 + α_s b₀ ln(Q²/M_Z²)/4π) with b₀ = 11 − 2n_f/3 = 7.667; from 0.1179 at the Z it climbs to 0.173 at 10 GeV at one loop (measured near 0.18): asymptotic freedom (Gross, Wilczek, Politzer, 1973).",
+  "seal": "c3bac984a6293e8c8638306a1362401d79e3a65c12b5c8e3c771db2737014ad8",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "The Scale Where the Force Takes Over",
+  "slug": "lambda-qcd",
+  "path": "spheres/strong/lambda-qcd.html",
+  "blurb": "Run the coupling down instead and at one loop it blows up at Λ_QCD = M_Z e^(−2π/(b₀α_s)) = 87.3 MeV: below that energy the strong force is too strong for the series to mean anything, and that scale, not any quark mass, sets the size of protons.",
+  "seal": "5735d878bca2a489dc1d21240f8b8d10b615cf8795f9b226f005d6ff25410e92",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "A Rope That Never Lets Go",
+  "slug": "colour-string",
+  "path": "spheres/strong/colour-string.html",
+  "blurb": "Pull two quarks apart and the gluon field between them narrows into a tube with constant tension σ = 0.18 GeV² = 0.912 GeV per fermi: a pull of 146 kN, about 15 tonnes, at every distance; stretch it past about a fermi and it is cheaper to make a new quark pair than to stretch further, so the string snaps into two hadrons, never a free quark.",
+  "seal": "6f4334aa97736222ace86ea13dbdf127ce9db3b14cac920bd3d76f79e6f96811",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Most of the Mass Is Motion",
+  "slug": "confinement-energy",
+  "path": "spheres/strong/confinement-energy.html",
+  "blurb": "Squeeze three quarks into a proton's radius (0.8409 fm) and each must carry momentum near ħc/R, about 235 MeV; for three of them that is 3ħc/R = 704 MeV of motion alone, already most of the proton's 938 MeV, before counting the gluon field (AMBER: an uncertainty estimate, not a calculation).",
+  "seal": "3769c75c995a1320efe046a5e5125c0241a0ca229843372de471e43ed5a246e8",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: Where Your Weight Comes From",
+  "slug": "proton-mass-budget",
+  "path": "spheres/strong/proton-mass-budget.html",
+  "blurb": "Add up what the Higgs gives a proton's three quarks, 2 × 2.16 + 4.67 = 8.99 MeV, and compare with the proton's 938.27 MeV: 0.96%; the other 99.04% is the energy of quarks moving inside a fermi and of the gluon field holding them, mass made of motion and field by E = mc² (lattice calculations reproduce it to about 2%).",
+  "seal": "4f9bf24f52c70ab0fd48749076a9c645ccb1b6a9375f036681e79761a21afe0f",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Why the Pion Is So Light",
+  "slug": "nearly-massless-pion",
+  "path": "spheres/strong/nearly-massless-pion.html",
+  "blurb": "If quarks had no mass at all the pion would weigh nothing: it is the ripple of a broken symmetry of the strong force; with the light quarks' small masses the Gell-Mann–Oakes–Renner relation m_π² f_π² = (m_u + m_d)|⟨q̄q⟩| gives 112 MeV (with a condensate of (250 MeV)³ and f_π = 92.1 MeV), against 139.6: why the pion is 6.7 times lighter than a proton (AMBER: the condensate is uncertain).",
+  "seal": "9082fc1d4329f7bb924ac892b9d59c578c959b83f7668837a4295c7090b44428",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "The Loose Glue of Nuclei",
+  "slug": "deuteron-binding",
+  "path": "spheres/strong/deuteron-binding.html",
+  "blurb": "A proton and a neutron held by the strong force's leftover, the deuteron, weighs 2.2246 MeV less than the two apart: that is its binding energy, 0.12% of its mass, while 99% of each proton is field and motion energy: nuclei are loosely held compared with what is inside a nucleon.",
+  "seal": "10b602f1f8e00e58154b5db21f0aa9e8c1898abb74fb0e3f833d6ef254696394",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Melting Protons Into Soup",
+  "slug": "quark-gluon-plasma",
+  "path": "spheres/strong/quark-gluon-plasma.html",
+  "blurb": "Heat nuclear matter past about 155 MeV per particle, 1.80e+12 K, and protons and neutrons melt into a soup of free quarks and gluons, the state of the whole universe for its first ten-millionths of a second; made at RHIC (2005) and the LHC, it flows like a nearly perfect liquid.",
+  "seal": "a940ddb820320a4099672e4c674cd3b6c3bfc056351643ad10fa661256242fae",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Twenty-Seven Ways to Make a Baryon",
+  "slug": "eightfold-way",
+  "path": "spheres/strong/eightfold-way.html",
+  "blurb": "Three light flavours combined three at a time give 3³ = 27 states, splitting by symmetry into 10 + 8 + 8 + 1: the decuplet of ten (the Δ, Σ*, Ξ*, Ω), two octets (the proton and neutron sit in one) and a singlet; Gell-Mann's eightfold way (1961) sorted the particle zoo this way before quarks were believed.",
+  "seal": "c450f1c811daba229f0b36aac7843088b2cd23a67f101b325ee16d19b74124ce",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Predicting a Particle From a Gap",
+  "slug": "omega-minus",
+  "path": "spheres/strong/omega-minus.html",
+  "blurb": "The decuplet's masses climb in equal steps as strange quarks are added, Δ 1232, Σ* 1384.6, Ξ* 1533.4 MeV, steps of 152.6 and 148.8; one more step predicts the missing tenth member at 1682.2 MeV: the Ω⁻, found in 1964 at 1672.45 MeV (0.6%), with three strange quarks and exactly the predicted properties.",
+  "seal": "215ec3fd46223c5243c670c3a490d75370bf54751a514d980be921c4b3ae2948",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Only Quark Ever Seen Alone",
+  "slug": "top-quark-bare",
+  "path": "spheres/strong/top-quark-bare.html",
+  "blurb": "The top quark decays in ħ/Γ_t = 4.64e-25 s (Γ_t = 1.42 GeV), while the strong force needs about ħ/Λ ~ 3.3e-24 s (with Λ ~ 0.2 GeV) to bind a quark into a hadron: the top dies 7 times too fast to ever be confined, the only quark ever seen bare (AMBER: the binding time is a scale, not a sharp number).",
+  "seal": "2041956c0c52ecad85d88b952cd63b3a352341d3728d8f5ce743f01262479018",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-the-strong-force",
+  "path": "spheres/strong/critic-of-the-strong-force.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 10 LIT, 3 AMBER, 0 DEAD; strongest: the centre (the 1% is arithmetic) and the Ω⁻ predicted before it was found; weakest: the confinement estimate, the pion and the top's binding time; of five claims it accepts 2 and rejects 3: \"a single quark can be pulled out\" (stretching the string 2 fm stores 1.82 GeV, enough to make new quark pairs, so it snaps), \"the strong force strengthens at high energy\" (page 3: it weakens), and \"a proton is just three quarks\" (page 7); then a blind colony is rejected, and the ledger of every shelf runs below.",
+  "seal": "f360d899a60c4076832c5aac82e0fbab3ea879f9c62c8890b2a06aa31b11dcf2",
+  "claim": "LIT"
+ }
+]

@@ -1,0 +1,19 @@
+{
+ "FOLDER": "lightning",
+ "ROMAN": "XLI",
+ "PREV": "spaceweather",
+ "PREV2": "cosmicrays",
+ "PREV3": "darkenergy",
+ "H2": "Cellular Warfare XLI · Lightning",
+ "SUB": "{{ 6 × 1 × 6 }} + 1 critic · the air gets easier to break",
+ "ELI5": "Lightning is a giant spark between a cloud and the ground. Six pages lead in: Franklin’s kite and the pointed rod, how ice rubbing ice charges a cloud, the faint leader that feels its way down, the flash that is five times hotter than the Sun’s surface, why thunder booms and how to count how far away it is, and why lightning flickers. The middle page is the big secret: thin air is much easier to break than thick air. Six pages lead out: red sprites high above storms, glowing rings called elves, gamma rays from thunderstorms, a single flash 829 kilometres long, lightning that strikes from a blue sky, and ball lightning, which nobody can explain yet, marked AMBER. Then a grumpy judge checks all thirteen.",
+ "ARIA": "Cellular Warfare XLI: lightning, six in, the breakdown threshold at the centre, six out, plus a critic of all thirteen and the ledger",
+ "HEAD": "<!-- ===================================================================================================\n     v0+109 · 2026-12-09 · CELLULAR WARFARE XLI, LIGHTNING (appended; nothing above edited). From the pasted fix list, item 40.5. Form 6 | 1 | 6 + critic. Folder spheres/lightning.\n     in: Franklin 1752, rod h/r 1000: 10 kV/m to 10 MV/m; cloud 5 C at 100 MV = 5e8 J; leader 200 km/s, 5 km in 25 ms; return stroke 30 kA, 30000 K = 5.2 x Sun; thunder 2.92 s/km; flicker 4 strokes 120 ms;\n     centre: breakdown 3 MV/m x exp(-h/7.2 km): 374 kV/m at 15 km, 90 V/m at 75 km;\n     out: sprites 1989 50-90 km; elves 572 km ring in 1 ms; TGF 1994 runaway 0.28 MV/m; megaflash 829 km 7.4 s (2017, WMO 2025); bolt from the blue 10 km; ball lightning (AMBER);\n     Fix 40.1: line test uses the glyph core. Fix 40.2: drawings report counts, the gate checks captions. Fix 40.3: wrapper names checked up the exec chain.\n     =================================================================================================== -->\n",
+ "LLMS": "\\n## 2026-12-09 · Cellular Warfare XLI: lightning, form 6 | 1 | 6 + critic (the air gets easier to break)\\n- in: Franklin and the rod, the charged cloud, the stepped leader, the return stroke, thunder, the flicker; centre: the breakdown threshold against height; out: sprites, elves, gamma-ray flashes, the 829 km megaflash, the bolt from the blue, ball lightning (AMBER).\\n- 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, the cumulative ledger; every probe reads a declared measurement.\\n",
+ "DATEU": "2026_12_09",
+ "BG": "#efeaf8",
+ "LINE": "#3a2a6a",
+ "INK": "#05030c",
+ "GLOW": "rgba(200,182,255,.2)",
+ "SHADOW": "rgba(58,42,106,.35)"
+}

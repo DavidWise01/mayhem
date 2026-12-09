@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "The Decay Law",
+  "slug": "the-decay-law",
+  "path": "spheres/curie/the-decay-law.html",
+  "blurb": "Every radioactive atom is a coin flipped each moment with the same tiny chance. No atom can be predicted, yet a crowd of them shrinks by the same fraction in every equal span: half gone, then half of the rest.",
+  "seal": "219398ea1a9d2be74c7575dc0179c6ac754375ad7ea6a82de8c9582bba40dd1d",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Atoms Do Not Age",
+  "slug": "atoms-do-not-age",
+  "path": "spheres/curie/atoms-do-not-age.html",
+  "blurb": "An atom that has survived a thousand years is exactly as likely to decay in the next second as a fresh one. Radioactive atoms have no memory, which is the only way their decay can be exponential.",
+  "seal": "67d33581807d39fe4aaa8aab78865648776844b76931783644ad15bff726a919",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Counting Clicks",
+  "slug": "counting-clicks",
+  "path": "spheres/curie/counting-clicks.html",
+  "blurb": "Decays arrive like rain on a roof: at a steady average but at random moments. Count them in equal windows and the spread equals the average, the signature of the Poisson law; a clockwork source has no spread at all.",
+  "seal": "a612bdbf6151a2c5136fed7a5e785b7d86b7378fc4dad5e9faa4b9aa5364e094",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "One Curie",
+  "slug": "one-curie",
+  "path": "spheres/curie/one-curie.html",
+  "blurb": "One gram of radium makes 36.6 billion atoms decay every second, and the unit of activity named for the Curies, 3.7 × 10¹⁰ per second, was set by it. Marie Curie isolated radium from tonnes of pitchblende by hand.",
+  "seal": "cacd5f78bc2910251dfa49e137878c67bc6529b0ac89b19d61d313f5144b6449",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Radium Breeds Radon",
+  "slug": "radium-breeds-radon",
+  "path": "spheres/curie/radium-breeds-radon.html",
+  "blurb": "Sealed radium fills with radon, its daughter, until radon decays exactly as fast as it is born. After a month the two activities match to 0.4%: secular equilibrium, the reason radium sources take weeks to reach full strength.",
+  "seal": "6f0573394c34508851ce93ce07a713a9575e94cbbbb0122bc9f927c140d0352f",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Radiocarbon",
+  "slug": "radiocarbon",
+  "path": "spheres/curie/radiocarbon.html",
+  "blurb": "Living things keep topping up their carbon-14; after death it decays with a half-life of 5,730 years. A bone with a quarter left is 11,460 years old. Every age is only as good as the count of decays behind it.",
+  "seal": "695d2e373120a1485be503701f35ceb22960bde4fb66e181814b0902a558ed4c",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "Shielding",
+  "slug": "shielding",
+  "path": "spheres/curie/shielding.html",
+  "blurb": "Each ray goes a random distance through a wall before something stops it, with no memory of how far it has come, so the share getting through falls exponentially with thickness. Every half-value layer halves it again.",
+  "seal": "f779835796228e27c17fd9fb2f0861dc6f39e25b7380f8c7cb7106776d496d20",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Curie's Law",
+  "slug": "curies-law",
+  "path": "spheres/curie/curies-law.html",
+  "blurb": "Pierre Curie found that many materials are pulled by a magnet in proportion to 1/temperature: heat jostles their atomic compass needles out of line. Magnetisation × temperature stays constant.",
+  "seal": "5556a3683d6863ba83a570770ec125b6580a0b06471dca4a701c9547168fe47e",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "The Curie Point",
+  "slug": "the-curie-point",
+  "path": "spheres/curie/the-curie-point.html",
+  "blurb": "Iron is a magnet because its atoms align each other. Heat it past 770 °C, its Curie point, and the alignment collapses to exactly zero, not gradually but at a sharp temperature.",
+  "seal": "08cf46710d0836fbe0644b3c939684115593a2c681ce132390b8f87387d1815c",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Finding the Half-Life",
+  "slug": "finding-the-half-life",
+  "path": "spheres/curie/finding-the-half-life.html",
+  "blurb": "Real counts are noisy and sit on a background of clicks from cosmic rays and the walls. Model both, weigh each count by how noisy Poisson says it should be, and the half-life comes out right; forget the background and it comes out far too long.",
+  "seal": "5f51a88f53211c3a7596237b442832d21da1f6d39b02361e9f30ad4da64ef5a2",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "The Age of the Earth",
+  "slug": "the-age-of-the-earth",
+  "path": "spheres/curie/the-age-of-the-earth.html",
+  "blurb": "Uranium-238 decays, through radium and radon, into lead-206 with a half-life of 4.468 billion years. A crystal holding one lead atom per uranium atom has been ticking for one half-life; meteorites give 4.54 billion years.",
+  "seal": "e022cecc71b1610e3940a9b07a304ddb73ad86b1f745770a87428044cebe1b6e",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Radium Is Warm",
+  "slug": "radium-is-warm",
+  "path": "spheres/curie/radium-is-warm.html",
+  "blurb": "In 1903 Pierre Curie and Albert Laborde found a radium salt stays warmer than its surroundings, for ever: a gram of radium with its daughters gives off about 130 calories an hour, with no fuel and no change anyone could see.",
+  "seal": "c27a38f803b7a67f623e19a89983e9ee54010d710af8e4a1e5aa7853087fb965",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Faster Alphas, Shorter Lives",
+  "slug": "faster-alphas-shorter-lives",
+  "path": "spheres/curie/faster-alphas-shorter-lives.html",
+  "blurb": "Alpha emitters that shoot faster particles live astonishingly shorter lives: polonium-212 lasts 0.3 microseconds, thorium-232 14 billion years. Gamow explained it in 1928: the alpha tunnels out, and tunnelling is exponentially sensitive to energy.",
+  "seal": "fe1fa1ea5585d0f3b3d554c9d3b03bd8457bc7d4dd18a7d2557ac8d94e6a2339",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "A Law No Atom Obeys, and the Ledger",
+  "slug": "a-law-no-atom-obeys",
+  "path": "spheres/curie/a-law-no-atom-obeys.html",
+  "blurb": "The fourteenth page answers the other thirteen and everything before them: no atom has a half-life, yet a crowd of memoryless atoms loses the same fraction in every equal span, while clockwork atoms have no half-life at all; a blind colony rejected; and the ledger of every earlier batch.",
+  "seal": "3fe4d996cbd6f1ffdcd06ee4d90d335c41edaa6d737208a587956347148d8ec2",
+  "claim": "LIT"
+ }
+]

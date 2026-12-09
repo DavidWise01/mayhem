@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sixty. Since before there was writing about writing.</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(120deg,#6a1bff,#b23cff 25%,#ff3b8a 50%,#ff3b1f 72%,#ffb000);font-family:Georgia,"Times New Roman",serif}
+.ad{width:min(760px,94vw);background:#f4f1ea;padding:38px 46px 30px;box-shadow:0 0 0 10px #f4f1ea,0 0 0 12px #3b3f46,0 24px 60px rgba(26,18,48,.55)}
+.over{font:700 12px Futura,"Avenir Next",Arial,sans-serif;letter-spacing:.4em;text-transform:uppercase;color:#7b2cff}
+h1{margin:.2em 0 .25em;font:800 clamp(38px,7vw,68px)/.98 Futura,"Avenir Next",Arial,sans-serif;background:linear-gradient(180deg,#fff 0%,#b9c0c9 36%,#2b2f36 50%,#9aa3ad 64%,#fff 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 1px #2b2f36) drop-shadow(0 3px 0 rgba(255,59,31,.35))}
+canvas{display:block;width:100%;aspect-ratio:16/9;background:#2b2f36;box-shadow:0 0 0 1px #3b3f46}
+.cap{font:italic 13px Georgia,serif;color:#555;margin:6px 0 18px}
+.cols{columns:2;column-gap:28px;font-size:15.5px;line-height:1.55;color:#1d1d1d}
+.cols p{margin:0 0 .8em}.cols p:first-child::first-letter{float:left;font:800 52px/0.9 Futura,Arial,sans-serif;color:#ff3b1f;margin:4px 6px 0 0}
+.five{margin:18px 0;padding:12px 16px;border:2px solid #7b2cff;outline:2px solid #ff3b1f;outline-offset:3px;font-size:15px;line-height:1.5}
+.five b{color:#7b2cff}
+.sig{display:flex;justify-content:space-between;align-items:flex-end;margin-top:16px;border-top:2px solid #1d1d1d;padding-top:10px}
+.sig .brand{font:800 26px Futura,Arial,sans-serif;letter-spacing:.06em}.sig .brand span{color:#ff3b1f}
+.sig small{font:11px Futura,Arial,sans-serif;color:#555;letter-spacing:.15em;text-transform:uppercase;text-align:right}
+.orn{font:10px Arial,sans-serif;color:#777;margin-top:8px}
+</style></head><body>
+<div class="ad">
+ <div class="over">A message from the oldest number system still on your wrist</div>
+ <h1>Sixty.<br>Still keeping time.</h1>
+ <canvas id="c" width="1280" height="720" aria-label="a clay tablet sweeping from chrome to infrared to ultraviolet light, wedges pressed as it turns"></canvas>
+ <div class="cap">The tablet above is pressed fresh each time you open this page. Nobody's tablet but yours.</div>
+ <div class="cols">
+  <p>Forty-three centuries ago a priestess at Ur set down forty-two hymns, one for each temple in the land, and signed her name to the work. Nobody before her had. Her name was Enheduanna. Her scribes counted in sixties.</p>
+  <p>They had good reason. Sixty divides twelve ways. Ten manages four. A third of sixty is twenty, clean as a whistle; a third of ten runs on forever and never pays the bill.</p>
+  <p>So we built fourteen tablets. One proves their square root of two, right to six decimal places. One rebuilds the triangles of Plimpton 322. One times the moon's month to within half a second.</p>
+  <p>And the fourteenth? It re-runs every page we have ever built, and plants every mistake we know of, and counts. Three hundred twenty claims re-proved. Two hundred forty-six faults caught. Zero left standing.</p>
+ </div>
+ <div class="five"><b>Like you're five:</b> long, long ago, a lady named Enheduanna wrote 42 songs for 42 temples, and she was the very first writer whose name we know. Her people counted in sixties, and that's why your clock has 60 minutes! Our pages show how their counting worked, and the last page checks every page we ever made.</div>
+ <div class="sig"><div class="brand">MAYHEM <span>· 60</span></div><small>Chrome · Infrared · Ultraviolet<br>Fourteen tablets. All of them checked.</small></div>
+ <div class="orn">Ornament: the tablet, the colours and the copy are decoration. The numbers in the copy are the pages' own checked results.</div>
+</div>
+<script>
+(()=>{ const cv=document.getElementById('c'), g=cv.getContext('2d'), W=cv.width, H=cv.height; let seed=(Math.random()*2**31)|0; const R=()=>(seed=(seed*1103515245+12345)&0x7fffffff)/0x7fffffff;
+  const marks=[]; for(let r=0;r<6;r++){ let x=150; while(x<W-170){ const k=R(); if(k<.5){ marks.push([x,170+r*78,0]); x+=34; } else if(k<.75){ marks.push([x,170+r*78,1]); x+=40; } else x+=30; } }
+  const t0=performance.now();
+  function frame(now){ const t=Math.max(0,(now-t0)/1000), ph=(t/6)%3, m=Math.floor(ph), f=ph-m;
+    const pal=[['#2b2f36','#cfd5dc','#14171c'],['#2b0606','#ff3b1f','#ffe08a'],['#0f0630','#7b2cff','#f0e2ff']], a=pal[m], b=pal[(m+1)%3];
+    const mix=(p,q)=>{ const P=parseInt(p.slice(1),16), Q=parseInt(q.slice(1),16), e=Math.max(0,f*4-3); return 'rgb('+[16,8,0].map(s=>Math.round(((P>>s)&255)*(1-e)+((Q>>s)&255)*e)).join(',')+')'; };
+    g.fillStyle=mix(a[0],b[0]); g.fillRect(0,0,W,H);
+    const gr=g.createLinearGradient(0,100,0,H-100); gr.addColorStop(0,mix(a[1],b[1])); gr.addColorStop(.5,mix(a[0],b[0])); gr.addColorStop(1,mix(a[1],b[1])); g.fillStyle=gr; g.beginPath(); g.roundRect(110,110,W-220,H-220,40); g.fill();
+    const n=Math.min(marks.length,Math.floor((t%18)*marks.length/12)); g.fillStyle=mix(a[2],b[2]); g.strokeStyle=g.fillStyle; g.lineWidth=4;
+    for(let i=0;i<n;i++){ const [x,y,k]=marks[i]; g.beginPath(); if(k===0){ g.moveTo(x-11,y-14); g.lineTo(x+11,y-14); g.lineTo(x,y-2); g.closePath(); g.fill(); g.beginPath(); g.moveTo(x,y-4); g.lineTo(x,y+18); g.stroke(); } else { g.moveTo(x-14,y); g.lineTo(x+10,y-12); g.lineTo(x+3,y); g.lineTo(x+10,y+12); g.closePath(); g.fill(); } }
+    const sx=W*(-.2+((t*.17)%1.4)); const sh=g.createLinearGradient(sx-120,0,sx+120,0); sh.addColorStop(0,'rgba(255,255,255,0)'); sh.addColorStop(.5,'rgba(255,255,255,.22)'); sh.addColorStop(1,'rgba(255,255,255,0)'); g.fillStyle=sh; g.fillRect(110,110,W-220,H-220);
+    g.fillStyle='rgba(255,255,255,.85)'; g.font='600 22px Futura,Arial,sans-serif'; g.fillText(['CHROME','INFRARED','ULTRAVIOLET'][m],130,H-60);
+    requestAnimationFrame(frame); }
+  requestAnimationFrame(frame); })();
+</script>
+</body></html>

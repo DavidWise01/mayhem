@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Nine Billion Ticks",
+  "slug": "caesium-second",
+  "path": "spheres/si2019/caesium-second.html",
+  "blurb": "One second is 9192631770 periods of the radiation between the two hyperfine levels of the caesium-133 ground state (1967; restated 2019): each period lasts 108.783 ps, and the radiation’s wavelength is 32.6123 mm, a microwave.",
+  "seal": "9338460d2eeb91776d7c723b7a777e03e99d698496cd199e687f958e0cabe9bd",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "A Metre Made of Light",
+  "slug": "speed-of-light-metre",
+  "path": "spheres/si2019/speed-of-light-metre.html",
+  "blurb": "Since 1983 the speed of light is fixed at exactly 299792458 m/s, so a metre is the distance light covers in 1/299792458 of a second: 30.663319 caesium periods of light travel.",
+  "seal": "53d77154b1564329a46505bb5b13d28d7db795228e1868c1a49d32e93097d387",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "A Kilogram Made of Frequency",
+  "slug": "planck-kilogram",
+  "path": "spheres/si2019/planck-kilogram.html",
+  "blurb": "With h fixed at 6.62607015×10⁻³⁴ J s, E = hν and E = mc² tie mass to frequency: 1 kg = 1.4755214e+40 hΔν_Cs/c², a photon of 1.3564e+50 Hz carrying the energy of a kilogram.",
+  "seal": "46c5d5e316ad490d5f56f3050232a18bffdbdd0fcd7e425063fa305600d45932",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Counting Charges",
+  "slug": "elementary-charge-ampere",
+  "path": "spheres/si2019/elementary-charge-ampere.html",
+  "blurb": "With e fixed at 1.602176634×10⁻¹⁹ C, one ampere is 6.2415090745e+18 elementary charges passing each second: current is now counted, not weighed with forces between wires.",
+  "seal": "5f3c920ea0c036d0b3ecfa01cf499da4bf010f2cae73998994bc2700ec5c5fd1",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Temperature as Jiggling",
+  "slug": "boltzmann-kelvin",
+  "path": "spheres/si2019/boltzmann-kelvin.html",
+  "blurb": "With k fixed at 1.380649×10⁻²³ J/K, a kelvin is the temperature change that moves kT by that much energy; water’s triple point, once exactly 273.16 K by definition, is now a measured temperature, where kT = 23.5391 meV, and the gas constant R = kN_A = 8.314462618 J/(mol K) is exact.",
+  "seal": "513469c4ff30ea109011142bd5c626828f4643d6a61302290c3af0f014d660a5",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "A Number, Not a Weight",
+  "slug": "avogadro-mole",
+  "path": "spheres/si2019/avogadro-mole.html",
+  "blurb": "With N_A fixed at 6.02214076×10²³, a mole is that many entities, counted; 12 g of carbon-12, the old definition, is now 11.9999999959 g per mole, no longer exact but within a part in a billion.",
+  "seal": "3a6bdf6b14ddeee558e568207fbce218abe860677b37163146da20ca03364ef5",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: Seven Numbers, Fixed Forever",
+  "slug": "seven-constants-2019",
+  "path": "spheres/si2019/seven-constants-2019.html",
+  "blurb": "On 20 May 2019 seven numbers became exact: Δν_Cs = 9192631770 Hz, c = 299792458 m/s, h = 6.62607015×10⁻³⁴ J s, e = 1.602176634×10⁻¹⁹ C, k = 1.380649×10⁻²³ J/K, N_A = 6.02214076×10²³ mol⁻¹, K_cd = 683 lm/W; with them K_J = 2e/h = 483597.8484 GHz/V and R_K = h/e² = 25812.80746 Ω became exact, the practical volt moved by 1.0667e-7 and the ohm by -1.7794e-8 off their 1990 conventions, and the Faraday constant eN_A = 96485.33212 C/mol came out exact too.",
+  "seal": "ac15b5a17984aa2f99cf43fabc8d2047fc32879f328f5820a115d4e228948e1d",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "The Unit Built on Your Eye",
+  "slug": "candela-green-light",
+  "path": "spheres/si2019/candela-green-light.html",
+  "blurb": "The candela fixes the luminous efficacy of 540 THz light at exactly 683 lm/W; that frequency is 555.171 nm, green, where the daylight eye is most sensitive: the one unit built on human vision.",
+  "seal": "40b931a92d796ac44c702d72ccc06e5d2d703e986f30e89448523d32ba9932cf",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "The Cylinder in the Vault",
+  "slug": "le-grand-k",
+  "path": "spheres/si2019/le-grand-k.html",
+  "blurb": "From 1889 the kilogram was a platinum–iridium cylinder near Paris; at its verifications its official copies drifted from it by about 50 μg over a century, 50 parts in a billion, 5.5 times the 9.1 parts in a billion a Kibble balance reached in 2017: the artefact had become the weakest link.",
+  "seal": "9b559d2a6062ad95ed070b899de9adc09d12dd2ca6cac4815669391f5c89d681",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "The Roundest Thing Ever Made",
+  "slug": "silicon-sphere-avogadro",
+  "path": "spheres/si2019/silicon-sphere-avogadro.html",
+  "blurb": "The other road to the kilogram counts atoms: a sphere of silicon enriched to 99.99% silicon-28, 93.60 mm across and polished round to tens of nanometres, holds 2.15254e+25 atoms; counting them with X-ray crystal spacing gave N_A, and the sphere now realises the kilogram from N_A.",
+  "seal": "ebaacb9b279221d5597aef4728f0a52ae33e96d9b474c29bf9f007d33b7a69a0",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Your Phone Knows Einstein",
+  "slug": "gps-relativity",
+  "path": "spheres/si2019/gps-relativity.html",
+  "blurb": "A GPS fix is metres from nanoseconds: 1 ns of clock error is 29.98 cm; the satellites’ clocks run fast by 45.72 μs a day in weaker gravity and slow by 7.21 μs from speed, net 38.51 μs a day (11.54 km of error a day if ignored), a rate of 4.4567e-10, within 0.3% of the offset the satellites are built with.",
+  "seal": "e41f4de7a45d167f0bed8d27744243ba8143cb3d07aeed105eb7650eea1681ec",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Clocks That Tick With Light",
+  "slug": "optical-lattice-clocks",
+  "path": "spheres/si2019/optical-lattice-clocks.html",
+  "blurb": "Optical clocks tick at light frequencies: strontium’s lattice line is 429228004229873 Hz, 46692.61 ticks for every caesium tick, each 2.3298 fs; the best now reach uncertainties near 10⁻¹⁸, which over the age of the universe is 0.435 s.",
+  "seal": "7fe7d0d59e0bc2e5137ffbc277d96b5f253be8e3c558397bfd1e8933c33c16eb",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Second, Rewritten?",
+  "slug": "redefining-the-second",
+  "path": "spheres/si2019/redefining-the-second.html",
+  "blurb": "Caesium fountains realise the second to about 10⁻¹⁶ (8.64 ps a day); optical clocks to about 10⁻¹⁸ (0.0864 ps a day), 100 times better; the roadmap set the October 2026 General Conference to review progress toward a new definition, with a decision, if criteria are met and there is consensus, at the 2030 conference, choosing between one optical transition and an ensemble of several (AMBER: proposed, not decided).",
+  "seal": "896b96e2c1096e77639473ce7d8204535c4d81387a2a9b5ac24ac9fb856b1f01",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-the-si",
+  "path": "spheres/si2019/critic-of-the-si.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 12 LIT, 1 AMBER, 0 DEAD; strongest: the seven exact numbers; weakest: the redefinition of the second; of five claims it accepts 2 and rejects 3: \"the speed of light is measured\" (it has been exact since 1983), \"12 g of carbon-12 is exactly a mole\" (11.9999999959 g), and \"the second is already redefined\" (a decision is set for 2030); then a blind colony is rejected, and the ledger of every shelf runs below.",
+  "seal": "5d225c88109f1af17c3a235b14adedb30bc59060844ca0a8f395cdf8c908b84f",
+  "claim": "LIT"
+ }
+]

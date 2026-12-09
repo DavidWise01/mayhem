@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "The Electric Push Beats Gravity by 42 Powers of Ten",
+  "slug": "coulomb-versus-gravity",
+  "path": "spheres/maxwell/coulomb-versus-gravity.html",
+  "blurb": "Two electrons push apart by Coulomb's law F = q²/(4πε₀r²) and pull together by gravity Gm²/r²; both fall as 1/r², so the ratio is fixed at any distance: 4.166×10⁴², electricity wins by 42 powers of ten.",
+  "seal": "cacae6325ad66b41d7591f30a164ca237ad7de85fe1fa83f8b1a841925e6e294",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "Two Wires, One Ampere, Two Ten-Millionths of a Newton",
+  "slug": "two-wires",
+  "path": "spheres/maxwell/two-wires.html",
+  "blurb": "Two parallel wires 1 m apart, each carrying 1 A, pull on each other with F/L = μ₀I²/(2πd) = 2.000000×10⁻⁷ N per metre: the number that defined the ampere from 1948 to 2019; currents the same way attract.",
+  "seal": "c74c6d3baa7f0a5a327cd73eb733d51ee1330de91aa2874fead0b2389b10b2ca",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "Spin a Coil, Make a Voltage",
+  "slug": "faraday-generator",
+  "path": "spheres/maxwell/faraday-generator.html",
+  "blurb": "A changing magnetic flux drives a voltage, EMF = −dΦ/dt (Faraday, 1831): a 100-turn coil of 10 cm × 10 cm spinning at 50 turns a second in a 0.5 T field peaks at NBAω = 157.08 V; every power station on Earth works this way.",
+  "seal": "05e1815414a8bf7cc99ace597d3046c6f71d04df5b41b98c99dfbc767546d1dc",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Count the Lines, Find the Charge",
+  "slug": "gauss-electric",
+  "path": "spheres/maxwell/gauss-electric.html",
+  "blurb": "Count the electric field lines leaving any closed box and you get the charge inside divided by ε₀ (Gauss): computed numerically over a cube around an off-centre 1 nC charge, flux·ε₀/q = 1.0000; the box's shape and the charge's place do not matter.",
+  "seal": "db47f04e357d053235ff9fa3ba3c0408ccb99c7e6e8bc47445cd6c90407bd6b5",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Cut a Magnet, Get Two Magnets",
+  "slug": "no-lone-poles",
+  "path": "spheres/maxwell/no-lone-poles.html",
+  "blurb": "Do the same count for a magnet and the answer is zero (computed: net flux −0.00002, against 4π = 12.566 that a single pole would give): every line that leaves comes back; cut a magnet in half and you get two magnets, never a lone north.",
+  "seal": "48cd37e1ffa80f01c6da37f57275fc99412addc555daf1189787d287e8f21029",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "The Current That Crosses Nothing",
+  "slug": "displacement-current",
+  "path": "spheres/maxwell/displacement-current.html",
+  "blurb": "Charge a capacitor with 2 mA: no charge crosses the gap, yet ε₀·A·dE/dt there equals 2.000000 mA exactly: Maxwell's added term (1861–65), a changing electric field acting as a current; it closes the circuit and, with Faraday, lets fields carry themselves through empty space.",
+  "seal": "7e9d110e8935c0c243fae0e4dc383da910ee93fd7b36562c7c8fdb9ca55440cc",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: Light Out of Wires and Magnets",
+  "slug": "light-from-a-bench",
+  "path": "spheres/maxwell/light-from-a-bench.html",
+  "blurb": "Put the four laws together and they predict a wave of electric and magnetic field moving at 1/√(ε₀μ₀) = 299792458 m/s, from two numbers measured with charges, wires and magnets on a bench, and it is the speed of light: Maxwell (1865), light is an electromagnetic disturbance.",
+  "seal": "3fbb7af3fc1c06e25edd5153462293ccc1c8ad0bf75995d4e03a82950ab34ded",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Empty Space Has a Resistance",
+  "slug": "impedance-of-space",
+  "path": "spheres/maxwell/impedance-of-space.html",
+  "blurb": "Space itself has a resistance to waves, Z₀ = √(μ₀/ε₀) = μ₀c = 376.730 Ω: in any light wave E/B = c and E/H = 376.7 Ω, which is why antennas are matched to tens and hundreds of ohms.",
+  "seal": "7ae81ea9794f525c1b4373f715903b5c367365206a0f8076b93d595e872fc18a",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "The Electric Field in Sunshine, and Its Push",
+  "slug": "sunlight-fields",
+  "path": "spheres/maxwell/sunlight-fields.html",
+  "blurb": "Sunlight above the air, 1361 W/m², is an electromagnetic wave with a peak electric field of 1013 V/m and magnetic field 3.38 µT, and it pushes: 4.540 µPa on a black sheet (twice on a mirror), the push a solar sail rides.",
+  "seal": "2a68a6f3144600af588d03c25c3e8ec1a21a3a0ca7493bc9002109bdcbce3e43",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Why the Sky Is Blue",
+  "slug": "why-the-sky-is-blue",
+  "path": "spheres/maxwell/why-the-sky-is-blue.html",
+  "blurb": "A molecule shaken by a light wave re-radiates as a tiny antenna, with power ∝ 1/λ⁴ (Rayleigh, 1871, from Maxwell's fields): blue at 450 nm scatters 5.86× more than red at 700 nm, so the sky is blue and sunsets red (AMBER: the colour we see also depends on the Sun's spectrum and the eye, which is why the sky is not violet).",
+  "seal": "c677a1b09225fe6055796b6f8843f67ca55a8ee953e23581decdcb0defa2d6e8",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Why Current Hides at the Surface",
+  "slug": "skin-depth",
+  "path": "spheres/maxwell/skin-depth.html",
+  "blurb": "A changing current hides near the surface of a conductor, within δ = √(2ρ/(ωμ₀)): copper at 50 Hz 9.23 mm, which is why thick mains cables are stranded and why radio-frequency current runs in a skin thinner than a hair.",
+  "seal": "aa298b8a0cf1cf5df63d72f5b4e34111dab019ba6485b50505c0a4f7151e8543",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "How Fast the Air Is Moving",
+  "slug": "molecule-speeds",
+  "path": "spheres/maxwell/molecule-speeds.html",
+  "blurb": "Maxwell's speed law (1860) for nitrogen at 20 °C: most likely speed √(2kT/m) = 417 m/s, average 471 m/s; sound in air rides the same motion at √(γkT/m) = 343.2 m/s.",
+  "seal": "ca49d48dd9cae6b9f56beb77905a53726079082faebf9dfc58125d36875499e5",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Demon and the Price of Forgetting",
+  "slug": "maxwells-demon",
+  "path": "spheres/maxwell/maxwells-demon.html",
+  "blurb": "Maxwell's demon (1867) sorts fast molecules from slow ones and seems to beat the second law; the bill is paid in memory: erasing one bit costs at least kT ln 2 = 2.871×10⁻²¹ J at 300 K (Landauer, 1961), so the demon cannot win (AMBER: the accepted resolution, argued rather than measured here).",
+  "seal": "6dc44d0891ef1dadf2f53055216b913e5bb72d334a8479d13ef93a7e2d71fafc",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-maxwell",
+  "path": "spheres/maxwell/critic-of-maxwell.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 11 LIT, 2 AMBER, 0 DEAD. Strongest: the centre (bench constants give the speed of light) and pages 4–5 (Gauss computed, not assumed). Weakest: the blue sky and the demon. Of five claims it accepts 2 and rejects 3. Then a blind colony, and the ledger.",
+  "seal": "af4ffcb01d4352bb94cc621de3224dca4ff969879a1afe6b2dc41a556d8da606",
+  "claim": "LIT"
+ }
+]

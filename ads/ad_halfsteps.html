@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advertisement · Half-Steps · 1962</title>
+<style>
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#2a5fd0,#1a3f9a 55%,#1fa39a);display:flex;align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;color:#2a1a0e}
+.ad{width:min(760px,94vw);margin:5vh 0;background:#f3dca0;background-image:repeating-linear-gradient(0deg,rgba(140,100,40,.10) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,rgba(140,100,40,.08) 0 1px,transparent 1px 8px);border:4px solid #b5321a;box-shadow:0 0 0 6px #d9a21b,0 0 0 10px #2a1a0e,0 30px 70px rgba(0,0,0,.45);padding:38px 46px 30px}
+.kick{font:700 12px Arial,Helvetica,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#b5321a;text-align:center}
+h1{font:700 clamp(30px,6vw,54px)/1.04 Georgia,serif;text-align:center;margin:.25em 0 .2em;letter-spacing:-.01em}
+h1 i{color:#b5321a}
+canvas{display:block;width:100%;aspect-ratio:2/1;margin:14px 0 8px;border:3px solid #2a1a0e;background:#e7b07c}
+.cols{columns:2;column-gap:30px;font-size:16px;line-height:1.55;text-align:justify}
+.cols p{margin:0 0 .8em}
+.cols p:first-child::first-letter{float:left;font:700 54px/0.85 Georgia,serif;color:#b5321a;padding:4px 6px 0 0}
+.eli5{margin:16px 0;padding:14px 18px;background:#fffaf0;border:3px solid #1f3fa0;font-size:17px;line-height:1.5}
+.eli5 b{color:#b5321a}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #2a1a0e;margin-top:14px;padding-top:10px;font:12px Arial,Helvetica,sans-serif}
+.brand{font:700 26px Georgia,serif;letter-spacing:.06em}
+.small{font-size:10px;color:#4a2a10;max-width:60%}
+</style></head><body>
+<div class="ad">
+<div class="kick">Advertisement · the first maths department in history</div>
+<h1>Between every step,<br>another genius.<br><i>Checked.</i></h1>
+<canvas id="c" width="1200" height="600" aria-label="a Greenberg–Hastings excitable medium run on load, settling into spiral waves"></canvas>
+<div class="cols">
+<p>We walked five thousand years in steps of ninety. Then we went back and stopped halfway between, and found nobody was missing. A decimal point in Damascus. The Earth's radius from one mountain in the Punjab. A balance in Merv that catches a cheating goldsmith.</p>
+<p>A triangle of numbers in China three and a half centuries before Pascal. π in Kerala, corrected to ten places from thirty terms. An engineer in Bologna who took the square root of minus one and kept going. A Dublin bridge with an equation carved into it.</p>
+<p>Thirteen of them, from 945 to 1935, and the four-colour proof in 1976 to close the walk. Each page redoes their sums when you open it. Fifteen deliberately wrong versions are planted. All fifteen are caught.</p>
+<p>And at the end, random noise that turns itself into spiral waves.</p>
+</div>
+<div class="eli5"><b>Like you're five:</b> Even halfway between our stops there were brilliant people doing maths all over the world. We checked every answer again with a computer, and they're right.</div>
+<div class="foot"><div><div class="brand">MAYHEM</div>keeper ERIS · 698 claims re-proved · 651 faults caught · 0 unresolved</div><div class="small">Illustration drawn on load: spiral waves, computed on load, not copied. Ornament is ornament.</div></div>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height, L=120, N=8; let s=new Uint8Array(L*L).map(()=>Math.floor(Math.random()*N));
+  for(let t=0;t<220;t++){ const ns=new Uint8Array(L*L); for(let y=0;y<L;y++) for(let x=0;x<L;x++){ const i=y*L+x, v=s[i]; if(v===0){ ns[i]=(s[y*L+(x+1)%L]===1||s[y*L+(x+L-1)%L]===1||s[((y+1)%L)*L+x]===1||s[((y+L-1)%L)*L+x]===1)?1:0; } else ns[i]=(v+1)%N; } s=ns; }
+  const PAL=['#f4fbf0','#b5321a','#e07a3a','#d9a21b','#9ac860','#1fa39a','#1f3fa0','#5a3a8a'], cw=W/L, ch=H/(L/2); for(let y=0;y<L/2;y++) for(let x=0;x<L;x++){ g.fillStyle=PAL[s[y*L+x]]; g.fillRect(x*cw,y*ch,cw+1,ch+1); }
+  g.fillStyle='rgba(244,251,240,.85)'; g.fillRect(0,0,W,64); g.font='700 30px Georgia,serif'; g.fillStyle='#2a1a0e'; g.fillText('noise in, spirals out',W*.04,44);
+})();
+</script>
+</body></html>

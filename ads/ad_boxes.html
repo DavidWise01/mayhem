@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toph packs it. Then Toph checks it.</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background-color:#c8955a;background-image:linear-gradient(0deg,transparent 0 46%,rgba(230,200,138,.75) 46% 54%,transparent 54%),repeating-linear-gradient(90deg,rgba(60,35,15,.12) 0 2px,transparent 2px 7px),linear-gradient(160deg,#ddb67d,#9c6b38);font-family:Georgia,serif;color:#1e1a16}
+.ad{width:min(780px,94vw);margin:5vh 0;background:#f6efe2;border:5px solid #1e1a16;box-shadow:14px 14px 0 #8e5f2e,0 30px 70px rgba(0,0,0,.4);padding:32px 42px 28px}
+.kick{font:700 13px "Stardos Stencil","Black Ops One",Impact,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#c8322b}
+h1{margin:.15em 0 .1em;font:700 clamp(36px,6.5vw,62px)/1.02 "Stardos Stencil","Black Ops One",Impact,"Arial Narrow",sans-serif;text-transform:uppercase}
+h1 span{color:#c8322b}
+canvas{display:block;width:100%;aspect-ratio:3/2;margin:18px 0;border:4px solid #1e1a16;background:#c8955a}
+p{font-size:18px;line-height:1.55;margin:.6em 0}.cols{columns:2;column-gap:28px;font-size:16px}
+.eli5{background:#fff;border:4px dashed #c8322b;padding:14px 18px;font-size:18px}
+.sig{margin-top:18px;display:flex;justify-content:space-between;align-items:end;border-top:4px solid #1e1a16;padding-top:10px;font:14px "Courier New",monospace}
+.sig b{font:700 24px "Stardos Stencil",Impact,sans-serif;text-transform:uppercase;color:#c8322b}
+small{display:block;font-size:12px;color:#4a3a2a;margin-top:10px}
+</style></head><body><div class="ad">
+<div class="kick">[[ boxes ]] · keeper: Toph · sheet 22</div>
+<h1>Toph packs it. <span>Then Toph checks it.</span></h1>
+<canvas id="c" width="900" height="600" aria-label="Toph and blind Toph packing the same boxes side by side, drawn fresh on each visit"></canvas>
+<p>Forty boxes, every size, one at a time. Toph tries every spot and both ways up, checks where each would land and what it would waste, and keeps the best. Her stacks come within 14% of the lowest possible. Drop them blind and the tower is 2.4 times as tall.</p>
+<div class="eli5"><b>Like you're five:</b> this wing is all boxes, and Toph is in charge. She packs boxes by trying every spot and checking, like packing a car boot really well. We made fourteen pages about boxes, and every page checks its own sums while you watch.</div>
+<div class="cols">
+<p><b>Thirteen boxes, all tested.</b> Cut a sixth from each corner for the biggest tray. Eleven of the 35 six-square shapes fold into a cube. A wave in a box climbs 1, 4, 9, 16. Twenty-three people in 365 birthday boxes share one half the time.</p>
+<p><b>And the strange ones.</b> A box with whole diagonals: 44 × 117 × 240. Swap boxes on the game show: win 2 in 3. A box's average shadow: exactly 1.5. In ten dimensions the ball inside fills 0.25% of its box. Fifteen planted mistakes, fifteen caught; the whole world re-checked: 488 claims, 426 faults, 0 left over.</p>
+</div>
+<div class="sig"><span>Mayhem · the salon wing<br>open to anyone with a browser</span><b>Packed. Checked. Shipped.</b></div>
+<small>Ornament: the carton, tape and stencil style are decoration. Toph here is a small measuring packer written for the boxes wing, named by the user; no character is drawn. Heights compare to the area lower bound, which no packing can beat.</small>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height, BW=20; let seed=(Date.now()^(Math.random()*1e9))>>>0; const R=()=>(seed=(seed*1664525+1013904223)>>>0)/4294967296;
+ let boxes, A, B, k, fr=0;
+ const pack=(feedback)=>{ const sky=new Array(BW).fill(0), out=[]; for(const [w0,h0] of boxes){ let best=null; const opts=feedback?[[w0,h0],[h0,w0]]:[R()<.5?[w0,h0]:[h0,w0]]; for(const [w,h] of opts){ const xs=feedback?[...Array(BW-w+1).keys()]:[Math.floor(R()*(BW-w+1))]; for(const x of xs){ let y=0; for(let q=x;q<x+w;q++) y=Math.max(y,sky[q]); let waste=0; for(let q=x;q<x+w;q++) waste+=y-sky[q]; const s=(y+h)*1000+waste*10+y; if(!best||s<best.s) best={x,y,w,h,s}; } } for(let q=best.x;q<best.x+best.w;q++) sky[q]=best.y+best.h; out.push(best); } return out; };
+ const reset=()=>{ boxes=[]; for(let i=0;i<40;i++) boxes.push([2+Math.floor(R()*6),2+Math.floor(R()*6)]); A=pack(true); B=pack(false); k=0; }; reset();
+ function draw(){ fr++; if(fr%8===0){ k++; if(k>70) reset(); } const kk=Math.min(k,40), s=9.2;
+  g.fillStyle='#c8955a'; g.fillRect(0,0,W,H); g.strokeStyle='rgba(60,35,15,.12)'; for(let x=0;x<W;x+=7){ g.beginPath(); g.moveTo(x,0); g.lineTo(x,H); g.stroke(); }
+  const bin=(P,x0,col)=>{ let top=0; P.slice(0,kk).forEach((b,i)=>{ top=Math.max(top,b.y+b.h); g.fillStyle=i===kk-1?'#c8322b':col; g.strokeStyle='#1e1a16'; g.lineWidth=1.5; g.fillRect(x0+b.x*s,H-40-(b.y+b.h)*s,b.w*s-1,b.h*s-1); g.strokeRect(x0+b.x*s,H-40-(b.y+b.h)*s,b.w*s-1,b.h*s-1); }); g.strokeStyle='#1e1a16'; g.lineWidth=4; g.beginPath(); g.moveTo(x0,40); g.lineTo(x0,H-40); g.lineTo(x0+BW*s,H-40); g.lineTo(x0+BW*s,40); g.stroke(); return top; };
+  const ta=bin(A,70,'#e6c88a'), tb=bin(B,520,'#a98a64'); g.fillStyle='#1e1a16'; g.font='700 26px "Stardos Stencil",Impact,sans-serif'; g.fillText('TOPH: '+ta,70,32); g.fillText('BLIND: '+tb,520,32);
+  requestAnimationFrame(draw); }
+ draw();
+})();
+</script></body></html>

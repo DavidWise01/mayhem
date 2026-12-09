@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "Energy Comes in Steps",
+  "slug": "wave-in-a-box",
+  "path": "spheres/schrodinger/wave-in-a-box.html",
+  "blurb": "Shoot a wave from one wall and tune the energy until it lands at zero on the other: the allowed energies come out as 1 : 4 : 9 of the lowest, n²; for an electron in a 1 nm box the lowest is h²/(8mL²) = 0.376 eV: confinement alone makes energy come in steps.",
+  "seal": "522f6baa75fa6bbccf25158916106468a9dd8dd13eb2c9e911b5fe1f87690bbc",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "The Wave Spreads but Never Leaks",
+  "slug": "nothing-is-lost",
+  "path": "spheres/schrodinger/nothing-is-lost.html",
+  "blurb": "Evolve a moving wave packet through 200 time steps of iħ∂ψ/∂t = Hψ with the Crank–Nicolson scheme: the total probability ∫|ψ|² stays 1 to within 10⁻¹⁴: the equation spreads the electron out but never loses or creates any of it.",
+  "seal": "6a2698470b866d9f3955df758d419b1ccbb59224e4c17b18f59ccf64c7cd2f34",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "The Spring’s Even Ladder",
+  "slug": "spring-ladder",
+  "path": "spheres/schrodinger/spring-ladder.html",
+  "blurb": "Solve the equation for a particle on a spring (V = ½kx²) by shooting: the allowed energies come out as 0.5000, 1.5000, 2.5000 ħω, evenly spaced and starting at ½, the zero-point energy that the uncertainty shelf argued for, now solved.",
+  "seal": "f96b51d009a1ce6db14bc9c46396b12453b27436df407378fc8dc6aca2634130",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "The Red Line of Hydrogen",
+  "slug": "balmer-red",
+  "path": "spheres/schrodinger/balmer-red.html",
+  "blurb": "The solved hydrogen energies are −13.6 eV/n²; an electron dropping from n = 3 to n = 2 gives light of wavelength 1/(R_H(¼ − ⅑)) = 656.47 nm (vacuum), the red line of every hydrogen glow from nebulae to neon-sign tubes. Schrödinger got all of Bohr's levels from one equation (1926).",
+  "seal": "0d34da40573517f51d4f870d2cd710d087755d64779b4c9ec4bff6749d524afd",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "Hydrogen, Solved From Scratch",
+  "slug": "hydrogen-solved",
+  "path": "spheres/schrodinger/hydrogen-solved.html",
+  "blurb": "Shoot outward from the nucleus with V = −e²/(4πε₀r) and tune E until the wave dies away far out: the lowest allowed energy is −13.6054 eV, hydrogen's 1s (its wave has no node), found by the solver, not put in.",
+  "seal": "3e2ea6174009399946a871fc0cfb922a83ecc36805ac0c0f39ede22c23ece8f2",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Where the Electron Is Never Found",
+  "slug": "orbital-nodes",
+  "path": "spheres/schrodinger/orbital-nodes.html",
+  "blurb": "Orbital n has n − 1 nodes, surfaces where the electron is never found: 2s has one sphere at 2a₀ (where 2 − r/a₀ = 0); 3s has two, at 1.902 a₀ and 7.098 a₀ (roots of 27 − 18r + 2r²); 2p has a flat node through the nucleus instead; the shapes chemistry is built from.",
+  "seal": "9e5271d414353a1206ac028480c2c5d8ef10913da592376928899ec536c7f596",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "The Centre: Bohr’s Orbit Becomes a Cloud",
+  "slug": "the-hydrogen-cloud",
+  "path": "spheres/schrodinger/the-hydrogen-cloud.html",
+  "blurb": "The electron of hydrogen is not on a track but in a cloud, |ψ₁ₛ|² ∝ e^(−2r/a₀); counting the cloud in shells (4πr²|ψ|²) it is most likely found at exactly r = 1.0000 a₀ = 52.92 pm, Bohr's radius, and on average at 1.5000 a₀: Bohr's orbit survives as the peak of a cloud.",
+  "seal": "dd98e76447a5176d894b86b9e106cd83140fd2bd3b157726afd7edab72ee5329",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "A Third of the Time, Inside the Old Orbit",
+  "slug": "inside-the-orbit",
+  "path": "spheres/schrodinger/inside-the-orbit.html",
+  "blurb": "Add up the 1s cloud inside one Bohr radius: P(r < a₀) = 1 − 5e⁻² = 0.3233: the electron spends about a third of its time closer than Bohr's orbit, and is sometimes inside the proton itself (about 5×10⁻¹⁵ of the time, but not zero), which is how hydrogen's 21 cm line and electron capture happen.",
+  "seal": "4392f4af9eee9c789f340a85557827f74f5efa278414a538fb320c8b102d5daa",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Colour Chosen by Size",
+  "slug": "quantum-dots",
+  "path": "spheres/schrodinger/quantum-dots.html",
+  "blurb": "Squeeze a semiconductor into a ball 4 nm across and its electron and hole sit in a box (page 1): CdSe's 1.74 eV gap grows by 0.93 eV of confinement less 0.12 eV of attraction, to 2.55 eV, light of 486 nm: the size picks the colour, which is how quantum-dot screens work: smaller dots, bluer light (AMBER: this simple Brus estimate overshoots small dots; real 4 nm CdSe dots glow nearer 2.1–2.2 eV, orange).",
+  "seal": "fdad5d493eda220c44b7d396e5da59b5d26d0773e2c3242ef414e138b785ca2f",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Hydrogen With a Heavy Electron",
+  "slug": "muonic-hydrogen",
+  "path": "spheres/schrodinger/muonic-hydrogen.html",
+  "blurb": "Swap the electron for a muon, 207 times heavier: the same equation shrinks the atom by the reduced mass, to a radius of 285 fm, only 340 proton radii, and deepens its binding to 2.53 keV; measuring it in 2010 gave the proton a radius 4% smaller than expected, the 'proton radius puzzle'.",
+  "seal": "6136e8a9236640959e4e3f4db58fcd68cf542e41c975fb2df39d718c8cb8e984",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "An Atom Made of Matter and Antimatter",
+  "slug": "positronium",
+  "path": "spheres/schrodinger/positronium.html",
+  "blurb": "An electron bound to its own antiparticle, the positron, has reduced mass ½: the same solution gives binding 6.80 eV and a size of 1.058 Å between them, twice hydrogen's; it lives 0.125 ns (singlet) before the pair turns into light.",
+  "seal": "08b6162ebdc20d4ce54363a757b734ac5a656af58528f67a568453342941c4cb",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Atoms as Big as Bacteria",
+  "slug": "rydberg-giants",
+  "path": "spheres/schrodinger/rydberg-giants.html",
+  "blurb": "The orbit size grows as n²a₀: in state n = 100 a hydrogen atom is 0.529 µm in radius, the size of a bacterium, bound by only 13.6/10⁴ = 1.4 meV; such giant atoms are now used as quantum switches.",
+  "seal": "d5bff44b117dc3f1108741ed2b3fd7cbd9abe9823350a9a1c396280daf6c5819",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "Two Electrons: A Guess That Cannot Undershoot",
+  "slug": "helium-guess",
+  "path": "spheres/schrodinger/helium-guess.html",
+  "blurb": "Helium has two electrons, and the equation has no exact answer: guess two 1s clouds that each feel a shielded charge Z_eff and choose Z_eff to make the energy lowest: Z_eff = 27/16, E = −77.49 eV against the measured −79.00 eV; a guess can never go below the true energy, and this one is within 1.9%.",
+  "seal": "d3048ce2620deb1eea47f360ebb586b12ac670a70efa8e419a49bb391523bad6",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "The Critic of All Thirteen, and the Ledger",
+  "slug": "critic-of-schrodinger",
+  "path": "spheres/schrodinger/critic-of-schrodinger.html",
+  "blurb": "The critic re-proves all 13 and stamps them: 12 LIT, 1 AMBER, 0 DEAD. Strongest: pages 5 and 7 (hydrogen's energy and cloud come out of the solver, not put in). Weakest: the quantum-dot estimate, which says it overshoots. Of five claims it accepts 2 and rejects 3. Then a blind colony, and the ledger.",
+  "seal": "f650a38eddc8b7d6c58b409e6c5787b62aa92aad83d38be192eb2ba61b74f656",
+  "claim": "LIT"
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "n": "01",
+  "name": "A Tape, a Head, a Table",
+  "slug": "the-busy-beaver",
+  "path": "spheres/turing/the-busy-beaver.html",
+  "blurb": "Turing's machine is a tape of squares, a head that reads one square, and a table: in this state, seeing this symbol, write, move, change state. The 4-state busy beaver writes 13 ones in 107 steps and stops.",
+  "seal": "b92b340e3b6c1145c4dae3df69ed1f789abc747d0ba96c68818bd7bbf596f8cc",
+  "claim": "LIT"
+ },
+ {
+  "n": "02",
+  "name": "The Universal Machine",
+  "slug": "the-universal-machine",
+  "path": "spheres/turing/the-universal-machine.html",
+  "blurb": "One machine can imitate every other: give it another machine's table written on its tape and it does that machine's job. That single idea, from 1936, is why one computer can run every program.",
+  "seal": "17a54e7f5bd79332b13dceab3a33a2e9d44efb06962f0482fb36f2d49569125e",
+  "claim": "LIT"
+ },
+ {
+  "n": "03",
+  "name": "The Diagonal",
+  "slug": "the-diagonal",
+  "path": "spheres/turing/the-diagonal.html",
+  "blurb": "List any sequences of 0s and 1s you like, then flip the diagonal: the new sequence differs from every one. Turing used this to show no machine can decide, for every machine, whether it will ever stop.",
+  "seal": "ee4759a889296ef34a61de39cb651d0891751758a795db8fb959ef0682712200",
+  "claim": "LIT"
+ },
+ {
+  "n": "04",
+  "name": "Enigma",
+  "slug": "enigma",
+  "path": "spheres/turing/enigma.html",
+  "blurb": "Three turning rotors, a reflector and a plugboard: press a key and current runs through the rotors, bounces back and lights a lamp. It is its own inverse, and it never turns a letter into itself.",
+  "seal": "ff04fa3b504be05bee53b1e8acdb031f96c3fa12dc849da38c532beb884c87b4",
+  "claim": "LIT"
+ },
+ {
+  "n": "05",
+  "name": "The Crib",
+  "slug": "the-crib",
+  "path": "spheres/turing/the-crib.html",
+  "blurb": "Guess a word the message must contain, like WETTERBERICHT, the weather report. Slide it along the ciphertext: wherever a letter sits on itself the guess is impossible there, because Enigma never enciphers a letter to itself.",
+  "seal": "4023ae15cd06e5e2eca8196b63b6c7550bea520ac3a8c8539f128f85957c0918",
+  "claim": "LIT"
+ },
+ {
+  "n": "06",
+  "name": "Decibans",
+  "slug": "decibans",
+  "path": "spheres/turing/decibans.html",
+  "blurb": "Turing measured evidence in bans and decibans: each clue adds the logarithm of how much likelier it is under one guess than the other. Stop when you have enough. Two German messages on the same key match letters 7.4% of the time, unrelated ones 3.8%.",
+  "seal": "dd2f01b2d2127e8d2a85e59434655bf9ab53d61d77abfc3399cda7f5574e8cb7",
+  "claim": "LIT"
+ },
+ {
+  "n": "07",
+  "name": "Computable Numbers",
+  "slug": "computable-numbers",
+  "path": "spheres/turing/computable-numbers.html",
+  "blurb": "A real number is computable if some machine prints its digits one by one for ever. √2, π and e are; most real numbers are not, because there are only countably many machines.",
+  "seal": "fd9e15e1c3a0dac3afcf28dbbc9ee0da0902d21c80a5378693a99009645bed1b",
+  "claim": "LIT"
+ },
+ {
+  "n": "08",
+  "name": "Zeros of Zeta",
+  "slug": "zeta-zeros",
+  "path": "spheres/turing/zeta-zeros.html",
+  "blurb": "In 1950 Turing used the Manchester Mark 1 to look for zeros of the Riemann zeta function off the critical line. Riemann–Siegel finds ten on it below height 50, the first at 14.13.",
+  "seal": "695be89649b01ea3905caa7fc07874a0de885139b5c7363d694cdd4aa2c02daa",
+  "claim": "LIT"
+ },
+ {
+  "n": "09",
+  "name": "Morphogenesis",
+  "slug": "morphogenesis",
+  "path": "spheres/turing/morphogenesis.html",
+  "blurb": "Two chemicals that react and spread can turn a smooth mixture into spots or stripes, if the inhibitor spreads much faster than the activator. Turing's 1952 paper on how a leopard might get its spots.",
+  "seal": "f9e015f535e0e3f6cb3afe0a7b5e9f0285bbe7dc104105b709c345e5e3b3d39b",
+  "claim": "LIT"
+ },
+ {
+  "n": "10",
+  "name": "Sunflowers",
+  "slug": "sunflowers",
+  "path": "spheres/turing/sunflowers.html",
+  "blurb": "Turing's last unfinished work was on phyllotaxis: why sunflower seeds sit in spirals that count Fibonacci numbers. Turn each new seed 137.5°, the golden angle, and 34, 55 and 89 spirals appear.",
+  "seal": "b4685d391caba9affe30df30670133c953fc85b036b58a0965c4d0813dbae0e5",
+  "claim": "LIT"
+ },
+ {
+  "n": "11",
+  "name": "Church and Turing",
+  "slug": "church-and-turing",
+  "path": "spheres/turing/church-and-turing.html",
+  "blurb": "Alonzo Church answered the same question with the λ-calculus, where the number 3 means 'do it three times'. Turing proved in 1937 that the two ideas of computing are equivalent: the Church–Turing thesis.",
+  "seal": "f48daee2f159d4242e5426b3a55664b60592564830d1840d760880a315f562c2",
+  "claim": "LIT"
+ },
+ {
+  "n": "12",
+  "name": "Checking a Large Routine",
+  "slug": "checking-a-large-routine",
+  "path": "spheres/turing/checking-a-large-routine.html",
+  "blurb": "In 1949 Turing gave a three-page talk on proving a program correct: attach assertions to points in the routine and check each step keeps them true. His example built n! using only additions.",
+  "seal": "d5cdd588461b6805a016eefc1cbfee325d365ce56413759b2352df69bcbd16fa",
+  "claim": "LIT"
+ },
+ {
+  "n": "13",
+  "name": "The Key Space",
+  "slug": "the-key-space",
+  "path": "spheres/turing/the-key-space.html",
+  "blurb": "An army Enigma could be set up in 158,962,555,217,826,360,000 ways, about 1.6 × 10²⁰, before ring settings. No one could try them all; cribs, menus and bombes threw away almost all of them at once.",
+  "seal": "7e858deb21626026f48c0095db8e08fc48ae87a69a54e4211774af58ae7fe906",
+  "claim": "LIT"
+ },
+ {
+  "n": "14",
+  "name": "A Pattern from Nothing, and the Ledger",
+  "slug": "a-pattern-from-nothing",
+  "path": "spheres/turing/a-pattern-from-nothing.html",
+  "blurb": "The fourteenth page answers the other thirteen and everything before them: a dish of two chemicals, evenly mixed, grows spots that nobody drew, exactly as Turing predicted, while equal spreading leaves it blank; a blind colony rejected; and the ledger of every earlier batch.",
+  "seal": "868c17b90746d8be31a6a460f6e521449335ff5ea2cbab8b79295371dbb30c52",
+  "claim": "LIT"
+ }
+]

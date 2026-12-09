@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Every fifth breath is made in a glass house</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:linear-gradient(160deg,#0e5c5c,#1a9a9a 55%,#d99a2b);font-family:"Cormorant Garamond","Libre Caslon Text",Georgia,serif;color:#3b2a1e}
+.ad{width:min(760px,94vw);margin:5vh 0;background:#f8f2e0;border:2px solid #3b2a1e;outline:10px double #3b2a1e;outline-offset:8px;box-shadow:0 0 0 22px #e9dcb8,0 30px 70px rgba(0,0,0,.45);padding:34px 44px 30px}
+.kick{font:italic 600 13px Georgia,serif;letter-spacing:.32em;text-transform:uppercase;color:#c8506a;text-align:center}
+h1{margin:.2em 0 .1em;font:600 clamp(34px,6vw,58px)/1.02 "Cormorant Garamond",Georgia,serif;text-align:center;font-variant:small-caps;color:#167a7a}
+canvas{display:block;width:100%;aspect-ratio:3/2;margin:18px 0;border:2px solid #3b2a1e;box-shadow:0 0 0 6px #e9dcb8,0 0 0 8px #3b2a1e;background:#167a7a}
+p{font-size:19px;line-height:1.55;margin:.6em 0}.cols{columns:2;column-gap:28px;font-size:16px}
+.eli5{background:#fffaf0;border:2px solid #3b2a1e;box-shadow:inset 0 0 0 5px #f6efdc,inset 0 0 0 7px #d99a2b;padding:14px 18px;font-size:18px}
+.sig{margin-top:18px;display:flex;justify-content:space-between;align-items:end;border-top:2px solid #3b2a1e;padding-top:10px;font:italic 15px Georgia,serif}
+.sig b{font:700 22px "Cormorant Garamond",Georgia,serif;font-style:normal;color:#c8506a}
+small{display:block;font-size:12px;color:#5a4030;margin-top:10px}
+</style></head><body><div class="ad">
+<div class="kick">a natural-history plate · plate 19</div>
+<h1>Every fifth breath is made in a glass house.</h1>
+<canvas id="c" width="900" height="600" aria-label="an arranged slide of invented diatoms, drawn fresh on this visit"></canvas>
+<p>You never met her. She is a single cell, a fiftieth of a millimetre wide, living in a box of glass she built herself. There are so many of her that, by the published estimates, she and her sisters fix about a fifth of all the carbon photosynthesis takes in on Earth.</p>
+<div class="eli5"><b>Like you're five:</b> diatoms are tiny plants in the sea that live in glass boxes. When they split, one baby is always a little smaller, so the family shrinks, until two meet up and grow big again. We made fourteen pages about them, and every page checks its own sums while you watch.</div>
+<div class="cols">
+<p><b>Thirteen claims, each tested in your browser.</b> The shrinking box: exactly Pascal's triangle after twelve splits. The bloom: stops at precisely the cells the nitrate can build. Sinking: speed grows as the radius squared, exponent 2.000. Pores: blue light bends to 64.2°, red cannot bend at all. Feeding: food per unit of cell falls as one over radius squared, solved, not assumed.</p>
+<p><b>And each one tries to fool itself.</b> Every check has a known-bad input planted beside it, and the bad input must be caught: fifteen of fifteen. Page fourteen grows a lattice of pores from noise with no plan, and checks that a control without the key ingredient makes stripes instead. Then it re-runs every earlier page in this world: 446 claims re-proved, 381 planted faults caught, none left over.</p>
+</div>
+<div class="sig"><span>Mayhem · the salon wing<br>open to anyone with a browser</span><b>We checked. Then we checked the checker.</b></div>
+<small>Ornament: the slide, its frame and the type are decoration; the diatoms are invented and drawn on load, not copied from any plate. The "fifth" is 0.4 × 48.5 / 104.9 = 18%, from published estimates, not a measurement.</small>
+</div>
+<script>
+(function(){ const c=document.getElementById('c'), g=c.getContext('2d'), W=c.width, H=c.height; let seed=(Date.now()^(Math.random()*1e9))>>>0; const R=()=>(seed=(seed*1664525+1013904223)>>>0)/4294967296;
+ const gr=g.createRadialGradient(W/2,H/2,10,W/2,H/2,W*.7); gr.addColorStop(0,'#1a9a9a'); gr.addColorStop(1,'#0e5c5c'); g.fillStyle=gr; g.fillRect(0,0,W,H);
+ const sep='#3b2a1e', glass='rgba(248,242,224,.93)', aqua='rgba(160,232,222,.9)';
+ const cen=(x,y,r,n)=>{ g.fillStyle=aqua; g.beginPath(); g.arc(x,y,r,0,7); g.fill(); g.strokeStyle=sep; g.lineWidth=Math.max(1,r*.04); g.stroke(); for(let k=0;k<n;k++){ const a=k/n*6.283; g.lineWidth=Math.max(.6,r*.02); g.beginPath(); g.moveTo(x+r*.18*Math.cos(a),y+r*.18*Math.sin(a)); g.lineTo(x+r*.96*Math.cos(a),y+r*.96*Math.sin(a)); g.stroke(); } for(let q=.3;q<.95;q+=.11){ const m=Math.round(n*q*1.8); for(let k=0;k<m;k++){ const a=(k+.5)/m*6.283; g.fillStyle=sep; g.beginPath(); g.arc(x+r*q*Math.cos(a),y+r*q*Math.sin(a),Math.max(.8,r*.022),0,7); g.fill(); } } };
+ const pen=(x,y,L,w,ang)=>{ g.save(); g.translate(x,y); g.rotate(ang); g.fillStyle=glass; g.beginPath(); for(let t=0;t<=6.3;t+=.1){ const px=L/2*Math.cos(t), py=w/2*Math.sin(t)*(1-.25*Math.cos(t)**2); t?g.lineTo(px,py):g.moveTo(px,py); } g.closePath(); g.fill(); g.strokeStyle=sep; g.lineWidth=1.4; g.stroke(); g.beginPath(); g.moveTo(-L*.42,0); g.lineTo(L*.42,0); g.stroke(); const st=12+((R()*10)|0); g.lineWidth=.8; for(let k=-st;k<=st;k++){ const px=k*L*.42/st, h=w*.4*Math.sqrt(Math.max(0,1-(px/(L/2))**2)); g.beginPath(); g.moveTo(px,w*.08); g.lineTo(px,h); g.moveTo(px,-w*.08); g.lineTo(px,-h); g.stroke(); } g.restore(); };
+ const n=6+((R()*6)|0), R0=H*(.18+R()*.05), L=H*(.15+R()*.07), cx=W/2, cy=H/2; cen(cx,cy,R0*.85,16+((R()*20)|0));
+ for(let k=0;k<n;k++){ const a=k/n*6.283; pen(cx+(R0+L*.62)*Math.cos(a),cy+(R0+L*.62)*Math.sin(a),L,L*(.22+R()*.06),a); }
+ for(let k=0;k<n;k++){ const a=(k+.5)/n*6.283; cen(cx+(R0+L*.5)*Math.cos(a),cy+(R0+L*.5)*Math.sin(a),H*.035,10); }
+ for(let k=0;k<2*n;k++){ const a=k/(2*n)*6.283, rr=R0+L*1.35; cen(cx+rr*Math.cos(a),cy+rr*Math.sin(a),H*.022,8); }
+})();
+</script></body></html>
