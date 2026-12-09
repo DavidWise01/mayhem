@@ -1,0 +1,1 @@
+{"slug": "air-shower-muon-puzzle", "seal": "72c56db91b725cb0d5604285176417e3e3fccad748f83ac4c8e0d8d0b063aeaf", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

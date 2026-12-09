@@ -1,0 +1,1 @@
+{"slug": "critic-of-cosmic-rays", "seal": "299e6bbcab7183945c44f99f0fbc60e0069d490c182cde4eab7c20afc59751e2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

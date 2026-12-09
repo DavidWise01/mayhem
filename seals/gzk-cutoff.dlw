@@ -1,0 +1,1 @@
+{"slug": "gzk-cutoff", "seal": "fa96afe2411136062a2d29fefd0253cef23dfd9f4cd3ffca3b4a2bf167a3b388", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "hillas-criterion", "seal": "5b625cb9b19cef94a179aea92f9818b444b70e317d1b228a5048fe84367f312f", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

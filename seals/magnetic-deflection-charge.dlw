@@ -1,0 +1,1 @@
+{"slug": "magnetic-deflection-charge", "seal": "880ee41e1ca6d3d29999e0e4f83ef95cdc763f1bf3cea1f5352ac7309a025237", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

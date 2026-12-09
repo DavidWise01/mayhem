@@ -1,0 +1,1 @@
+{"slug": "oh-my-god-particle", "seal": "9beef68016727231fc0652c49a8c4a0a455455868c4a7a48bf1b7755fe0cc194", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
