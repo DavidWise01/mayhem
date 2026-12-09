@@ -1,0 +1,1 @@
+{"slug": "miyake-774-tree-rings", "seal": "9098ed007a219bba91cacfea3dda6611e43ac7a367f55940df0c0e4556ca3816", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "van-allen-belts-1958", "seal": "4adb1007dbc2ec2606c8ef6b6651a95f230524fc79b6afcef7fb4271ae506d08", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "carrington-1859", "seal": "918737b2e4c40a4bd07ebb970db5de060830fd594502fd9ea0326406d36a8567", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

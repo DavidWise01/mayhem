@@ -1,0 +1,1 @@
+{"slug": "hydro-quebec-1989", "seal": "f116cb1dc2f920ed13dc8001dca2af19f8dc17170032d07e6f9575559a94ca8c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

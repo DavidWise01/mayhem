@@ -1,0 +1,1 @@
+{"slug": "july-2012-near-miss", "seal": "b337bf46b7b181662131b099b345e3cde7ac0380875424943c9cc1d20ccd790e", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "next-carrington-odds", "seal": "95d67e32af82febb3a961685687a105e0e14fb27eb137d48392551508c10caa9", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "critic-of-space-weather", "seal": "b97cac3a8ce017e7bf2027a753952c7090f5e1a8fdb879ae6c39356c600aced9", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

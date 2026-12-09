@@ -36,3 +36,10 @@ Five true, five false in this sample: a false-alarm rate of about 50% before the
 - A large filled sector (the Auger sky disc) under a label was not seen: filled arcs count only as dots.
 - Two small labels overlapping by less than a quarter of the smaller box were not flagged ("magnetar" on "field B").
 Both were fixed by eye before freezing.
+
+## v0+108 · 2026-12-09 · fixes 39.1 and 39.2, and the same sample re-measured (appended)
+
+- 39.1: filled arcs of radius 8 px or more now count as discs, and a label with 4 or more of its 15 sample points inside one is "text on a block"; label-on-label now fires above 10% of the smaller box (was 25%). Known-bad copies of the two shelf XXXIX pages as they were before the hand fixes both fail: the Auger label on the sky disc (8/15 points) and "magnetar" on the Hillas title. The finished cosmic-ray shelf still passes.
+- 39.2: a label drawn with a leading U+2060 (word joiner, invisible) is marked as sitting on its own object and skips the block, line and dot tests. Frozen pages cannot be edited, so `tests/overlap_allow.json` lists reviewed findings by folder, page and label; it holds one entry, the SI shelf's "1 kg" on the cube. (The kilogram label on the quantum-Hall Kibble page is a true overlap and is not listed.)
+- Re-measured on the same ten flags: the five true ones still fire; the two constancy ornament flags and the "1 kg" flag no longer do; the two near misses (superconductivity 01 and 05, a line within 2 px of a label) still fire. Three false out of eight: about 38%, down from 50%, but not yet well under it.
+- The new shelf XL (space weather) was built under these rules; the gate stopped its first build on a real collision (the 774 label running into the tree-ring rings).
