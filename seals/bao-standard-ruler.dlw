@@ -1,0 +1,1 @@
+{"slug": "bao-standard-ruler", "seal": "bcf8cad1ee12d897178ca88ee047d2830b42adfa9d135068c3ae6efc097f9942", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

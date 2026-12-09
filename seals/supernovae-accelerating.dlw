@@ -1,0 +1,1 @@
+{"slug": "supernovae-accelerating", "seal": "b7de5a7a235f9a424743c316c3ca90ef8f9d6a9766435fa5c1ea14d73be871bd", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

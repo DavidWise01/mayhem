@@ -1,0 +1,1 @@
+{"slug": "far-future-lonely-galaxy", "seal": "6dd21406898814d78cef71878b118b3f80e3e379b52f2ebaad9354e9b09bb542", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

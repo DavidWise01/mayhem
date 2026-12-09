@@ -1,0 +1,1 @@
+{"slug": "flat-universe-missing-energy", "seal": "830807cc0c856c7935ef203416a4b6cb33779a935f6f1bfcea1a11a1c7d9dd16", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

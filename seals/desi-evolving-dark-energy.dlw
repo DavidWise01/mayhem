@@ -1,0 +1,1 @@
+{"slug": "desi-evolving-dark-energy", "seal": "c163bd6f7d0afa82b48d99d396e32cd59858f217a513b8a12d26b7e9a3c9cf02", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
