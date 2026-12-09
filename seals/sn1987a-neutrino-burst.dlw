@@ -1,0 +1,1 @@
+{"slug": "sn1987a-neutrino-burst", "seal": "e1069d3c8ff2b1dadd5696aa4bb03f1563b817a252b79c1496ccdeb5670904bf", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

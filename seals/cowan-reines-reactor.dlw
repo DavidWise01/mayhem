@@ -1,0 +1,1 @@
+{"slug": "cowan-reines-reactor", "seal": "0b3a331a4897f8d8d7b7341dc9a3ae85edfc17c3f7020ef235854b78c7ffc85b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

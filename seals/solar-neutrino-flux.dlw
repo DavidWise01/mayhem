@@ -1,0 +1,1 @@
+{"slug": "solar-neutrino-flux", "seal": "91eb34d51b7516cb5676f9efa58c5323cddc160895c5f2072a559176bbb0577d", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

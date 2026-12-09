@@ -1,0 +1,1 @@
+{"slug": "sno-counted-twice", "seal": "4359b03e01a631b04f159b2de358ab3380bce11f6a47202db45adf21066133ce", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

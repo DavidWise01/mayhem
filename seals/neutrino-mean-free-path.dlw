@@ -1,0 +1,1 @@
+{"slug": "neutrino-mean-free-path", "seal": "d5fe46e0563cc0cd3d44c9adfe4ec94d76f338c4418781754061ca9ae3684ffc", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
