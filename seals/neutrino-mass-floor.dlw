@@ -1,0 +1,1 @@
+{"slug": "neutrino-mass-floor", "seal": "e76fd5a17ab45e6c56c6dcb92f190b7f93a71d3a44b1257235d72c66e7d904a2", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

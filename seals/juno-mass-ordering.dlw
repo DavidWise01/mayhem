@@ -1,0 +1,1 @@
+{"slug": "juno-mass-ordering", "seal": "bfb62370149c36906018107bd24f6a7a60217ede7209f7f6a0fdb46afcde9bc6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "katrin-tritium-endpoint", "seal": "da3d01c3677a1250658ce00979e7ce871c7e39f1880eb85bd93f7498d0dffe0c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

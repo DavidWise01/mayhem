@@ -1,0 +1,1 @@
+{"slug": "cosmology-neutrino-ceiling", "seal": "c93fa193b04cb01a9730275f6532b0dd2c8b24809e44e76ea23861a8b8511762", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
