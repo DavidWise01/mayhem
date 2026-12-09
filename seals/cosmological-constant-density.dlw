@@ -1,0 +1,1 @@
+{"slug": "cosmological-constant-density", "seal": "e20dd376909f5f1da7d3bc6850109a792cf69cab23ffeef2238f03c8ebb1ece6", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

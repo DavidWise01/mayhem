@@ -1,0 +1,1 @@
+{"slug": "expected-deceleration", "seal": "aa950bdca57346b55336b593ffb7ae839343f3d75e584e36af6d3b7e1c1570f1", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

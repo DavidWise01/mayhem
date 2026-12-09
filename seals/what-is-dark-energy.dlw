@@ -1,0 +1,1 @@
+{"slug": "what-is-dark-energy", "seal": "d94837a59e8c3428fedefdcb8a5b5f8f96e1a1f34734b9a323f85d0c5fbda8fa", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

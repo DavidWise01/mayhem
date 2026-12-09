@@ -1,0 +1,1 @@
+{"slug": "h0-two-speedometers", "seal": "f3a8a098f6761365ba99e67a46f5b209392e71e701889b821e08bd43f28b8c5a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
