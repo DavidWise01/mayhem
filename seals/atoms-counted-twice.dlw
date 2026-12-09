@@ -1,0 +1,1 @@
+{"slug": "atoms-counted-twice", "seal": "fb944b0e5899e340e06e9f1ac583200048f379eaa235329bfe74463822f47f0a", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

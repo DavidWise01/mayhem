@@ -1,0 +1,1 @@
+{"slug": "critic-of-dark-matter", "seal": "df2f0a50a28af08f716a80610cc346453c06537f46527282dc9d09f5d77c9b2b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

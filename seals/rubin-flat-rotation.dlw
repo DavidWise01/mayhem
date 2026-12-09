@@ -1,0 +1,1 @@
+{"slug": "rubin-flat-rotation", "seal": "1839bf10970654d7bca217aaa764a93e230e90a57e3094a6499943ae49426cf9", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
