@@ -1,0 +1,1 @@
+{"slug": "dirac-negative-energy", "seal": "163ea44a3b3434ea1ff7eb901e1048527e72a468032deab9c4a9b8f03ad900d0", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

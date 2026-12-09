@@ -1,0 +1,1 @@
+{"slug": "annihilation-511-kev", "seal": "77182a5f2a5f85281674e6416af6c4163c3519e68546fc994a95ac270faf9199", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

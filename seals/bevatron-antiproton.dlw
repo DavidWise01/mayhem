@@ -1,0 +1,1 @@
+{"slug": "bevatron-antiproton", "seal": "337bb47d2c225d49694ad5535f400d451141d5cc50c24a9eb3cdc55b54c375ec", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

@@ -1,0 +1,1 @@
+{"slug": "positronium-atom", "seal": "741abb2137cb0d4ea3ac174c0a0123b4f2da19a61040014ed68cb8209d8a248c", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

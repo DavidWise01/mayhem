@@ -1,0 +1,1 @@
+{"slug": "critic-of-antimatter", "seal": "d08470f119e4f6be8b495305fb62c1baa2946bcb634c14471fad524553ff9a7b", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

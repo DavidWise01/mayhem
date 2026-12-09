@@ -1,0 +1,1 @@
+{"slug": "anderson-positron-track", "seal": "049dd42a344cbe77b932dfa561fc6916d68380aa10106d8fd7e8747f1fc1b4c5", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

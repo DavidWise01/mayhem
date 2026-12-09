@@ -1,0 +1,1 @@
+{"slug": "neutrino-cp-t2k-nova", "seal": "44e8f5af784d9e7e1e58a5147fd59a6387fcba6d048dea160af0436d0fd5eafd", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
