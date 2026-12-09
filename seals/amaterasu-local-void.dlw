@@ -1,0 +1,1 @@
+{"slug": "amaterasu-local-void", "seal": "ad96a34ee1f041def9638c97b58f53d85fb99330029360c52cccb3013cfb2b99", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

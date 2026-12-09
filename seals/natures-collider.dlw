@@ -1,0 +1,1 @@
+{"slug": "natures-collider", "seal": "b096ebce32418e5da0d8b6019d2adf17989f896ad81bd66ce26120b525134daa", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

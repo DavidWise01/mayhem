@@ -1,0 +1,1 @@
+{"slug": "pierre-auger-dipole", "seal": "b73824f972729baf25c9d78861acb3043847b95314477821e3eaa392ab13cd58", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

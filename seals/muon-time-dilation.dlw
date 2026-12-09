@@ -1,0 +1,1 @@
+{"slug": "muon-time-dilation", "seal": "a2defed4f7e62c38afb8e2a2b8fd37de9290010865b549b6ef78c6a952b6ee35", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
