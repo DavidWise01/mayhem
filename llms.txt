@@ -2987,3 +2987,7 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 ## 2026-12-09 · Cellular Warfare XXXIX: cosmic rays, form 6 | 1 | 6 + critic (a baseball in one particle)
 - in: Hess’s balloon, muons and time dilation, the air shower, the spectrum, the Oh-My-God particle, the GZK cut-off; centre: the Pierre Auger Observatory and its dipole; out: Amaterasu, magnetic deflection, the Hillas limit, the muon puzzle, nature’s collider, what makes them (AMBER).
 - 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, the cumulative ledger; every probe reads a declared measurement.
+
+## 2026-12-09 · Cellular Warfare XL: space weather, form 6 | 1 | 6 + critic (the Sun reaches the ground)
+- in: the solar wind, the magnetopause, the Van Allen belts, the aurora, Carrington 1859, Quebec 1989; centre: the ring current and the Dst ruler; out: Starlink 2022, May 2024, the July 2012 near miss, the 774 tree rings, the L1 warning, the next big one (AMBER).
+- 14: a critic of all 13 (12 LIT, 1 AMBER, 0 DEAD), a blind colony rejected, the cumulative ledger; every probe reads a declared measurement.

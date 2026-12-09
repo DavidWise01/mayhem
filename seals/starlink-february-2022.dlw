@@ -1,0 +1,1 @@
+{"slug": "starlink-february-2022", "seal": "68dd462d6e0aeff36737f7241dcda78a042dfb605d8f99952402e17c183d8e29", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

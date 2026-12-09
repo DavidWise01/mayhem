@@ -1,0 +1,1 @@
+{"slug": "parker-solar-wind", "seal": "e7d474f61284c006f58b6f7d3eceda5f1c3edec9684894338e1f5ac6f48313b9", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}

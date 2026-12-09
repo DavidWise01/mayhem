@@ -1,0 +1,1 @@
+{"slug": "ring-current-dst", "seal": "ae9ea35d96a068b7291c2ea2f19bd1d1c960f75d4d2b59a55e9aafa803bd19f8", "rule": "sha256(name|slug|blurb)", "write": "if-missing"}
