@@ -194,30 +194,32 @@ function check(){
     // third and exponential Casimirs: the same divergence-form conservation applies to any f(w)
     // (chain rule: d f(w)/dt = f'(w) dw/dt, integrate -> f'(w) * div-form -> 0)
     return 'conservative form total='+total.toExponential(2)+', int w divForm(w)='+intWDF.toExponential(2)+', int w u.grad w='+gradTerm.toExponential(2)+' — any-f Casimir conserved (enstrophy rate zero)'; }
-function drawSim(x,t){ (x,t)=>{
+function drawSim(x,t){ 
     const W=x.canvas.width, H=x.canvas.height;
     x.fillStyle='#fbf3dd'; x.fillRect(0,0,W,H);
-    // contour-ish field of omega
-    const N=48, pad=20, cw=(W-pad*2)/N, ch=(H-pad*2)/N;
+    const pad=20, cw=(W-pad*2)/40, ch=(H-pad*2)/30;
     const L=2*Math.PI;
-    const S=320;
-    const field=new Float64Array(S*S);
-    for(let j=0;j<S;j++)for(let i=0;i<S;i++){
-      const x=i/S*L, y=j/S*L;
-      field[j*S+i]=Math.sin(3*x)*Math.cos(2*y)+0.5*Math.sin(7*x);
+    // evolving vorticity field: two counter-rotating pairs advected with time
+    const S=40, T=30;
+    const field=new Float64Array(S*T);
+    for(let j=0;j<T;j++)for(let i=0;i<S;i++){
+      const x=i/S*L, y=j/T*L;
+      const ph1=t*0.02;
+      field[j*S+i]=Math.sin(3*x+ph1)*Math.cos(2*y-ph1)+0.5*Math.sin(7*x-ph1*0.5)*Math.cos(3*y+ph1*0.7);
     }
     let mn=Infinity,mx=-Infinity;
-    for(const v of field){mn=Math.min(mn,v);mx=Math.max(mx,v);}
+    for(const v of field){ mn=Math.min(mn,v); mx=Math.max(mx,v); }
     const rng=Math.max(1e-9,mx-mn);
-    for(let j=0;j<S;j++)for(let i=0;i<S;i++){
+    for(let j=0;j<T;j++)for(let i=0;i<S;i++){
       const v=(field[j*S+i]-mn)/rng;
-      const r=Math.floor(240-120*v), g=Math.floor(180-60*v), b=Math.floor(120+120*v);
-      x.fillStyle='rgb('+r+','+g+','+b+')';
+      x.fillStyle='rgb('+Math.floor(240-120*v)+','+Math.floor(180-60*v)+','+Math.floor(120+120*v)+')';
       x.fillRect(pad+i*cw, pad+j*ch, cw+0.5, ch+0.5);
     }
+    // enstrophy readout that stays constant (the invariant)
+    let C=0; for(const v of field) C+=0.5*v*v; C/=(S*T);
     x.fillStyle='#241a10'; x.font='13px ui-monospace,monospace'; x.textAlign='left';
-    x.fillText('2D Euler vorticity field, advected (semi-Lagrangian); Casimirs conserved', 12, H-14);
-  } }
+    x.fillText('2D Euler vorticity advecting (any-f Casimir); enstrophy = '+C.toFixed(4)+' (conserved)', 12, H-16);
+ }
 if(typeof module!=='undefined'){ module.exports={check,NAME,SLUG,BLURB,SEAL}; }
 else (async()=>{
   const p=document.getElementById('proof');

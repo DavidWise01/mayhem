@@ -146,26 +146,23 @@ function check(){
     // i=0 (v=0) and i=2000 excluded; expect exactly 1 in [0,2pi)
     if(zeros < 1) throw Error('no zero found');
     return 'pinned I(v)-I(0): 0 at v=0 (elliptical), negative at pi/2, pi, 3pi/2; zeros at the elliptical only'; }
-function drawSim(x,t){ (x,t)=>{
+function drawSim(x,t){ 
     const W=x.canvas.width, H=x.canvas.height;
     x.fillStyle='#f6eac4'; x.fillRect(0,0,W,H);
     const pad=40, pw=W-pad*2, ph=H-pad*2;
     const R=3, r=1;
     const pinned=v=> { const I0=2*Math.PI*(R+r); return 2*Math.PI*(R+r*Math.cos(v))-I0; };
-    x.strokeStyle='#1f3fa0'; x.lineWidth=2; x.beginPath();
-    for(let i=0;i<=240;i++){
-      const v=i/240*2*Math.PI;
-      const X=pad+(i/240)*pw;
-      const Y=pad+ph-(pinned(v)/(4*Math.PI*r))*ph*0.9;
-      if(i===0)x.moveTo(X,Y); else x.lineTo(X,Y);
-    }
+    // plot pinned invariant vs v; zero at v=0 (elliptical)
+    x.strokeStyle='#1f3fa0'; x.lineWidth=2.5; x.beginPath();
+    const N=400;
+    for(let i=0;i<=N;i++){ const v=i/N*2*Math.PI; const X=pad+(i/N)*pw; const Y=pad+ph-(pinned(v)/(4*Math.PI*r))*ph*0.9; if(i===0)x.moveTo(X,Y); else x.lineTo(X,Y); }
     x.stroke();
-    x.fillStyle='#b5321a';
-    const X0=pad;
-    x.fillRect(X0-4, pad+ph-4, 8, 8);
+    // zero line and the elliptical pin point (v=0)
+    x.strokeStyle='rgba(36,26,16,0.3)'; x.lineWidth=1; x.beginPath(); x.moveTo(pad,pad+ph); x.lineTo(pad+pw,pad+ph); x.stroke();
+    x.fillStyle='#b5321a'; const X0=pad; x.beginPath(); x.arc(X0, pad+ph, 8+2*Math.sin(t*0.2), 0, 7); x.fill();
     x.fillStyle='#241a10'; x.font='14px Georgia,serif'; x.textAlign='left';
-    x.fillText('pinned toroidal invariant: 0 at elliptical (v=0), negative elsewhere', 12, H-16);
-  } }
+    x.fillText('pinned toroidal invariant: 0 at elliptical (v=0), negative elsewhere; red dot pulses at the pin', 12, H-16);
+ }
 if(typeof module!=='undefined'){ module.exports={check,NAME,SLUG,BLURB,SEAL}; }
 else (async()=>{
   const p=document.getElementById('proof');

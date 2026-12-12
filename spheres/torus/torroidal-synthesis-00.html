@@ -211,26 +211,35 @@ function check(){
     if(Math.abs(intWDF2) > 1e-9) throw Error('Casimir rate int w divForm(w) != 0: '+intWDF2);
     if(Math.abs(gradTerm2) > 1e-9) throw Error('int w u.grad w != 0: '+gradTerm2);
     return 'synthesis: max|div|='+maxd.toExponential(1)+', winding=('+m+','+n+'), pinned(0)='+pinned(0)+', Casimir rates int w divForm='+intWDF2.toExponential(2)+' and int w u dot grad w='+gradTerm2.toExponential(2)+' — all four hold'; }
-function drawSim(x,t){ (x,t)=>{
+function drawSim(x,t){ 
     const W=x.canvas.width, H=x.canvas.height;
     x.fillStyle='#fbf3dd'; x.fillRect(0,0,W,H);
     const pad=30, pw=W-pad*2, ph=H-pad*2;
     const R=3, r=1;
-    // torus ring
     const cx=W/2, cy=H/2;
-    for(let i=0;i<100;i++){
-      const a=i/100*2*Math.PI;
-      const x1=cx+Math.cos(a)*R*8, y1=cy+Math.sin(a)*R*8*0.42;
-      const sh=140+80*Math.cos(a*2+t*0.05);
+    // torus ring; a (2,1) winding curve rotating; a pinned marker at the elliptical
+    for(let i=0;i<120;i++){
+      const a=i/120*2*Math.PI + t*0.02;
+      const sh=140+80*Math.cos(a*2);
       x.fillStyle='rgb('+sh+','+Math.floor(120+60*Math.sin(a))+','+Math.floor(160)+')';
-      x.beginPath(); x.arc(x1,y1,3.5,0,7); x.fill();
+      x.beginPath(); x.arc(cx+Math.cos(a)*R*8, cy+Math.sin(a)*R*8*0.42, 3.5, 0, 7); x.fill();
     }
-    // pinned marker at elliptical (v=0) -> point on the ring
-    x.fillStyle='#b5321a';
-    x.beginPath(); x.arc(cx+R*8, cy, 8, 0, 7); x.fill();
+    // (2,1) curve on the torus (schematic), rotating slowly
+    x.strokeStyle='#b5321a'; x.lineWidth=2.5; x.beginPath();
+    for(let i=0;i<=200;i++){
+      const tt=i/200;
+      const u=2*Math.PI*(2*tt+0.3*Math.sin(2*Math.PI*tt));
+      const v=2*Math.PI*tt;
+      const X=cx+Math.cos(u)*R*8*(1+0.3*Math.cos(v));
+      const Y=cy+Math.sin(u)*R*8*0.42*(1+0.3*Math.cos(v));
+      if(i===0)x.moveTo(X,Y); else x.lineTo(X,Y);
+    }
+    x.stroke();
+    // pinned marker at elliptical (v=0) -> rightmost point of the ring
+    x.fillStyle='#1f3fa0'; x.beginPath(); x.arc(cx+R*8, cy, 8+2*Math.sin(t*0.2), 0, 7); x.fill();
     x.fillStyle='#241a10'; x.font='14px Georgia,serif'; x.textAlign='left';
-    x.fillText('synthesis: torroidal field, (2,1) winding, 0−0 pinned at the elliptical (red dot)', 12, H-16);
-  } }
+    x.fillText('synthesis: torroidal field, (2,1) winding, 0−0 pinned at the elliptical (blue dot)', 12, H-16);
+ }
 if(typeof module!=='undefined'){ module.exports={check,NAME,SLUG,BLURB,SEAL}; }
 else (async()=>{
   const p=document.getElementById('proof');

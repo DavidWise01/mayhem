@@ -139,26 +139,27 @@ function check(){
       if(Math.abs(g - Gamma0) > 1e-9) throw Error('circulation not conserved at '+name+': '+g+' vs '+Gamma0);
     }
     return 'point vortex: Gamma around r=0.1/0.5/2.0 all equal '+Gamma0.toFixed(6)+' — Kelvin circulation conserved for any material contour'; }
-function drawSim(x,t){ (x,t)=>{
+function drawSim(x,t){ 
     const W=x.canvas.width, H=x.canvas.height;
     x.fillStyle='#f6eac4'; x.fillRect(0,0,W,H);
     const cx=W/2, cy=H/2;
-    const Gamma = 2*Math.PI*0.1;
-    // draw nested contours and arrows
+    const Gamma=2*Math.PI*0.1;
+    // nested contours around a point vortex; arrows rotate slowly (time)
     for(const r of [0.15,0.35,0.6]){
-      const R = r/0.9*Math.min(W,H)*0.35;
-      x.strokeStyle='rgba(31,63,160,0.5)'; x.lineWidth=1.5; x.beginPath(); x.arc(cx,cy,R,0,7); x.stroke();
-      // arrows tangential
+      const R=r/0.9*Math.min(W,H)*0.35;
+      x.strokeStyle='rgba(31,63,160,0.45)'; x.lineWidth=1.5; x.beginPath(); x.arc(cx,cy,R,0,7); x.stroke();
       x.strokeStyle='#b5321a'; x.lineWidth=2;
-      for(let a=0;a<2*Math.PI;a+=Math.PI/6){
+      const a0=t*0.02;
+      for(let a=a0; a<a0+2*Math.PI; a+=Math.PI/8){
         const x1=cx+R*Math.cos(a), y1=cy+R*Math.sin(a);
-        const x2=cx+(R+10)*Math.cos(a), y2=cy+(R+10)*Math.sin(a);
+        const x2=cx+(R+12)*Math.cos(a), y2=cy+(R+12)*Math.sin(a);
         x.beginPath(); x.moveTo(x1,y1); x.lineTo(x2,y2); x.stroke();
       }
     }
+    x.fillStyle='#b5321a'; x.beginPath(); x.arc(cx,cy,6,0,7); x.fill();
     x.fillStyle='#241a10'; x.font='14px Georgia,serif'; x.textAlign='left';
-    x.fillText('contours co-moving with the point vortex; ∮u·dl = Γ on each (Kelvin)', 12, H-16);
-  } }
+    x.fillText('contours co-moving with the point vortex; arrows rotate, ∮u·dl = Γ on each (Kelvin)', 12, H-16);
+ }
 if(typeof module!=='undefined'){ module.exports={check,NAME,SLUG,BLURB,SEAL}; }
 else (async()=>{
   const p=document.getElementById('proof');

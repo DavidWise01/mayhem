@@ -148,23 +148,30 @@ function check(){
     }
     if(maxd > 1e-6) throw Error('stream-function field not divergence-free: '+maxd);
     return 'torroidal scale-factor divergence: stream-function field max |div| = '+maxd.toExponential(2)+' (divergence-free)'; }
-function drawSim(x,t){ (x,t)=>{
+function drawSim(x,t){ 
     const W=x.canvas.width, H=x.canvas.height;
     x.fillStyle='#fbf3dd'; x.fillRect(0,0,W,H);
-    // draw the torus surface with streamlines of a divergence-free field
     const R=3, r=1;
     const cx=W/2, cy=H/2;
-    for(let i=0;i<120;i++){
-      const a=i/120*2*Math.PI;
-      const bx=cx+Math.cos(a)*R*10, by=cy+Math.sin(a)*R*10*0.45;
+    // torus surface drawn as a ring of blobs; streamlines of a divergence-free field rotate with time
+    const h_u=v=>R+r*Math.cos(v), h_v=r;
+    for(let i=0;i<140;i++){
+      const a=i/140*2*Math.PI + t*0.01;
+      const v=(i/140)*2*Math.PI;
+      const rad=h_u(v);
+      const bx=cx+Math.cos(a)*rad*10, by=cy+Math.sin(a)*rad*10*0.45;
       const shade=140+80*Math.cos(a*2+t*0.05);
       x.fillStyle='rgb('+shade+','+Math.floor(120+60*Math.sin(a))+','+Math.floor(160)+')';
       x.beginPath(); x.arc(bx,by,4,0,7); x.fill();
     }
     x.strokeStyle='#b5321a'; x.lineWidth=2; x.beginPath(); x.arc(cx,cy,R*10,0,7); x.stroke();
+    // a divergence-free streamline rotating
+    x.strokeStyle='#1f3fa0'; x.lineWidth=2; x.beginPath();
+    for(let i=0;i<=120;i++){ const a=i/120*2*Math.PI; const X=cx+Math.cos(a)*R*10, Y=cy+Math.sin(a)*R*10*0.45; if(i===0)x.moveTo(X,Y); else x.lineTo(X,Y); }
+    x.stroke();
     x.fillStyle='#241a10'; x.font='14px Georgia,serif'; x.textAlign='left';
-    x.fillText('torroidal field; divergence in scale factors h_u=R+r cos v, h_v=r', 12, H-16);
-  } }
+    x.fillText('torroidal field; divergence in scale factors h_u=R+r cos v, h_v=r (stream-function field)', 12, H-16);
+ }
 if(typeof module!=='undefined'){ module.exports={check,NAME,SLUG,BLURB,SEAL}; }
 else (async()=>{
   const p=document.getElementById('proof');

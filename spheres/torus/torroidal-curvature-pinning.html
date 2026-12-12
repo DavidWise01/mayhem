@@ -131,30 +131,33 @@ function check(){
     if(Math.abs(k0 - 0.25) > 1e-12) throw Error('K(0) != 0.25: '+k0);
     if(Math.abs(kPi + 0.5) > 1e-12) throw Error('K(pi) != -0.5: '+kPi);
     return 'R=3,r=1: K(0)='+k0.toFixed(4)+', K(pi/2)='+kTop.toExponential(2)+', K(pi)='+kPi.toFixed(4)+', K(3pi/2)='+kBot.toExponential(2)+'; zeros pinned on the top/bottom circles'; }
-function drawSim(x,t){ (x,t)=>{
+function drawSim(x,t){ 
     const W=x.canvas.width, H=x.canvas.height;
     x.fillStyle='#f6eac4'; x.fillRect(0,0,W,H);
     const pad=40, pw=W-pad*2, ph=H-pad*2;
     const R=3, r=1;
     const K=v=>Math.cos(v)/(r*(R+r*Math.cos(v)));
-    // plot K(v) over the tube
-    x.strokeStyle='#1f3fa0'; x.lineWidth=2; x.beginPath();
-    for(let i=0;i<=240;i++){
-      const v=i/240*2*Math.PI;
-      const k=K(v);
-      const X=pad+(i/240)*pw;
-      const Y=pad+ph-Math.max(-1,Math.min(1,k))*ph*0.9;
-      if(i===0)x.moveTo(X,Y); else x.lineTo(X,Y);
-    }
+    const N=500;
+    // plot K(v); the zero circles (v=pi/2, 3pi/2) are where it is pinned to 0
+    x.strokeStyle='#1f3fa0'; x.lineWidth=2.5; x.beginPath();
+    const vmax=2*Math.PI;
+    for(let i=0;i<=N;i++){ const v=i/N*vmax; const X=pad+(i/N)*pw; const Y=pad+ph-Math.max(-1.2,Math.min(1.2,K(v)))/1.2*ph; if(i===0)x.moveTo(X,Y); else x.lineTo(X,Y); }
     x.stroke();
+    // zero line
+    x.strokeStyle='rgba(36,26,16,0.3)'; x.lineWidth=1; x.beginPath(); x.moveTo(pad,pad+ph); x.lineTo(pad+pw,pad+ph); x.stroke();
+    // highlight the two zero circles with pulsing rings
     x.fillStyle='#b5321a';
     for(const v of [Math.PI/2, 3*Math.PI/2]){
-      const X=pad+(v/(2*Math.PI))*pw;
-      x.fillRect(X-3, pad+ph-3, 6, 6);
+      const X=pad+(v/vmax)*pw;
+      const rr=6+2*Math.sin(t*0.15+v);
+      x.beginPath(); x.arc(X, pad+ph, rr, 0, 7); x.stroke(); x.lineWidth=2;
     }
+    // a rotating torus hint (arc) to ground the geometry
+    x.strokeStyle='rgba(31,63,160,0.25)'; x.lineWidth=2;
+    x.beginPath(); x.ellipse(W/2, H*0.3, W*0.18, W*0.07, 0, 0, 7); x.stroke();
     x.fillStyle='#241a10'; x.font='14px Georgia,serif'; x.textAlign='left';
-    x.fillText('K(v) for the torus (R=3,r=1): zeros at v=π/2,3π/2; +0.25 outer, −0.5 inner', 12, H-16);
-  } }
+    x.fillText('K(v)=cos v/(r(R+r cos v)); zeros pinned at v=pi/2, 3pi/2 (+0.25 outer, -0.5 inner for R=3,r=1)', 12, H-18);
+ }
 if(typeof module!=='undefined'){ module.exports={check,NAME,SLUG,BLURB,SEAL}; }
 else (async()=>{
   const p=document.getElementById('proof');

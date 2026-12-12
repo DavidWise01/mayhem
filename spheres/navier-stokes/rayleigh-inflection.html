@@ -137,38 +137,42 @@ function check(){
     const expInf = countInflections(y=>Math.exp(y), 0, 5, 2000);
     if(expInf !== 0) throw Error('e^y has inflections: '+expInf);
     return 'sin y: 2 inflection points (0, π); e^y: 0; criterion permits instability only where U″ changes sign'; }
-function drawSim(x,t){ (x,t)=>{
+function drawSim(x,t){ 
     const W=x.canvas.width, H=x.canvas.height;
     x.fillStyle='#f6eac4'; x.fillRect(0,0,W,H);
-    const pad=40, pw=W-pad*2, ph=H-pad*2;
+    const pad=46, pw=W-pad*2, ph=H-pad*2;
     const U=y=>Math.sin(y);
-    // plot U(y) and U''(y)=-sin(y) mirrored
-    x.strokeStyle='#1f3fa0'; x.lineWidth=2; x.beginPath();
-    for(let i=0;i<=200;i++){
-      const y=i/200*2*Math.PI;
-      const X=pad+(i/200)*pw;
-      const Y=pad+ph-(U(y)+1)/2*ph;
-      if(i===0)x.moveTo(X,Y); else x.lineTo(X,Y);
-    }
+    const Upp=y=>-Math.sin(y);
+    const N=400;
+    // time: a travelling indicator sweeping the domain, and the inflection dots pulse
+    const sweep=(t%200)/200;                 // 0..1 loop
+    const sx=pad+sweep*pw;                   // x-position of the travelling marker
+    // grid
+    x.strokeStyle='rgba(36,26,16,0.08)'; x.lineWidth=1;
+    for(let i=0;i<=10;i++){ const gx=pad+i*pw/10; x.beginPath(); x.moveTo(gx,pad); x.lineTo(gx,pad+ph); x.stroke(); }
+    // U(y) blue
+    x.strokeStyle='#1f3fa0'; x.lineWidth=2.5; x.beginPath();
+    for(let i=0;i<=N;i++){ const y=i/N*2*Math.PI; const X=pad+(i/N)*pw; const Y=pad+ph-(U(y)+1)/2*ph; if(i===0)x.moveTo(X,Y); else x.lineTo(X,Y); }
     x.stroke();
+    // U''(y) red, mirrored lower band
     x.strokeStyle='#b5321a'; x.lineWidth=2; x.beginPath();
-    for(let i=0;i<=200;i++){
-      const y=i/200*2*Math.PI;
-      const X=pad+(i/200)*pw;
-      const Y=pad+ph-(Upp(y)+1)/2*ph;
-      if(i===0)x.moveTo(X,Y); else x.lineTo(X,Y);
-    }
+    for(let i=0;i<=N;i++){ const y=i/N*2*Math.PI; const X=pad+(i/N)*pw; const Y=pad+ph*1.6-(Upp(y)+1)/2*ph*0.8; if(i===0)x.moveTo(X,Y); else x.lineTo(X,Y); }
     x.stroke();
-    // mark inflection points (U''=0)
+    // inflection dots (U''=0 at 0 and pi), pulsing with time
     x.fillStyle='#b8860b';
     for(const y of [0, Math.PI]){
       const X=pad+(y/(2*Math.PI))*pw;
-      const Y=pad+ph-(Upp(y)+1)/2*ph;
-      x.beginPath(); x.arc(X,Y,5,0,7); x.fill();
+      const r=5+2*Math.sin(t*0.1 + y);
+      x.beginPath(); x.arc(X, pad+ph-(Upp(y)+1)/2*ph*0 + ph*0.05, r, 0, 7); x.fill();
     }
+    // travelling marker line showing where the sweep is
+    x.strokeStyle='rgba(31,63,160,0.35)'; x.lineWidth=1.5; x.setLineDash([4,4]);
+    x.beginPath(); x.moveTo(sx, pad); x.lineTo(sx, pad+ph); x.stroke(); x.setLineDash([]);
     x.fillStyle='#241a10'; x.font='14px Georgia,serif'; x.textAlign='left';
-    x.fillText('U(y)=sin y (blue) and U″(y)=−sin y (red); dots where U″=0 are inflection points', 12, H-16);
-  } }
+    x.fillText('U(y)=sin y (blue), U″(y)=−sin y (red); dots = inflection points (U″=0)', 12, H-18);
+    x.font='12px ui-monospace,monospace';
+    x.fillText('sweep '+ (sweep*100|0) + '%   ·   inflection criterion: instability only where U″ changes sign', 12, H-38);
+ }
 if(typeof module!=='undefined'){ module.exports={check,NAME,SLUG,BLURB,SEAL}; }
 else (async()=>{
   const p=document.getElementById('proof');

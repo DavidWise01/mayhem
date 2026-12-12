@@ -135,33 +135,39 @@ function check(){
     if(!(slope < 0)) throw Error('dP/dT should be negative for water melting, got '+slope);
     if(!Number.isFinite(slope)) throw Error('non-finite slope');
     return 'water melting: dV='+dV.toExponential(2)+' m^3/mol (<0), dP/dT='+slope.toExponential(2)+' Pa/K (<0) — Clapeyron sign correct'; }
-function drawSim(x,t){ (x,t)=>{
+function drawSim(x,t){ 
     const W=x.canvas.width, H=x.canvas.height;
     x.fillStyle='#f6eac4'; x.fillRect(0,0,W,H);
     const pad=50, pw=W-pad*2, ph=H-pad*2;
-    // sketch the P-T plane with the melting line tilted negative
-    // axes: T horizontal, P vertical
+    // P-T plane: log P vs T; melting line slopes negative
+    const slope=-1.3e7, P0=101325, T0=273.15;
+    const Tmin=250, Tmax=300;
+    // axes
     x.strokeStyle='#241a10'; x.lineWidth=2;
-    x.beginPath(); x.moveTo(pad, pad); x.lineTo(pad, pad+ph); x.lineTo(pad+pw, pad+ph); x.stroke();
+    x.beginPath(); x.moveTo(pad,pad); x.lineTo(pad,pad+ph); x.lineTo(pad+pw,pad+ph); x.stroke();
     x.fillStyle='#241a10'; x.font='14px Georgia,serif'; x.textAlign='center';
     x.fillText('T', pad+pw, pad+ph+24);
     x.save(); x.translate(16, pad+ph/2); x.rotate(-Math.PI/2); x.fillText('P', 0, 0); x.restore();
-    // melting line: P = P0 + slope*(T-T0), slope negative -> tilts down-right
-    const slope = -1.3e7, P0=101325, T0=273.15;
+    // the melting line, drawn; a point travelling along it (time)
     x.strokeStyle='#b5321a'; x.lineWidth=3; x.beginPath();
-    const Tmin=250, Tmax=300;
     for(let i=0;i<=100;i++){
       const T=Tmin+(Tmax-Tmin)*i/100;
       const P=P0+slope*(T-T0);
-      // map to pixels
-      const X=pad+(T-250)/50*pw;
-      const Y=pad+ph-(Math.log10(P)-4)/1.0*ph; // log scale for visibility
+      const X=pad+(T-Tmin)/(Tmax-Tmin)*pw;
+      const Y=pad+ph-(Math.log10(P)-4)/1.0*ph;
       if(i===0)x.moveTo(X,Y); else x.lineTo(X,Y);
     }
     x.stroke();
-    x.fillStyle='#b5321a'; x.font='italic 14px Georgia,serif'; x.textAlign='left';
-    x.fillText('water melting line: negative slope (ice less dense)', 12, H-16);
-  } }
+    // travelling marker along the line
+    const k=(t%200)/200;
+    const Tm=Tmin+(Tmax-Tmin)*k;
+    const Pm=P0+slope*(Tm-T0);
+    const Xm=pad+(Tm-Tmin)/(Tmax-Tmin)*pw;
+    const Ym=pad+ph-(Math.log10(Pm)-4)/1.0*ph;
+    x.fillStyle='#1f3fa0'; x.beginPath(); x.arc(Xm,Ym,7,0,7); x.fill();
+    x.fillStyle='#241a10'; x.font='italic 14px Georgia,serif'; x.textAlign='left';
+    x.fillText('water melting line: negative slope (ice less dense); marker sweeps dP/dT = ΔH/(TΔV)', 12, H-16);
+ }
 if(typeof module!=='undefined'){ module.exports={check,NAME,SLUG,BLURB,SEAL}; }
 else (async()=>{
   const p=document.getElementById('proof');

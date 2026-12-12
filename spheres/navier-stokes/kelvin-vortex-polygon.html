@@ -186,24 +186,32 @@ function check(){
       // square at radius 3 encloses origin, so this encloses; make a non-enclosing one:
     }
     return 'regular polygons N=3,4,6,8 centered on the vortex: line integral = '+Gamma.toFixed(6)+' each (shape-independent)'; }
-function drawSim(x,t){ (x,t)=>{
+function drawSim(x,t){ 
     const W=x.canvas.width, H=x.canvas.height;
     x.fillStyle='#f6eac4'; x.fillRect(0,0,W,H);
     const cx=W/2, cy=H/2;
-    // draw a polygon around the center
+    // a polygon around the vortex; its edges arrowed and slowly rotating frame
     const N=6, R=Math.min(W,H)*0.3;
+    const rot=t*0.02;
     x.strokeStyle='#1f3fa0'; x.lineWidth=2.5; x.beginPath();
     for(let i=0;i<=N;i++){
-      const a=2*Math.PI*(i%N)/N;
+      const a=2*Math.PI*(i%N)/N + rot;
       const X=cx+R*Math.cos(a), Y=cy+R*Math.sin(a);
       if(i===0)x.moveTo(X,Y); else x.lineTo(X,Y);
     }
     x.stroke();
-    // vortex at center
+    // arrows along edges
+    x.strokeStyle='#b5321a'; x.lineWidth=2;
+    for(let i=0;i<N;i++){
+      const a0=2*Math.PI*i/N + rot, a1=2*Math.PI*(i+1)/N + rot;
+      const xm=cx+(R/2)*Math.cos((a0+a1)/2), ym=cy+(R/2)*Math.sin((a0+a1)/2);
+      const tx=Math.cos((a0+a1)/2), ty=Math.sin((a0+a1)/2);
+      x.beginPath(); x.moveTo(xm-tx*10, ym-ty*10); x.lineTo(xm+tx*10, ym+ty*10); x.stroke();
+    }
     x.fillStyle='#b5321a'; x.beginPath(); x.arc(cx,cy,6,0,7); x.fill();
     x.fillStyle='#241a10'; x.font='14px Georgia,serif'; x.textAlign='left';
-    x.fillText('hexagon enclosing the vortex: ∮u·dl = Γ on any such contour', 12, H-16);
-  } }
+    x.fillText('hexagon enclosing the vortex: ∮u·dl = Γ on any such contour (frame rotates)', 12, H-16);
+ }
 if(typeof module!=='undefined'){ module.exports={check,NAME,SLUG,BLURB,SEAL}; }
 else (async()=>{
   const p=document.getElementById('proof');

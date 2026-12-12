@@ -136,13 +136,13 @@ function check(){
       if(!Number.isFinite(s)) throw Error('non-finite');
     }
     return 'Clapeyron sign rule sign(ΔH)·sign(ΔV) holds for 3 synthetic phase pairs (2 negative, 1 positive); generic IX line follows the same rule'; }
-function drawSim(x,t){ (x,t)=>{
+function drawSim(x,t){ 
     const W=x.canvas.width, H=x.canvas.height;
     x.fillStyle='#f6eac4'; x.fillRect(0,0,W,H);
     const pad=50, pw=W-pad*2, ph=H-pad*2;
     x.strokeStyle='#241a10'; x.lineWidth=2;
     x.beginPath(); x.moveTo(pad,pad); x.lineTo(pad,pad+ph); x.lineTo(pad+pw,pad+ph); x.stroke();
-    // two lines with different slopes
+    // two Clapeyron lines with different slopes; marker travelling on each
     const slopes=[[-1.3e7,'#b5321a'],[0.8e7,'#1f3fa0']];
     const Tmin=200,Tmax=300;
     for(const [s,col] of slopes){
@@ -155,10 +155,17 @@ function drawSim(x,t){ (x,t)=>{
         if(i===0)x.moveTo(X,Y); else x.lineTo(X,Y);
       }
       x.stroke();
+      // travelling marker
+      const k=(t%200)/200;
+      const Tm=Tmin+(Tmax-Tmin)*k;
+      const P=1e7 + s*(Tm-250);
+      const X=pad+(Tm-Tmin)/(Tmax-Tmin)*pw;
+      const Y=pad+ph-Math.log10(P+1e6)/1.5*ph;
+      x.fillStyle=col; x.beginPath(); x.arc(X,Y,6,0,7); x.fill();
     }
     x.fillStyle='#241a10'; x.font='14px Georgia,serif'; x.textAlign='left';
-    x.fillText('generic Clapeyron lines: slope = ΔH/(TΔV), sign varies by phase pair', 12, H-16);
-  } }
+    x.fillText('generic Clapeyron lines: slope = ΔH/(TΔV), sign varies by phase pair; markers sweep', 12, H-16);
+ }
 if(typeof module!=='undefined'){ module.exports={check,NAME,SLUG,BLURB,SEAL}; }
 else (async()=>{
   const p=document.getElementById('proof');

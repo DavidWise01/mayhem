@@ -143,24 +143,29 @@ function check(){
     if(Math.abs(ratio - 1/Re(U,L,nu)) > 1e-12)
       throw Error('scaling ratio != 1/Re');
     return 'Re=UL/ν: cases give '+Re(1,0.1,1e-6)+', '+Re(1e-3,1e-3,1e-6)+', '+Re(0.1,1,1e-3)+'; viscous/advective scaling = 1/Re verified'; }
-function drawSim(x,t){ (x,t)=>{
+function drawSim(x,t){ 
     const W=x.canvas.width, H=x.canvas.height;
     x.fillStyle='#f6eac4'; x.fillRect(0,0,W,H);
     const pad=40, pw=W-pad*2, ph=H-pad*2;
-    // log-log Re vs U for fixed L, nu
     const L=0.1, nu=1e-6;
-    x.strokeStyle='#1f3fa0'; x.lineWidth=2; x.beginPath();
-    for(let i=0;i<=100;i++){
-      const U=10**(i/100*4); // 1 to 1e4
-      const r=U*L/nu;
-      const X=pad+(Math.log10(U)-0)/4*pw;
-      const Y=pad+ph-(Math.log10(r)-2)/4*ph;
+    // Re = U L / nu; plot Re vs U (log-log), marker moving with U(t)
+    x.strokeStyle='#1f3fa0'; x.lineWidth=2.5; x.beginPath();
+    for(let i=0;i<=120;i++){
+      const U=10**(i/120*4);
+      const Re=U*L/nu;
+      const X=pad+(Math.log10(U))/4*pw;
+      const Y=pad+ph-(Math.log10(Re)-2)/4*ph;
       if(i===0)x.moveTo(X,Y); else x.lineTo(X,Y);
     }
     x.stroke();
+    // marker at a moving U
+    const Um=10**(3*(t%200)/200*0.8+0.5);
+    const Rm=Um*L/nu;
+    const Xm=pad+Math.log10(Um)/4*pw, Ym=pad+ph-(Math.log10(Rm)-2)/4*ph;
+    x.fillStyle='#b5321a'; x.beginPath(); x.arc(Xm,Ym,7,0,7); x.fill();
     x.fillStyle='#241a10'; x.font='14px Georgia,serif'; x.textAlign='left';
-    x.fillText('Re = UL/ν vs U (log-log), fixed L,ν: slope 1 in log-log', 12, H-16);
-  } }
+    x.fillText('Re = UL/ν vs U (log-log), fixed L,ν: slope 1; marker moves with U', 12, H-16);
+ }
 if(typeof module!=='undefined'){ module.exports={check,NAME,SLUG,BLURB,SEAL}; }
 else (async()=>{
   const p=document.getElementById('proof');

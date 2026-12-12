@@ -145,23 +145,33 @@ function check(){
     if(Math.abs(g/kmin - (T/rho)*kmin) > 1e-9*g/kmin)
       throw Error('minimum not at gk=(T/rho)k^3 balance');
     return 'dispersion omega^2=gk+(T/rho)k^3: gravity limit ok, capillary limit ok, k_min='+kmin.toFixed(3)+' m^-1, c_min='+(Math.sqrt(cmin2)).toFixed(3)+' m/s'; }
-function drawSim(x,t){ (x,t)=>{
+function drawSim(x,t){ 
     const W=x.canvas.width, H=x.canvas.height;
     x.fillStyle='#f6eac4'; x.fillRect(0,0,W,H);
     const pad=40, pw=W-pad*2, ph=H-pad*2;
     const g=9.81, T=0.072, rho=1000;
     const w2=k=>g*k+(T/rho)*k*k*k;
+    // log ω² vs k; a marker showing the minimum-phase-speed point moving is overkill;
+    // instead animate a travelling crest on a small inset wave to show dispersion
     x.strokeStyle='#1f3fa0'; x.lineWidth=2.5; x.beginPath();
-    for(let i=0;i<=200;i++){
-      const k=i/200*2000;
-      const X=pad+(k/2000)*pw;
-      const Y=pad+ph-Math.log10(w2(k)+1e-12)/3.5*ph;
-      if(i===0)x.moveTo(X,Y); else x.lineTo(X,Y);
+    for(let i=0;i<=200;i++){ const k=i/200*2000; const X=pad+(k/2000)*pw; const Y=pad+ph-Math.log10(w2(k)+1e-12)/3.5*ph; if(i===0)x.moveTo(X,Y); else x.lineTo(X,Y); }
+    x.stroke();
+    // inset: a travelling capillary-gravity wave (phase speed varies with k)
+    const ix=W*0.62, iy=H*0.2, iw=W*0.3, ih=H*0.12;
+    x.strokeStyle='rgba(31,63,160,0.6)'; x.lineWidth=1.5;
+    x.beginPath();
+    for(let i=0;i<=80;i++){
+      const u=i/80;
+      const k=2*Math.PI*(0.5+u*2);
+      const c=Math.sqrt(g/k + T*k/rho);
+      const y=Math.sin(u*20*Math.PI - t*0.05*c)*ih*0.4;
+      const XX=ix+u*iw, YY=iy+y;
+      if(i===0)x.moveTo(XX,YY); else x.lineTo(XX,YY);
     }
     x.stroke();
     x.fillStyle='#241a10'; x.font='14px Georgia,serif'; x.textAlign='left';
-    x.fillText('ω² = gk + (T/ρ)k³ (log ω² vs k): gravity then capillary', 12, H-16);
-  } }
+    x.fillText('ω² = gk + (T/ρ)k³ (log ω² vs k); inset: travelling wave (phase speed c(k))', 12, H-16);
+ }
 if(typeof module!=='undefined'){ module.exports={check,NAME,SLUG,BLURB,SEAL}; }
 else (async()=>{
   const p=document.getElementById('proof');
