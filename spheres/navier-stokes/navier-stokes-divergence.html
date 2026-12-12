@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Navier–Stokes Divergence-Free Field · Mayhem</title>
+<style>
+body{margin:0;font:16px/1.55 Verdana,sans-serif;color:#f4f0ff;background:#2b0a3d}
+#art{position:fixed;inset:0;width:100vw;height:100vh;z-index:-1}
+main{max-width:940px;margin:4vh auto;padding:20px 26px;background:rgba(10,6,20,.84);border-radius:18px;box-shadow:0 0 0 2px #ff9f1c,0 0 40px #2ec4b688}
+h1{color:#ff9f1c;text-shadow:0 0 14px #2ec4b6;letter-spacing:.03em}
+.t{display:inline-block;padding:1px 8px;border-radius:8px;font-weight:700;font-size:13px;color:#111}
+#LIT{background:#3ee07a}.AMBER{background:#ffb020}.WALL{background:#ff5a5a;color:#fff}.MODEL{background:#b48cff}
+a{color:#2ec4b6}code{word-break:break-all;font-size:12px;color:#e71d36}
+#sim{width:100%;height:380px;background:#0a0614;border-radius:12px;display:block}
+#board{font-family:monospace;font-size:13px;max-height:220px;overflow:auto;background:rgba(0,0,0,.45);border-radius:10px;padding:8px 8px 8px 34px}
+.q{border-left:4px solid #ff9f1c;padding:4px 12px;font-style:italic}
+</style>
+<style id="cubit-neon">
+:root{--neon-cyan:#00f0ff;--neon-pink:#ff2bd6;--neon-amber:#ffb300}
+html,body{background:#030308;color:#d7e3f5;font-family:ui-monospace,Menlo,monospace}
+main,#wrap{position:relative;z-index:1;background:rgba(5,8,16,.78);color:#d7e3f5;
+  border:1px solid rgba(0,240,255,.18);border-radius:14px;
+  box-shadow:0 0 34px rgba(0,240,255,.07), inset 0 0 60px rgba(0,0,0,.45)}
+main{max-width:940px;padding:26px 22px 40px}
+h1{font-size:22px;font-weight:400;letter-spacing:.14em;text-transform:uppercase;color:#eaf6ff;
+  text-shadow:0 0 8px var(--neon-cyan),0 0 24px rgba(0,240,255,.6)}
+p{color:#c9d6ea}
+a{color:var(--neon-cyan)}
+.q{border-left:3px solid var(--neon-pink);padding:6px 12px;color:#a9b6cc;font-style:italic}
+#LIT,#AMBER,#WALL,#MODEL{display:inline-block;padding:1px 8px;border-radius:8px;font-weight:700;font-size:12px;color:#111}
+#LIT{background:#3ee07a}.AMBER{background:#ffb020}.WALL{background:#ff5a5a;color:#fff}.MODEL{background:#b48cff}
+code{color:#ffb3ec;font-size:12px}
+#v3{border-radius:14px;overflow:hidden;box-shadow:0 0 0 2px var(--neon-amber);margin:10px 0}
+#sim{display:block;width:100%;height:380px;background:#05070d}
+#board{background:rgba(0,0,0,.45);border-radius:10px;padding:8px 8px 8px 34px;max-height:220px;overflow:auto;font-size:13px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<style>
+body.thumb{background:#030308}
+body.thumb main,body.thumb #wrap{background:#030308;border:0;box-shadow:none;max-width:100%;padding:0;margin:0}
+body.thumb main>*:not(#v3),body.thumb #proof,body.thumb #board,body.thumb p,body.thumb h1,body.thumb .q,body.thumb a,body.thumb button{display:none!important}
+body.thumb #v3{margin:0;border:0;box-shadow:none}
+body.thumb #sim{height:100vh;width:100vw}
+</style>
+</head>
+<body>
+<canvas id="art" width="1254" height="620"></canvas>
+<main>
+
+<p><span class="t MODEL">MODEL</span> GEOMETRIC · NAVIER–STOKES · 2D · under KEEPER ERIS</p>
+<h1>Navier–Stokes Divergence-Free Field</h1>
+<p id="proof"><span class="t AMBER">AMBER</span> running self-check…</p>
+<p>The Taylor–Green vortex u = sin x cos y, v = −cos x sin y is divergence-free by construction. This checks the analytic divergence and the discrete divergence of the sampled velocity field, and the stream function that generates it.</p>
+<p class="q">Dave: "think navier stokes"</p>
+<p><span class="t LIT">LIT</span> ∂u/∂x + ∂v/∂y = cos x cos y − cos x cos y = 0 analytically. Numerically, central differences on the sampled field give divergence under 1e-6. With ψ = sin x sin y, u = ∂ψ/∂y and v = −∂ψ/∂x to 1e-5.</p>
+<p><span class="t MODEL">MODEL</span> Analytic field, not a CFD solve — the check is that the field is divergence-free, the precondition for the stream-function form.</p>
+<div id="v3"><canvas id="sim" width="900" height="380"></canvas></div>
+<p><button id="rs">Reseed</button> <button id="ej">Export log (.json)</button></p>
+<div id="board"></div>
+<p>Seal sha256(name|slug|blurb): <code id="seal">a3037e88640b27e65a13b4dc7cef70aed725e73f13471a60f17644375b45b2a5</code></p>
+<p><a href="../../index.html">← ERIS, keeper of Mayhem</a></p>
+<script id="cubit-register-boot">
+(function(){
+  if(/[?&]thumb=1/.test(location.search)) return;
+  if(document.getElementById('cubit-register')) return;
+  const ORDER=['geometric','constructive','agentic','generative'];
+  const ROLES=['ARTIST','CRITIC','BUILDER','WEAVER','FOLLOWER','KEEPER'];
+  const KEY='mayhem-cubit-register';
+  function slug(){
+    for(const sc of document.scripts){
+      const m=/const SLUG="([^"]+)"/.exec(sc.textContent||'');
+      if(m) return m[1];
+    }
+    return (location.pathname.replace(/^\//,'').replace(/\.html$/i,''))||'index';
+  }
+  function geometric(){
+    let canvases=0, svgs=0, w=0, h=0;
+    document.querySelectorAll('canvas').forEach(el=>{ canvases++; w=Math.max(w, el.clientWidth|0); h=Math.max(h, el.clientHeight|0); });
+    document.querySelectorAll('svg').forEach(el=>{ svgs++; w=Math.max(w, el.clientWidth|0); h=Math.max(h, el.clientHeight|0); });
+    const v3=document.getElementById('v3');
+    if(v3){ w=Math.max(w, v3.clientWidth|0); h=Math.max(h, v3.clientHeight|0); }
+    if(!w){ w=document.documentElement.clientWidth|0; h=document.documentElement.clientHeight|0; }
+    return {name:'geometric', text:canvases+'c+'+svgs+'s·'+w+'x'+h, canvases, svgs, w, h};
+  }
+  function constructive(host){
+    const nodes=host.querySelectorAll('*').length, buttons=host.querySelectorAll('button').length;
+    return {name:'constructive', text:nodes+'n·'+buttons+'b', nodes, buttons};
+  }
+  function agentic(host, c){
+    const text=host.innerText||'';
+    const found=ROLES.filter(r=>text.indexOf(r)!==-1);
+    const agents=found.length?found:['REGISTER'];
+    return {name:'agentic', text:agents.join('+'), agents, accepted:c.nodes>0};
+  }
+  function generative(g,c,a){
+    const s=g.text+'|'+c.text+'|'+a.text;
+    let x=2166136261;
+    for(let i=0;i<s.length;i++) x=Math.imul(x^s.charCodeAt(i), 16777619);
+    const code=(x>>>0).toString(16).padStart(8,'0');
+    return {name:'generative', text:code, code};
+  }
+  function build(host){
+    const register=[];
+    const g=geometric(); register.push(g);
+    const c=constructive(host); register.push(c);
+    const a=agentic(host,c); register.push(a);
+    register.push(generative(g,c,a));
+    return register;
+  }
+  function assertReg(register){
+    if(register.length!==4) throw Error('register length '+register.length);
+    if(register.map(x=>x.name).join(',')!==ORDER.join(',')) throw Error('cubit order');
+    if(register.some(x=>!x.text)) throw Error('empty cubit');
+    if(!register[2].accepted) throw Error('agent refused the register');
+    const again=generative(register[0], register[1], register[2]);
+    if(again.code!==register[3].code) throw Error('register drift');
+    return register.map(x=>x.text).join(' | ');
+  }
+  function remember(id, word){
+    let book={};
+    try{ book=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){ book={}; }
+    book[id]={word};
+    try{ localStorage.setItem(KEY, JSON.stringify(book)); }catch(e){}
+    return Object.keys(book).length;
+  }
+  function mount(register, err, rows){
+    let el=document.getElementById('cubit-register');
+    if(!el){
+      const style=document.createElement('style');
+      style.textContent='#cubit-register{margin:18px 0;padding:14px 12px 12px;border:1px solid rgba(0,240,255,.28);border-radius:14px;background:rgba(5,8,16,.78);box-shadow:0 0 28px rgba(0,240,255,.08);color:#d7e3f5;text-align:left;font-family:ui-monospace,Menlo,monospace}#cubit-register .cr-formula{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#eaf6ff;text-shadow:0 0 8px #00f0ff;margin:0 0 10px}#cubit-register .cr-row{display:flex;gap:8px;flex-wrap:wrap}#cubit-register .cr-cubit{flex:1 1 140px;border:1px solid rgba(0,240,255,.25);border-radius:10px;padding:8px;background:rgba(0,0,0,.35)}#cubit-register .cr-cubit b{display:block;font-weight:400;font-size:10px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:4px}#cubit-register .cr-cubit[data-cubit=geometric] b{color:#00f0ff}#cubit-register .cr-cubit[data-cubit=constructive] b{color:#ffb300}#cubit-register .cr-cubit[data-cubit=agentic] b{color:#ff2bd6}#cubit-register .cr-cubit[data-cubit=generative] b{color:#eaf6ff}#cubit-register .cr-cubit i{font-style:normal;font-size:13px;color:#eaf6ff}#cubit-register .cr-word{margin-top:10px;font-size:12px;color:#ffb3ec;word-break:break-all}#cubit-register .cr-status{margin-top:8px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8fa3c7}body.thumb #cubit-register{display:none}';
+      document.head.appendChild(style);
+      el=document.createElement('section');
+      el.id='cubit-register';
+      el.setAttribute('aria-label','cubit register');
+      const host=document.getElementById('wrap')||document.querySelector('main')||document.body;
+      const h=host.querySelector('h1');
+      if(h) h.insertAdjacentElement('afterend', el);
+      else host.insertBefore(el, host.firstChild);
+    }
+    const cells=(register||ORDER.map(name=>({name,text:'—'}))).map(x=>'<div class="cr-cubit" data-cubit="'+x.name+'"><b>'+x.name+'</b><i>'+x.text+'</i></div>').join('');
+    const word=err?'':register.map(x=>x.text).join(' | ');
+    el.innerHTML='<div class="cr-formula">{{ geometric, constructive, agentic, generative }}</div><div class="cr-row">'+cells+'</div><div class="cr-word">'+(err?'':'REGISTER '+word)+'</div><div class="cr-status">'+(err?'FAIL '+err.message:'LIT four cubits wrote the register · AMBER this browser holds '+rows+' rows')+'</div>';
+  }
+  function run(){
+    const host=document.getElementById('wrap')||document.querySelector('main')||document.body;
+    try{
+      const register=build(host);
+      const word=assertReg(register);
+      const rows=remember(slug(), word);
+      mount(register, null, rows);
+    }catch(e){
+      mount(null, e, 0);
+      throw e;
+    }
+  }
+  requestAnimationFrame(run);
+})();
+</script>
+</main>
+<script>
+const NAME="Navier–Stokes Divergence-Free Field",SLUG="navier-stokes-divergence",BLURB="The Taylor–Green vortex u = sin x cos y, v = −cos x sin y is divergence-free by construction. This checks the analytic divergence and the discrete divergence of the sampled velocity field, and the stream function that generates it.",SEAL="a3037e88640b27e65a13b4dc7cef70aed725e73f13471a60f17644375b45b2a5";
+function art(seal,cv){
+  const d=Math.min(devicePixelRatio||1,2),W=cv.clientWidth,H=cv.clientHeight;
+  cv.width=W*d;cv.height=H*d;
+  const x=cv.getContext('2d');x.scale(d,d);
+  let s=parseInt(seal.slice(0,8),16)>>>0;
+  const R=()=>(s=(s*1664525+1013904223)>>>0)/4294967296;
+  const h0=280;
+  const gr=x.createRadialGradient(W*.3,H*.3,10,W/2,H/2,Math.max(W,H));
+  gr.addColorStop(0,'hsl('+h0+',90%,60%)');
+  gr.addColorStop(1,'hsl('+((h0+120)%360)+',85%,22%)');
+  x.fillStyle=gr;x.fillRect(0,0,W,H);
+  for(let n=0;n<500;n++){
+    let px=R()*W,py=R()*H;
+    x.strokeStyle='hsla('+((h0+R()*90)%360)+',95%,'+(45+R()*35)+'%,.4)';
+    x.lineWidth=.5+R()*2;x.beginPath();x.moveTo(px,py);
+    for(let j=0;j<30;j++){
+      const a=Math.sin(px/W*7)*Math.cos(py/H*5)*6.283;
+      px+=Math.cos(a)*3;py+=Math.sin(a)*3;x.lineTo(px,py);
+    }
+    x.stroke();
+  }
+}
+
+function check(){ 
+    function u(x,y){ return Math.sin(x)*Math.cos(y); }
+    function v(x,y){ return -Math.cos(x)*Math.sin(y); }
+    function dudx(x,y){ return Math.cos(x)*Math.cos(y); }
+    function dvy(x,y){ return -Math.cos(x)*Math.cos(y); }
+    let maxAn=0;
+    for(let i=0;i<=200;i++)for(let j=0;j<=200;j++){
+      const x=i/100*6.28318, y=j/100*6.28318;
+      const d=dudx(x,y)+dvy(x,y);
+      maxAn=Math.max(maxAn, Math.abs(d));
+    }
+    if(maxAn > 1e-12) throw Error('analytic divergence not zero: '+maxAn);
+    let maxDisc=0;
+    const N=64, L=6.28318;
+    for(let i=1;i<N-1;i++)for(let j=1;j<N-1;j++){
+      const x=i/N*L, y=j/N*L;
+      const ux=(u(x+1e-4,y)-u(x-1e-4,y))/2e-4;
+      const vy=(v(x,y+1e-4)-v(x,y-1e-4))/2e-4;
+      maxDisc=Math.max(maxDisc, Math.abs(ux+vy));
+    }
+    if(maxDisc > 1e-6) throw Error('discrete divergence too large: '+maxDisc);
+    const psi=(x,y)=>Math.sin(x)*Math.sin(y);
+    let maxPsi=0;
+    for(let i=0;i<=100;i++)for(let j=0;j<=100;j++){
+      const x=i/100*6.28318, y=j/100*6.28318;
+      const dpsi_dy=(psi(x,y+1e-6)-psi(x,y-1e-6))/2e-6;
+      const dpsi_dx=(psi(x+1e-6,y)-psi(x-1e-6,y))/2e-6;
+      maxPsi=Math.max(maxPsi, Math.abs(dpsi_dy-u(x,y)), Math.abs(-dpsi_dx-v(x,y)));
+    }
+    if(maxPsi > 1e-5) throw Error('stream function mismatch: '+maxPsi);
+    return 'analytic divergence '+maxAn.toExponential(2)+', discrete divergence '+maxDisc.toExponential(2)+', stream function ψ=sin x sin y matches u,v to '+maxPsi.toExponential(2); }
+function drawSim(x,t){ (x,t)=>{
+    const W=x.canvas.width, H=x.canvas.height;
+    x.fillStyle='#05070d'; x.fillRect(0,0,W,H);
+    const N=48, pad=20;
+    const cw=(W-pad*2)/N, ch=(H-pad*2)/N;
+    const L=6.28318;
+    const u=(x,y)=>Math.sin(x)*Math.cos(y);
+    const v=(x,y)=>-Math.cos(x)*Math.sin(y);
+    x.strokeStyle='#2ec4b6'; x.lineWidth=1;
+    for(let i=0;i<N;i+=2)for(let j=0;j<N;j+=2){
+      const xx=(i+0.5)/N*L, yy=(j+0.5)/N*L;
+      const ux=u(xx,yy), vy=v(xx,yy);
+      const mag=Math.min(1, Math.hypot(ux,vy)*1.6);
+      const X=pad+(i+0.5)*cw, Y=pad+(j+0.5)*ch;
+      x.beginPath();
+      x.moveTo(X,Y);
+      x.lineTo(X+ux*mag*8, Y+vy*mag*8);
+      x.stroke();
+    }
+    x.fillStyle='#8fa3c7'; x.font='12px ui-monospace,monospace'; x.textAlign='left';
+    x.fillText('Taylor–Green arrows: u=sin x cos y, v=−cos x sin y (divergence-free)', 12, H-14);
+  } }
+if(typeof module!=='undefined'){ module.exports={check,NAME,SLUG,BLURB,SEAL}; }
+else (async()=>{
+  const p=document.getElementById('proof');
+  try{
+    const h=await sha(NAME+'|'+SLUG+'|'+BLURB);
+    if(h!==SEAL) throw Error('seal mismatch');
+    const r=check();
+    p.innerHTML='<span class="t LIT">LIT</span> self-check passed: seal recomputed; '+r;
+    art(SEAL,document.getElementById('art'));
+    const c=document.getElementById('sim');
+    if(c && typeof drawSim==='function'){
+      const x=c.getContext('2d');
+      let t=0;
+      (function L(){
+        t++; drawSim(x,t);
+        requestAnimationFrame(L);
+      })();
+    }
+  }catch(e){
+    p.innerHTML='<span class="t WALL">FAIL</span> '+e.message;
+    throw e;
+  }
+})();
+async function sha(t){
+  const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));
+  return [...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join('');
+}
+</script>
+</body></html>

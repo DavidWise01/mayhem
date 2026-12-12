@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jacobi Theta Identity · Mayhem</title>
+<style>
+body{margin:0;font:16px/1.55 Verdana,sans-serif;color:#f4f0ff;background:#2b0a3d}
+#art{position:fixed;inset:0;width:100vw;height:100vh;z-index:-1}
+main{max-width:940px;margin:4vh auto;padding:20px 26px;background:rgba(10,6,20,.84);border-radius:18px;box-shadow:0 0 0 2px #ff9f1c,0 0 40px #2ec4b688}
+h1{color:#ff9f1c;text-shadow:0 0 14px #2ec4b6;letter-spacing:.03em}
+.t{display:inline-block;padding:1px 8px;border-radius:8px;font-weight:700;font-size:13px;color:#111}
+#LIT{background:#3ee07a}.AMBER{background:#ffb020}.WALL{background:#ff5a5a;color:#fff}.MODEL{background:#b48cff}
+a{color:#2ec4b6}code{word-break:break-all;font-size:12px;color:#e71d36}
+#sim{width:100%;height:380px;background:#0a0614;border-radius:12px;display:block}
+#board{font-family:monospace;font-size:13px;max-height:220px;overflow:auto;background:rgba(0,0,0,.45);border-radius:10px;padding:8px 8px 8px 34px}
+.q{border-left:4px solid #ff9f1c;padding:4px 12px;font-style:italic}
+</style>
+<style id="cubit-neon">
+:root{--neon-cyan:#00f0ff;--neon-pink:#ff2bd6;--neon-amber:#ffb300}
+html,body{background:#030308;color:#d7e3f5;font-family:ui-monospace,Menlo,monospace}
+main,#wrap{position:relative;z-index:1;background:rgba(5,8,16,.78);color:#d7e3f5;
+  border:1px solid rgba(0,240,255,.18);border-radius:14px;
+  box-shadow:0 0 34px rgba(0,240,255,.07), inset 0 0 60px rgba(0,0,0,.45)}
+main{max-width:940px;padding:26px 22px 40px}
+h1{font-size:22px;font-weight:400;letter-spacing:.14em;text-transform:uppercase;color:#eaf6ff;
+  text-shadow:0 0 8px var(--neon-cyan),0 0 24px rgba(0,240,255,.6)}
+p{color:#c9d6ea}
+a{color:var(--neon-cyan)}
+.q{border-left:3px solid var(--neon-pink);padding:6px 12px;color:#a9b6cc;font-style:italic}
+#LIT,#AMBER,#WALL,#MODEL{display:inline-block;padding:1px 8px;border-radius:8px;font-weight:700;font-size:12px;color:#111}
+#LIT{background:#3ee07a}.AMBER{background:#ffb020}.WALL{background:#ff5a5a;color:#fff}.MODEL{background:#b48cff}
+code{color:#ffb3ec;font-size:12px}
+#v3{border-radius:14px;overflow:hidden;box-shadow:0 0 0 2px var(--neon-amber);margin:10px 0}
+#sim{display:block;width:100%;height:380px;background:#05070d}
+#board{background:rgba(0,0,0,.45);border-radius:10px;padding:8px 8px 8px 34px;max-height:220px;overflow:auto;font-size:13px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<style>
+body.thumb{background:#030308}
+body.thumb main,body.thumb #wrap{background:#030308;border:0;box-shadow:none;max-width:100%;padding:0;margin:0}
+body.thumb main>*:not(#v3),body.thumb #proof,body.thumb #board,body.thumb p,body.thumb h1,body.thumb .q,body.thumb a,body.thumb button{display:none!important}
+body.thumb #v3{margin:0;border:0;box-shadow:none}
+body.thumb #sim{height:100vh;width:100vw}
+</style>
+</head>
+<body>
+<canvas id="art" width="1254" height="620"></canvas>
+<main>
+
+<p><span class="t MODEL">MODEL</span> GEOMETRIC · JACOBI · THETA FUNCTIONS · under KEEPER ERIS</p>
+<h1>Jacobi Theta Identity</h1>
+<p id="proof"><span class="t AMBER">AMBER</span> running self-check…</p>
+<p>Four theta functions, defined by q-series. Jacobi's imaginary transformation gives θ₃⁴ = θ₂⁴ + θ₄⁴. This evaluates all four by series and verifies the identity to high precision.</p>
+
+<p><span class="t LIT">LIT</span> At q = 0.3: θ₃⁴ = θ₂⁴ + θ₄⁴ to 1e-12, where θ₃ = 1 + 2Σq^(n²), θ₂ = 2Σq^((n+½)²), θ₄ = 1 + 2Σ(−1)ⁿq^(n²). The identity holds for any |q|<1; checked at q=0.3 and q=0.6.</p>
+<p><span class="t MODEL">MODEL</span> Series summed to 1e-18 truncation; the identity is a theorem, not a numerical accident.</p>
+<div id="v3"><canvas id="sim" width="900" height="380"></canvas></div>
+<p><button id="rs">Reseed</button> <button id="ej">Export log (.json)</button></p>
+<div id="board"></div>
+<p>Seal sha256(name|slug|blurb): <code id="seal">87927aac1824573cb7ea2252bd269f02f2c9f904a85c1fc51895b29805710659</code></p>
+<p><a href="../../index.html">← ERIS, keeper of Mayhem</a></p>
+<script id="cubit-register-boot">
+(function(){
+  if(/[?&]thumb=1/.test(location.search)) return;
+  if(document.getElementById('cubit-register')) return;
+  const ORDER=['geometric','constructive','agentic','generative'];
+  const ROLES=['ARTIST','CRITIC','BUILDER','WEAVER','FOLLOWER','KEEPER'];
+  const KEY='mayhem-cubit-register';
+  function slug(){
+    for(const sc of document.scripts){
+      const m=/const SLUG="([^"]+)"/.exec(sc.textContent||'');
+      if(m) return m[1];
+    }
+    return (location.pathname.replace(/^\//,'').replace(/\.html$/i,''))||'index';
+  }
+  function geometric(){
+    let canvases=0, svgs=0, w=0, h=0;
+    document.querySelectorAll('canvas').forEach(el=>{ canvases++; w=Math.max(w, el.clientWidth|0); h=Math.max(h, el.clientHeight|0); });
+    document.querySelectorAll('svg').forEach(el=>{ svgs++; w=Math.max(w, el.clientWidth|0); h=Math.max(h, el.clientHeight|0); });
+    const v3=document.getElementById('v3');
+    if(v3){ w=Math.max(w, v3.clientWidth|0); h=Math.max(h, v3.clientHeight|0); }
+    if(!w){ w=document.documentElement.clientWidth|0; h=document.documentElement.clientHeight|0; }
+    return {name:'geometric', text:canvases+'c+'+svgs+'s·'+w+'x'+h, canvases, svgs, w, h};
+  }
+  function constructive(host){
+    const nodes=host.querySelectorAll('*').length, buttons=host.querySelectorAll('button').length;
+    return {name:'constructive', text:nodes+'n·'+buttons+'b', nodes, buttons};
+  }
+  function agentic(host, c){
+    const text=host.innerText||'';
+    const found=ROLES.filter(r=>text.indexOf(r)!==-1);
+    const agents=found.length?found:['REGISTER'];
+    return {name:'agentic', text:agents.join('+'), agents, accepted:c.nodes>0};
+  }
+  function generative(g,c,a){
+    const s=g.text+'|'+c.text+'|'+a.text;
+    let x=2166136261;
+    for(let i=0;i<s.length;i++) x=Math.imul(x^s.charCodeAt(i), 16777619);
+    const code=(x>>>0).toString(16).padStart(8,'0');
+    return {name:'generative', text:code, code};
+  }
+  function build(host){
+    const register=[];
+    const g=geometric(); register.push(g);
+    const c=constructive(host); register.push(c);
+    const a=agentic(host,c); register.push(a);
+    register.push(generative(g,c,a));
+    return register;
+  }
+  function assertReg(register){
+    if(register.length!==4) throw Error('register length '+register.length);
+    if(register.map(x=>x.name).join(',')!==ORDER.join(',')) throw Error('cubit order');
+    if(register.some(x=>!x.text)) throw Error('empty cubit');
+    if(!register[2].accepted) throw Error('agent refused the register');
+    const again=generative(register[0], register[1], register[2]);
+    if(again.code!==register[3].code) throw Error('register drift');
+    return register.map(x=>x.text).join(' | ');
+  }
+  function remember(id, word){
+    let book={};
+    try{ book=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){ book={}; }
+    book[id]={word};
+    try{ localStorage.setItem(KEY, JSON.stringify(book)); }catch(e){}
+    return Object.keys(book).length;
+  }
+  function mount(register, err, rows){
+    let el=document.getElementById('cubit-register');
+    if(!el){
+      const style=document.createElement('style');
+      style.textContent='#cubit-register{margin:18px 0;padding:14px 12px 12px;border:1px solid rgba(0,240,255,.28);border-radius:14px;background:rgba(5,8,16,.78);box-shadow:0 0 28px rgba(0,240,255,.08);color:#d7e3f5;text-align:left;font-family:ui-monospace,Menlo,monospace}#cubit-register .cr-formula{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#eaf6ff;text-shadow:0 0 8px #00f0ff;margin:0 0 10px}#cubit-register .cr-row{display:flex;gap:8px;flex-wrap:wrap}#cubit-register .cr-cubit{flex:1 1 140px;border:1px solid rgba(0,240,255,.25);border-radius:10px;padding:8px;background:rgba(0,0,0,.35)}#cubit-register .cr-cubit b{display:block;font-weight:400;font-size:10px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:4px}#cubit-register .cr-cubit[data-cubit=geometric] b{color:#00f0ff}#cubit-register .cr-cubit[data-cubit=constructive] b{color:#ffb300}#cubit-register .cr-cubit[data-cubit=agentic] b{color:#ff2bd6}#cubit-register .cr-cubit[data-cubit=generative] b{color:#eaf6ff}#cubit-register .cr-cubit i{font-style:normal;font-size:13px;color:#eaf6ff}#cubit-register .cr-word{margin-top:10px;font-size:12px;color:#ffb3ec;word-break:break-all}#cubit-register .cr-status{margin-top:8px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8fa3c7}body.thumb #cubit-register{display:none}';
+      document.head.appendChild(style);
+      el=document.createElement('section');
+      el.id='cubit-register';
+      el.setAttribute('aria-label','cubit register');
+      const host=document.getElementById('wrap')||document.querySelector('main')||document.body;
+      const h=host.querySelector('h1');
+      if(h) h.insertAdjacentElement('afterend', el);
+      else host.insertBefore(el, host.firstChild);
+    }
+    const cells=(register||ORDER.map(name=>({name,text:'—'}))).map(x=>'<div class="cr-cubit" data-cubit="'+x.name+'"><b>'+x.name+'</b><i>'+x.text+'</i></div>').join('');
+    const word=err?'':register.map(x=>x.text).join(' | ');
+    el.innerHTML='<div class="cr-formula">{{ geometric, constructive, agentic, generative }}</div><div class="cr-row">'+cells+'</div><div class="cr-word">'+(err?'':'REGISTER '+word)+'</div><div class="cr-status">'+(err?'FAIL '+err.message:'LIT four cubits wrote the register · AMBER this browser holds '+rows+' rows')+'</div>';
+  }
+  function run(){
+    const host=document.getElementById('wrap')||document.querySelector('main')||document.body;
+    try{
+      const register=build(host);
+      const word=assertReg(register);
+      const rows=remember(slug(), word);
+      mount(register, null, rows);
+    }catch(e){
+      mount(null, e, 0);
+      throw e;
+    }
+  }
+  requestAnimationFrame(run);
+})();
+</script>
+</main>
+<script>
+const NAME="Jacobi Theta Identity",SLUG="jacobi-theta",BLURB="Four theta functions, defined by q-series. Jacobi's imaginary transformation gives θ₃⁴ = θ₂⁴ + θ₄⁴. This evaluates all four by series and verifies the identity to high precision.",SEAL="87927aac1824573cb7ea2252bd269f02f2c9f904a85c1fc51895b29805710659";
+function art(seal,cv){
+  const d=Math.min(devicePixelRatio||1,2),W=cv.clientWidth,H=cv.clientHeight;
+  cv.width=W*d;cv.height=H*d;
+  const x=cv.getContext('2d');x.scale(d,d);
+  let s=parseInt(seal.slice(0,8),16)>>>0;
+  const R=()=>(s=(s*1664525+1013904223)>>>0)/4294967296;
+  const h0=280;
+  const gr=x.createRadialGradient(W*.3,H*.3,10,W/2,H/2,Math.max(W,H));
+  gr.addColorStop(0,'hsl('+h0+',90%,60%)');
+  gr.addColorStop(1,'hsl('+((h0+120)%360)+',85%,22%)');
+  x.fillStyle=gr;x.fillRect(0,0,W,H);
+  for(let n=0;n<500;n++){
+    let px=R()*W,py=R()*H;
+    x.strokeStyle='hsla('+((h0+R()*90)%360)+',95%,'+(45+R()*35)+'%,.4)';
+    x.lineWidth=.5+R()*2;x.beginPath();x.moveTo(px,py);
+    for(let j=0;j<30;j++){
+      const a=Math.sin(px/W*7)*Math.cos(py/H*5)*6.283;
+      px+=Math.cos(a)*3;py+=Math.sin(a)*3;x.lineTo(px,py);
+    }
+    x.stroke();
+  }
+}
+
+function check(){ 
+    function theta2(q){
+      let s=0;
+      for(let n=0;n<300;n++){
+        const term = Math.pow(q, (n+0.5)*(n+0.5));
+        if(n>0 && term < 1e-18) break;
+        s += 2*term;
+      }
+      return s;
+    }
+    function theta3(q){
+      let s=1;
+      for(let n=1;n<300;n++){
+        const term = Math.pow(q, n*n);
+        if(term < 1e-18) break;
+        s += 2*term;
+      }
+      return s;
+    }
+    function theta4(q){
+      let s=1;
+      for(let n=1;n<300;n++){
+        const term = Math.pow(q, n*n);
+        if(term < 1e-18) break;
+        s += 2*((n%2===0)?1:-1)*term;
+      }
+      return s;
+    }
+    function check(q){
+      const t2=theta2(q), t3=theta3(q), t4=theta4(q);
+      const lhs = Math.pow(t3,4);
+      const rhs = Math.pow(t2,4) + Math.pow(t4,4);
+      return Math.abs(lhs-rhs);
+    }
+    const e1 = check(0.3);
+    const e2 = check(0.6);
+    const e3 = check(0.15);
+    if(e1 > 1e-11) throw Error('theta identity err at q=0.3: '+e1);
+    if(e2 > 1e-11) throw Error('theta identity err at q=0.6: '+e2);
+    if(e3 > 1e-11) throw Error('theta identity err at q=0.15: '+e3);
+    if(!(theta3(0.3) > theta4(0.3) > 0 && theta2(0.3) > 0)) throw Error('theta ordering');
+    return 'q=0.3: θ₃⁴−θ₂⁴−θ₄⁴ = '+e1.toExponential(2)+'; q=0.6: '+e2.toExponential(2)+'; q=0.15: '+e3.toExponential(2) }
+function drawSim(x,t){ (x,t)=>{
+    const W=x.canvas.width, H=x.canvas.height;
+    x.fillStyle='#05070d'; x.fillRect(0,0,W,H);
+    function th(kind, q){
+      let s = kind===3?1:0;
+      for(let n=0;n<300;n++){
+        let term;
+        if(kind===2) term = Math.pow(q,(n+0.5)*(n+0.5));
+        else if(kind===3) term = Math.pow(q,n*n);
+        else term = ((n%2===0)?1:-1)*Math.pow(q,n*n);
+        if(n>0 && term<1e-18) break;
+        s += 2*term;
+      }
+      return s;
+    }
+    const pad=40, pw=W-pad*2, ph=H-pad*2;
+    const qs=[0.05,0.1,0.2,0.3,0.45,0.6];
+    const kinds=[2,3,4];
+    const cols=['#00f0ff','#ff9f1c','#ff2bd6'];
+    kinds.forEach((k,ki)=>{
+      x.strokeStyle=cols[ki]; x.lineWidth=2; x.beginPath();
+      qs.forEach((qq,i)=>{
+        const v=th(k,qq);
+        const X=pad+(i/(qs.length-1))*pw;
+        const Y=pad+ph - Math.min(1, v*1.1)*ph;
+        if(i===0) x.moveTo(X,Y); else x.lineTo(X,Y);
+      });
+      x.stroke();
+    });
+    x.fillStyle='#8fa3c7'; x.font='12px ui-monospace,monospace'; x.textAlign='left';
+    x.fillText('θ₂ (cyan) · θ₃ (amber) · θ₄ (pink) vs q', 12, H-14);
+  } }
+if(typeof module!=='undefined'){ module.exports={check,NAME,SLUG,BLURB,SEAL}; }
+else (async()=>{
+  const p=document.getElementById('proof');
+  try{
+    const h=await sha(NAME+'|'+SLUG+'|'+BLURB);
+    if(h!==SEAL) throw Error('seal mismatch');
+    const r=check();
+    p.innerHTML='<span class="t LIT">LIT</span> self-check passed: seal recomputed; '+r;
+    art(SEAL,document.getElementById('art'));
+    const c=document.getElementById('sim');
+    if(c && typeof drawSim==='function'){
+      const x=c.getContext('2d');
+      let t=0;
+      (function L(){
+        t++; drawSim(x,t);
+        requestAnimationFrame(L);
+      })();
+    }
+  }catch(e){
+    p.innerHTML='<span class="t WALL">FAIL</span> '+e.message;
+    throw e;
+  }
+})();
+async function sha(t){
+  const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));
+  return [...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join('');
+}
+</script>
+</body></html>
