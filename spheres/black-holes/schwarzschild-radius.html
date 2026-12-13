@@ -54,7 +54,7 @@ body.thumb main,body.thumb #wrap{background:#030308;border:0;box-shadow:none;max
 body.thumb main>*:not(#v3),body.thumb #proof,body.thumb #board,body.thumb p,body.thumb h1,body.thumb .q,body.thumb a,body.thumb button{display:none!important}
 body.thumb #v3{margin:0;border:0;box-shadow:none}
 body.thumb #sim{height:100vh;width:100vw}
-undefined
+<style>.palette-wash{background:linear-gradient(120deg,rgba(124,58,237,.10),rgba(234,88,12,.10));background-blend-mode:multiply;border-radius:4px;}#sim{border-color:#7c3aed;box-shadow:0 0 0 4px #ea580c,0 0 0 8px #7c3aed55,0 18px 50px rgba(76,29,149,.35)}h2 .num{background:#7c3aed}.kick{color:#ea580c}.derive .step::before{color:#7c3aed}.derive .eq{color:#c2410c}</style>
 </style></head>
 <body>
 <canvas id="art" width="1200" height="600"></canvas>
@@ -133,7 +133,18 @@ x.fillStyle='#e8e6ff'; x.font='13px Georgia,serif'; x.textAlign='left';
 x.fillText('r_s = 2GM/c^2', 12, H-70);
 x.fillText('~2.95 km per Msun; 10 Msun ~29.5 km (computed)', 12, H-50);
 x.fillText('non-rotating (Schwarzschild) horizon', 12, H-30);
-x.fillText('scales linearly with mass', 12, H-18); }
+x.fillText('scales linearly with mass', 12, H-18);
+// purple/orange art overlay (page aesthetic; physics geometry unchanged)
+try{
+  const og=x.createRadialGradient(W*0.78,H*0.22,10,W*0.78,H*0.22,Math.max(W,H)*0.7);
+  og.addColorStop(0,'rgba(124,58,237,0.16)'); og.addColorStop(0.5,'rgba(234,88,12,0.10)'); og.addColorStop(1,'rgba(124,58,237,0)');
+  x.fillStyle=og; x.fillRect(0,0,W,H);
+  x.strokeStyle='rgba(234,88,12,0.55)'; x.lineWidth=2; x.setLineDash([3,7]);
+  x.beginPath(); x.arc(W*0.8, H*0.24, 46+10*Math.sin(t*0.05), 0, 7); x.stroke(); x.setLineDash([]);
+  x.fillStyle='rgba(124,58,237,0.85)'; x.font='11px ui-monospace,Menlo,monospace'; x.textAlign='right';
+  x.fillText('◆', W-16, 26);
+} catch(e){}
+ }
 if(typeof module!=='undefined'){ module.exports={check,NAME,SLUG,BLURB,SEAL}; }
 else (async()=>{
   const p=document.getElementById('proof');
