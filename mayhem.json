@@ -17615,5 +17615,110 @@
     "claim": "Synthesis: ferrofluid unified — origin (Papell/NASA), superparamagnetism/surfactant, nano-vs-MR, Rosensweig/ferrohydrodynamics, spike instability, field tuning, tension vs pressure, space gauges, MR viscosity, applications, aging, making, the look; one cohesive story of a magnetic liquid."
    }
   ]
+ },
+ "cosmic-inheritance_2026_12_13": {
+  "theme": "Self-Bound Cosmic v2 - Inheritance (3): nested bounds, deterministic transitions, 1,485 slots, inheritance table, state vector, SHA-256 identity; interpretive pages with a devil's-advocate page",
+  "pages": [
+   {
+    "n": 113,
+    "slug": "self-bound-cosmic-framework",
+    "name": "The Self-Bound Cosmic Framework",
+    "file": "spheres/cosmic-inheritance/self-bound-cosmic-framework.html",
+    "seal": "26b516b9fbe1cd1a560d7e5b2306e6782d13008617e8efc9ac9fae04e1fdceb7"
+   },
+   {
+    "n": 114,
+    "slug": "cosmic-bound",
+    "name": "{1} The Cosmic Bound",
+    "file": "spheres/cosmic-inheritance/cosmic-bound.html",
+    "seal": "497b3828b1720032585764ea6333ae4a05252ddcbc2f9d7177dda50206efe28e"
+   },
+   {
+    "n": 115,
+    "slug": "planetary-bound",
+    "name": "{2} The Planetary Bound",
+    "file": "spheres/cosmic-inheritance/planetary-bound.html",
+    "seal": "b7cee88c5bd901f383e071fe8f4e358c43d122377390da86861487522080bb54"
+   },
+   {
+    "n": 116,
+    "slug": "calendar-bound",
+    "name": "{3} The Calendar Bound",
+    "file": "spheres/cosmic-inheritance/calendar-bound.html",
+    "seal": "bc8a1ec531b54e20a60b37226e6eb8fbca631e8a4b994984548e646e79cd63a1"
+   },
+   {
+    "n": 117,
+    "slug": "clock-bound",
+    "name": "{4} The Clock Bound",
+    "file": "spheres/cosmic-inheritance/clock-bound.html",
+    "seal": "e3e445f4d07d8de51e64ff39108d039d064ae4472fc95e2529c148f6e3f2bf27"
+   },
+   {
+    "n": 118,
+    "slug": "angular-bound",
+    "name": "{5} The Angular Bound",
+    "file": "spheres/cosmic-inheritance/angular-bound.html",
+    "seal": "f5de2ff909decbfe95767a984dc32e60c66c285447512778c9ffe34e09128fc3"
+   },
+   {
+    "n": 119,
+    "slug": "deterministic-transitions",
+    "name": "Deterministic Transitions (-5..+5)",
+    "file": "spheres/cosmic-inheritance/deterministic-transitions.html",
+    "seal": "6048e5c2ff57aa10115384ca23de4ec684010fe0dfa30f053a2d4439274d2b08"
+   },
+   {
+    "n": 120,
+    "slug": "1485-slots",
+    "name": "The 1,485 Symbolic Slots",
+    "file": "spheres/cosmic-inheritance/1485-slots.html",
+    "seal": "de9e5bca7e20889df5cc40b8aa788ece8c7c8aa789b977a41bc65fe8819c642e"
+   },
+   {
+    "n": 121,
+    "slug": "sphere-inheritance-table",
+    "name": "The Sphere Inheritance Table (Omega)",
+    "file": "spheres/cosmic-inheritance/sphere-inheritance-table.html",
+    "seal": "4617cf597feddda82e82360d81012f80153ff73565f69ae6d1759a6129130bf5"
+   },
+   {
+    "n": 122,
+    "slug": "lattice-voxel-toroid-map",
+    "name": "Lattice Voxel and Toroid Map",
+    "file": "spheres/cosmic-inheritance/lattice-voxel-toroid-map.html",
+    "seal": "a308ec45cdc208527bb2906cd1ad663d07677758408d4e036985e939c73d3560"
+   },
+   {
+    "n": 123,
+    "slug": "state-vector",
+    "name": "The State Vector (Past, Present, Future)",
+    "file": "spheres/cosmic-inheritance/state-vector.html",
+    "seal": "30349e0e4e4cdd033904c48b8291c4b4e12baa96e6d4664b45818adcd5035006"
+   },
+   {
+    "n": 124,
+    "slug": "identity-sha256",
+    "name": "Identity and SHA-256",
+    "file": "spheres/cosmic-inheritance/identity-sha256.html",
+    "seal": "e1ebe7f34bb6867dbc246a85544c7e4f1bcce7db45bb568015642ca5f5ece3aa"
+   },
+   {
+    "n": 125,
+    "slug": "self-bound-synthesis",
+    "name": "Synthesis: The Self-Bound System",
+    "file": "spheres/cosmic-inheritance/self-bound-synthesis.html",
+    "seal": "7a3361874b3086c57c3c30b1d77f19967c9d4d90075376302836fc9da727be50"
+   },
+   {
+    "n": 126,
+    "slug": "devels-advocate",
+    "name": "The Devil's Advocate: Against the Self-Bound Reading",
+    "file": "spheres/cosmic-inheritance/devels-advocate.html",
+    "seal": "03021c03a77137c5a7ac1e189315da91ef6f0b9972dc08a490b7b99e106eb150"
+   }
+  ],
+  "count": 14,
+  "sources_note": "Content OCR'd from 'Self-Bound Cosmic Infographic.png' (1536x1024) via easyocr; exact levels/formulas as depicted (OCR), simplified where garbled. Arithmetic (1,485=3^3x5x11) verified by code."
  }
 }
