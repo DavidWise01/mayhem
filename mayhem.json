@@ -16537,5 +16537,393 @@
         "path": "spheres/torus/toroid-metric.html"
       }
     ]
-  }, "first-principles_2026_12_12": [{"n": "01", "name": "Rayleigh Inflection Criterion", "path": "spheres/navier-stokes/rayleigh-inflection.html", "seal": "c573276d14e270d593c955d115cd66a2c30241cc68bd354cebe5be403bd70b82", "claim": "LIT", "blurb": "Why a parallel shear with no inflection point cannot go unstable — Rayleigh's necessary condition, counted on sin y and e^y."}, {"n": "02", "name": "Torroidal Curvature and the Pinning", "path": "spheres/torus/torroidal-curvature-pinning.html", "seal": "4491036e09aec6d797813a98890365a5df98e0ad24e84878ee7638086b87a35b", "claim": "LIT", "blurb": "Gaussian curvature of a torus K=cos v/(r(R+r cos v)), pinned to zero on the top/bottom circles and evaluated at the equators."}, {"n": "03", "name": "Casimir Invariants of 2D Euler", "path": "spheres/navier-stokes/casimir-invariants-euler.html", "seal": "4b119ed397b5f6eceb0e655bcdc2986b13151cbf590dc6a163155b321b00dbe6", "claim": "LIT", "blurb": "Why ∫ f(ω) dA is conserved for any f — the 2D Euler vorticity in conservative form, with the enstrophy rate shown to vanish."}, {"n": "04", "name": "Clausius–Clapeyron on the Ice Line", "path": "spheres/thermodynamics/clausius-clapeyron-ice.html", "seal": "7346cd3c6283166a3f0effc5b36432a60bcbe9f40a378bcc15f0900599635e1b", "claim": "LIT", "blurb": "The slope of a phase boundary dP/dT = ΔH/(TΔV), and why water's melting line tilts negative because ice is less dense."}, {"n": "05", "name": "Kelvin Circulation Theorem", "path": "spheres/navier-stokes/kelvin-circulation.html", "seal": "d4ff4ffaf45b204edd7cdcce4b4f54f82771ff9c87da0f97eed0f45febfaddf3", "claim": "LIT", "blurb": "Why circulation is conserved for barotropic inviscid flow — the three assumptions and the point-vortex check."}, {"n": "06", "name": "Torroidal Divergence in Scale Factors", "path": "spheres/torus/torroidal-divergence-scalefactors.html", "seal": "ce05a54b4498982e2b7bf7659437153319383fdc9133b5789ce43a57bc08910c", "claim": "LIT", "blurb": "Divergence on a torus in its scale factors h_u=R+r cos v, h_v=r, with a stream-function field confirmed divergence-free."}, {"n": "07", "name": "Ice IX and the High-Pressure Line", "path": "spheres/thermodynamics/ice-ix-clapeyron.html", "seal": "fc94e254569bd02793c6355f2cd07a3293928f7bb855ee02a7611515e033716c", "claim": "LIT", "blurb": "A second Clapeyron line for a high-pressure ice form — the generic relation and the sign rule sign(ΔH)·sign(ΔV)."}, {"n": "08", "name": "Kelvin's Vortex Polygon", "path": "spheres/navier-stokes/kelvin-vortex-polygon.html", "seal": "b834a491cb736d750d0798e3f67943b0539d0de75278ebd20e9238b9b9699695", "claim": "LIT", "blurb": "Circulation around a polygon enclosing a point vortex equals Γ for any shape — the angle-sum derivation and numeric check."}, {"n": "09", "name": "Torroidal Pinning at 0−0", "path": "spheres/torus/torroidal-pinning-00.html", "seal": "715b3a8c5f1aa702b6805d8fba89a30a66278721f5a0c23d70c4d00da1568718", "claim": "LIT", "blurb": "A torroidal invariant pinned to 0−0 at the elliptical, with its zeros located at v=0 (cos v=1)."}, {"n": "10", "name": "Torroidal Navier–Stokes Energy Budget", "path": "spheres/navier-stokes/torroidal-navier-stokes-energy.html", "seal": "52bae14eae4ca1a62e8f7e918b78c6bff72b69f8a0a5de42335b4656eb394b9c", "claim": "LIT", "blurb": "The viscous energy budget dE/dt = −ν∫|∇u|² dV on a torus, checked on a decaying field."}, {"n": "11", "name": "Reynolds Number from First Principles", "path": "spheres/navier-stokes/reynolds-number-first-principles.html", "seal": "ce6b7b3902b5fc7e87c64cae8b24c9e1da7a861daf2032a967ade997d4186203", "claim": "LIT", "blurb": "Deriving Re = UL/ν as the inertia-to-viscosity ratio from the non-dimensionalized Navier–Stokes equations."}, {"n": "12", "name": "Kelvin Wave Dispersion", "path": "spheres/wave/kelvin-wave-dispersion.html", "seal": "90e03b24166545dcb287ec3c30fc7a354fba7ee9a4f162e48e343848d49797d1", "claim": "LIT", "blurb": "The capillary-gravity dispersion ω² = gk + (T/ρ)k³, with the gravity and capillary limits and the minimum-speed wavenumber."}, {"n": "13", "name": "Torroidal Wrapping Invariant", "path": "spheres/torus/torroidal-wrapping-invariant.html", "seal": "4d4931b8c727cfafd48140626930a7b5f5e4b6dda6366cf4d22cc24b3a4b2b84", "claim": "LIT", "blurb": "The winding numbers (m,n) ∈ Z² on a torus as homotopy invariants, detected and preserved under deformation."}, {"n": "14", "name": "Torroidal Synthesis: 0−0 Pinned", "path": "spheres/torus/torroidal-synthesis-00.html", "seal": "6ec52a851e0fa50612d2de506c2347657848f96a9752ed1f7f68b700b0159012", "claim": "LIT", "blurb": "Putting torroidal geometry, the conservative-form Casimir, integer winding and the 0−0 pinning together and checking all four."}]
+  },
+  "first-principles_2026_12_12": [
+    {
+      "n": "01",
+      "name": "Rayleigh Inflection Criterion",
+      "path": "spheres/navier-stokes/rayleigh-inflection.html",
+      "seal": "c573276d14e270d593c955d115cd66a2c30241cc68bd354cebe5be403bd70b82",
+      "claim": "LIT",
+      "blurb": "Why a parallel shear with no inflection point cannot go unstable — Rayleigh's necessary condition, counted on sin y and e^y."
+    },
+    {
+      "n": "02",
+      "name": "Torroidal Curvature and the Pinning",
+      "path": "spheres/torus/torroidal-curvature-pinning.html",
+      "seal": "4491036e09aec6d797813a98890365a5df98e0ad24e84878ee7638086b87a35b",
+      "claim": "LIT",
+      "blurb": "Gaussian curvature of a torus K=cos v/(r(R+r cos v)), pinned to zero on the top/bottom circles and evaluated at the equators."
+    },
+    {
+      "n": "03",
+      "name": "Casimir Invariants of 2D Euler",
+      "path": "spheres/navier-stokes/casimir-invariants-euler.html",
+      "seal": "4b119ed397b5f6eceb0e655bcdc2986b13151cbf590dc6a163155b321b00dbe6",
+      "claim": "LIT",
+      "blurb": "Why ∫ f(ω) dA is conserved for any f — the 2D Euler vorticity in conservative form, with the enstrophy rate shown to vanish."
+    },
+    {
+      "n": "04",
+      "name": "Clausius–Clapeyron on the Ice Line",
+      "path": "spheres/thermodynamics/clausius-clapeyron-ice.html",
+      "seal": "7346cd3c6283166a3f0effc5b36432a60bcbe9f40a378bcc15f0900599635e1b",
+      "claim": "LIT",
+      "blurb": "The slope of a phase boundary dP/dT = ΔH/(TΔV), and why water's melting line tilts negative because ice is less dense."
+    },
+    {
+      "n": "05",
+      "name": "Kelvin Circulation Theorem",
+      "path": "spheres/navier-stokes/kelvin-circulation.html",
+      "seal": "d4ff4ffaf45b204edd7cdcce4b4f54f82771ff9c87da0f97eed0f45febfaddf3",
+      "claim": "LIT",
+      "blurb": "Why circulation is conserved for barotropic inviscid flow — the three assumptions and the point-vortex check."
+    },
+    {
+      "n": "06",
+      "name": "Torroidal Divergence in Scale Factors",
+      "path": "spheres/torus/torroidal-divergence-scalefactors.html",
+      "seal": "ce05a54b4498982e2b7bf7659437153319383fdc9133b5789ce43a57bc08910c",
+      "claim": "LIT",
+      "blurb": "Divergence on a torus in its scale factors h_u=R+r cos v, h_v=r, with a stream-function field confirmed divergence-free."
+    },
+    {
+      "n": "07",
+      "name": "Ice IX and the High-Pressure Line",
+      "path": "spheres/thermodynamics/ice-ix-clapeyron.html",
+      "seal": "fc94e254569bd02793c6355f2cd07a3293928f7bb855ee02a7611515e033716c",
+      "claim": "LIT",
+      "blurb": "A second Clapeyron line for a high-pressure ice form — the generic relation and the sign rule sign(ΔH)·sign(ΔV)."
+    },
+    {
+      "n": "08",
+      "name": "Kelvin's Vortex Polygon",
+      "path": "spheres/navier-stokes/kelvin-vortex-polygon.html",
+      "seal": "b834a491cb736d750d0798e3f67943b0539d0de75278ebd20e9238b9b9699695",
+      "claim": "LIT",
+      "blurb": "Circulation around a polygon enclosing a point vortex equals Γ for any shape — the angle-sum derivation and numeric check."
+    },
+    {
+      "n": "09",
+      "name": "Torroidal Pinning at 0−0",
+      "path": "spheres/torus/torroidal-pinning-00.html",
+      "seal": "715b3a8c5f1aa702b6805d8fba89a30a66278721f5a0c23d70c4d00da1568718",
+      "claim": "LIT",
+      "blurb": "A torroidal invariant pinned to 0−0 at the elliptical, with its zeros located at v=0 (cos v=1)."
+    },
+    {
+      "n": "10",
+      "name": "Torroidal Navier–Stokes Energy Budget",
+      "path": "spheres/navier-stokes/torroidal-navier-stokes-energy.html",
+      "seal": "52bae14eae4ca1a62e8f7e918b78c6bff72b69f8a0a5de42335b4656eb394b9c",
+      "claim": "LIT",
+      "blurb": "The viscous energy budget dE/dt = −ν∫|∇u|² dV on a torus, checked on a decaying field."
+    },
+    {
+      "n": "11",
+      "name": "Reynolds Number from First Principles",
+      "path": "spheres/navier-stokes/reynolds-number-first-principles.html",
+      "seal": "ce6b7b3902b5fc7e87c64cae8b24c9e1da7a861daf2032a967ade997d4186203",
+      "claim": "LIT",
+      "blurb": "Deriving Re = UL/ν as the inertia-to-viscosity ratio from the non-dimensionalized Navier–Stokes equations."
+    },
+    {
+      "n": "12",
+      "name": "Kelvin Wave Dispersion",
+      "path": "spheres/wave/kelvin-wave-dispersion.html",
+      "seal": "90e03b24166545dcb287ec3c30fc7a354fba7ee9a4f162e48e343848d49797d1",
+      "claim": "LIT",
+      "blurb": "The capillary-gravity dispersion ω² = gk + (T/ρ)k³, with the gravity and capillary limits and the minimum-speed wavenumber."
+    },
+    {
+      "n": "13",
+      "name": "Torroidal Wrapping Invariant",
+      "path": "spheres/torus/torroidal-wrapping-invariant.html",
+      "seal": "4d4931b8c727cfafd48140626930a7b5f5e4b6dda6366cf4d22cc24b3a4b2b84",
+      "claim": "LIT",
+      "blurb": "The winding numbers (m,n) ∈ Z² on a torus as homotopy invariants, detected and preserved under deformation."
+    },
+    {
+      "n": "14",
+      "name": "Torroidal Synthesis: 0−0 Pinned",
+      "path": "spheres/torus/torroidal-synthesis-00.html",
+      "seal": "6ec52a851e0fa50612d2de506c2347657848f96a9752ed1f7f68b700b0159012",
+      "claim": "LIT",
+      "blurb": "Putting torroidal geometry, the conservative-form Casimir, integer winding and the 0−0 pinning together and checking all four."
+    }
+  ],
+  "hamilton_2026_12_12": {
+    "said": "Dave: two more shelves of 14 (28 total) — a Hamilton/linear-algebra shelf and a probability/information shelf, same protocol as the first-principles shelf.",
+    "folder": "spheres/ (thematic subfolders)",
+    "count": 14,
+    "agents": "BUILDER + CRITIC; numeric check() recomputed on load; each page boots LIT",
+    "themes": [
+      "quaternions",
+      "cayley-hamilton",
+      "spectral theorem",
+      "SVD",
+      "eigenvalues",
+      "jacobi",
+      "markov chains",
+      "perron-frobenius",
+      "jordan form",
+      "matrix exponential",
+      "gram-schmidt"
+    ],
+    "sources_note": "real mathematics; each page's check() verifies its own claim in-browser (seal = sha256(name|slug|blurb))",
+    "pages": [
+      {
+        "name": "Hamilton's Quaternions",
+        "slug": "hamilton-quaternions",
+        "blurb": "The quaternions H = a + bi + cj + dk with i²=j²=k²=ijk=−1; Hamilton's 1843 norm and product, and that they are a division algebra (no zero divisors).",
+        "seal": "5af200246ece0c6e05582a7660d11aea49ee02d3a799ad08cb00e97cfb6c7fae",
+        "crumb": "Hamilton · the four-dimensional numbers",
+        "path": "spheres/hamilton/hamilton-quaternions.html"
+      },
+      {
+        "name": "Cayley–Hamilton Theorem",
+        "slug": "cayley-hamilton",
+        "blurb": "Every square matrix satisfies its own characteristic polynomial: p(A)=0 where p(λ)=det(λI−A).",
+        "seal": "9512fa869a06ccfeb725f9b336434cbd923ca1a33d958ef31d701068c0f4abfb",
+        "crumb": "Hamilton · the matrix eats its own polynomial",
+        "path": "spheres/hamilton/cayley-hamilton.html"
+      },
+      {
+        "name": "Spectral Theorem",
+        "slug": "spectral-theorem",
+        "blurb": "A real symmetric matrix is orthogonally diagonalizable: A=QΛQᵀ with Q orthogonal, Λ diagonal of real eigenvalues.",
+        "seal": "7be3f7697c5374174839cf707310203435ae1e989d407de88f17f56078489aaa",
+        "crumb": "Hamilton · the symmetric matrix sorts itself",
+        "path": "spheres/hamilton/spectral-theorem.html"
+      },
+      {
+        "name": "Singular Value Decomposition",
+        "slug": "singular-value-decomposition",
+        "blurb": "Every matrix A (m×n) factors as A=UΣVᵀ with U,V orthogonal and Σ diagonal of nonnegative singular values σ_i.",
+        "seal": "d33224213742c106bea4be385c8d3bcb650e8a0474cffeef058dd616292fd6d9",
+        "crumb": "Hamilton · the shape between two spaces",
+        "path": "spheres/hamilton/singular-value-decomposition.html"
+      },
+      {
+        "name": "Eigenvalues and Eigenvectors",
+        "slug": "eigenvalues-eigenvectors",
+        "blurb": "Av=λv: the scalar λ and nonzero v satisfying the eigen-equation; characteristic polynomial, trace/determinant invariants.",
+        "seal": "70b55be9305cfd19887d3f5c7c33f3975122e245ae4805e71fe578679791503f",
+        "crumb": "Hamilton · the directions a matrix keeps",
+        "path": "spheres/hamilton/eigenvalues-eigenvectors.html"
+      },
+      {
+        "name": "Jacobi Rotations",
+        "slug": "jacobi-rotations",
+        "blurb": "Cyclic Jacobi rotations diagonalize a real symmetric matrix by a sequence of plane rotations, converging to diagonal form.",
+        "seal": "26e70e2d7b9f09d8cf952e54a2bfdcafc5fd3412d951f9fcd3375b092b87898d",
+        "crumb": "Hamilton · the rotation that zeroes the off-diagonals",
+        "path": "spheres/hamilton/jacobi-rotations.html"
+      },
+      {
+        "name": "Markov Chains and Stationary Distributions",
+        "slug": "markov-stationary",
+        "blurb": "A finite Markov chain's transition matrix P has a stationary distribution π=πP (left eigenvector λ=1), unique if irreducible/aperiodic.",
+        "seal": "7fe8bf14cdb74ea4d42872d8b54bfbf99b9a7f545e5120219a30856fa73374b1",
+        "crumb": "Hamilton · the distribution that stops moving",
+        "path": "spheres/hamilton/markov-stationary.html"
+      },
+      {
+        "name": "Perron–Frobenius Theorem",
+        "slug": "perron-frobenius",
+        "blurb": "A nonnegative irreducible matrix has a unique positive eigenvector for its spectral radius; the Perron root.",
+        "seal": "76bae3dc5403aa970c6f8728d95c24a4f34652a3c4f8065d344ad9d790fb2b0b",
+        "crumb": "Hamilton · the dominant positive direction",
+        "path": "spheres/hamilton/perron-frobenius.html"
+      },
+      {
+        "name": "Jordan Canonical Form",
+        "slug": "jordan-form",
+        "blurb": "Every square matrix is similar to a Jordan form: diagonal blocks with eigenvalue λ and 1s on the superdiagonal; captures defectiveness.",
+        "seal": "241af950ec0ffcd25ed2d1a5f6dbeff9b6e13e8881f229ec50a8316de6419f8d",
+        "crumb": "Hamilton · the nearly-diagonal shape",
+        "path": "spheres/hamilton/jordan-form.html"
+      },
+      {
+        "name": "Matrix Exponential",
+        "slug": "matrix-exponential",
+        "blurb": "exp(A)=Σ Aⁿ/n!; solves x'=Ax, x(0)=x0 → x=e^{At}x0; for diagonalizable A, e^{A}=Q e^Λ Qᵀ.",
+        "seal": "f41e98b2755689b440a60dd53d71fe319ba56466f339ccd09f5da60ca8ce3e86",
+        "crumb": "Hamilton · the continuous-time flow",
+        "path": "spheres/hamilton/matrix-exponential.html"
+      },
+      {
+        "name": "Gram–Schmidt Orthogonalization",
+        "slug": "gram-schmidt",
+        "blurb": "Gram–Schmidt builds an orthonormal set from independent vectors; QR factorization A=QR with Q orthonormal, R upper triangular.",
+        "seal": "080554a845247ecf499107a395cdba4f543a2d6264eb874b3dd54f03f70c71df",
+        "crumb": "Hamilton · the perpendicular ladder",
+        "path": "spheres/hamilton/gram-schmidt.html"
+      },
+      {
+        "name": "Mutual Information",
+        "slug": "mutual-information",
+        "blurb": "Mutual information I(X;Y)=H(X)+H(Y)−H(X,Y)=D_KL(P_XY‖P_X P_Y); measures shared information; 0 iff independent.",
+        "seal": "b666c3bff1f60add9351fbc2e87828bfb8ee010068b1347002c5af97de3865b5",
+        "crumb": "Probability · the shared surprise",
+        "path": "spheres/hamilton/mutual-information.html"
+      },
+      {
+        "name": "Characteristic Functions",
+        "slug": "characteristic-functions",
+        "blurb": "Characteristic function φ(t)=E[e^{itX}]; Fourier transform of the distribution; uniqueness; sums add (convolution); CLT via φ.",
+        "seal": "56326bd4c83c6e939f14e1b9f1631cf654707be791d7edf31a7ba51f9d0071bc",
+        "crumb": "Probability · the frequency fingerprint",
+        "path": "spheres/hamilton/characteristic-functions.html"
+      },
+      {
+        "name": "Moment Generating Functions",
+        "slug": "moment-generating-functions",
+        "blurb": "MGF M(t)=E[e^{tX}] when it exists; derivatives give moments; MGF of sums multiplies; uniqueness.",
+        "seal": "2bb25b15d2976bd9b55b52ea2ddcdd10afae7ce91723b658bf1ad48d4b9a60f1",
+        "crumb": "Probability · the moment generator",
+        "path": "spheres/hamilton/moment-generating-functions.html"
+      }
+    ]
+  },
+  "probability_2026_12_12": {
+    "said": "Dave: two more shelves of 14 (28 total) — a Hamilton/linear-algebra shelf and a probability/information shelf, same protocol as the first-principles shelf.",
+    "folder": "spheres/ (thematic subfolders)",
+    "count": 14,
+    "agents": "BUILDER + CRITIC; numeric check() recomputed on load; each page boots LIT",
+    "themes": [
+      "central limit",
+      "bayes",
+      "kullback-leibler",
+      "shannon entropy",
+      "random walks",
+      "brownian motion",
+      "poisson process",
+      "gaussian tail",
+      "fisher information",
+      "maximum likelihood",
+      "bayesian updating",
+      "law of large numbers",
+      "mutual information",
+      "characteristic functions",
+      "moment generating functions",
+      "mcmc",
+      "hypothesis testing"
+    ],
+    "sources_note": "real mathematics; each page's check() verifies its own claim in-browser (seal = sha256(name|slug|blurb))",
+    "pages": [
+      {
+        "name": "Central Limit Theorem",
+        "slug": "central-limit-theorem",
+        "blurb": "The sum of many independent, identically distributed (finite-variance) random variables, scaled, converges in distribution to a Gaussian.",
+        "seal": "02995533d9e80d94bc92ed12cf86d9858e7eb0c5dd9d0511708a865eea7e42ce",
+        "crumb": "Probability · the bell from many small things",
+        "path": "spheres/probability/central-limit-theorem.html"
+      },
+      {
+        "name": "Bayes' Theorem",
+        "slug": "bayes-theorem",
+        "blurb": "P(A|B)=P(B|A)P(A)/P(B); updating belief by likelihood; base-rate neglect.",
+        "seal": "5faa396cd71966bf2c703914a0517c650762e999b2d425938df8446cced1bd54",
+        "crumb": "Probability · the updated belief",
+        "path": "spheres/probability/bayes-theorem.html"
+      },
+      {
+        "name": "Kullback–Leibler Divergence",
+        "slug": "kullback-leibler",
+        "blurb": "KL divergence D_KL(P‖Q)=Σ p log(p/q); nonnegative, zero iff P=Q; not symmetric; used in variational inference and NLP.",
+        "seal": "f39794b95563e5e74b723b2769da23feb3453551cd12667a1ed95a14d1bf6aea",
+        "crumb": "Probability · the cost of one distribution vs another",
+        "path": "spheres/probability/kullback-leibler.html"
+      },
+      {
+        "name": "Shannon Entropy",
+        "slug": "shannon-entropy",
+        "blurb": "Entropy H(X)=−Σ p log₂ p; expected information; maximized by uniform; chain rule; mutual information.",
+        "seal": "7d67af003a5c4aafe11fab3b7b608863ae9e4aa7f68b33c8d534cdc9a2744095",
+        "crumb": "Probability · the surprise budget",
+        "path": "spheres/probability/shannon-entropy.html"
+      },
+      {
+        "name": "Random Walks",
+        "slug": "random-walks",
+        "blurb": "Simple symmetric random walk on Z: position after n steps, variance n, recurrence in 1D/2D, transience in 3D; first passage.",
+        "seal": "02c4495f46355cb11c12fd51ce37a7e8586c820795783e7408b4534ca2704155",
+        "crumb": "Probability · the wandering path",
+        "path": "spheres/probability/random-walks.html"
+      },
+      {
+        "name": "Brownian Motion",
+        "slug": "brownian-motion",
+        "blurb": "Standard Brownian motion B_t: continuous, stationary independent increments, B_t−B_s ~ N(0,t−s); Var[B_t]=t; quadratic variation t.",
+        "seal": "cc2a36959f425c0ee604d85c3d1b25e3a8b54f26cfdd909ecc0005b91bf1fa2e",
+        "crumb": "Probability · the continuous wander",
+        "path": "spheres/probability/brownian-motion.html"
+      },
+      {
+        "name": "Poisson Process",
+        "slug": "poisson-process",
+        "blurb": "Poisson process: counts in disjoint intervals independent, P(N(t)=k)=e^{−λt}(λt)^k/k!; interarrival times ~ Exp(λ); Var=mean=λt.",
+        "seal": "bf970cf0380bfcceb82a1a5e26185e63373d631dba9d168ed0707e2ee1ca7e89",
+        "crumb": "Probability · the counting clock",
+        "path": "spheres/probability/poisson-process.html"
+      },
+      {
+        "name": "Gaussian Tail and Bounds",
+        "slug": "gaussian-tail-bounds",
+        "blurb": "Gaussian tail bounds: Chebyshev, Cantelli, and the Gaussian tail; sub-Gaussian concentration; relation between tail and variance.",
+        "seal": "ec57ea531d616a7118b11259d327f214614f505bfb8901e22574d7d9b13098d3",
+        "crumb": "Probability · how far the tail reaches",
+        "path": "spheres/probability/gaussian-tail-bounds.html"
+      },
+      {
+        "name": "Fisher Information",
+        "slug": "fisher-information",
+        "blurb": "Fisher information I(θ)=E[(∂/∂θ log p)²] = −E[∂²/∂θ² log p]; Cramer–Rao lower bound Var(θ̂) ≥ 1/I(θ).",
+        "seal": "9a9397fc767d9d1c414d4cb9b80a34c2bd4b39848e893e39ea592c5e09e7fb2f",
+        "crumb": "Probability · the information in a sample",
+        "path": "spheres/probability/fisher-information.html"
+      },
+      {
+        "name": "Maximum Likelihood",
+        "slug": "maximum-likelihood",
+        "blurb": "MLE maximizes the likelihood (or log-likelihood); for Gaussian location mean=x̄, for Bernoulli p=#successes/n; asymptotic normality.",
+        "seal": "2fd1d94454ca85726f32fc233e510bd7a232ca6a5f46305d8060bfdf4182e0a0",
+        "crumb": "Probability · the best-fit parameter",
+        "path": "spheres/probability/maximum-likelihood.html"
+      },
+      {
+        "name": "Bayesian Updating",
+        "slug": "bayesian-updating",
+        "blurb": "Posterior ∝ prior × likelihood; conjugate updates (Beta–Binomial: Beta(a+k,b+n−k)); sequential updating.",
+        "seal": "db085bde278607b52d3e95cef52a02c14b76bf6a1470bdf91040767ea3ef24d0",
+        "crumb": "Probability · the prior becomes posterior",
+        "path": "spheres/probability/bayesian-updating.html"
+      },
+      {
+        "name": "Law of Large Numbers",
+        "slug": "law-of-large-numbers",
+        "blurb": "LLN: the sample mean of iid variables converges to the expected value (weak/strong); large samples average out.",
+        "seal": "8d15bda5aa40bf9b5e27c3760857a20fb3beecd4dbd402d16c12715097d4412b",
+        "crumb": "Probability · the average settles",
+        "path": "spheres/probability/law-of-large-numbers.html"
+      },
+      {
+        "name": "Markov Chain Monte Carlo",
+        "slug": "mcmc",
+        "blurb": "MCMC: sample from a target π via a chain with π as stationary (Metropolis–Hastings, Gibbs); ergodic convergence.",
+        "seal": "4b9bcbeff766e504a2449baea6f588ab858843c1b82aa874a71a84cc4bf05206",
+        "crumb": "Probability · sampling by walking",
+        "path": "spheres/probability/mcmc.html"
+      },
+      {
+        "name": "Hypothesis Testing and p-values",
+        "slug": "hypothesis-testing",
+        "blurb": "Null/alternative hypotheses, test statistics, p-value = P(statistic ≥ observed | H0); Type I/II errors, power, significance.",
+        "seal": "7297aa2cbb969fe31cf22ea77d856bcf5f28393b19d479fb13dec60153252e34",
+        "crumb": "Probability · the evidence against the null",
+        "path": "spheres/probability/hypothesis-testing.html"
+      }
+    ]
+  }
 }
