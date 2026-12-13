@@ -3029,3 +3029,6 @@ Dark matter (invisible, non-electromagnetic, gravitating; inferred from rotation
 
 ## QCD Theory 8+1 and Fibonacci (qcd-theory-8-1) — 14 interpretive pages
 QCD color 3⊗3̄ = 8⊕1 (gluon octet = adjoint 3^2-1=8 plus color singlet; non-abelian gluons; confinement/asymptotic freedom; why 8 not 9), bridged to the Fibonacci sequence (8 = F6 = 5+3, golden ratio) — a thematic parallel the devil's-advocate page flags as a coincidence, not a QCD-Fibonacci identity.
+
+## Schwarzschild Black Holes (black-holes) — 14 interpretive pages
+Schwarzschild black holes: definition, r_s=2GM/c^2 (~2.95 km/Msun; 10 Msun ~29.5 km), event horizon, photon sphere 1.5rs, time dilation, Hawking temperature, Bekenstein-Hawking entropy (area scaling), ISCO 6rs, Schwarzschild vs Kerr, spaghettification, synthesis, a devil's-advocate on the singularity, the information paradox, and stellar-mass vs supermassive scaling.

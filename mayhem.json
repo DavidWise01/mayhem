@@ -17930,5 +17930,110 @@
   ],
   "count": 14,
   "sources_note": "QCD facts from Wikipedia summary (SU(3) non-abelian gauge theory, color, gluons); 3⊗3bar=8⊕1 and 3^2-1=8 computed/standard; Fibonacci recurrence and 8=F6 verified by code; the QCD-Fibonacci link is explicitly a thematic analogy/coincidence, not a physical identity (devil's-advocate page)."
+ },
+ "black-holes_2026_12_13": {
+  "theme": "Schwarzschild black holes: what they are, r_s=2GM/c^2 (~2.95 km/Msun; 10 Msun ~29.5 km), event horizon/no-escape, photon sphere 1.5rs (~44.3 km), time dilation sqrt(1-rs/r) (0.839 at 3.39rs), Hawking T~6.2e-9 K, Bekenstein-Hawking entropy S~1.45e56 J/K (area scaling), ISCO 6rs (~177 km), Schwarzschild vs Kerr contrast, spaghettification (M/r^3), synthesis, devil's advocate on the singularity picture, the information paradox, and stellar-mass vs supermassive scaling",
+  "pages": [
+   {
+    "n": 155,
+    "slug": "what-is-a-black-hole",
+    "name": "What Is a Black Hole",
+    "file": "spheres/black-holes/what-is-a-black-hole.html",
+    "seal": "476858005bb56f5a99e9ebd7f521cf5153d3c8f2fc898349c36624f125e2aec1"
+   },
+   {
+    "n": 156,
+    "slug": "schwarzschild-radius",
+    "name": "The Schwarzschild Radius (r_s = 2GM/c^2)",
+    "file": "spheres/black-holes/schwarzschild-radius.html",
+    "seal": "1326e57c4886135c77e2e3c924eca2f5ece186a1ae3fe2cb546449c43c080c12"
+   },
+   {
+    "n": 157,
+    "slug": "event-horizon",
+    "name": "The Event Horizon and the No-Escape Boundary",
+    "file": "spheres/black-holes/event-horizon.html",
+    "seal": "fc45fc848dbeabab2f218f94f666c3ce6086e9083017209bd9035171041d2d25"
+   },
+   {
+    "n": 158,
+    "slug": "photon-sphere",
+    "name": "The Photon Sphere (1.5 r_s)",
+    "file": "spheres/black-holes/photon-sphere.html",
+    "seal": "c124e29e6751dcbdc5e73852ab1fed9b7f9d5569dd7ac98ee8a9bd25b7bf01ba"
+   },
+   {
+    "n": 159,
+    "slug": "time-dilation",
+    "name": "Time Dilation near the Horizon",
+    "file": "spheres/black-holes/time-dilation.html",
+    "seal": "b5f3b9e86c18a3fd5f5e9950d8098cafb8229c7ebc85070e4286d70397f67f16"
+   },
+   {
+    "n": 160,
+    "slug": "hawking-temperature",
+    "name": "Hawking Temperature",
+    "file": "spheres/black-holes/hawking-temperature.html",
+    "seal": "c30deae785162835e197b8fd0e8a39a6cbe2affb944e715b95442aea8e4cc491"
+   },
+   {
+    "n": 161,
+    "slug": "bekenstein-hawking-entropy",
+    "name": "Bekenstein-Hawking Entropy",
+    "file": "spheres/black-holes/bekenstein-hawking-entropy.html",
+    "seal": "1c89dfff4870f604cfb1c26c1779eb84ad9da10201a5b9481a405e6c141d8a87"
+   },
+   {
+    "n": 162,
+    "slug": "isco",
+    "name": "The Innermost Stable Circular Orbit (6 r_s)",
+    "file": "spheres/black-holes/isco.html",
+    "seal": "5767b8d7e867eef0ecc5fbc86ab463941e4ed24e050a5801e2c301639f695967"
+   },
+   {
+    "n": 163,
+    "slug": "schwarzschild-vs-kerr",
+    "name": "Schwarzschild vs Rotating (Kerr): A Brief Contrast",
+    "file": "spheres/black-holes/schwarzschild-vs-kerr.html",
+    "seal": "c0dae6a78c6037cc0b2e6c6a91ac925f4fe70d5b96434925e950125e53493c83"
+   },
+   {
+    "n": 164,
+    "slug": "spaghettification",
+    "name": "Tides and Spaghettification (Brief)",
+    "file": "spheres/black-holes/spaghettification.html",
+    "seal": "293c1cbccc16016c4fa038ddd2945f47439bf2f89e523d5100a9360d8438670a"
+   },
+   {
+    "n": 165,
+    "slug": "black-hole-synthesis",
+    "name": "Synthesis: Schwarzschild Black Holes",
+    "file": "spheres/black-holes/black-hole-synthesis.html",
+    "seal": "1bf2b5e6ad00fcb43b11ba453e34a247038646690a7c160e780e2d48ae8b40d9"
+   },
+   {
+    "n": 166,
+    "slug": "devels-advocate-black-hole",
+    "name": "The Devil's Advocate: Objections to the Singularity Picture",
+    "file": "spheres/black-holes/devels-advocate-black-hole.html",
+    "seal": "88dd89a93190550e97c2441f5dff248c16ebf2c4b786d054d4bf5e6f745d1eaf"
+   },
+   {
+    "n": 167,
+    "slug": "information-paradox",
+    "name": "The Black Hole Information Paradox",
+    "file": "spheres/black-holes/information-paradox.html",
+    "seal": "62acc890e9bc4242dde1f7e9ae1bdd8295d5405451c7e1596a34d225f41b8e37"
+   },
+   {
+    "n": 168,
+    "slug": "stellar-vs-supermassive",
+    "name": "Stellar-Mass vs Supermassive Black Holes",
+    "file": "spheres/black-holes/stellar-vs-supermassive.html",
+    "seal": "b75f56a22058a7630b1d4ab9f1d4a39f72aa6fb8f96cd142e4ec9e2fa28ae49d"
+   }
+  ],
+  "count": 14,
+  "sources_note": "Black-hole facts from Wikipedia summary (definition, event horizon, singularity); computed for 10 Msun: r_s~2.954e4 m, photon sphere 1.5rs~4.43e4 m, ISCO 6rs~1.77e5 m, time dilation 0.8394 at 100 km, Hawking T~6.17e-9 K, Bekenstein-Hawking S~1.45e56 J/K (area~M^2); Kerr/information/mass-range/qualitative items flagged conceptual."
  }
 }
