@@ -17474,5 +17474,146 @@
     "claim": "Across the tri-state lattice pages: lattice/CA/Potts/triangular Neel/two-phase/consensus/excitable/domain walls/trits/walk/codes — each uses states in {-1,0,+1} and coupling/order; 'electrum' = two interleaved order parameters; a unifying motif, not one derived theory."
    }
   ]
+ },
+ "ferrofluid_2026_12_12": {
+  "shelf": "ferrofluid",
+  "folder": "spheres/ferrofluid",
+  "count": 14,
+  "agents": "eris",
+  "themes": [
+   "ferrofluid: magnetic liquid",
+   "Rosensweig instability",
+   "superparamagnetism",
+   "interpretive art"
+  ],
+  "sources_note": "Researched via Wikipedia (Ferrofluid summary/html): Steve Papell invented ferrofluid for NASA in 1963; R. E. Rosensweig elucidated physical chemistry and founded ferrohydrodynamics; nanoparticles are superparamagnetic (surfactant-coated, no remanence without a field); MR fluids (micron particles) differ (settle, viscosity). Searched local repo/0root.ai: zero prior ferrofluid pages. Interpretive art on a magnetic liquid.",
+  "pages": [
+   {
+    "n": "99",
+    "name": "Papell's Ferrofluid: Holding Fuel in Zero-G",
+    "slug": "papell-nasa-ferrofluid",
+    "path": "spheres/ferrofluid/papell-nasa-ferrofluid.html",
+    "blurb": "Steve Papell invented ferrofluid for NASA in 1963 to keep liquid fuel in place in microgravity (a tank on/off valve without moving parts); a magnetic field holds the fuel against a valve; the origin story of ferrofluids.",
+    "seal": "c435147fecf80524295ae37e399ce89bdfd085e82ea884a37bca3136cc9eaacf",
+    "claim": "Steve Papell invented ferrofluid for NASA in 1963 to keep liquid fuel in place in microgravity; a magnetic field pulls the fuel to a valve, replacing moving mechanical parts; the origin of ferrofluids."
+   },
+   {
+    "n": "100",
+    "name": "Superparamagnetism and the Surfactant Shell",
+    "slug": "superparamagnet-surfactant",
+    "path": "spheres/ferrofluid/superparamagnet-surfactant.html",
+    "blurb": "Ferrofluid nanoparticles are superparamagnetic: small enough that thermal energy randomizes magnetization, so they don't retain magnetization without a field; a surfactant shell prevents clumping (van der Waals vs magnetic); why large particles clump/rip out.",
+    "seal": "972017a863d937557cd27234c77ff279e29b955fc6c2d5049e14c68064cfb6cb",
+    "claim": "Ferrofluid nanoparticles are superparamagnetic: below a critical size thermal energy randomizes the moment, so no magnetization without a field; a surfactant shell blocks clumping; large particles clump or are ripped out as dust."
+   },
+   {
+    "n": "101",
+    "name": "Nanoscale Ferrofluid vs Micron MR Fluid",
+    "slug": "ferrofluid-vs-mr-fluid",
+    "path": "spheres/ferrofluid/ferrofluid-vs-mr-fluid.html",
+    "blurb": "Ferrofluids (nanoparticles, Brownian-suspended, stable, superparamagnetic) vs magnetorheological (MR) fluids (micron particles, settle, field-thickens viscosity); the size/Brownian distinction and different applications.",
+    "seal": "c0c07a928f4fbf5c723de0af4692b943ec2854a4b3b7333063f9eac4a207563e",
+    "claim": "Ferrofluids use nanoparticles (Brownian-suspended, stable, superparamagnetic); MR fluids use micron particles (too heavy, settle); field effects differ (ferrofluid shape/spikes, MR fluid viscosity increase); different applications."
+   },
+   {
+    "n": "102",
+    "name": "Rosensweig and Ferrohydrodynamics",
+    "slug": "rosensweig-ferrohydrodynamics",
+    "path": "spheres/ferrofluid/rosensweig-ferrohydrodynamics.html",
+    "blurb": "R. E. Rosensweig elucidated ferrofluid physical chemistry and founded ferrohydrodynamics (the study of magnetic fluids in motion); the theory of field-induced shape changes; the branch of fluid mechanics.",
+    "seal": "fccf16b9acbf97554319a35fe4d10f82286fce2669dfb45d96e5a8a4333700bf",
+    "claim": "R. E. Rosensweig and colleagues elucidated the physical chemistry of ferrofluids and founded ferrohydrodynamics (magnetic fluids in motion); the theory of field-induced shape/correction; a branch of fluid mechanics."
+   },
+   {
+    "n": "103",
+    "name": "The Rosensweig Instability: Spikes from a Field",
+    "slug": "rosensweig-spikes",
+    "path": "spheres/ferrofluid/rosensweig-spikes.html",
+    "blurb": "A vertical layer of ferrofluid under a magnetic field becomes unstable above a critical field, forming spikes (the Rosensweig instability, analogous to corrugation/Kelvin-Helmholtz-like); field strength sets spike onset and density.",
+    "seal": "62d877c7d57597a52c01de8bf598d0e24274180dcb621a9e265b4e656a589f77",
+    "claim": "A horizontal ferrofluid layer under a perpendicular magnetic field is unstable above a critical field, forming a regular pattern of spikes (Rosensweig instability); critical field and spike density depend on field/material; surface tension vs magnetic pressure."
+   },
+   {
+    "n": "104",
+    "name": "Field Strength Sets the Spike Pattern",
+    "slug": "field-spike-pattern",
+    "path": "spheres/ferrofluid/field-spike-pattern.html",
+    "blurb": "Stronger magnetic field -> taller/denser spikes (until saturation/limits); the spike height and spacing depend on field, material, layer thickness; a tuning knob for the ferrofluid art.",
+    "seal": "fecda14a7f2599d625b0d35b91e09dc34e7d156bf4464967a69250bfd133d7cf",
+    "claim": "Spike height and density increase with field strength (up to material/saturation limits); the pattern depends on field, material, layer thickness; field is a tuning knob for the visual pattern."
+   },
+   {
+    "n": "105",
+    "name": "Surface Tension vs Magnetic Pressure",
+    "slug": "surface-vs-magnetic",
+    "path": "spheres/ferrofluid/surface-vs-magnetic.html",
+    "blurb": "The flat/spike state is a balance between surface tension (flattening) and magnetic pressure (lifting); the balance sets the instability and shape; energy/minimization viewpoint.",
+    "seal": "369f313a082ffcca01b06d75c311f511ac122ec756400cf50fad0e8ab29c1753",
+    "claim": "The flat vs spiked state balances surface tension (flattening) against magnetic pressure (lifting); this energy balance sets the instability/shape; an energy-minimization view."
+   },
+   {
+    "n": "106",
+    "name": "Ferrofluid Fuel Gauges and Tank Seals in Space",
+    "slug": "space-fuel-gauge",
+    "path": "spheres/ferrofluid/space-fuel-gauge.html",
+    "blurb": "Ferrofluid applications in space: fuel gauges/seals that work without settling (a magnetic field indicates/holds fuel); zero-G friendly fluid handling; building on Papell's origin.",
+    "seal": "451102b1b4fb6db2a3f05a09c3cf81639d8da85de8655958bcc2acf5661ebbff",
+    "claim": "Ferrofluid enables space applications like fuel gauges/seals that work without settling (field-indicated/held fuel); zero-G-friendly fluid handling; extends Papell's origin."
+   },
+   {
+    "n": "107",
+    "name": "Magnetorheological Fluids: Viscosity on Demand",
+    "slug": "mr-fluid-viscosity",
+    "path": "spheres/ferrofluid/mr-fluid-viscosity.html",
+    "blurb": "MR fluids (micron particles) thicken/increase viscosity under a magnetic field (magnetorheology); contrast with ferrofluid spikes; used in dampers/brakes; field-controlled rheology.",
+    "seal": "3685feef810cc3f3c3e0258d9f4104128890a1f62b2b2bb29c03271aca0957da",
+    "claim": "MR fluids (micron particles) increase viscosity under a magnetic field (magnetorheology); contrast with ferrofluid spikes; used in dampers/brakes; field-controlled rheology."
+   },
+   {
+    "n": "108",
+    "name": "Ferrofluid Applications: Speakers, Dampers, Seals",
+    "slug": "ferrofluid-applications",
+    "path": "spheres/ferrofluid/ferrofluid-applications.html",
+    "blurb": "Ferrofluid applications: loudspeakers (liquid coolant/bearings), dampers, seals/gaskets, and more; field-controlled fluid in devices; practical uses.",
+    "seal": "2f755ad2df0127fd4eccc5f375545f4e239820fb4311e0af3945a95bd63922fa",
+    "claim": "Ferrofluid is used in loudspeakers (cooling/bearings), dampers, seals/gaskets, and other devices; field-controlled fluid in practical devices; applications span audio/motion/sealing."
+   },
+   {
+    "n": "109",
+    "name": "Aging: Surfactant Breakdown and Magnetic Dust",
+    "slug": "ferrofluid-aging",
+    "path": "spheres/ferrofluid/ferrofluid-aging.html",
+    "blurb": "Ferrofluids age: surfactant breaks down over years, eventually nanoparticles clump; large particles can be ripped out as magnetic dust in strong fields; stability vs aging; why 'true ferrofluids' are stable but not forever.",
+    "seal": "cab2460d5f78a2dbaf640bf6805a1eb265239ce4111270dba8018eddefc30079",
+    "claim": "Ferrofluids age: surfactant breaks down over years -> eventual clumping; large particles can be ripped out as magnetic dust in strong fields; 'true ferrofluids' are stable but not forever; stability vs aging."
+   },
+   {
+    "n": "110",
+    "name": "Making Ferrofluid: Particles, Carrier, Surfactant",
+    "slug": "making-ferrofluid",
+    "path": "spheres/ferrofluid/making-ferrofluid.html",
+    "blurb": "How ferrofluid is made: nanoscale magnetic particles (e.g. magnetite) suspended in a carrier fluid (oil/water) with a surfactant coating to prevent clumping; the colloidal recipe; stability.",
+    "seal": "5b800bb61e19be8068afff53da335897912f7e4d996af4864d51386e52d9f233",
+    "claim": "Ferrofluid is made by suspending nanoscale magnetic particles (e.g. magnetite) in a carrier fluid with a surfactant coating to prevent clumping; a colloidal recipe; stability."
+   },
+   {
+    "n": "111",
+    "name": "The Look: Spikes as Interpretive Art",
+    "slug": "ferrofluid-look",
+    "path": "spheres/ferrofluid/ferrofluid-look.html",
+    "blurb": "Interpretive: the ferrofluid spike pattern as aesthetic/visual phenomenon — regular beds of spikes, the poetry of a liquid responding to a magnet; the look of ferrofluid as art/observation.",
+    "seal": "053d407bc237bd18d6600d81347280276a3ec7205f708426f54041623815b504",
+    "claim": "Interpretive: the ferrofluid spike pattern as an aesthetic/visual phenomenon — regular beds of spikes, a liquid responding to a magnet; the look of ferrofluid as art/observation (physical pattern, aesthetic reading)."
+   },
+   {
+    "n": "112",
+    "name": "Synthesis: Ferrofluid, Unified",
+    "slug": "ferrofluid-synthesis",
+    "path": "spheres/ferrofluid/ferrofluid-synthesis.html",
+    "blurb": "Synthesis: ferrofluid unified — Papell/NASA origin, superparamagnetism/surfactant, nano-vs-MR, Rosensweig/ferrohydrodynamics, the spike instability, field tuning, tension vs pressure, space gauges, MR viscosity, applications, aging, making, the look — one cohesive story of a magnetic liquid.",
+    "seal": "54d28fdc5869e13dcea9f6df19eb8e58ffe660cf8488fa234c66e5256b8d279d",
+    "claim": "Synthesis: ferrofluid unified — origin (Papell/NASA), superparamagnetism/surfactant, nano-vs-MR, Rosensweig/ferrohydrodynamics, spike instability, field tuning, tension vs pressure, space gauges, MR viscosity, applications, aging, making, the look; one cohesive story of a magnetic liquid."
+   }
+  ]
  }
 }
