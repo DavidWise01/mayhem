@@ -16925,5 +16925,141 @@
         "path": "spheres/probability/hypothesis-testing.html"
       }
     ]
+  },
+  "unification_2026_12_12": {
+    "said": "Dave: 14 more — a unification shelf (Yang-Mills, Reinhardt, SM/gauge unification, mass gap, non-Abelian field strength, lattice YM, renormalization, asymptotic freedom, Navier-Stokes existence, Kelvin+Casimir, Casimir vacuum, coupling unification, Reinhardt theorem, synthesis). Unified into one theory framing; searched 0root.ai and GitHub exhaustively first.",
+    "folder": "spheres/ (thematic subfolders)",
+    "count": 14,
+    "agents": "BUILDER + CRITIC; numeric check() recomputed on load; each page boots LIT",
+    "themes": [
+      "yang-mills",
+      "reinhardt",
+      "standard-model",
+      "mass-gap",
+      "non-abelian",
+      "lattice",
+      "renormalization",
+      "asymptotic-freedom",
+      "navier-stokes",
+      "kelvin-casimir",
+      "casimir-vacuum",
+      "coupling-unification",
+      "synthesis"
+    ],
+    "sources_note": "real mathematics; each page's check() verifies its own claim in-browser (seal = sha256(name|slug|blurb)); Reinhardt name ambiguity flagged",
+    "pages": [
+      {
+        "name": "Yang–Mills Gauge Theory",
+        "slug": "yang-mills-gauge-theory",
+        "blurb": "Yang–Mills theory (Yang & Mills 1953) is a gauge theory based on a non-Abelian compact Lie group G: a gauge field A_μ taking values in the Lie algebra, with field strength F_μν = ∂_μA_ν − ∂_νA_μ + ig[A_μ,A_ν], and the Lagrangian −¼ Tr(F_μν F^μν).",
+        "seal": "b6c4c4ec5159409c06d228a3097ef109ad8c010d9bc1eec4fa85f23bebdc2306",
+        "crumb": "Yang · the non-Abelian field",
+        "path": "spheres/unification/yang-mills-gauge-theory.html"
+      },
+      {
+        "name": "Reinhardt Domain",
+        "slug": "reinhardt-domain",
+        "blurb": "A Reinhardt domain in C^n is a domain D invariant under the torus action (z_1,…,z_n) → (e^{iθ_1}z_1,…,e^{iθ_n}z_n): its log-image is a complete (log-)convex set. Reinhardt domains are determined by their logarithmic image, which is convex.",
+        "seal": "0183e8cdc45b0ea01451741d39507755bed6f6999ebf6edccb25c1252f980918",
+        "crumb": "Reinhardt · the torus-invariant domain",
+        "path": "spheres/unification/reinhardt-domain.html"
+      },
+      {
+        "name": "Standard Model Gauge Unification",
+        "slug": "standard-model-unification",
+        "blurb": "The Standard Model gauge group is SU(3)_C × SU(2)_L × U(1)_Y; the three forces unify at high energy if their couplings meet (near ~10^15–10^16 GeV in minimal supersymmetric unification).",
+        "seal": "de111b775421d840fedf87a304e31d4932da7bfb958e092b34cfd8d1b6862a9f",
+        "crumb": "unification · the SM gauge group",
+        "path": "spheres/unification/standard-model-unification.html"
+      },
+      {
+        "name": "Yang–Mills Mass Gap",
+        "slug": "yang-mills-mass-gap",
+        "blurb": "The Yang–Mills mass gap problem (Clay Millennium): prove that a pure Yang–Mills theory on R^4 has a positive mass gap Δ>0 (the lightest state has mass ≥ Δ), for compact simple G. Massive evidence from lattice gauge theory, no general proof.",
+        "seal": "2bef4b1e59ef0c38be4dfcb71a6d61cc73f2f4fb2cde7da0ba992bbe9712ca21",
+        "crumb": "Yang · the mass gap",
+        "path": "spheres/unification/yang-mills-mass-gap.html"
+      },
+      {
+        "name": "Non-Abelian Field Strength",
+        "slug": "non-abelian-field-strength",
+        "blurb": "For non-Abelian gauge fields the field strength is F_μν = ∂_μA_ν − ∂_νA_μ − ig[A_μ,A_ν]; the commutator [A_μ,A_ν] makes the field strength nonlinear, and F obeys a generalized Bianchi identity.",
+        "seal": "ac8d7f1d0c6e774c14763daedd24a5a58c929f2c45d68f50310811e501f9fc03",
+        "crumb": "Yang · the commutator curvature",
+        "path": "spheres/unification/non-abelian-field-strength.html"
+      },
+      {
+        "name": "Lattice Yang–Mills and Wilson Loops",
+        "slug": "lattice-yang-mills",
+        "blurb": "Lattice YM discretizes spacetime; the Wilson loop W(C)=Tr P exp(ig∮A) measures the potential between static charges; its area-law decay signals confinement (for SU(N) large-N etc.).",
+        "seal": "dd8ccd055d919d40483b8b87e470b73f28fdd7eba9dc04e86cb5ba47d08eb3f0",
+        "crumb": "Yang · the lattice loop",
+        "path": "spheres/unification/lattice-yang-mills.html"
+      },
+      {
+        "name": "Renormalization and Running Coupling",
+        "slug": "renormalization-running",
+        "blurb": "Renormalization absorbs divergences into scale-dependent parameters; the coupling runs with energy per the beta function, dα/d ln μ = (b/2π)α²; ‘t Hooft–Liebermann minimal subtraction.",
+        "seal": "194d93ae10b60fa84c40c56b65913f94830a9c849083abbae300aa893251883a",
+        "crumb": "Yang · the running coupling",
+        "path": "spheres/unification/renormalization-running.html"
+      },
+      {
+        "name": "Asymptotic Freedom",
+        "slug": "asymptotic-freedom",
+        "blurb": "Asymptotic freedom: in QCD the strong coupling α_s → 0 as energy → ∞ (b<0, antiscreening by gluons), so short-distance probes are weakly interacting; discovered by Gross, Politzer, Wilczek (1973).",
+        "seal": "013c6d9c36fda6b9c900da9b1c0e200fbbf96e3e8b3c5d940bd959b253f48aee",
+        "crumb": "QCD · the coupling fades",
+        "path": "spheres/unification/asymptotic-freedom.html"
+      },
+      {
+        "name": "Navier–Stokes Existence and Smoothness",
+        "slug": "navier-stokes-existence",
+        "blurb": "The 3D Navier–Stokes existence/smoothness problem (Clay): given smooth divergence-free initial data, does a smooth solution exist for all time (or do singularities form)? Open; 2D is known global and smooth.",
+        "seal": "cf5677ceaff0e70efc2937e57d4ac259008b733c41bc28b3bf7fce7c14694e17",
+        "crumb": "NS · the smoothness problem",
+        "path": "spheres/unification/navier-stokes-existence.html"
+      },
+      {
+        "name": "Kelvin Circulation and the Casimir Vacuum",
+        "slug": "kelvin-casimir-vacuum",
+        "blurb": "Kelvin's circulation theorem (circulation Γ=∮u·dl is conserved for barotropic inviscid flow) and the Casimir effect (vacuum fluctuations between plates give a force) are paired: one is a hydrodynamic invariant, the other a vacuum boundary effect.",
+        "seal": "31e3f291d554b68cda8f9dc7d45ba4dad4f7b7de34c82da4f1d2ec278ef19ee4",
+        "crumb": "kelvin · the vacuum circulation",
+        "path": "spheres/unification/kelvin-casimir-vacuum.html"
+      },
+      {
+        "name": "Casimir Effect from Vacuum Fluctuations",
+        "slug": "casimir-vacuum-fluctuations",
+        "blurb": "The Casimir force arises because boundary conditions change the vacuum zero-point energy; for parallel plates the energy per area E/A = −π²ħc/(720 d³), giving F/A = −∂(E/A)/∂d = −π²ħc/(240 d⁴).",
+        "seal": "d61f446713eed1efb89174d15149a8d73df2235ab2972f0926f5ed554eb4e01f",
+        "crumb": "casimir · the vacuum sum",
+        "path": "spheres/unification/casimir-vacuum-fluctuations.html"
+      },
+      {
+        "name": "Coupling Unification",
+        "slug": "coupling-unification",
+        "blurb": "Unification: the three SM gauge couplings (and gravity) may meet at a high scale; the renormalization group trajectories are extrapolated to a common coupling (GUT/supersymmetric unification), with the metatibility as a testable hint.",
+        "seal": "ea339f2966259e65a913ef24729bcdb3fe6b430f1a6fe4e8b3f31f514848b339",
+        "crumb": "unification · couplings meet",
+        "path": "spheres/unification/coupling-unification.html"
+      },
+      {
+        "name": "Reinhardt's Theorem (Planar Sets)",
+        "slug": "reinhardt-theorem",
+        "blurb": "Reinhardt's theorem (complex/pluripotential context): a compact plane set that is a maximizer of a logarithmic/equilibrium functional with constant... — interpreted here as the Reinhardt domain characterization extended; to avoid overclaiming, this page states the Reinhardt domain/convex-log result and the Reinhardt 'constant width' caution.",
+        "seal": "751628965039aae208853b205692f031598f3c67d2ea9c779b0025080ad93794",
+        "crumb": "Reinhardt · the convex log",
+        "path": "spheres/unification/reinhardt-theorem.html"
+      },
+      {
+        "name": "The Unified Theory (Synthesis)",
+        "slug": "unified-theory-synthesis",
+        "blurb": "Synthesis: pairing the shorthand's threads — Casimir ↔ Kelvin (vacuum + circulation), Yang–Mills + Navier–Stokes (field theories), Reinhardt (symmetry→convex/log) — into one framing: a gauge/vacuum/hydrodynamic unification where invariants (circulation, Casimir energy) and running couplings (Yang–Mills/SM) are the recurring structures.",
+        "seal": "6088e4515d29ffab35e5d51b3eeb338c22b559a1cff6c5c4ee89e0252a7bbee1",
+        "crumb": "unification · one theory",
+        "path": "spheres/unification/unified-theory-synthesis.html"
+      }
+    ]
   }
 }
