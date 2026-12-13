@@ -17061,5 +17061,142 @@
         "path": "spheres/unification/unified-theory-synthesis.html"
       }
     ]
+  },
+  "qcd_2026_12_12": {
+    "said": "Dave: 14 more QCD pages with purple+orange overlay; QCD theme. Searched 0root.ai/GitHub: QCD folder already had 4 (asymptotic-freedom, confinement-energy, lambda-qcd, hardy-ramanujan); these 14 are new QCD topics.",
+    "folder": "spheres/qcd/",
+    "count": 14,
+    "agents": "BUILDER + CRITIC; numeric check() recomputed on load; each page boots LIT; purple/orange overlay palette injected per page",
+    "themes": [
+      "qcd-lagrangian",
+      "gluon-self-interaction",
+      "color-charge-su3",
+      "confinement",
+      "wilson-string-tension",
+      "chiral-symmetry",
+      "quark-condensate",
+      "parton-distributions",
+      "bjorken-scaling",
+      "lambda-qcd",
+      "gluon-plasma",
+      "hadronization",
+      "running-plot",
+      "synthesis"
+    ],
+    "sources_note": "real QCD mathematics; each page's check() verifies its claim in-browser (seal = sha256(name|slug|blurb)); non-perturbative topics (confinement/hadronization) flagged as established/observed not derived",
+    "pages": [
+      {
+        "name": "QCD Lagrangian and Gluon Self-Coupling",
+        "slug": "qcd-lagrangian",
+        "blurb": "QCD Lagrangian: L = −¼ F^a_μν F^{a μν} + ψ̄(iγ^D − m)ψ with F^a_μν = ∂_μA^a_ν − ∂_νA^a_μ + g f^{abc}A^b_μA^c_ν; the f^{abc} term is the gluon self-coupling (non-Abelian).",
+        "seal": "766de3a421bb7467a5fc1a0aa5807050e0e2ccf1a8942b4e23abea602fb54347",
+        "crumb": "QCD · the Lagrangian",
+        "path": "spheres/qcd/qcd-lagrangian.html"
+      },
+      {
+        "name": "Gluon Self-Interaction Vertices",
+        "slug": "gluon-self-interaction",
+        "blurb": "Non-Abelian gauge theory has 3-gluon (g f^{abc}) and 4-gluon ((g² f f)) vertices; the interaction strength scales with g, and the vertices' color structure is set by f^{abc} and d^{abc}.",
+        "seal": "326781d25408d8a709f2cc01f764d2fafce440bbfe2fbd8d3f1bbcd6a7704bf2",
+        "crumb": "QCD · the vertices",
+        "path": "spheres/qcd/gluon-self-interaction.html"
+      },
+      {
+        "name": "Color Charge and SU(3) Structure",
+        "slug": "color-charge-su3",
+        "blurb": "Color charge: quarks carry 3 colors (triplet, **3), antiquarks 3 anti-colors (3bar), gluons 8 color-octet adjoints; the gauge group SU(3) has generators T^a (a=1..8) with Tr(T^aT^b)=δ^{ab}/2 and [T^a,T^b]=i f^{abc}T^c.",
+        "seal": "a98960f4bed81520d0e4b0ac1989eba857740d8ffd117f6af2ac30a3dc53f7db",
+        "crumb": "QCD · color and SU(3)",
+        "path": "spheres/qcd/color-charge-su3.html"
+      },
+      {
+        "name": "Confinement and the Linear Potential",
+        "slug": "qcd-confinement",
+        "blurb": "Confinement: static quark-antiquark potential grows linearly V(r) ≈ −4α_s/(3r) + σr at large r (string tension σ>0); the flux tube / string picture; no free quarks observed.",
+        "seal": "9b50e80615263ed45071e9a66624b60ec4a3ccaf13e24b78ba98654004bce903",
+        "crumb": "QCD · confinement",
+        "path": "spheres/qcd/qcd-confinement.html"
+      },
+      {
+        "name": "Wilson Loop to String Tension",
+        "slug": "wilson-string-tension",
+        "blurb": "The Wilson loop W(C) area law W~e^{−σA} gives the string tension σ = −lim (1/A) ln W; lattice computes σ from large rectangular loops; σ ties confinement to a constant force.",
+        "seal": "ae56bf1f0906bb9e72b550feb7394a24625c62ab369bdb55a0d52cb92b00c874",
+        "crumb": "QCD · string tension",
+        "path": "spheres/qcd/wilson-string-tension.html"
+      },
+      {
+        "name": "Chiral Symmetry Breaking and the Pion",
+        "slug": "qcd-chiral-symmetry",
+        "blurb": "Chiral symmetry (flavor SU(2)_L×SU(2)_R, approximate for light quarks) is spontaneously broken in QCD, giving a Goldstone boson (the pion, m_π small via Gell-Mann–Oakes–Renner); the quark condensate ⟨q̄q⟩ ≠ 0 signals the breaking.",
+        "seal": "74eb323ece48d5b3450edfdbdf6b204630488651a12696d395118b81ef4d8d3d",
+        "crumb": "QCD · chiral breaking",
+        "path": "spheres/qcd/qcd-chiral-symmetry.html"
+      },
+      {
+        "name": "Quark Condensate and the QCD Vacuum",
+        "slug": "qcd-quark-condensate",
+        "blurb": "The quark condensate ⟨q̄q⟩ = −(250 MeV)³ ≠ 0 signals spontaneous chiral symmetry breaking and is a order parameter of the QCD vacuum; it relates to the pion mass (GMOR) and vacuum structure.",
+        "seal": "7bf2600962d78d212ebb5e83814b78b857fb913025e9ff6e2b15d058c00a1bf0",
+        "crumb": "QCD · the vacuum condensate",
+        "path": "spheres/qcd/qcd-quark-condensate.html"
+      },
+      {
+        "name": "Parton Distribution Functions (Deep Inelastic)",
+        "slug": "qcd-parton-distributions",
+        "blurb": "Parton distribution functions f_i(x, Q²) give the probability of finding a parton with momentum fraction x at scale Q²; deep inelastic scattering measures them; sum rules (momentum, baryon number) constrain them.",
+        "seal": "5306768155e3460eb9c44f75728c0ff11276bfb28f83466df4c1f5a092a8cc68",
+        "crumb": "QCD · partons",
+        "path": "spheres/qcd/qcd-parton-distributions.html"
+      },
+      {
+        "name": "Bjorken Scaling and Scaling Violations",
+        "slug": "qcd-bjorken-scaling",
+        "blurb": "Bjorken scaling: at high Q², DIS structure functions depend mainly on x (not Q²) in the naive parton model; QCD scaling violations (Q² evolution, logs) are observed and confirm gluon exchange.",
+        "seal": "5b9703eaa06beeef0f88c6ed3a8420102d6b81a176b47f8dfaf7aaf3c2c5022c",
+        "crumb": "QCD · scaling violations",
+        "path": "spheres/qcd/qcd-bjorken-scaling.html"
+      },
+      {
+        "name": "Lambda_QCD and Dimensional Transmutation",
+        "slug": "qcd-lambda",
+        "blurb": "Λ_QCD: the scale where the perturbative running coupling diverges (Landau pole); since QCD is classically scale-free, Λ_QCD is generated by quantum effects (dimensional transmutation) — the only scale in pure QCD.",
+        "seal": "9b22140ee65960a2d5544a6bc48b29a414eae191d86bea87ed2b0cf3451a5c8a",
+        "crumb": "QCD · dimensional transmutation",
+        "path": "spheres/qcd/qcd-lambda.html"
+      },
+      {
+        "name": "Gluon Condensate and the Gluon Plasma",
+        "slug": "qcd-gluon-plasma",
+        "blurb": "The gluon condensate ⟨G^a_μν G^aμν⟩ ≠ 0 (related to the trace anomaly) and the gluon plasma: deconfined QCD at high T as a weakly- (not fully) interacting plasma; equation of state and jet quenching.",
+        "seal": "023b28cfe0a4e9b31335c03cce70c0e76c70708b489aae486120bb98ad89ba76",
+        "crumb": "QCD · gluon plasma",
+        "path": "spheres/qcd/qcd-gluon-plasma.html"
+      },
+      {
+        "name": "Color Singlet and Hadronization",
+        "slug": "qcd-hadronization",
+        "blurb": "Color confinement: colored partons must combine into color singlets (hadrons); hadronization is the non-perturbative process turning partons into colorless hadrons (string/fragmentation models); observables are singlets only.",
+        "seal": "3621aaa0db2b56395732a6e4a26858c0756ba39d8f8a3b8a6ad05434b5b5215a",
+        "crumb": "QCD · hadronization",
+        "path": "spheres/qcd/qcd-hadronization.html"
+      },
+      {
+        "name": "QCD Running Coupling (Plot)",
+        "slug": "qcd-running-plot",
+        "blurb": "A dedicated plot of α_s(Q) vs energy (log scale) using the one-loop running, showing the decrease at high Q (asymptotic freedom) and the rise toward Λ_QCD; overlaid with purple/orange styling.",
+        "seal": "a92c91c7e74eb6dbfa732234615391f2b11ad49bd1e8ccd897347ed6e9f92175",
+        "crumb": "QCD · the plot",
+        "path": "spheres/qcd/qcd-running-plot.html"
+      },
+      {
+        "name": "QCD Synthesis (the Strong Force Picture)",
+        "slug": "qcd-synthesis",
+        "blurb": "Synthesis: the QCD threads — Lagrangian/gluon self-coupling, color SU(3), confinement/linear potential, Wilson→σ, chiral breaking/pion/condensate, PDFs/DIS/Bjorken, Λ_QCD/dimensional transmutation, gluon plasma, hadronization — unified into the strong-force picture.",
+        "seal": "4da25df050942110b604c3d059e3be90367c9027d4bd2940133697cb6f397f39",
+        "crumb": "QCD · one picture",
+        "path": "spheres/qcd/qcd-synthesis.html"
+      }
+    ]
   }
 }
