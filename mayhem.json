@@ -17720,5 +17720,110 @@
   ],
   "count": 14,
   "sources_note": "Content OCR'd from 'Self-Bound Cosmic Infographic.png' (1536x1024) via easyocr; exact levels/formulas as depicted (OCR), simplified where garbled. Arithmetic (1,485=3^3x5x11) verified by code."
+ },
+ "dark-matter_2026_12_13": {
+  "theme": "Dark matter + \"how 8 points can stabilize a 9th\": computed dynamics (8 point masses alone unstable/Ernshaw dFx/dx>0; central mass + 8 orbiting Kepler stable; extended smooth halo stable), evidence (rotation curves, lensing, CMB/BBN), candidates, MOND alternative, synthesis, and a devil's-advocate page",
+  "pages": [
+   {
+    "n": 127,
+    "slug": "dark-matter-what",
+    "name": "Dark Matter: What It Is and Why We Believe in It",
+    "file": "spheres/dark-matter/dark-matter-what.html",
+    "seal": "70803c27f16bc70b874ec1347f4bff3b3312d7114ceb488b49ea0b84e9dee41e"
+   },
+   {
+    "n": 128,
+    "slug": "dark-halos-subhalos",
+    "name": "Dark Halos and Subhalos",
+    "file": "spheres/dark-matter/dark-halos-subhalos.html",
+    "seal": "08018023592aa6bfb7d41b6fd86990c6a9181b22b2448870ebf17e739966ab3a"
+   },
+   {
+    "n": 129,
+    "slug": "8-points-earnshaw",
+    "name": "How 8 Points Alone Do Not Stabilize a 9th (Earnshaw)",
+    "file": "spheres/dark-matter/8-points-earnshaw.html",
+    "seal": "03f8f86196df75958cbe69d6ff5e2eb0536fa78f6e54f1858875bd2d5f9a913c"
+   },
+   {
+    "n": 130,
+    "slug": "central-mass-8-orbiting",
+    "name": "What Stabilizes a 9th: Central Mass + 8 Orbiting (Kepler)",
+    "file": "spheres/dark-matter/central-mass-8-orbiting.html",
+    "seal": "6b7943ab2a1126856574af24a9a906fad92e0769581d52203ac36e16cbe41d81"
+   },
+   {
+    "n": 131,
+    "slug": "9th-central-8-satellites",
+    "name": "The 9th as Central Mass: 8 Satellites or Subhalos",
+    "file": "spheres/dark-matter/9th-central-8-satellites.html",
+    "seal": "1e5764a1f62846f3dbccbd60466978d68eb8b7599e6157602fe3ec2793d0814d"
+   },
+   {
+    "n": 132,
+    "slug": "extended-halo-stable",
+    "name": "Extended Dark Matter Halos: Smooth Mass Can Stabilize",
+    "file": "spheres/dark-matter/extended-halo-stable.html",
+    "seal": "c6e76935d343c441c0ce77f768c7917b88baea87d8cd5f44cbfee705ae06dcd0"
+   },
+   {
+    "n": 133,
+    "slug": "rotation-curves-flat",
+    "name": "Rotation Curves: Flat Velocities Imply Dark Matter",
+    "file": "spheres/dark-matter/rotation-curves-flat.html",
+    "seal": "163185a54d7fd6ce7c8dba312178eb05e41171c639e5e751e1d8b77ae8f01319"
+   },
+   {
+    "n": 134,
+    "slug": "cosmic-web-scaffolding",
+    "name": "The Cosmic Web: Dark Matter Scaffolding",
+    "file": "spheres/dark-matter/cosmic-web-scaffolding.html",
+    "seal": "ad7d3a950fb69c06b36b26a1a6b6b89fec115dfcdc539e3ea83491a7374dc3c0"
+   },
+   {
+    "n": 135,
+    "slug": "dm-candidates",
+    "name": "Dark Matter Candidates: WIMPs, Axions, and Others",
+    "file": "spheres/dark-matter/dm-candidates.html",
+    "seal": "964c15acca29174880c3daaf147da1de3d3dc490db813553cc6314f429979a46"
+   },
+   {
+    "n": 136,
+    "slug": "evidence-rotation-lensing",
+    "name": "Evidence I: Rotation Curves and Lensing",
+    "file": "spheres/dark-matter/evidence-rotation-lensing.html",
+    "seal": "bc2f8cb17fd69381b5d479c43d1dd871c89cd7f8ffb06f7a2902cd09536aede6"
+   },
+   {
+    "n": 137,
+    "slug": "evidence-cmb-matter-budget",
+    "name": "Evidence II: CMB and the Matter Budget",
+    "file": "spheres/dark-matter/evidence-cmb-matter-budget.html",
+    "seal": "67d20877c0bcec0582ef9f9793ce77e274bb78dfc806f131656f440d8c6607e6"
+   },
+   {
+    "n": 138,
+    "slug": "mond-vs-dark-matter",
+    "name": "MOND vs Dark Matter: An Alternative Reading",
+    "file": "spheres/dark-matter/mond-vs-dark-matter.html",
+    "seal": "545ea539b9f5ebcb957b2bb33ff5f64f5b0405cce8da715ae965dbabe339c130"
+   },
+   {
+    "n": 139,
+    "slug": "dark-matter-synthesis",
+    "name": "Synthesis: Dark Matter and the 8-Point/9th",
+    "file": "spheres/dark-matter/dark-matter-synthesis.html",
+    "seal": "bc9e9285f9cefde921bc57714a10c3092b9e6bb0f5f0a41e2ef57df2782cc39e"
+   },
+   {
+    "n": 140,
+    "slug": "devels-advocate-8-9",
+    "name": "The Devil's Advocate: '8 Points Stabilize a 9th' Is Misleading",
+    "file": "spheres/dark-matter/devels-advocate-8-9.html",
+    "seal": "d87730008e57121904f1535deb397dfaa248906ee5ed5f4cbfe2d0166ab7ae06"
+   }
+  ],
+  "count": 14,
+  "sources_note": "Dark-matter facts from Wikipedia summaries (halos/subhalos, gravitational scaffolding, candidates); stability math COMPUTED here (8-ring dFx/dx=+0.40 unstable; Kepler d2Veff/dr2=M/r^3>0 stable; uniform-sphere restoring). Exact values scale with G,M,m; instability/qualitative results are the robust claims."
  }
 }

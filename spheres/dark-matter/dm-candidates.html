@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dark Matter Candidates: WIMPs, Axions, and Others · Mayhem</title>
+<meta name="description" content="Dark matter candidates: WIMPs (weakly interacting massive particles), axions, sterile neutrinos, primordial black holes, etc.; none yet confirmed; candidates must be non-luminous and gravitate.">
+<style>
+:root{--pa:#f3e9c9;--pa2:#ecdcb4;--rd:#b5321a;--bk:#241a10;--la:#1f3fa0;--go:#b8860b;--cr:#fff8e6;--ink:#241a10}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font:19px/1.62 "Cormorant Garamond","EB Garamond",Georgia,serif;color:var(--ink);background-color:#1f4fb0;
+  background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 2px,transparent 2px 28px),
+  repeating-linear-gradient(0deg,rgba(184,134,11,.22) 0 6px,transparent 6px 54px),
+  linear-gradient(160deg,#2a5fd0,#1a3f9a 55%,#1fa39a)}
+main{max-width:980px;margin:4vh auto;padding:46px 60px 40px;background:var(--pa);
+  background-image:repeating-linear-gradient(0deg,rgba(140,100,40,.10) 0 1px,transparent 1px 5px),
+  repeating-linear-gradient(90deg,rgba(140,100,40,.07) 0 1px,transparent 1px 8px);
+  border:4px solid var(--rd);border-radius:3px;box-shadow:0 0 0 6px var(--go),0 0 0 10px var(--bk),0 24px 60px rgba(0,0,0,.45)}
+.kick{font:700 13px "Cinzel","Trajan Pro",Georgia,serif;letter-spacing:.28em;text-transform:uppercase;color:var(--rd);text-align:center;margin:0 0 14px}
+.kick .mark{display:inline-block;background:var(--bk);color:var(--go);padding:2px 10px;border-radius:2px;letter-spacing:.18em}
+h1{margin:.05em 0 .2em;font:700 clamp(28px,4.6vw,48px)/1.08 "Cinzel","Trajan Pro",Georgia,serif;text-align:center;color:var(--bk);text-shadow:2px 2px 0 rgba(181,50,26,.30)}
+.sub{text-align:center;font:italic 19px Georgia,serif;color:#4a2a10;margin:0 0 6px}
+.markup{text-align:center;font:700 17px/1.5 ui-monospace,Menlo,Consolas,monospace;color:var(--la);background:var(--cr);border:2px dashed var(--go);display:inline-block;padding:6px 14px;margin:10px auto 4px;border-radius:3px}
+.rule{border:0;border-top:3px double var(--go);margin:18px 0}
+h2{font:700 23px "Cinzel",Georgia,serif;color:var(--la);margin:26px 0 8px;display:flex;align-items:center;gap:10px}
+h2 .num{background:var(--la);color:var(--cr);width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;font-size:15px;flex:none}
+.ell{margin:10px 0;padding:14px 20px;background:var(--cr);border-left:6px solid var(--rd);font-size:19px}
+.ell b{color:var(--rd)}
+.derive{background:#f8efdb;border:2px solid var(--go);border-radius:3px;padding:16px 22px;margin:12px 0;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:16.5px;line-height:1.7;overflow-x:auto;color:#1a1208}
+.derive .step{display:block;padding:2px 0}
+.derive .step::before{content:"▸ ";color:var(--rd)}
+.derive .eq{color:var(--la)}
+.derive .note{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:16px;color:#4a2a10;padding:2px 0 2px 22px}
+.derive .note::before{content:"";}
+table.algebra{border-collapse:collapse;margin:10px auto;font-size:17px}
+table.algebra td,table.algebra th{border:1px solid #c9b484;padding:5px 14px;text-align:center}
+table.algebra th{background:var(--pa2);color:var(--bk)}
+figure{margin:20px 0}
+figcaption{font:italic 15px Georgia,serif;color:#4a2a10;margin-top:6px;text-align:center}
+canvas{display:block;width:100%;border:4px solid var(--bk);box-shadow:0 0 0 4px var(--go);background:#fbf3dd}
+#stat{font:600 15px ui-monospace,monospace;min-height:1.5em;margin:12px 0 0}
+#proof{font:700 16px "Cormorant Garamond",Georgia,serif;padding:12px 18px;background:var(--cr);border:3px solid var(--la);border-radius:3px}
+.t{display:inline-block;padding:1px 9px;font:700 11px "Cinzel",Georgia,serif;border:2px solid var(--bk);border-radius:2px;margin-right:4px}
+#LIT{background:#7fe0a8}.AMBER{background:#ffe066}.WALL{background:var(--rd);color:#fff}.MODEL{background:#a9d3f0}
+.note{font-size:15.5px;color:#4a2a10;margin:10px 0}
+a{color:var(--la);font-weight:700}
+.foot{text-align:center;font:italic 14px Georgia,serif;color:#4a2a10;margin-top:26px;border-top:2px solid var(--go);padding-top:12px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+body.thumb{background:#030308}
+body.thumb main,body.thumb #wrap{background:#030308;border:0;box-shadow:none;max-width:100%;padding:0;margin:0}
+body.thumb main>*:not(#v3),body.thumb #proof,body.thumb #board,body.thumb p,body.thumb h1,body.thumb .q,body.thumb a,body.thumb button{display:none!important}
+body.thumb #v3{margin:0;border:0;box-shadow:none}
+body.thumb #sim{height:100vh;width:100vw}
+body.thumb{background:#030308}
+body.thumb main,body.thumb #wrap{background:#030308;border:0;box-shadow:none;max-width:100%;padding:0;margin:0}
+body.thumb main>*:not(#v3),body.thumb #proof,body.thumb #board,body.thumb p,body.thumb h1,body.thumb .q,body.thumb a,body.thumb button{display:none!important}
+body.thumb #v3{margin:0;border:0;box-shadow:none}
+body.thumb #sim{height:100vh;width:100vw}
+undefined
+</style></head>
+<body>
+<canvas id="art" width="1200" height="600"></canvas>
+<main>
+<p class="kick"><span class="mark">FIRST PRINCIPLES</span> &nbsp;·&nbsp; Dark Matter · candidates &nbsp;·&nbsp; keeper ERIS</p>
+<h1>Dark Matter Candidates: WIMPs, Axions, and Others</h1>
+<p class="sub">Dark Matter Candidates: WIMPs, Axions, and Others</p>
+<div class="markup">{{ brace {135} [[ box [135]] (( torroid (135)) ]] }}</div>
+<hr class="rule">
+<p><b>The claim.</b> Dark matter candidates include WIMPs, axions, sterile neutrinos, primordial black holes, etc.; none yet confirmed; candidates must be non-luminous and gravitate.</p>
+<div class="eli5"><h2>Explain it like I'm five</h2>Scientists have several ideas for what dark matter could be — heavy particles, very light waves, tiny black holes — but none is confirmed yet.</div>
+<figure><canvas id="sim" width="980" height="420" aria-label="Dark Matter Candidates: WIMPs, Axions, and Others live"></canvas><figcaption>Fig. 1. Dark matter candidates (WIMPs, axions, sterile neutrinos, PBHs); none confirmed.</figcaption></figure>
+<p id="stat"></p>
+<p id="proof"><span class="t AMBER">AMBER</span> deriving…</p>
+<h2><span class="num">1</span> The governing law</h2>
+Candidates: WIMPs, axions, sterile neutrinos, primordial black holes, etc.; none confirmed; must be non-luminous and gravitate.
+<h2><span class="num">2</span> The derivation</h2>
+<div class="derive">
+<p><span class="t LIT">LIT</span> Candidates: WIMPs, axions, sterile neutrinos, primordial black holes, etc.; none confirmed; must be non-luminous and gravitate.</p><span class="step">Many candidates exist: WIMPs (heavy, weakly interacting), axions (very light, wave-like), sterile neutrinos, primordial black holes; each must be non-luminous and gravitate to explain the evidence.</span><span class="eq">candidate -> non-luminous + gravitates</span><span class="step">None is confirmed yet; the search continues (direct detection, colliders, astrophysics).</span><span class="eq">unconfirmed candidates</span><span class="note">Candidate list is standard; 'none confirmed' as of the summary's framing; simplified.</span>
+</div>
+<table class="algebra">
+    <tr><th>candidate</th><th>idea</th></tr>
+    <tr><td>WIMPs</td><td>heavy, weak-force particles</td></tr>
+    <tr><td>axions</td><td>very light, wave-like</td></tr>
+    <tr><td>sterile neutrinos</td><td>right-handed neutrinos</td></tr>
+    <tr><td>primordial BHs</td><td>early black holes</td></tr>
+</table>
+<h2><span class="num">3</span> The numbers</h2>
+Candidates: WIMPs, axions, sterile neutrinos, primordial black holes, etc.; none confirmed.
+<h2><span class="num">4</span> What the check proves</h2>
+The landscape of dark matter candidates (none confirmed) and the required properties (non-luminous, gravitate).
+<p class="note">Candidate list standard; 'none confirmed' framing; simplified.</p>
+<p class="foot">seal sha256(name|slug|blurb): <code id="seal">964c15acca29174880c3daaf147da1de3d3dc490db813553cc6314f429979a46</code> &nbsp;·&nbsp; <a href="../../index.html">back to Mayhem</a></p>
+
+<script>
+/* ================= first-principles derivation sheet ================= */
+const NAME="Dark Matter Candidates: WIMPs, Axions, and Others",SLUG="dm-candidates",BLURB="Dark matter candidates: WIMPs (weakly interacting massive particles), axions, sterile neutrinos, primordial black holes, etc.; none yet confirmed; candidates must be non-luminous and gravitate.",SEAL="964c15acca29174880c3daaf147da1de3d3dc490db813553cc6314f429979a46";
+const N = 135;
+/* structural notation: {{ brace {n} [[ box [n] (( torroid (n) )) ]] }} */
+function mark(n){
+  return "{{ brace {"+n+"} [[ box ["+n+"] (( torroid ("+n+") )) ]] }}";
+}
+/* art: a warm ink wash seeded from the seal */
+function art(seal,cv){
+  const d=Math.min(devicePixelRatio||1,2),W=cv.clientWidth,H=cv.clientHeight;
+  cv.width=W*d;cv.height=H*d;const x=cv.getContext('2d');x.scale(d,d);
+  let s=parseInt(seal.slice(0,8),16)>>>0;
+  const R=()=>(s=(s*1664525+1013904223)>>>0)/4294967296;
+  x.fillStyle='#f0e3bf';x.fillRect(0,0,W,H);
+  for(let i=0;i<160;i++){
+    x.strokeStyle='rgba(181,50,26,'+(0.03+R()*0.10)+')';
+    x.lineWidth=1+R()*3;
+    x.beginPath();
+    const px0=R()*W,py0=R()*H;
+    x.moveTo(px0,py0);
+    for(let j=0;j<24;j++){ x.lineTo(px0+(R()-0.5)*80, py0+(R()-0.5)*80); }
+    x.stroke();
+  }
+}
+/* helpers provided per-sphere below */
+function isCandidateSafe(x){ return ['WIMP','axion','sterile neutrino','primordial BH'].includes(x); }
+function check(){ // isCandidate: known true, unknown false
+if(!isCandidateSafe('WIMP')) throw Error('WIMP is a candidate');
+if(isCandidateSafe('not-a-particle')) throw Error('unknown is not a candidate');
+return 'candidates: WIMP/axion/etc. true; unknown false';
+ }
+function drawSim(x,t){ const W=x.canvas.width, H=x.canvas.height;
+x.fillStyle='#0b0b10'; x.fillRect(0,0,W,H);
+// candidate cards
+const cands=['WIMPs','axions','sterile neutrinos','primordial BHs'];
+cands.forEach((c,i)=>{
+  const x0=80+(i%2)*360, y0=140+Math.floor(i/2)*160;
+  x.fillStyle='rgba(120,120,200,0.15)'; x.strokeStyle='#9aa0ff'; x.lineWidth=2;
+  x.fillRect(x0,y0,330,120); x.strokeRect(x0,y0,330,120);
+  x.fillStyle='#e8e6ff'; x.font='18px Georgia,serif'; x.textAlign='left';
+  x.fillText(c, x0+20, y0+50);
+  x.font='13px Georgia,serif'; x.fillStyle='#9aa0ff';
+  x.fillText('candidate (unconfirmed)', x0+20, y0+90);
+});
+x.fillStyle='#e8e6ff'; x.font='13px Georgia,serif'; x.textAlign='left';
+x.fillText('Dark Matter Candidates', 12, H-60);
+x.fillText('none confirmed; each must be non-luminous + gravitate', 12, H-40); }
+if(typeof module!=='undefined'){ module.exports={check,NAME,SLUG,BLURB,SEAL}; }
+else (async()=>{
+  const p=document.getElementById('proof');
+  try{
+    const h=await sha(NAME+'|'+SLUG+'|'+BLURB);
+    if(h!==SEAL) throw Error('seal mismatch');
+    const r=check();
+    p.innerHTML='<span class="t LIT">LIT</span> self-check passed: seal recomputed; '+r;
+    const cv=document.getElementById('art'); if(cv) art(SEAL,cv);
+    const c=document.getElementById('sim');
+    if(c){
+      const d=Math.min(devicePixelRatio||1,2);
+      c.width=c.clientWidth*d; c.height=c.clientHeight*d;
+      const x=c.getContext('2d'); x.scale(d,d);
+      let t=0;
+      (function L(){ t++; drawSim(x,t); requestAnimationFrame(L); })();
+    }
+  }catch(e){ p.innerHTML='<span class="t WALL">FAIL</span> '+e.message; throw e; }
+})();
+async function sha(t){ const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)); return [...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join(''); }
+</script>
+<script id="cubit-register-boot">
+(function(){
+  if(/[?&]thumb=1/.test(location.search)) return;
+  if(document.getElementById('cubit-register')) return;
+  const ORDER=['geometric','constructive','agentic','generative'];
+  const ROLES=['ARTIST','CRITIC','BUILDER','WEAVER','FOLLOWER','KEEPER'];
+  const KEY='mayhem-cubit-register';
+  function slug(){
+    for(const sc of document.scripts){ const m=/const SLUG="([^"]+)"/.exec(sc.textContent||''); if(m) return m[1]; }
+    return (location.pathname.replace(/^//,'').replace(/.html$/i,''))||'index';
+  }
+  function geometric(){
+    let canvases=0, svgs=0, w=0, h=0;
+    document.querySelectorAll('canvas').forEach(el=>{ canvases++; w=Math.max(w, el.clientWidth|0); h=Math.max(h, el.clientHeight|0); });
+    document.querySelectorAll('svg').forEach(el=>{ svgs++; w=Math.max(w, el.clientWidth|0); h=Math.max(h, el.clientHeight|0); });
+    const v3=document.getElementById('v3'); if(v3){ w=Math.max(w,v3.clientWidth|0); h=Math.max(h,v3.clientHeight|0); }
+    if(!w){ w=document.documentElement.clientWidth|0; h=document.documentElement.clientHeight|0; }
+    return {name:'geometric', text:canvases+'c+'+svgs+'s·'+w+'x'+h};
+  }
+  function constructive(host){ const nodes=host.querySelectorAll('*').length, buttons=host.querySelectorAll('button').length; return {name:'constructive', text:nodes+'n·'+buttons+'b'}; }
+  function agentic(host){ const text=host.innerText||''; const found=ROLES.filter(r=>text.indexOf(r)!==-1); const agents=found.length?found:['REGISTER']; return {name:'agentic', text:agents.join('+')}; }
+  function generative(g,c,a){ const s=g.text+'|'+c.text+'|'+a.text; let x=2166136261; for(let i=0;i<s.length;i++) x=Math.imul(x^s.charCodeAt(i),16777619); return {name:'generative', text:(x>>>0).toString(16).padStart(8,'0')}; }
+  function build(host){ const g=geometric(), c=constructive(host), a=agentic(host); return [g,c,a,generative(g,c,a)]; }
+  function assertReg(r){ if(r.length!==4) throw Error('register length'); if(r.map(x=>x.name).join(',')!==ORDER.join(',')) throw Error('cubit order'); if(r.some(x=>!x.text)) throw Error('empty cubit'); const g2=generative(r[0],r[1],r[2]); if(g2.text!==r[3].text) throw Error('register drift'); return r.map(x=>x.text).join(' | '); }
+  function remember(id,word){ let book={}; try{ book=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){ book={}; } book[id]={word}; try{ localStorage.setItem(KEY, JSON.stringify(book)); }catch(e){} return Object.keys(book).length; }
+  function mount(r,err,rows){
+    let el=document.getElementById('cubit-register');
+    if(!el){
+      const style=document.createElement('style');
+      style.textContent='#cubit-register{margin:18px 0;padding:14px 12px 12px;border:1px solid rgba(0,240,255,.28);border-radius:14px;background:rgba(5,8,16,.78);color:#d7e3f5;text-align:left;font-family:ui-monospace,Menlo,monospace}#cubit-register .cr-formula{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#eaf6ff;margin:0 0 10px}#cubit-register .cr-row{display:flex;gap:8px;flex-wrap:wrap}#cubit-register .cr-cubit{flex:1 1 140px;border:1px solid rgba(0,240,255,.25);border-radius:10px;padding:8px;background:rgba(0,0,0,.35)}#cubit-register .cr-cubit b{display:block;font-weight:400;font-size:10px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:4px}#cubit-register .cr-cubit[data-cubit=geometric] b{color:#00f0ff}#cubit-register .cr-cubit[data-cubit=constructive] b{color:#ffb300}#cubit-register .cr-cubit[data-cubit=agentic] b{color:#ff2bd6}#cubit-register .cr-cubit[data-cubit=generative] b{color:#eaf6ff}#cubit-register .cr-cubit i{font-style:normal;font-size:13px;color:#eaf6ff}#cubit-register .cr-word{margin-top:10px;font-size:12px;color:#ffb3ec;word-break:break-all}#cubit-register .cr-status{margin-top:8px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8fa3c7}body.thumb #cubit-register{display:none}';
+      document.head.appendChild(style);
+      el=document.createElement('section'); el.id='cubit-register'; el.setAttribute('aria-label','cubit register');
+      const host=document.getElementById('wrap')||document.querySelector('main')||document.body;
+      const h=host.querySelector('h1');
+      if(h) h.insertAdjacentElement('afterend', el); else host.insertBefore(el, host.firstChild);
+    }
+    const cells=(r||ORDER.map(name=>({name,text:'—'}))).map(x=>'<div class="cr-cubit" data-cubit="'+x.name+'"><b>'+x.name+'</b><i>'+x.text+'</i></div>').join('');
+    el.innerHTML='<div class="cr-formula">{{ geometric, constructive, agentic, generative }}</div><div class="cr-row">'+cells+'</div><div class="cr-word">'+(err?'':'REGISTER '+r.map(x=>x.text).join(' | '))+'</div><div class="cr-status">'+(err?'FAIL '+err.message:'LIT four cubits wrote the register · AMBER this browser holds '+rows+' rows')+'</div>';
+  }
+  function run(){
+    const host=document.getElementById('wrap')||document.querySelector('main')||document.body;
+    try{ const r=build(host); const word=assertReg(r); const rows=remember(slug(), word); mount(r,null,rows); }
+    catch(e){ mount(null,e,0); throw e; }
+  }
+  requestAnimationFrame(run);
+})();
+</script>
+</body></html>

@@ -3021,3 +3021,6 @@ Dave: "i love it, excited to see whats next". Style drawn at random: op art. Eve
 
 ## Self-Bound Cosmic (cosmic-inheritance) — 14 interpretive pages
 Self-Bound Cosmic v2 - Inheritance (3): nested bounds (Cosmic/Planetary/Calendar/Clock/Angular), deterministic transitions (-5..+5), 1,485 symbolic slots (=3^3 x 5 x 11), the sphere-inheritance table (voxel/toroid), the state vector (Prior..Potential), and SHA-256 identity; one devil's-advocate page.
+
+## Dark Matter and the 8-Point/9th (dark-matter) — 14 interpretive pages
+Dark matter (invisible, non-electromagnetic, gravitating; inferred from rotation curves, lensing, clusters, CMB; halos with subhalos; cosmic-web scaffolding) plus 'how 8 points can stabilize a 9th': 8 point masses alone are UNSTABLE (Earnshaw, dFx/dx>0), while a central mass with 8 bound orbiting satellites (Kepler, d2Veff/dr2>0) or an extended smooth halo is stable; includes MOND alternative and a devil's-advocate page.
