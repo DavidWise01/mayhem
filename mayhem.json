@@ -17825,5 +17825,110 @@
   ],
   "count": 14,
   "sources_note": "Dark-matter facts from Wikipedia summaries (halos/subhalos, gravitational scaffolding, candidates); stability math COMPUTED here (8-ring dFx/dx=+0.40 unstable; Kepler d2Veff/dr2=M/r^3>0 stable; uniform-sphere restoring). Exact values scale with G,M,m; instability/qualitative results are the robust claims."
+ },
+ "qcd-theory-8-1_2026_12_13": {
+  "theme": "QCD theory 8 + 1 singlet, bridged to Fibonacci: 3⊗3bar=8⊕1 (gluon octet 3^2-1=8 + color singlet), non-abelian gluons, confinement/asymptotic freedom, the tensor decomposition, why 8 not 9, a bridge/synthesis to Fibonacci (8=F6=5+3, golden ratio), and a devil's-advocate page (the shared 8 is a coincidence, not a QCD-Fibonacci identity)",
+  "pages": [
+   {
+    "n": 141,
+    "slug": "qcd-8-plus-1",
+    "name": "QCD: The 8 + 1 Structure (3 x 3bar = 8 + 1)",
+    "file": "spheres/qcd-theory-8-1/qcd-8-plus-1.html",
+    "seal": "57f832f666106f923bce90f690b5239886213ae72405391a2a78befa7996f15b"
+   },
+   {
+    "n": 142,
+    "slug": "gluon-octet",
+    "name": "The Gluon Octet (8 Gluons of SU(3))",
+    "file": "spheres/qcd-theory-8-1/gluon-octet.html",
+    "seal": "f03657eba3146880d307262ff3bb6f58ae59cb9e3ba78e28f48b1658cc2ed9da"
+   },
+   {
+    "n": 143,
+    "slug": "color-singlet",
+    "name": "The Color Singlet (1)",
+    "file": "spheres/qcd-theory-8-1/color-singlet.html",
+    "seal": "ab44e75742db5eb8eed12776abb702fcb63b689ae2af8babb172aa035b802f1d"
+   },
+   {
+    "n": 144,
+    "slug": "tensor-decomposition",
+    "name": "3 x 3bar Tensor Decomposition",
+    "file": "spheres/qcd-theory-8-1/tensor-decomposition.html",
+    "seal": "db17a8795e13d3e1814c4b964ae9448acbd9b5c336c28292c30dcf0aa9f17f41"
+   },
+   {
+    "n": 145,
+    "slug": "why-8-not-9",
+    "name": "Why 8 and Not 9: The Neutral One Is Removed",
+    "file": "spheres/qcd-theory-8-1/why-8-not-9.html",
+    "seal": "9f39bb404357b78631d1c8ba0f6e5bbbffb671af9cc000dfb5a57497fcff4e9f"
+   },
+   {
+    "n": 146,
+    "slug": "non-abelian-gluons",
+    "name": "Non-Abelian Gluons: The 8 Interact Themselves",
+    "file": "spheres/qcd-theory-8-1/non-abelian-gluons.html",
+    "seal": "4a906e77988bb5a302b4dcde21db15b986ca089f5277c3207ea1b5add785e24c"
+   },
+   {
+    "n": 147,
+    "slug": "confinement-asymptotic-freedom",
+    "name": "Confinement and Asymptotic Freedom",
+    "file": "spheres/qcd-theory-8-1/confinement-asymptotic-freedom.html",
+    "seal": "48f1afe617c29fff2f9c4b5d0f50292e11554cbd75183ebbe34b5a410bfaa3bc"
+   },
+   {
+    "n": 148,
+    "slug": "bridge-8-1-to-fib",
+    "name": "Bridge: Why '8 + 1' Resembles Starting a Sequence at 1",
+    "file": "spheres/qcd-theory-8-1/bridge-8-1-to-fib.html",
+    "seal": "78ff74856e1d9d88c53d846bc7bffbcfefb6c7e461747830e9e48210df0d6a0a"
+   },
+   {
+    "n": 149,
+    "slug": "fibonacci-sequence",
+    "name": "The Fibonacci Sequence (1,1,2,3,5,8,...)",
+    "file": "spheres/qcd-theory-8-1/fibonacci-sequence.html",
+    "seal": "003c78111134a8d932852ef60a1b69251a6bf72382ab06017db507c0952a183c"
+   },
+   {
+    "n": 150,
+    "slug": "8-as-f6",
+    "name": "8 as F6 (The Fibonacci 8)",
+    "file": "spheres/qcd-theory-8-1/8-as-f6.html",
+    "seal": "c12c2f0f979da3f739753fdfbe67e529da1cad67cf38dc208b16d463e495c860"
+   },
+   {
+    "n": 151,
+    "slug": "where-8-sits",
+    "name": "Where 8 Sits: Fibonacci Index vs QCD Count",
+    "file": "spheres/qcd-theory-8-1/where-8-sits.html",
+    "seal": "5fe16128634f287d10e250a296db213c470104957ccd953c92f3fb7c38482593"
+   },
+   {
+    "n": 152,
+    "slug": "golden-ratio",
+    "name": "The Golden Ratio (phi) and Fibonacci",
+    "file": "spheres/qcd-theory-8-1/golden-ratio.html",
+    "seal": "0592a9fcebd69873380c03ae70b8f68e8ef69230616ef729b337a72bc76ecf12"
+   },
+   {
+    "n": 153,
+    "slug": "qcd-fib-synthesis",
+    "name": "Synthesis: QCD 8+1 and the Fibonacci 8",
+    "file": "spheres/qcd-theory-8-1/qcd-fib-synthesis.html",
+    "seal": "20cf116fe795d778463b7eba8d8bcdb53d8a1c643934d3715e0b7b58cdd279ad"
+   },
+   {
+    "n": 154,
+    "slug": "devels-advocate-qcd-fib",
+    "name": "The Devil's Advocate: '8+1 = Fibonacci' Is a Coincidence",
+    "file": "spheres/qcd-theory-8-1/devels-advocate-qcd-fib.html",
+    "seal": "e7ca7d526a785d3d2d4dea38a38d7780d2e2589015046512591bbd6acf57f27a"
+   }
+  ],
+  "count": 14,
+  "sources_note": "QCD facts from Wikipedia summary (SU(3) non-abelian gauge theory, color, gluons); 3⊗3bar=8⊕1 and 3^2-1=8 computed/standard; Fibonacci recurrence and 8=F6 verified by code; the QCD-Fibonacci link is explicitly a thematic analogy/coincidence, not a physical identity (devil's-advocate page)."
  }
 }

@@ -3026,3 +3026,6 @@ Self-Bound Cosmic v2 - Inheritance (3): nested bounds (Cosmic/Planetary/Calendar
 Dark matter (invisible, non-electromagnetic, gravitating; inferred from rotation curves, lensing, clusters, CMB; halos with subhalos; cosmic-web scaffolding) plus 'how 8 points can stabilize a 9th': 8 point masses alone are UNSTABLE (Earnshaw, dFx/dx>0), while a central mass with 8 bound orbiting satellites (Kepler, d2Veff/dr2>0) or an extended smooth halo is stable; includes MOND alternative and a devil's-advocate page.
 
 <!-- dark-matter shelf deploy refresh 2026-12-13 -->
+
+## QCD Theory 8+1 and Fibonacci (qcd-theory-8-1) — 14 interpretive pages
+QCD color 3⊗3̄ = 8⊕1 (gluon octet = adjoint 3^2-1=8 plus color singlet; non-abelian gluons; confinement/asymptotic freedom; why 8 not 9), bridged to the Fibonacci sequence (8 = F6 = 5+3, golden ratio) — a thematic parallel the devil's-advocate page flags as a coincidence, not a QCD-Fibonacci identity.
