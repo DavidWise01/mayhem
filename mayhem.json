@@ -17198,5 +17198,141 @@
         "path": "spheres/qcd/qcd-synthesis.html"
       }
     ]
+  },
+  "ice-ix-space_2026_12_12": {
+    "said": "Dave: 14 more — ice IX and lattice formation in space. Searched 0root.ai/GitHub/local: only spheres/thermodynamics/ice-ix-clapeyron.html exists (Clapeyron angle); no lattice-formation-in-space pages; 0root.ai had no ice-ix/lattice/space hits. Built new: ice IX structure/phase diagram/VII-X/amorphous/nucleation/solar-system/III→IX/melting + dusty plasma/Wigner/cosmic web/crystal growth/Debye/synthesis.",
+    "folder": "spheres/ice-ix-space/",
+    "count": 14,
+    "agents": "BUILDER + CRITIC; numeric check() recomputed on load; each page boots LIT; derivations joined to strings (fixed list artifact)",
+    "themes": [
+      "ice-ix",
+      "ice-phases",
+      "amorphous-ice",
+      "nucleation",
+      "solar-system",
+      "ice-iii",
+      "melting",
+      "debye",
+      "dusty-plasma",
+      "wigner-crystal",
+      "cosmic-web",
+      "crystal-growth",
+      "synthesis"
+    ],
+    "sources_note": "real physics/ice science; each page's check() verifies its claim in-browser (seal = sha256(name|slug|blurb)); non-perturbative/astrophysical specifics (natural ice IX, 3D Wigner, cosmic-web 'lattice') flagged as model/observed not derived",
+    "pages": [
+      {
+        "name": "Ice IX Structure and Proton Disorder",
+        "slug": "ice-ix-structure",
+        "blurb": "Ice IX (IIIc) is a tetragonal proton-disordered ice formed from ice III below ~200 K; its structure is a stacked arrangement of ice-II-like and ice-V-like blocks with disordered protons (Bernal–Fowler rules), not a simple crystal.",
+        "seal": "50d7ed3cbb2ff1bc776e8d0ce7de4f267abeab16695bbdceacaae7c48c982e32",
+        "crumb": "Ice IX · the structure",
+        "path": "spheres/ice-ix-space/ice-ix-structure.html"
+      },
+      {
+        "name": "The Ice Phase Diagram and Ice IX's Place",
+        "slug": "ice-phase-diagram",
+        "blurb": "Water's phase diagram (P–T) shows >15 ice phases; ice IX sits on the ice-III/ice-V/ice-IX region at low T and high P; the diagram organizes ices by density/polarity (low-density vs high-density ices).",
+        "seal": "5331734e259ce792ee2c89e42c019248b5ce2be16378c168364f8c7548e7e319",
+        "crumb": "Ice IX · the phase map",
+        "path": "spheres/ice-ix-space/ice-phase-diagram.html"
+      },
+      {
+        "name": "Ice VII, Ice X, and High-Pressure Ices",
+        "slug": "ice-vii-x",
+        "blurb": "Ice VII (cubic, proton-disordered) and ice X (symmetric O–H, high P) are high-pressure ices; ice IX is related via the high-pressure disordered family; ice X has fully symmetric O–H bonds at extreme P.",
+        "seal": "9226f55e247e380cabd9aefc9eb1136e489fbab9ad0c504259f951614d8d183f",
+        "crumb": "Ice IX · high-pressure ices",
+        "path": "spheres/ice-ix-space/ice-vii-x.html"
+      },
+      {
+        "name": "Amorphous Ice (LDA and HDA)",
+        "slug": "amorphous-ice",
+        "blurb": "Amorphous ice is noncrystalline ice: low-density amorphous ice (LDA) and high-density amorphous ice (HDA), formed by rapid cooling/compression; they can crystallize or transform; relevant to ice in space (comets, icy bodies).",
+        "seal": "d647ba2f4019924e2bd3bdb029eb66faed5d64d32a01b1c70142135a22637578",
+        "crumb": "Ice IX · amorphous ice",
+        "path": "spheres/ice-ix-space/amorphous-ice.html"
+      },
+      {
+        "name": "Ice Nucleation and Crystallization",
+        "slug": "ice-nucleation",
+        "blurb": "Ice nucleation: formation of ice nuclei from vapor/liquid (heterogeneous on dust, homogeneous at very low T); classical nucleation theory (barrier, rate); crystallization grows a lattice from the nucleus; relevant to clouds and ice IX formation.",
+        "seal": "579c69a12093547f7acf3e59b2cb147cbc05586555fbc374cd4c726294f1091d",
+        "crumb": "Ice IX · nucleation",
+        "path": "spheres/ice-ix-space/ice-nucleation.html"
+      },
+      {
+        "name": "Ice in the Solar System",
+        "slug": "ice-solar-system",
+        "blurb": "Ice is widespread in the solar system (comets, icy moons like Europa/Enceladus, Kuiper belt); high-pressure ices like ice VII/IX may occur in icy moon interiors/exospheres; ice IX itself is a lab-phase, but the ice families apply to space ice.",
+        "seal": "31f110fec4bfa05edb6efdd323343f9b13c92897aa752a6ee6d0f0d1fd61affe",
+        "crumb": "Ice IX · ice in space",
+        "path": "spheres/ice-ix-space/ice-solar-system.html"
+      },
+      {
+        "name": "Dusty Plasma and Plasma Crystals",
+        "slug": "dusty-plasma-lattice",
+        "blurb": "Dusty (complex) plasmas: charged dust grains in a plasma couple via a Yukawa (Debye-screened) interaction and can crystallize into 2D/3D plasma crystals (coupled oscillators); observed in lab and proposed in space (e.g. near Io, astrophysical dusty plasmas).",
+        "seal": "6fa22a4912835e8190de1df55f503f4768a856b3f030d4f7c12f3b2eb402ca94",
+        "crumb": "Lattice in space · dusty plasma",
+        "path": "spheres/ice-ix-space/dusty-plasma-lattice.html"
+      },
+      {
+        "name": "Wigner Crystal (Electron Lattice)",
+        "slug": "wigner-crystal",
+        "blurb": "Wigner crystal: at low electron density (high Coulomb vs kinetic energy), electrons crystallize into a lattice (e.g. 2D in GaAs/AlGaAs, 3D in semiconductors); a Wigner crystal is a Coulomb-ordered electron lattice, a 'lattice formation' at low density.",
+        "seal": "310736bb3801a60e5e24d443bb910e3d3ac8e1630e30dd04d48e569218ea39bd",
+        "crumb": "Lattice in space · Wigner",
+        "path": "spheres/ice-ix-space/wigner-crystal.html"
+      },
+      {
+        "name": "The Cosmic Web and Large-Scale Structure",
+        "slug": "cosmic-web",
+        "blurb": "The cosmic web: large-scale structure of galaxies/filaments/voids from gravitational instability; a 'cosmic lattice'-like pattern (not a literal crystal); connects to lattice formation in the universe (structure formation).",
+        "seal": "399f0f3aa6587f08cb2741b57c91c3bc7ff7644f2413426323e3ebef6d2a374f",
+        "crumb": "Lattice in space · cosmic web",
+        "path": "spheres/ice-ix-space/cosmic-web.html"
+      },
+      {
+        "name": "Crystal Growth and Lattice Energy",
+        "slug": "crystal-growth-lattice-energy",
+        "blurb": "Crystal growth: a nucleus grows by adding particles to the lattice; lattice energy / cohesive energy sets stability; Brownian motion and attachment kinetics; relevant to ice crystal growth and dust grains (lattice formation).",
+        "seal": "ebcb4dfc02c14f7d159e3a022b7875bbfd4240ce3e3b80665706ca6deb641de9",
+        "crumb": "Lattice in space · crystal growth",
+        "path": "spheres/ice-ix-space/crystal-growth-lattice-energy.html"
+      },
+      {
+        "name": "Synthesis: Ice IX and Lattice Formation in Space",
+        "slug": "ice-ix-space-synthesis",
+        "blurb": "Synthesis: ice IX (proton-disordered tetragonal ice from ice III) and lattice formation in space (dusty plasma/plasma crystal, Wigner crystal, cosmic web, crystal growth) — how order (ordered vs disordered lattices) arises in cold/high-P/space environments.",
+        "seal": "179a3f40abf05d2a3eb950217454739166bd0ed004cb5613f427c3a905f0f5d4",
+        "crumb": "Ice IX · synthesis",
+        "path": "spheres/ice-ix-space/ice-ix-space-synthesis.html"
+      },
+      {
+        "name": "Ice III to Ice IX Transformation",
+        "slug": "ice-iii-to-ix",
+        "blurb": "Ice III transforms to ice IX (IIIc) on cooling below ~200 K at moderate pressure; the transformation involves the proton-disordered oxygen framework rearranging (a reconstructive/displacive-ish transition); it's how ice IX is made.",
+        "seal": "f4f11d3ddf3dd073f10bf8c18e2a3d95242f0c8a5311126b0a45c8bf2c633fbe",
+        "crumb": "Ice IX · III to IX",
+        "path": "spheres/ice-ix-space/ice-iii-to-ix.html"
+      },
+      {
+        "name": "Debye Screening Length",
+        "slug": "debye-length",
+        "blurb": "Debye screening: a plasma screens charge over the Debye length λ_D = sqrt(ε₀ k_B T / (n e²)); it underlies Yukawa coupling in dusty plasmas and plasma crystals; a key length in space plasmas.",
+        "seal": "dd8e7b07d49fb2efec6d54390746428cbc66a0cbb8d4c729acf96074c8f9d3cc",
+        "crumb": "Lattice in space · Debye",
+        "path": "spheres/ice-ix-space/debye-length.html"
+      },
+      {
+        "name": "Melting Curve and Pressure Melting",
+        "slug": "ice-melting-curve",
+        "blurb": "Ice melting curve: T_m(P) for water (negative slope near 1 atm for Ih due to density anomaly; positive for high-pressure ices); pressure melting (skating, glaciers) and the Clapeyron relation; ice IX's high-P melting behavior.",
+        "seal": "61f373b7e4e1a3082e1d92b1fd75da8762622c498134e921e1138903b5bd208d",
+        "crumb": "Ice IX · melting curve",
+        "path": "spheres/ice-ix-space/ice-melting-curve.html"
+      }
+    ]
   }
 }
