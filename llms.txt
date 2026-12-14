@@ -3038,3 +3038,6 @@ Double-slit and wave-particle behavior (Young 1801; electrons 1927), fringe spac
 
 ## Acoustics: Sound, Standing Waves, and Music (acoustics) — 14 interpretive pages
 Sound as a pressure wave, wavelength lambda=c/f, harmonics n*f0, standing-wave nodes/antinodes, open vs closed pipes (c/2L, c/4L), beats |f1-f2|, equal temperament 2^(1/12), Doppler, resonance, Fourier/timbre, speed of sound vs medium, synthesis, and devil's-advocate pages.
+
+## Information Theory: Entropy, KL, Mutual Information, and Capacity (information-theory) — 14 interpretive pages
+Shannon entropy H=-sum p log2 p, binary entropy H_b(p), KL divergence (asymmetric), mutual information (BSC), channel capacity C=1-H_b(e), data compression bound, encoding ceil(log2 n), entropy-temperature link, error-correcting codes, Kolmogorov complexity, synthesis, and devil's-advocate pages.

@@ -18245,5 +18245,110 @@
   ],
   "count": 14,
   "sources_note": "Standing-wave definition from Wikipedia; computed for c=343 m/s, f0=440 Hz: lambda 0.7795 m, harmonics 440/880/1320/1760/2200 Hz, pipe 343/171.5 Hz (L=0.5), beats 3 Hz (440/443), equal-temp A#466.16/B493.88/C523.25/octave 880, Doppler ~488 Hz (34 m/s), semitone ratio 1.059463. Resonance/Fourier/timbre/speed-of-sound/qualitative items flagged conceptual."
+ },
+ "information-theory_2026_12_13": {
+  "theme": "Information theory: Shannon entropy H=-sum p log2 p (coin 1 bit, 8-sided die 3 bits, biased p=0.1 -> 0.469); binary entropy H_b(p) peaking at 1 bit; KL divergence asymmetric (0.737 vs 0.531); mutual information (BSC e=0.1 -> 0.531 bits); channel capacity C=1-H_b(e) (0.531); data compression bound bits>=H (8-symbol -> 3); encoding ceil(log2 n) (8->3, 256->8); entropy-temperature link (dS=dQ/T, bits-to-J/K); error-correcting codes; Kolmogorov complexity; synthesis; and devil's-advocate pages (entropy != just disorder; more info != always better)",
+  "pages": [
+   {
+    "n": 197,
+    "slug": "what-is-information",
+    "name": "What Is Information (Shannon Entropy / Bits)",
+    "file": "spheres/information-theory/what-is-information.html",
+    "seal": "09cbc32d09782fe1f233d62e3ab0ab25b8999f7ff2bd23586d823c48aa34ce47"
+   },
+   {
+    "n": 198,
+    "slug": "binary-entropy",
+    "name": "Binary Entropy Function H_b(p)",
+    "file": "spheres/information-theory/binary-entropy.html",
+    "seal": "f2ef2128d17168f9250326208e5efcb130b26320b3001ab1f7733bf663c657cc"
+   },
+   {
+    "n": 199,
+    "slug": "kl-divergence",
+    "name": "KL Divergence (asymmetric)",
+    "file": "spheres/information-theory/kl-divergence.html",
+    "seal": "527fe6d30750c15dcada41dac7013b6f509944a770dc7db080cbd63dd8e70c79"
+   },
+   {
+    "n": 200,
+    "slug": "mutual-information",
+    "name": "Mutual Information (I(X;Y))",
+    "file": "spheres/information-theory/mutual-information.html",
+    "seal": "44f252bf403266203b0009c0df4ed1739b7055c2f335a638ab15c0a2a7887718"
+   },
+   {
+    "n": 201,
+    "slug": "channel-capacity",
+    "name": "Channel Capacity (Shannon)",
+    "file": "spheres/information-theory/channel-capacity.html",
+    "seal": "2b9328e3923a8664ce9be8593f5aa839685003ae8ecf3da07d0a6297f7d8135b"
+   },
+   {
+    "n": 202,
+    "slug": "data-compression",
+    "name": "Data Compression (Entropy Bound)",
+    "file": "spheres/information-theory/data-compression.html",
+    "seal": "519b530b09ff192363eb5b480d78fb4a6f92374bd00f7f8408992ba18144af4a"
+   },
+   {
+    "n": 203,
+    "slug": "encoding-bits",
+    "name": "Encoding: Binary & ASCII (bits per symbol)",
+    "file": "spheres/information-theory/encoding-bits.html",
+    "seal": "8d4bf59908696b757bcdab3771c2ded1cdf63798cb55ee0089a5598ddc4c3288"
+   },
+   {
+    "n": 204,
+    "slug": "entropy-temperature",
+    "name": "Entropy vs Temperature (Statistical Link)",
+    "file": "spheres/information-theory/entropy-temperature.html",
+    "seal": "ab6f85bee9a0d07675c210356c2113691645d07d1d20f95a0bc4273435c9046c"
+   },
+   {
+    "n": 205,
+    "slug": "info-synthesis",
+    "name": "Synthesis: Information, Entropy, and Coding",
+    "file": "spheres/information-theory/info-synthesis.html",
+    "seal": "0465e2d26b0ed114ba49c128bf4977950a274b3e88cc0988f11340a01618e341"
+   },
+   {
+    "n": 206,
+    "slug": "devels-advocate-entropy",
+    "name": "The Devil's Advocate: 'Entropy = Disorder' Is Loose",
+    "file": "spheres/information-theory/devels-advocate-entropy.html",
+    "seal": "9375350e526906dbf2a74a95e6ee6627dc5642560db80d4315dce48a861dd4ba"
+   },
+   {
+    "n": 207,
+    "slug": "info-vs-thermodynamics",
+    "name": "Information vs Thermodynamics (Shannon-Boltzmann Link)",
+    "file": "spheres/information-theory/info-vs-thermodynamics.html",
+    "seal": "ac07f34aadac7936063a1a3947d98ca1c501669340d80fc6ca15c6bd43fa2b9f"
+   },
+   {
+    "n": 208,
+    "slug": "error-correcting-codes",
+    "name": "Error-Correcting Codes (Hamming)",
+    "file": "spheres/information-theory/error-correcting-codes.html",
+    "seal": "8e476d8738f86a340b09f37e7635557b1aa4bec4b858efb17b0784c3d091bec1"
+   },
+   {
+    "n": 209,
+    "slug": "kolmogorov-complexity",
+    "name": "Algorithmic Complexity (Kolmogorov, Conceptual)",
+    "file": "spheres/information-theory/kolmogorov-complexity.html",
+    "seal": "b8be2caddc7dea01d91054380f7306d181ac07a063c78ba4cb1778c9a861bf60"
+   },
+   {
+    "n": 210,
+    "slug": "devels-advocate-information",
+    "name": "The Devil's Advocate: 'More Information Is Better' Is Not Always True",
+    "file": "spheres/information-theory/devels-advocate-information.html",
+    "seal": "bb4038c37bdf788f657dbb3455ef79bf9cbf1211cb06e5ebbc4fc193e4bea8a1"
+   }
+  ],
+  "count": 14,
+  "sources_note": "Computed: binary entropy H_b(0.5)=1, H_b(0.1)=0.469, H_b(0.25)=0.811; KL([.5,.5]||.9,.1)=0.737 (reverse 0.531); BSC e=0.1 mutual info/capacity = 1-H_b(0.1)=0.531 bits; fair 8-sided die log2(8)=3 bits; 1024 states = 10 bits; bitsToJperK(3)=3*kB*ln2 ~2.87e-23 J/K; encoding bitsFor(8)=3, bitsFor(256)=8; redundancyBits(7)=3. Shannon/statistical entropy conceptual links and error-correction/Kolmogorov items flagged conceptual."
  }
 }
