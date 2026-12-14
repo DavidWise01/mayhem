@@ -54,7 +54,7 @@ body.thumb main,body.thumb #wrap{background:#030308;border:0;box-shadow:none;max
 body.thumb main>*:not(#v3),body.thumb #proof,body.thumb #board,body.thumb p,body.thumb h1,body.thumb .q,body.thumb a,body.thumb button{display:none!important}
 body.thumb #v3{margin:0;border:0;box-shadow:none}
 body.thumb #sim{height:100vh;width:100vw}
-undefined
+<style>.palette-wash{background:linear-gradient(120deg,rgba(0,229,255,.10),rgba(255,0,200,.10));background-blend-mode:multiply;border-radius:4px;}#sim{border-color:#00e5ff;box-shadow:0 0 0 4px #ff00c8,0 0 0 8px #00e5ff55,0 0 40px rgba(0,229,255,.35)}h2 .num{background:#ff00c8;text-shadow:0 0 8px #00e5ff}.kick{color:#00e5ff}.derive .step::before{color:#ff00c8}.derive .eq{color:#00ff88}.tune-bar{accent-color:#00e5ff}</style>
 </style></head>
 <body>
 <canvas id="art" width="1200" height="600"></canvas>
@@ -136,7 +136,30 @@ med.forEach((m,i)=>{
 })
 x.fillStyle='#e8e6ff'; x.font='13px Georgia,serif'; x.textAlign='left';
 x.fillText('Speed of Sound vs Medium', 12, H-70);
-x.fillText('c~343 m/s air; faster in water/steel', 12, H-50); }
+x.fillText('c~343 m/s air; faster in water/steel', 12, H-50);
+// neon + water-bear art overlay (cosmetic; physics geometry unchanged)
+try{
+  const og=x.createRadialGradient(W*0.78,H*0.22,10,W*0.78,H*0.22,Math.max(W,H)*0.7);
+  og.addColorStop(0,'rgba(0,229,255,0.18)'); og.addColorStop(0.5,'rgba(255,0,200,0.12)'); og.addColorStop(1,'rgba(0,229,255,0)');
+  x.fillStyle=og; x.fillRect(0,0,W,H);
+  // pulsing neon ring
+  x.strokeStyle='rgba(255,0,200,0.55)'; x.lineWidth=2; x.setLineDash([4,8]);
+  x.beginPath(); x.arc(W*0.8, H*0.24, 40+8*Math.sin(t*0.05), 0, 7); x.stroke(); x.setLineDash([]);
+  // water bear (tardigrade) glyph: body + 8 tiny legs
+  const bx=W-70, by=H-70, br=14;
+  x.fillStyle='rgba(0,255,136,0.9)';
+  x.beginPath(); x.ellipse(bx,by,br,br*0.8,0,0,7); x.fill();
+  x.fillStyle='#05050a';
+  x.beginPath(); x.arc(bx-4,by-3,3,0,7); x.arc(bx+4,by-3,3,0,7); x.fill();
+  x.strokeStyle='rgba(0,255,136,0.9)'; x.lineWidth=1.4;
+  for(let i=0;i<4;i++){
+    const ly=by-6+i*4;
+    x.beginPath(); x.moveTo(bx-br+2, ly); x.lineTo(bx-br-10, ly-6); x.stroke();
+    x.beginPath(); x.moveTo(bx+br-2, ly); x.lineTo(bx+br+10, ly-6); x.stroke();
+  }
+  x.fillStyle='rgba(0,229,255,0.9)'; x.font='11px ui-monospace,Menlo,monospace'; x.textAlign='right';
+  x.fillText('water bear', bx-22, by-br-14);
+} catch(e){} }
 if(typeof module!=='undefined'){ module.exports={check,NAME,SLUG,BLURB,SEAL}; }
 else (async()=>{
   const p=document.getElementById('proof');
