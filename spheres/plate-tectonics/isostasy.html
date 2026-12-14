@@ -130,7 +130,24 @@ x.fillStyle='#c9a227'; x.globalAlpha=0.5; x.fillRect(320,280,60,160); x.globalAl
 x.fillStyle='#5dd3a2'; x.globalAlpha=0.4; x.fillRect(150,340,500,200); x.globalAlpha=1;
 x.fillStyle='#e8e6ff'; x.font='13px Georgia,serif'; x.textAlign='left';
 x.fillText('Isostasy', 12, H-70);
-x.fillText('buoyancy balance; thick/light crust higher (conceptual)', 12, H-50); }
+x.fillText('buoyancy balance; thick/light crust higher (conceptual)', 12, H-50);
+// purple/orange art overlay (cosmetic; does not affect checks)
+try{
+  var g=x.createRadialGradient(W*0.72,H*0.28,20,W*0.72,H*0.28,W*0.9);
+  g.addColorStop(0,'rgba(124,58,237,0.22)');
+  g.addColorStop(0.55,'rgba(234,88,12,0.10)');
+  g.addColorStop(1,'rgba(124,58,237,0.00)');
+  x.fillStyle=g; x.fillRect(0,0,W,H);
+  x.save();
+  x.translate(W/2,H/2);
+  x.rotate(t*0.25);
+  x.strokeStyle='rgba(234,88,12,0.5)'; x.lineWidth=2; x.setLineDash([10,14]);
+  x.beginPath(); x.arc(0,0,Math.min(W,H)*0.36+Math.sin(t*0.01)*8,0,7); x.stroke();
+  x.setLineDash([]);
+  x.fillStyle='rgba(124,58,237,0.9)'; x.font='bold 16px Georgia,serif'; x.textAlign='center';
+  x.fillText('PLATE TECTONICS', 0, 0);
+  x.restore();
+}catch(e){} }
 if(typeof module!=='undefined'){ module.exports={check,NAME,SLUG,BLURB,SEAL}; }
 else (async()=>{
   const p=document.getElementById('proof');
