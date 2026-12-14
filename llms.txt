@@ -3047,3 +3047,6 @@ Earth's lithospheric plates, motion/speeds, seismic P/S waves and S-P lag, Richt
 
 ## Gravitational Waves (gravitational-waves) — 14 interpretive pages
 Spacetime ripples (quadrupole), chirp mass, GW frequency to merger, strain (~1e-21), LIGO interferometry, plus/cross polarization, speed of GWs (c), compact-binary sources, multi-messenger astronomy, energy/orbital decay, synthesis, and devil's-advocate pages (neon aesthetic).
+
+## Nuclear Physics (nuclear-physics) — 14 interpretive pages
+Radioactivity, half-life and exponential decay, activity and decay constant, binding energy and mass defect, fission/fusion, radiation types (alpha/beta/gamma), dosimetry (gray/sievert), radiometric dating, chain reactions, synthesis, and devil's-advocate pages.

@@ -18560,5 +18560,110 @@
   ],
   "count": 14,
   "sources_note": "Computed: chirp mass (1.4+1.4 Msun)=1.2188 Msun; merger frequency ~4.09 kHz for 2.8 Msun; strain 1e-18/1e6=1e-24; arm-length change 1e-21*4e3=4e-18 m; polarization states=2; travel time 1 ly = 1 yr; radiatedPowerScale increasing in f and Mc; synthesis Mc=1.219, dL=4e-18; NS chirp mass ~1.219. GW physics (ripples, chirp mass, frequency-to-merger, strain, LIGO interferometry, polarization, speed, sources, multi-messenger, energy/orbital decay) conceptual with computed anchors (chirp mass, kHz frequency, 4e-18 m, 1 yr); simplified."
+ },
+ "nuclear-physics_2026_12_13": {
+  "theme": "Nuclear physics (purple/orange): radioactivity (unstable nuclei emit alpha/beta/gamma to stability); half-life N=N0*2^(-t/T), lambda=ln2/T (T=5 yr: 1000->500->250->125->62.5); activity A=lambda*N (lambda~0.1386/yr, A0~138.6/yr); binding energy from mass defect (deuteron ~2.226 MeV, md=0.00239 u); fission/fusion (D+T ~16.8 MeV, md=0.018 u); radiation types (alpha<beta<gamma penetration); dosimetry (gray J/kg, sievert; 1 Gy=1 J/kg); radiometric dating ((1/2)^n); chain reaction (multiplicative growth); synthesis; and devil's-advocate pages (half-life = time to disappear loose; 'grays = harm' too simple; 'all radiation deadly' too simple).",
+  "pages": [
+   {
+    "n": 239,
+    "slug": "what-is-radioactivity",
+    "name": "What Is Radioactivity (Nuclear Decay)",
+    "file": "spheres/nuclear-physics/what-is-radioactivity.html",
+    "seal": "094c99f769967a4fa2188aea758dd58b3a0f83495865c5a41c1272f43f9636d2"
+   },
+   {
+    "n": 240,
+    "slug": "half-life",
+    "name": "Half-Life and Exponential Decay",
+    "file": "spheres/nuclear-physics/half-life.html",
+    "seal": "76cc99e900f5005fee55b03e24a1a5fc314424463784093a5e8eea2e8143130d"
+   },
+   {
+    "n": 241,
+    "slug": "decay-chains",
+    "name": "Decay Chains (Parent to Daughter)",
+    "file": "spheres/nuclear-physics/decay-chains.html",
+    "seal": "786a285d91c456f612ea7e919876f85da423266f74d6423132251a6afd4b4e6a"
+   },
+   {
+    "n": 242,
+    "slug": "activity-decay-constant",
+    "name": "Activity and Decay Constant (A = lambda*N)",
+    "file": "spheres/nuclear-physics/activity-decay-constant.html",
+    "seal": "7ea25869400fcb108bfaa283eea19ea736d4e9b3a6ab32402752e54046d56a91"
+   },
+   {
+    "n": 243,
+    "slug": "binding-energy",
+    "name": "Binding Energy and Mass Defect",
+    "file": "spheres/nuclear-physics/binding-energy.html",
+    "seal": "52ec0e9d454716f8ff7c5c87b3a25318850e8d5931981254c1bb3fe31d8219ee"
+   },
+   {
+    "n": 244,
+    "slug": "fission-fusion",
+    "name": "Fission and Fusion (Energy Release)",
+    "file": "spheres/nuclear-physics/fission-fusion.html",
+    "seal": "6bdd3d418ce4fc8574892740d3f455432ea7088268f14686c293141271969704"
+   },
+   {
+    "n": 245,
+    "slug": "radiation-types",
+    "name": "Radiation Types (Alpha/Beta/Gamma)",
+    "file": "spheres/nuclear-physics/radiation-types.html",
+    "seal": "c25e84f406cc98a7ba4bb76499a172260be791134160cd667766d0420ee7ee7d"
+   },
+   {
+    "n": 246,
+    "slug": "dosimetry",
+    "name": "Dosimetry / Absorbed Dose (conceptual)",
+    "file": "spheres/nuclear-physics/dosimetry.html",
+    "seal": "b98cc7be0f2b220dd6ebd3bb2eadd36b3e7cd12cb41e45cf285431739c7c9892"
+   },
+   {
+    "n": 247,
+    "slug": "nuclear-synthesis",
+    "name": "Synthesis: Nuclear Physics",
+    "file": "spheres/nuclear-physics/nuclear-synthesis.html",
+    "seal": "717185aa130a4f537717a75ddf0e594986029425d5edc1d43ea3187a3054238b"
+   },
+   {
+    "n": 248,
+    "slug": "devels-advocate-halflife",
+    "name": "The Devil's Advocate: 'Half-Life = Time to Disappear' Is Loose",
+    "file": "spheres/nuclear-physics/devels-advocate-halflife.html",
+    "seal": "ecf859ce88f3f3825327b42f61bf091ef97b414ee01786066593e6b41a56be22"
+   },
+   {
+    "n": 249,
+    "slug": "devels-advocate-dose",
+    "name": "The Devil's Advocate: 'Dose in Grays Is Harm' Is Too Simple",
+    "file": "spheres/nuclear-physics/devels-advocate-dose.html",
+    "seal": "5d2e00ce95cf692fd9c46a0f9bb5ff5dd91c79a46bf0a0b3778483f72ea63149"
+   },
+   {
+    "n": 250,
+    "slug": "radiometric-dating",
+    "name": "Radiometric Dating (Using Half-Lives)",
+    "file": "spheres/nuclear-physics/radiometric-dating.html",
+    "seal": "9bb8cb63c36b3cef4e51d317c2be92e9cdf4ce43ce3c574d1409589ef4560647"
+   },
+   {
+    "n": 251,
+    "slug": "chain-reaction",
+    "name": "Neutrons and Chain Reaction (conceptual)",
+    "file": "spheres/nuclear-physics/chain-reaction.html",
+    "seal": "46aa018c21fab3b700144c34281dedf5a068e93cbb245bb6ba86eabb9ba030d2"
+   },
+   {
+    "n": 252,
+    "slug": "devels-advocate-radiation",
+    "name": "The Devil's Advocate: 'All Radiation Is Deadly' Is Too Simple",
+    "file": "spheres/nuclear-physics/devels-advocate-radiation.html",
+    "seal": "56da512f57cf437d2c67f5747423acbf10c7c4409b69116e51b95a8b09ccf202"
+   }
+  ],
+  "count": 14,
+  "sources_note": "Computed: half-life T=5 yr 1000->500->250->125->62.5; lambda=ln2/5~0.1386/yr; A0=lambda*1000~138.6/yr; deuteron binding 0.00239 u*931.5~2.226 MeV; D+T fusion 0.018 u*931.5~16.8 MeV; parentFraction(2)=25%; chainGrowth(1,2,4)=16; chainHalving(1000,2)=250; penetrationRank alpha0/beta1/gamma2; absorbedDose(1,1)=1 Gy; nuclearSummary lam/A0/Ebind. Radioactivity/half-life/activity/binding/fission-fusion/radiation-types/dosimetry/dating/chain-reaction conceptual with computed anchors (T=5 yr, mass defects, 1 Gy=1 J/kg); simplified."
  }
 }
