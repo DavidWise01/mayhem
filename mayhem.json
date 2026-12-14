@@ -18350,5 +18350,110 @@
   ],
   "count": 14,
   "sources_note": "Computed: binary entropy H_b(0.5)=1, H_b(0.1)=0.469, H_b(0.25)=0.811; KL([.5,.5]||.9,.1)=0.737 (reverse 0.531); BSC e=0.1 mutual info/capacity = 1-H_b(0.1)=0.531 bits; fair 8-sided die log2(8)=3 bits; 1024 states = 10 bits; bitsToJperK(3)=3*kB*ln2 ~2.87e-23 J/K; encoding bitsFor(8)=3, bitsFor(256)=8; redundancyBits(7)=3. Shannon/statistical entropy conceptual links and error-correction/Kolmogorov items flagged conceptual."
+ },
+ "plate-tectonics_2026_12_13": {
+  "theme": "Plate tectonics / geophysics: lithospheric plates move over the asthenosphere (5 cm/yr = 0.05 m/yr ~1.6e-9 m/s; 1000 km ~20 Myr); seismic P/S waves (P~6 km/s before S~3.5 km/s; S-P lag 11.90 s at 100 km); Richter energy E=10^(1.5M+4.8) J (M7 ~2e15 J, M9 ~2e18 J, ~31.6x/step); geothermal gradient ~25 C/km (1000 C ~40 km); isostasy buoyancy balance; Earth layers (crust/mantle/outer liquid/inner solid core; R~6371 km, circumference ~40030 km); seafloor spreading & magnetic striping; subduction; synthesis; and devil's-advocate pages (earthquakes not fully predictable but long-term hazard active; 'mostly mantle' nuance volume vs mass)",
+  "pages": [
+   {
+    "n": 211,
+    "slug": "what-is-plate-tectonics",
+    "name": "What Is Plate Tectonics (Lithospheric Plates)",
+    "file": "spheres/plate-tectonics/what-is-plate-tectonics.html",
+    "seal": "70922aa11bc0b72ec4adc539895f20645927c229485f77c5b4bf255bbc98f7ca"
+   },
+   {
+    "n": 212,
+    "slug": "plate-motion-speeds",
+    "name": "Plate Motion and Speeds (cm/yr to m/s)",
+    "file": "spheres/plate-tectonics/plate-motion-speeds.html",
+    "seal": "c609589ea171c39f893baed3e543f3a37b19c34abbb45eb9a9306b1f27299e9d"
+   },
+   {
+    "n": 213,
+    "slug": "seismic-waves",
+    "name": "Seismic Waves (P and S; S-P Time)",
+    "file": "spheres/plate-tectonics/seismic-waves.html",
+    "seal": "967153b7dadc73df5ce4e252fbd4f62a6862ca3616ba0ee228d76f3048499eb3"
+   },
+   {
+    "n": 214,
+    "slug": "richter-energy",
+    "name": "Richter Scale and Earthquake Energy",
+    "file": "spheres/plate-tectonics/richter-energy.html",
+    "seal": "750004a338ade37ab320e6c71bf470261eaee0e80f7ddc787ac691da3200758c"
+   },
+   {
+    "n": 215,
+    "slug": "geothermal-gradient",
+    "name": "Geothermal Gradient and Depth to a Temperature",
+    "file": "spheres/plate-tectonics/geothermal-gradient.html",
+    "seal": "6b2da0998853e37e373d2df0f92a3ae146f0219a50f592a30b11c18103a9e802"
+   },
+   {
+    "n": 216,
+    "slug": "isostasy",
+    "name": "Isostasy and Elevation (Buoyancy Balance)",
+    "file": "spheres/plate-tectonics/isostasy.html",
+    "seal": "0c1364f8278dd17d361704667bc85087b407b8649ce79f33e8aa493507f80302"
+   },
+   {
+    "n": 217,
+    "slug": "earth-layers",
+    "name": "Earth's Interior and Layers",
+    "file": "spheres/plate-tectonics/earth-layers.html",
+    "seal": "0416969015a4a508ba0242fc4a1ec8c6ec7691d72af752dbe3ad259316f42196"
+   },
+   {
+    "n": 218,
+    "slug": "seafloor-spreading",
+    "name": "Seafloor Spreading and Mid-Ocean Ridges",
+    "file": "spheres/plate-tectonics/seafloor-spreading.html",
+    "seal": "dbcf9ddd25f1264f3921a6c9dba98934ce0978922ebe5db92fad3e4628d54d90"
+   },
+   {
+    "n": 219,
+    "slug": "subduction-trenches",
+    "name": "Subduction and Trenches",
+    "file": "spheres/plate-tectonics/subduction-trenches.html",
+    "seal": "6517900e8b8ccd35fc584a3356cb21e2f0b21e7bbe7c544062790a2db6cc72a3"
+   },
+   {
+    "n": 220,
+    "slug": "geophysics-synthesis",
+    "name": "Synthesis: Earth's Plates and Dynamics",
+    "file": "spheres/plate-tectonics/geophysics-synthesis.html",
+    "seal": "75a3ad96b1cd7cf5315613fea4af4fd3d57ffb3ce6a7017e2c2e3f0c08379b66"
+   },
+   {
+    "n": 221,
+    "slug": "devels-advocate-earthquake",
+    "name": "The Devil's Advocate: 'Earthquakes Are Unpredictable' Is Too Broad",
+    "file": "spheres/plate-tectonics/devels-advocate-earthquake.html",
+    "seal": "2ef1e581fde2da4aac5c53dc4dec0dc052f422a7ec6b9b1307e29247b9e6790e"
+   },
+   {
+    "n": 222,
+    "slug": "devels-advocate-layers",
+    "name": "The Devil's Advocate: 'Mostly Mantle' Nuance and Layer Detail",
+    "file": "spheres/plate-tectonics/devels-advocate-layers.html",
+    "seal": "b9cbeeb0f1f68d014574733ed2d7fc62904f0a8686d890b71d7c85af8c248039"
+   },
+   {
+    "n": 223,
+    "slug": "paleomagnetism",
+    "name": "Paleomagnetism and Magnetic Striping",
+    "file": "spheres/plate-tectonics/paleomagnetism.html",
+    "seal": "f8d8035beab203810328daad1d5518b2b13cd9a2b74404300ca251f60f4c5a2f"
+   },
+   {
+    "n": 224,
+    "slug": "orogeny",
+    "name": "Orogeny and Mountain Building",
+    "file": "spheres/plate-tectonics/orogeny.html",
+    "seal": "4e8ef70689a0a918308dc89496d028b701a87c2660ec5b4eae3691e07b40a7cb"
+   }
+  ],
+  "count": 14,
+  "sources_note": "Computed: 5 cm/yr = 0.05 m/yr = 1.584e-9 m/s; 1000 km ~20 Myr; seismic P/S from 100 km (6/3.5 km/s) = 16.67/28.57 s (S-P 11.90 s); Richter E=10^(1.5M+4.8) J (M7 ~2e15, M9 ~2e18, ~31.6x/step); geothermal 25 C/km -> 1000 C ~40 km; earth circumference 2*pi*6371 ~40030 km; closure/spread 5 cm/yr 1000 km ~20 Myr; paleomagnetism symmetric distance ~ rate x time. Plate tectonics/seafloor spreading/subduction/isostasy/orogeny conceptual with computed rate/energy/depth anchors."
  }
 }

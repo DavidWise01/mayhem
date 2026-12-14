@@ -3041,3 +3041,6 @@ Sound as a pressure wave, wavelength lambda=c/f, harmonics n*f0, standing-wave n
 
 ## Information Theory: Entropy, KL, Mutual Information, and Capacity (information-theory) — 14 interpretive pages
 Shannon entropy H=-sum p log2 p, binary entropy H_b(p), KL divergence (asymmetric), mutual information (BSC), channel capacity C=1-H_b(e), data compression bound, encoding ceil(log2 n), entropy-temperature link, error-correcting codes, Kolmogorov complexity, synthesis, and devil's-advocate pages.
+
+## Plate Tectonics and Geophysics (plate-tectonics) — 14 interpretive pages
+Earth's lithospheric plates, motion/speeds, seismic P/S waves and S-P lag, Richter scale and earthquake energy, geothermal gradient, isostasy, Earth's interior layers, seafloor spreading and magnetic striping, subduction and trenches, synthesis, and devil's-advocate pages.
