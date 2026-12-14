@@ -3044,3 +3044,6 @@ Shannon entropy H=-sum p log2 p, binary entropy H_b(p), KL divergence (asymmetri
 
 ## Plate Tectonics and Geophysics (plate-tectonics) — 14 interpretive pages
 Earth's lithospheric plates, motion/speeds, seismic P/S waves and S-P lag, Richter scale and earthquake energy, geothermal gradient, isostasy, Earth's interior layers, seafloor spreading and magnetic striping, subduction and trenches, synthesis, and devil's-advocate pages.
+
+## Gravitational Waves (gravitational-waves) — 14 interpretive pages
+Spacetime ripples (quadrupole), chirp mass, GW frequency to merger, strain (~1e-21), LIGO interferometry, plus/cross polarization, speed of GWs (c), compact-binary sources, multi-messenger astronomy, energy/orbital decay, synthesis, and devil's-advocate pages (neon aesthetic).

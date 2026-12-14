@@ -18455,5 +18455,110 @@
   ],
   "count": 14,
   "sources_note": "Computed: 5 cm/yr = 0.05 m/yr = 1.584e-9 m/s; 1000 km ~20 Myr; seismic P/S from 100 km (6/3.5 km/s) = 16.67/28.57 s (S-P 11.90 s); Richter E=10^(1.5M+4.8) J (M7 ~2e15, M9 ~2e18, ~31.6x/step); geothermal 25 C/km -> 1000 C ~40 km; earth circumference 2*pi*6371 ~40030 km; closure/spread 5 cm/yr 1000 km ~20 Myr; paleomagnetism symmetric distance ~ rate x time. Plate tectonics/seafloor spreading/subduction/isostasy/orogeny conceptual with computed rate/energy/depth anchors."
+ },
+ "gravitational-waves_2026_12_13": {
+  "theme": "Gravitational waves (neon aesthetic): spacetime ripples (quadrupole) from accelerating masses; chirp mass M_c=(m1 m2)^.6/(m1+m2)^.2 (1.4+1.4 ~1.2188 Msun); GW frequency rises to merger (~kHz; ~4.09 kHz for 2.8 Msun, computed); strain h ~1e-21 (dimensionless); LIGO interferometry delta-L ~ hL ~4e-18 m (4 km, computed, order); plus/cross polarization (2 states); speed c (1 ly -> ~1 yr, computed); compact-binary sources (BH/NS); multi-messenger (GW+EM+neutrinos, coincident ~ c); energy/orbital decay (power scales with f, Mc); synthesis; and devil's-advocate pages (ripples metaphor loose; 'detection proves everything' too strong — error bars).",
+  "pages": [
+   {
+    "n": 225,
+    "slug": "what-is-gw",
+    "name": "What Are Gravitational Waves (Ripples in Spacetime)",
+    "file": "spheres/gravitational-waves/what-is-gw.html",
+    "seal": "29c2cf23c9236dbac62825b4c3decc7ae3b894c6e71fc0745bb4efd34e7814e2"
+   },
+   {
+    "n": 226,
+    "slug": "chirp-mass-inspiral",
+    "name": "Chirp Mass and Binary Inspiral",
+    "file": "spheres/gravitational-waves/chirp-mass-inspiral.html",
+    "seal": "c0f3d470114530b64692d55ff028ab3b05eefa12a7b35f1ef6d24b995d0acd87"
+   },
+   {
+    "n": 227,
+    "slug": "gw-frequency-merger",
+    "name": "Gravitational-Wave Frequency and Merger",
+    "file": "spheres/gravitational-waves/gw-frequency-merger.html",
+    "seal": "b444c411c4b38ec96e88e25e2bc6c8bd43ab2dc2e1b10f6d9e9a02634f436c88"
+   },
+   {
+    "n": 228,
+    "slug": "gw-strain",
+    "name": "Strain Amplitude (h ~ 1e-21)",
+    "file": "spheres/gravitational-waves/gw-strain.html",
+    "seal": "d95695dd13729328f1988e5cac19ab8632fb6c925c68473972fc95d9e3c44aaf"
+   },
+   {
+    "n": 229,
+    "slug": "ligo-interferometry",
+    "name": "LIGO and Interferometric Detection",
+    "file": "spheres/gravitational-waves/ligo-interferometry.html",
+    "seal": "de8b6999c4a49be5457944b1242daec419937b0435b400626d23b323345e65ac"
+   },
+   {
+    "n": 230,
+    "slug": "gw-polarization",
+    "name": "Gravitational-Wave Polarization (Plus/Cross)",
+    "file": "spheres/gravitational-waves/gw-polarization.html",
+    "seal": "aa8307f1b3a26c3d175001cd57f45f6f58969fd516320a4c15590540a41b9abe"
+   },
+   {
+    "n": 231,
+    "slug": "gw-speed-propagation",
+    "name": "Speed of Gravitational Waves (c) and Propagation",
+    "file": "spheres/gravitational-waves/gw-speed-propagation.html",
+    "seal": "dc59186c931d8043826da7415855758eb21ebbc200ec3f5e59d394a0ace0fee0"
+   },
+   {
+    "n": 232,
+    "slug": "gw-sources",
+    "name": "Sources: Merging Black Holes and Neutron Stars",
+    "file": "spheres/gravitational-waves/gw-sources.html",
+    "seal": "f8f9dea58a5c37dc595f890c9d51dbdc4d96887cd16b98a640787f46f3b4ab21"
+   },
+   {
+    "n": 233,
+    "slug": "multi-messenger",
+    "name": "Multi-messenger Astronomy (GW + Light + Neutrinos)",
+    "file": "spheres/gravitational-waves/multi-messenger.html",
+    "seal": "a3830816cae0131abdd15cfc3a8e42c58631fe2be151d0c3347f3a4211645c66"
+   },
+   {
+    "n": 234,
+    "slug": "gw-energy-orbital",
+    "name": "Energy Radiated and Orbital Decay",
+    "file": "spheres/gravitational-waves/gw-energy-orbital.html",
+    "seal": "51a01343f39802c12212925c9071da2797669a9872590e3fcfde7a74f9554337"
+   },
+   {
+    "n": 235,
+    "slug": "gw-synthesis",
+    "name": "Synthesis: Gravitational Waves",
+    "file": "spheres/gravitational-waves/gw-synthesis.html",
+    "seal": "32038cc058639b6f4fb825d4bdfea548afdc6faf1966ade633fa43134cbdfc0e"
+   },
+   {
+    "n": 236,
+    "slug": "devels-advocate-ripples",
+    "name": "The Devil's Advocate: 'GWs Are Just Ripples' Is Loose",
+    "file": "spheres/gravitational-waves/devels-advocate-ripples.html",
+    "seal": "8d2681ebfa29f8923044fb89ed9a1b1895b2300675da399e9fcdd488a12c58d3"
+   },
+   {
+    "n": 237,
+    "slug": "devels-advocate-detection",
+    "name": "The Devil's Advocate: 'Detection Proves Everything' Is Too Strong",
+    "file": "spheres/gravitational-waves/devels-advocate-detection.html",
+    "seal": "c5ec865e6908906fc4d001c8c72feb7bfd18e9b706e0a104956a963879bbdde2"
+   },
+   {
+    "n": 238,
+    "slug": "ns-merger-kilonova",
+    "name": "Neutron-Star Mergers and Kilonova / EM Counterpart",
+    "file": "spheres/gravitational-waves/ns-merger-kilonova.html",
+    "seal": "dcf0da1e3c93579c24d631d7032f0c603e32c2ab64a79929e6fa8d34ba53e04b"
+   }
+  ],
+  "count": 14,
+  "sources_note": "Computed: chirp mass (1.4+1.4 Msun)=1.2188 Msun; merger frequency ~4.09 kHz for 2.8 Msun; strain 1e-18/1e6=1e-24; arm-length change 1e-21*4e3=4e-18 m; polarization states=2; travel time 1 ly = 1 yr; radiatedPowerScale increasing in f and Mc; synthesis Mc=1.219, dL=4e-18; NS chirp mass ~1.219. GW physics (ripples, chirp mass, frequency-to-merger, strain, LIGO interferometry, polarization, speed, sources, multi-messenger, energy/orbital decay) conceptual with computed anchors (chirp mass, kHz frequency, 4e-18 m, 1 yr); simplified."
  }
 }
