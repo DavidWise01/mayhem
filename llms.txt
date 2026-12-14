@@ -3035,3 +3035,6 @@ Schwarzschild black holes: definition, r_s=2GM/c^2 (~2.95 km/Msun; 10 Msun ~29.5
 
 ## Optics: Interference and Diffraction (optics-interference) — 14 interpretive pages
 Double-slit and wave-particle behavior (Young 1801; electrons 1927), fringe spacing y=lambda L/d (2.50 mm), constructive vs destructive, single-slit diffraction (a*sin=m*lambda), Rayleigh resolution (1.22 lambda/D), diffraction gratings, coherence/visibility, polarization (Malus), thin-film colors, Michelson interferometer, matter-wave double slit (de Broglie), synthesis, and devil's-advocate pages.
+
+## Acoustics: Sound, Standing Waves, and Music (acoustics) — 14 interpretive pages
+Sound as a pressure wave, wavelength lambda=c/f, harmonics n*f0, standing-wave nodes/antinodes, open vs closed pipes (c/2L, c/4L), beats |f1-f2|, equal temperament 2^(1/12), Doppler, resonance, Fourier/timbre, speed of sound vs medium, synthesis, and devil's-advocate pages.

@@ -18140,5 +18140,110 @@
   ],
   "count": 14,
   "sources_note": "Double-slit facts from Wikipedia summary (Young 1801; electrons 1927); computed for 500 nm, L=1 m, d=0.2 mm: fringe spacing 2.50 mm; single-slit minima ~5/10/15 mm; Rayleigh theta~3.05e-3 rad (~0.175 deg) for 0.2 mm aperture; grating 1 um: m=1 at 30 deg. Polarization/Michelson/thin-film/matter-wave/qualitative items flagged conceptual."
+ },
+ "acoustics_2026_12_13": {
+  "theme": "Acoustics: sound as a pressure wave, wavelength lambda=c/f (440 Hz -> 0.78 m), harmonics n*f0 (440/880/1320/1760/2200 Hz), standing-wave nodes/antinodes, pipes open f1=c/2L vs closed c/4L (343/171.5 Hz), beats |f1-f2| (3 Hz for 440/443), equal temperament 2^(1/12) (A#466.16, C523.25, octave 880), Doppler f*v/(v-vs) (~488 Hz), resonance, Fourier/timbre, speed of sound vs medium, synthesis, and devil's-advocate pages (sound needs any medium not just air; dB is not just loudness)",
+  "pages": [
+   {
+    "n": 183,
+    "slug": "what-is-sound",
+    "name": "What Is Sound (a Pressure Wave)",
+    "file": "spheres/acoustics/what-is-sound.html",
+    "seal": "e5ea23f7a035496fcb18b3b4a81527c9b68e9313c5bd798a669b05bf9ce22fc9"
+   },
+   {
+    "n": 184,
+    "slug": "wavelength-frequency",
+    "name": "Wavelength and Frequency (lambda = c / f)",
+    "file": "spheres/acoustics/wavelength-frequency.html",
+    "seal": "7d89d07bec41cd407401a08e5a82d4dd0c14af42b10a019aea09cf1ad8aa3ff6"
+   },
+   {
+    "n": 185,
+    "slug": "harmonics-overtones",
+    "name": "Harmonics and Overtones (n f0)",
+    "file": "spheres/acoustics/harmonics-overtones.html",
+    "seal": "af36d5a5390fd48aeb482dfbdf25f9c6c2d0f1e56298606f971697ea1cad330d"
+   },
+   {
+    "n": 186,
+    "slug": "standing-wave",
+    "name": "Standing Waves: Nodes and Antinodes",
+    "file": "spheres/acoustics/standing-wave.html",
+    "seal": "0edb66ec428555bdeb46267a0eac011e86ded4f6a20b89647af301cba4c7b33f"
+   },
+   {
+    "n": 187,
+    "slug": "open-closed-pipe",
+    "name": "Pipes: Open vs Closed (f1 = c/2L or c/4L)",
+    "file": "spheres/acoustics/open-closed-pipe.html",
+    "seal": "60b71b211ae04c68ca854f22935d2593390d38a6eca27a7da475f6c3049b44fa"
+   },
+   {
+    "n": 188,
+    "slug": "beat-frequency",
+    "name": "Beat Frequency (|f1 - f2|)",
+    "file": "spheres/acoustics/beat-frequency.html",
+    "seal": "7bf375c44e02eb5cb8fff161f1aae9aa9edcf815fcdd137090f5bdc93ca5d20d"
+   },
+   {
+    "n": 189,
+    "slug": "equal-temperament",
+    "name": "Equal Temperament (semitone 2^(1/12))",
+    "file": "spheres/acoustics/equal-temperament.html",
+    "seal": "d6ca85db81db23cd74909270820d34cfef625928abbde4c42335d3848b3f21b4"
+   },
+   {
+    "n": 190,
+    "slug": "doppler",
+    "name": "The Doppler Effect (moving source)",
+    "file": "spheres/acoustics/doppler.html",
+    "seal": "503577c587e953f647f958d6ff8cf92029f08d09e46a791b60bd343dc53e0450"
+   },
+   {
+    "n": 191,
+    "slug": "resonance",
+    "name": "Resonance (Driven Oscillation)",
+    "file": "spheres/acoustics/resonance.html",
+    "seal": "dfa636748d1e94c110798ef715cdc37913b99418b2abb0019d1148e2a824edd2"
+   },
+   {
+    "n": 192,
+    "slug": "acoustics-synthesis",
+    "name": "Synthesis: Sound, Waves, and Music",
+    "file": "spheres/acoustics/acoustics-synthesis.html",
+    "seal": "b9f36c78334c7a9c908311186093868d4cf3eb70db33a470fa953747c2f023c9"
+   },
+   {
+    "n": 193,
+    "slug": "devels-advocate-sound",
+    "name": "The Devil's Advocate: 'Sound Needs Air' Is Too Narrow",
+    "file": "spheres/acoustics/devels-advocate-sound.html",
+    "seal": "b3b8306c82b5d27e2f338123d64403ffdd0da5eb33983f35d78bb4e95509faba"
+   },
+   {
+    "n": 194,
+    "slug": "fourier-timbre",
+    "name": "Fourier View: Timbre as a Sum of Harmonics",
+    "file": "spheres/acoustics/fourier-timbre.html",
+    "seal": "3ecce8a22a5b628498d5fc8442926d72fe2536fa744ab4bcd4a1076c9bcddf72"
+   },
+   {
+    "n": 195,
+    "slug": "speed-of-sound",
+    "name": "Speed of Sound vs Medium and Temperature",
+    "file": "spheres/acoustics/speed-of-sound.html",
+    "seal": "c07d707ac1e3a4179c2ae8a5fd0f497b6c4e3bd26bd5c62823821cc427433b2d"
+   },
+   {
+    "n": 196,
+    "slug": "devels-advocate-decibels",
+    "name": "The Devil's Advocate: 'Decibels = Loudness' Is Too Simple",
+    "file": "spheres/acoustics/devels-advocate-decibels.html",
+    "seal": "eefaeb24f79e59c4d36e541ffb665d87c7d752891e57ba9da784be0a5c0e837e"
+   }
+  ],
+  "count": 14,
+  "sources_note": "Standing-wave definition from Wikipedia; computed for c=343 m/s, f0=440 Hz: lambda 0.7795 m, harmonics 440/880/1320/1760/2200 Hz, pipe 343/171.5 Hz (L=0.5), beats 3 Hz (440/443), equal-temp A#466.16/B493.88/C523.25/octave 880, Doppler ~488 Hz (34 m/s), semitone ratio 1.059463. Resonance/Fourier/timbre/speed-of-sound/qualitative items flagged conceptual."
  }
 }
