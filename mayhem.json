@@ -18035,5 +18035,110 @@
   ],
   "count": 14,
   "sources_note": "Black-hole facts from Wikipedia summary (definition, event horizon, singularity); computed for 10 Msun: r_s~2.954e4 m, photon sphere 1.5rs~4.43e4 m, ISCO 6rs~1.77e5 m, time dilation 0.8394 at 100 km, Hawking T~6.17e-9 K, Bekenstein-Hawking S~1.45e56 J/K (area~M^2); Kerr/information/mass-range/qualitative items flagged conceptual."
+ },
+ "optics-interference_2026_12_13": {
+  "theme": "Optics: interference and diffraction — double slit (Young 1801) wave-particle behavior, fringe spacing y=lambda L/d (2.50 mm), constructive vs destructive (m*lambda / (m+1/2)*lambda), single-slit minima (a*sin=m*lambda, ~5/10/15 mm), Rayleigh resolution (theta=1.22 lambda/D ~0.175 deg), diffraction grating (d*sin=m*lambda, m=1 at 30 deg), coherence/visibility, polarization (Malus), thin-film colors, Michelson interferometer, matter-wave double slit (electrons, de Broglie lambda=h/p), synthesis, and devil's-advocate pages (classical waves explain fringes; duality is a heuristic)",
+  "pages": [
+   {
+    "n": 169,
+    "slug": "double-slit",
+    "name": "The Double Slit: Wave-Particle Behavior",
+    "file": "spheres/optics-interference/double-slit.html",
+    "seal": "4da3f06d42f6196947b0bcd7f1d1bd1520d5c5b7790cde8f2f565d54cbb7fcda"
+   },
+   {
+    "n": 170,
+    "slug": "fringe-spacing",
+    "name": "Fringe Spacing (y = lambda L / d)",
+    "file": "spheres/optics-interference/fringe-spacing.html",
+    "seal": "b6198e34adc4fccc402561d854657e864969d25487d5c79cc3d54a97c94df1a3"
+   },
+   {
+    "n": 171,
+    "slug": "constructive-destructive",
+    "name": "Constructive vs Destructive Interference",
+    "file": "spheres/optics-interference/constructive-destructive.html",
+    "seal": "7721204066d9b4e44ab006372f44315981053de28a073992226a36ce68251139"
+   },
+   {
+    "n": 172,
+    "slug": "single-slit",
+    "name": "Single-Slit Diffraction",
+    "file": "spheres/optics-interference/single-slit.html",
+    "seal": "ab0a79fc93962dfe1fb78768527573318cf6c7315cce03abac1c5376639f0850"
+   },
+   {
+    "n": 173,
+    "slug": "rayleigh-criterion",
+    "name": "The Rayleigh Criterion (Resolution)",
+    "file": "spheres/optics-interference/rayleigh-criterion.html",
+    "seal": "3650571c86dca03cc0d2197b2504586764eeeacf93cd4b1a41ff9d2443cf4902"
+   },
+   {
+    "n": 174,
+    "slug": "diffraction-grating",
+    "name": "The Diffraction Grating (d sin = m lambda)",
+    "file": "spheres/optics-interference/diffraction-grating.html",
+    "seal": "ac730e2157aae0145a5e1709fbc0f893149ab2a0519fb9c8e472e5df45492fbd"
+   },
+   {
+    "n": 175,
+    "slug": "coherence",
+    "name": "Coherence and Fringe Visibility",
+    "file": "spheres/optics-interference/coherence.html",
+    "seal": "c83f5f0e1d414fd1794f244f31563b51426e129ee844020d82f409c8bdcf95a3"
+   },
+   {
+    "n": 176,
+    "slug": "polarization",
+    "name": "Polarization of Light (Brief)",
+    "file": "spheres/optics-interference/polarization.html",
+    "seal": "2e53b142bed743c59064a5a0a625c38d25f72f713c8db2035404f74362f00221"
+   },
+   {
+    "n": 177,
+    "slug": "optics-synthesis",
+    "name": "Synthesis: Interference and Diffraction",
+    "file": "spheres/optics-interference/optics-synthesis.html",
+    "seal": "2560b781d57ac15cf7955db2af92bbf8f163388e21195dca9200671c818210b7"
+   },
+   {
+    "n": 178,
+    "slug": "devels-advocate-optics",
+    "name": "The Devil's Advocate: 'Interference Means Anything' Is Too Strong",
+    "file": "spheres/optics-interference/devels-advocate-optics.html",
+    "seal": "d7ddf0bb7d044eb43223e371c9fae339c64a14074b958ba3b731cb1704112cbb"
+   },
+   {
+    "n": 179,
+    "slug": "thin-film",
+    "name": "Thin-Film Interference and Colors",
+    "file": "spheres/optics-interference/thin-film.html",
+    "seal": "64c6701c0045e69d5f89060f5b56ff9ccde25b6ee70d966c2be03cf2dc6acccb"
+   },
+   {
+    "n": 180,
+    "slug": "michelson",
+    "name": "The Michelson Interferometer",
+    "file": "spheres/optics-interference/michelson.html",
+    "seal": "dc96e03ae2111fd05bff1b232c4df6b0ab0983fd383fafddaded85fd9d85d33b"
+   },
+   {
+    "n": 181,
+    "slug": "matter-wave-slit",
+    "name": "Matter-Wave Double Slit (Electrons/Atoms)",
+    "file": "spheres/optics-interference/matter-wave-slit.html",
+    "seal": "0e5a406cbf8e380893bd849d43cb1efffe11b6b7d1e7fef81e8f913300ce926f"
+   },
+   {
+    "n": 182,
+    "slug": "devels-advocate-duality",
+    "name": "The Devil's Advocate: 'Wave-Particle Duality' as a Heuristic",
+    "file": "spheres/optics-interference/devels-advocate-duality.html",
+    "seal": "c821b788e7d495c0419a935a5ff981d1c2eaa636fd1ac891be1227aaa4239357"
+   }
+  ],
+  "count": 14,
+  "sources_note": "Double-slit facts from Wikipedia summary (Young 1801; electrons 1927); computed for 500 nm, L=1 m, d=0.2 mm: fringe spacing 2.50 mm; single-slit minima ~5/10/15 mm; Rayleigh theta~3.05e-3 rad (~0.175 deg) for 0.2 mm aperture; grating 1 um: m=1 at 30 deg. Polarization/Michelson/thin-film/matter-wave/qualitative items flagged conceptual."
  }
 }

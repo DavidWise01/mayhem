@@ -3032,3 +3032,6 @@ QCD color 3⊗3̄ = 8⊕1 (gluon octet = adjoint 3^2-1=8 plus color singlet; non
 
 ## Schwarzschild Black Holes (black-holes) — 14 interpretive pages
 Schwarzschild black holes: definition, r_s=2GM/c^2 (~2.95 km/Msun; 10 Msun ~29.5 km), event horizon, photon sphere 1.5rs, time dilation, Hawking temperature, Bekenstein-Hawking entropy (area scaling), ISCO 6rs, Schwarzschild vs Kerr, spaghettification, synthesis, a devil's-advocate on the singularity, the information paradox, and stellar-mass vs supermassive scaling.
+
+## Optics: Interference and Diffraction (optics-interference) — 14 interpretive pages
+Double-slit and wave-particle behavior (Young 1801; electrons 1927), fringe spacing y=lambda L/d (2.50 mm), constructive vs destructive, single-slit diffraction (a*sin=m*lambda), Rayleigh resolution (1.22 lambda/D), diffraction gratings, coherence/visibility, polarization (Malus), thin-film colors, Michelson interferometer, matter-wave double slit (de Broglie), synthesis, and devil's-advocate pages.
